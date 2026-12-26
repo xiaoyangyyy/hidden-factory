@@ -1,0 +1,2128 @@
+product_id,operation_id,product,product_basis,source_id
+KIP:3070706:2:p,KIP:3070706:2,"전기판넬제조, 자동제어장치제조",municipal_filing,3070706:2
+KIP:3070706:3:p,KIP:3070706:3,"도난경보기, 보안키",municipal_filing,3070706:3
+KIP:3070706:4:p,KIP:3070706:4,식품(반찬류),municipal_filing,3070706:4
+KIP:3070706:5:p,KIP:3070706:5,"분수기자재, 수중조명, 조경조형물",municipal_filing,3070706:5
+KIP:3070706:6:p,KIP:3070706:6,세포치료제,municipal_filing,3070706:6
+KIP:3070706:7:p,KIP:3070706:7,"전기차화재 진압설비, 전기차 충전기, 아날로그 감지기, 중계기, R형수신기",municipal_filing,3070706:7
+KIP:3070706:8:p,KIP:3070706:8,"아날로그 감지기, 중계기, R형 수신기",municipal_filing,3070706:8
+KIP:3070706:9:p,KIP:3070706:9,자동차부품조립(Power window s/w),municipal_filing,3070706:9
+KIP:3070706:10:p,KIP:3070706:10,자동화기계,municipal_filing,3070706:10
+KIP:3070706:11:p,KIP:3070706:11,반도체 검사장비,municipal_filing,3070706:11
+KIP:3070706:12:p,KIP:3070706:12,가정용품 및 장식용도자기제조,municipal_filing,3070706:12
+KIP:3070706:13:p,KIP:3070706:13,"형광램프용전자식안정기, 할로겐안정기",municipal_filing,3070706:13
+KIP:3070706:14:p,KIP:3070706:14,영상검사기,municipal_filing,3070706:14
+KIP:3070706:15:p,KIP:3070706:15,"공작기계,O.P,PANEL",municipal_filing,3070706:15
+KIP:3070706:16:p,KIP:3070706:16,플라스틱붙착형댐퍼,municipal_filing,3070706:16
+KIP:3070706:17:p,KIP:3070706:17,컴퓨터 및 제조장치,municipal_filing,3070706:17
+KIP:3070706:18:p,KIP:3070706:18,G.S.Panel,municipal_filing,3070706:18
+KIP:3070706:19:p,KIP:3070706:19,"DVR,네비기이션",municipal_filing,3070706:19
+KIP:3070706:20:p,KIP:3070706:20,"진주분말팩(화장품), 악세사리",municipal_filing,3070706:20
+KIP:3070706:21:p,KIP:3070706:21,주차관제기기,municipal_filing,3070706:21
+KIP:3070706:22:p,KIP:3070706:22,"와이어링 하네스, 와이어링 하네스, 와이어링 하네스, 와이어링 하네스, 와이어링 하네스",municipal_filing,3070706:22
+KIP:3070706:23:p,KIP:3070706:23,전자액자,municipal_filing,3070706:23
+KIP:3070706:24:p,KIP:3070706:24,통신기기 부품,municipal_filing,3070706:24
+KIP:3070706:25:p,KIP:3070706:25,"교통안전단말기(GPS),네비게이션",municipal_filing,3070706:25
+KIP:3070706:26:p,KIP:3070706:26,인조석재,municipal_filing,3070706:26
+KIP:3070706:27:p,KIP:3070706:27,"유선통신장비, 방송장비, 기타무선통신장비, LED 안내전광판",municipal_filing,3070706:27
+KIP:3070706:28:p,KIP:3070706:28,"비디오 및 기타영상기기, VR 촬영 장비, LED 디스플레이",municipal_filing,3070706:28
+KIP:3070706:29:p,KIP:3070706:29,"수질측정기, 프로세스제어반",municipal_filing,3070706:29
+KIP:3070706:30:p,KIP:3070706:30,특수열매체보일러,municipal_filing,3070706:30
+KIP:3070706:31:p,KIP:3070706:31,도시락,municipal_filing,3070706:31
+KIP:3070706:32:p,KIP:3070706:32,TRANS.ADAPTOR.ski wear,municipal_filing,3070706:32
+KIP:3070706:33:p,KIP:3070706:33,전기로,municipal_filing,3070706:33
+KIP:3070706:34:p,KIP:3070706:34,"pcb ass""y",municipal_filing,3070706:34
+KIP:3070706:35:p,KIP:3070706:35,자동제어반 설계 및 제작,municipal_filing,3070706:35
+KIP:3070706:36:p,KIP:3070706:36,"태양광 접속반, 무선 통신장치 등",municipal_filing,3070706:36
+KIP:3070706:37:p,KIP:3070706:37,경량건축자재,municipal_filing,3070706:37
+KIP:3070706:38:p,KIP:3070706:38,"UPS, 항온항습기",municipal_filing,3070706:38
+KIP:3070706:39:p,KIP:3070706:39,보일러,municipal_filing,3070706:39
+KIP:3070706:40:p,KIP:3070706:40,급수용펌프 및 부대시설,municipal_filing,3070706:40
+KIP:3070706:41:p,KIP:3070706:41,"차수판, 안전게이트, 안전게이트 출입통제시스템",municipal_filing,3070706:41
+KIP:3070706:42:p,KIP:3070706:42,"차수판, 자동차수장치, 차단게이트",municipal_filing,3070706:42
+KIP:3070706:43:p,KIP:3070706:43,불연코팅제,municipal_filing,3070706:43
+KIP:3070706:44:p,KIP:3070706:44,디자인형 울타리,municipal_filing,3070706:44
+KIP:3070706:45:p,KIP:3070706:45,도로표지병,municipal_filing,3070706:45
+KIP:3070706:46:p,KIP:3070706:46,"파고라,정자,스탠가로등,수목보호판,",municipal_filing,3070706:46
+KIP:3070706:47:p,KIP:3070706:47,숯불착화기,municipal_filing,3070706:47
+KIP:3070706:48:p,KIP:3070706:48,전기분전반,municipal_filing,3070706:48
+KIP:3070706:49:p,KIP:3070706:49,"방송장비, CCTV",municipal_filing,3070706:49
+KIP:3070706:50:p,KIP:3070706:50,세정제,municipal_filing,3070706:50
+KIP:3070706:51:p,KIP:3070706:51,자동차부품(행거),municipal_filing,3070706:51
+KIP:3070706:52:p,KIP:3070706:52,보드아세이,municipal_filing,3070706:52
+KIP:3070706:53:p,KIP:3070706:53,"열전대, 저항온도계, 압력계, 온도계, 수위계, 유량계",municipal_filing,3070706:53
+KIP:3070706:54:p,KIP:3070706:54,"전자감지(센서) 장치, 광섬유 전송시스템, 비상방송 시스템",municipal_filing,3070706:54
+KIP:3070706:55:p,KIP:3070706:55,"가스 레귤레이터, 압력조정기, 반도체장비 및 부품",municipal_filing,3070706:55
+KIP:3070706:56:p,KIP:3070706:56,의류,municipal_filing,3070706:56
+KIP:3070706:57:p,KIP:3070706:57,"에스컬레이터살균기, 다기능경광봉, 자동공기주입 및 배출장치(욕창예방매트리스), 자동농약분사기",municipal_filing,3070706:57
+KIP:3070706:58:p,KIP:3070706:58,자동문 오퍼레이터,municipal_filing,3070706:58
+KIP:3070706:59:p,KIP:3070706:59,"펌웨어 인코딩 및 검사, PCBA 검사장치",municipal_filing,3070706:59
+KIP:3070706:60:p,KIP:3070706:60,아이스크림 제조기,municipal_filing,3070706:60
+KIP:3070706:61:p,KIP:3070706:61,"전기장비,축전지",municipal_filing,3070706:61
+KIP:3070706:62:p,KIP:3070706:62,"모니터필름, 유도등",municipal_filing,3070706:62
+KIP:3070706:63:p,KIP:3070706:63,"공기청정기, 카드단말기, 수위계, 전자제어시스템, 음식물처리기",municipal_filing,3070706:63
+KIP:3070706:64:p,KIP:3070706:64,LED모듈 및 조명,municipal_filing,3070706:64
+KIP:3070706:65:p,KIP:3070706:65,"비디오 영상기기, 영상감시장치, 프리앰프장치",municipal_filing,3070706:65
+KIP:3070706:66:p,KIP:3070706:66,"지능형 로봇, 워킹 목업",municipal_filing,3070706:66
+KIP:3070706:67:p,KIP:3070706:67,"미스트폴외 제작, 쿨링포그시스템, 미스트폴외 제작, 쿨링포그시스템, 쿨링포그시스템, 방역시스템",municipal_filing,3070706:67
+KIP:3070706:68:p,KIP:3070706:68,"매트릭스스위처, PTZ카메라, 무선마이크, 스피커, 전원공급장치, 마이크케이블",municipal_filing,3070706:68
+KIP:3070706:69:p,KIP:3070706:69,"LED illumination, Power Source, Machine Vision Cable",municipal_filing,3070706:69
+KIP:3070706:70:p,KIP:3070706:70,산업용접착제품,municipal_filing,3070706:70
+KIP:3070706:71:p,KIP:3070706:71,주방기구,municipal_filing,3070706:71
+KIP:3070706:72:p,KIP:3070706:72,스웨터,municipal_filing,3070706:72
+KIP:3070706:73:p,KIP:3070706:73,의류,municipal_filing,3070706:73
+KIP:3070706:74:p,KIP:3070706:74,"자동차부품(콘덴서, led외)",municipal_filing,3070706:74
+KIP:3070706:75:p,KIP:3070706:75,"통신, 사무기기, 금형",municipal_filing,3070706:75
+KIP:3070706:76:p,KIP:3070706:76,전자동 커피머신기계,municipal_filing,3070706:76
+KIP:3070706:77:p,KIP:3070706:77,"셔츠, 블라우스, 점퍼, 바지, 아동복",municipal_filing,3070706:77
+KIP:3070706:78:p,KIP:3070706:78,마스크,municipal_filing,3070706:78
+KIP:3070706:79:p,KIP:3070706:79,골프웨어 티셔츠,municipal_filing,3070706:79
+KIP:3070706:80:p,KIP:3070706:80,"LED전광판, VIDEO WALL",municipal_filing,3070706:80
+KIP:3070706:81:p,KIP:3070706:81,운동용 안전매트,municipal_filing,3070706:81
+KIP:3070706:82:p,KIP:3070706:82,"살균수제조장치, 초음파가습기",municipal_filing,3070706:82
+KIP:3070706:83:p,KIP:3070706:83,무선후방카메라,municipal_filing,3070706:83
+KIP:3070706:84:p,KIP:3070706:84,자동화검사장비,municipal_filing,3070706:84
+KIP:3070706:85:p,KIP:3070706:85,LED전구(조명),municipal_filing,3070706:85
+KIP:3070706:86:p,KIP:3070706:86,"제어기모니터, 안전체험VR용 제품외",municipal_filing,3070706:86
+KIP:3070706:87:p,KIP:3070706:87,가스온수기,municipal_filing,3070706:87
+KIP:3070706:88:p,KIP:3070706:88,염수살포장치,municipal_filing,3070706:88
+KIP:3070706:89:p,KIP:3070706:89,LED조명,municipal_filing,3070706:89
+KIP:3070706:90:p,KIP:3070706:90,시계,municipal_filing,3070706:90
+KIP:3070706:91:p,KIP:3070706:91,전자식 안정기,municipal_filing,3070706:91
+KIP:3070706:92:p,KIP:3070706:92,"영상정보디스플레이장치, 무인안내시스템, 영상감시장치, 보안용카메라, 전광판",municipal_filing,3070706:92
+KIP:3070706:93:p,KIP:3070706:93,"수,배전반, 조명기구",municipal_filing,3070706:93
+KIP:3070706:94:p,KIP:3070706:94,"컴퓨터 주변기기,정보통신부품",municipal_filing,3070706:94
+KIP:3070706:95:p,KIP:3070706:95,"인쇄회로기판, 계측기기",municipal_filing,3070706:95
+KIP:3070706:96:p,KIP:3070706:96,금형부품,municipal_filing,3070706:96
+KIP:3070706:97:p,KIP:3070706:97,"안전표지판, 안전교통시설물, 안전용품",municipal_filing,3070706:97
+KIP:3070706:98:p,KIP:3070706:98,변압기및 용접기 코아 제조,municipal_filing,3070706:98
+KIP:3070706:99:p,KIP:3070706:99,"LED 램프, 조명기구",municipal_filing,3070706:99
+KIP:3070706:100:p,KIP:3070706:100,의류제품(숙녀복),municipal_filing,3070706:100
+KIP:3070706:101:p,KIP:3070706:101,광고물,municipal_filing,3070706:101
+KIP:3070706:102:p,KIP:3070706:102,매연저감장치용 전장품,municipal_filing,3070706:102
+KIP:3070706:103:p,KIP:3070706:103,"세포, SteMin",municipal_filing,3070706:103
+KIP:3070706:104:p,KIP:3070706:104,"검도용품(호면,갑상,호완,도복)",municipal_filing,3070706:104
+KIP:3070706:105:p,KIP:3070706:105,도어락,municipal_filing,3070706:105
+KIP:3070706:106:p,KIP:3070706:106,도청녹음방지기,municipal_filing,3070706:106
+KIP:3070706:107:p,KIP:3070706:107,의류잡화 스타일링 및 박스,municipal_filing,3070706:107
+KIP:3070706:108:p,KIP:3070706:108,"레이저용접기, 지그기, 마킹기, 레이저기계부품, 레이저용접봉",municipal_filing,3070706:108
+KIP:3070706:109:p,KIP:3070706:109,자동차부품,municipal_filing,3070706:109
+KIP:3070706:110:p,KIP:3070706:110,산업용튀김기,municipal_filing,3070706:110
+KIP:3070706:111:p,KIP:3070706:111,무선통신장비,municipal_filing,3070706:111
+KIP:3070706:112:p,KIP:3070706:112,LED 광고조명장치,municipal_filing,3070706:112
+KIP:3070706:113:p,KIP:3070706:113,상하수도.전기.통신용 맨홀 뚜껑,municipal_filing,3070706:113
+KIP:3070706:114:p,KIP:3070706:114,"약액밸브, 플레인베어, ESS 시트메탈, 홀라이트 외",municipal_filing,3070706:114
+KIP:3070706:115:p,KIP:3070706:115,전기자동제어반,municipal_filing,3070706:115
+KIP:3070706:116:p,KIP:3070706:116,LED 채널 간판,municipal_filing,3070706:116
+KIP:3070706:117:p,KIP:3070706:117,"옥매트, 찜질기, 베개",municipal_filing,3070706:117
+KIP:3070706:118:p,KIP:3070706:118,숙녀복,municipal_filing,3070706:118
+KIP:3070706:119:p,KIP:3070706:119,"전자설비,라벨분리기,테이프커팅기",municipal_filing,3070706:119
+KIP:3070706:120:p,KIP:3070706:120,"경광봉, PCB",municipal_filing,3070706:120
+KIP:3070706:121:p,KIP:3070706:121,LED조명,municipal_filing,3070706:121
+KIP:3070706:122:p,KIP:3070706:122,유선통신장비,municipal_filing,3070706:122
+KIP:3070706:123:p,KIP:3070706:123,LED조명,municipal_filing,3070706:123
+KIP:3070706:124:p,KIP:3070706:124,"SMPS(Switching Mode Power Supply), 시각장애인용 음향신호발생기, SMPS(Switching Mode Power Supply), SMPS(Switching Mode Power Supply), LED조명등, 교통신호등, SMPS(Switching Mode Power Supply), LED조명등, 교통신호등",municipal_filing,3070706:124
+KIP:3070706:125:p,KIP:3070706:125,자동화 판넬,municipal_filing,3070706:125
+KIP:3070706:126:p,KIP:3070706:126,액체여과기,municipal_filing,3070706:126
+KIP:3070706:127:p,KIP:3070706:127,"수신기, 감지기, 중계기",municipal_filing,3070706:127
+KIP:3070706:128:p,KIP:3070706:128,"소방기구, 화재중계기",municipal_filing,3070706:128
+KIP:3070706:129:p,KIP:3070706:129,커넥터,municipal_filing,3070706:129
+KIP:3070706:130:p,KIP:3070706:130,LED조명기구,municipal_filing,3070706:130
+KIP:3070706:131:p,KIP:3070706:131,"전광판, 영상기기, 방송기기, 소프트웨어 개발",municipal_filing,3070706:131
+KIP:3070706:132:p,KIP:3070706:132,방화댐퍼용 자동제어기기 및 제어장치,municipal_filing,3070706:132
+KIP:3070706:133:p,KIP:3070706:133,"밸브,펌프류,강관, 기어및동력장치",municipal_filing,3070706:133
+KIP:3070706:134:p,KIP:3070706:134,"산업용 미디어 프로세서, 비디오 스위처, 비디오 익스텐더, 산업용 미디어 프로세서",municipal_filing,3070706:134
+KIP:3070706:135:p,KIP:3070706:135,엑츄에이터,municipal_filing,3070706:135
+KIP:3070706:136:p,KIP:3070706:136,CABLE ASSEMBLY,municipal_filing,3070706:136
+KIP:3070706:137:p,KIP:3070706:137,"방폭형판넬, 압력공급장치, 전원차단박스, 온도센서, 양압시스템",municipal_filing,3070706:137
+KIP:3070706:138:p,KIP:3070706:138,"광학식 가스 sensor, 연기감지기",municipal_filing,3070706:138
+KIP:3070706:139:p,KIP:3070706:139,"스피커, 통신용변조기, 벽부형IO패널, 플러그용잭, 브래킷 등",municipal_filing,3070706:139
+KIP:3070706:140:p,KIP:3070706:140,진공포장기계,municipal_filing,3070706:140
+KIP:3070706:141:p,KIP:3070706:141,"스마트 온실장, 동보장치, 종합계측기, 마을무선방송장치, 경사계",municipal_filing,3070706:141
+KIP:3070706:142:p,KIP:3070706:142,"전기매트, 의료용 전기매트",municipal_filing,3070706:142
+KIP:3070706:143:p,KIP:3070706:143,"존기조명, 반도체장비, 세정장비",municipal_filing,3070706:143
+KIP:3070706:144:p,KIP:3070706:144,"분배기, 볼밸브",municipal_filing,3070706:144
+KIP:3070706:145:p,KIP:3070706:145,"게임기케이스, 게임에어폼",municipal_filing,3070706:145
+KIP:3070706:146:p,KIP:3070706:146,빵류,municipal_filing,3070706:146
+KIP:3070706:147:p,KIP:3070706:147,전자식가스메타,municipal_filing,3070706:147
+KIP:3070706:148:p,KIP:3070706:148,"드라이기, 고데기",municipal_filing,3070706:148
+KIP:3070706:149:p,KIP:3070706:149,디지털 압력센서,municipal_filing,3070706:149
+KIP:3070706:150:p,KIP:3070706:150,순대,municipal_filing,3070706:150
+KIP:3070706:151:p,KIP:3070706:151,알루미늄칼라와이어,municipal_filing,3070706:151
+KIP:3070706:152:p,KIP:3070706:152,"광다중장치, 충전보관함",municipal_filing,3070706:152
+KIP:3070706:153:p,KIP:3070706:153,"산업용 컴퓨터, 컴퓨터 서버, 디지털 영상정보 안내시스템, 미세먼지 센서, 미세먼지 신호등, 실내공기질 경보기, 수위측정센서, 미세먼지 센서, 미세먼지 신호등, 실내공기질 경보기, 수위측정센서, 미세먼지 센서, 미세먼지 신호등, 실내공기질 경보기, 수위측정센서, 전기공급 및 제어장치",municipal_filing,3070706:153
+KIP:3070706:154:p,KIP:3070706:154,"스마트 카드, 금융OTP카드, 무전기, 지문 USB메모리",municipal_filing,3070706:154
+KIP:3070706:155:p,KIP:3070706:155,매트제조,municipal_filing,3070706:155
+KIP:3070706:156:p,KIP:3070706:156,"도로표지병, 바닥신호등",municipal_filing,3070706:156
+KIP:3070706:157:p,KIP:3070706:157,"배전반, 전기자동제어반",municipal_filing,3070706:157
+KIP:3070706:158:p,KIP:3070706:158,"BLDC게이트 차단기컨트롤보드, 차량검지기",municipal_filing,3070706:158
+KIP:3070706:159:p,KIP:3070706:159,"컴퓨터, 모니터, cctv, 출입증발급기",municipal_filing,3070706:159
+KIP:3070706:160:p,KIP:3070706:160,자동화기기 자동제어반,municipal_filing,3070706:160
+KIP:3070706:161:p,KIP:3070706:161,"정수기 부품, 환경용품",municipal_filing,3070706:161
+KIP:3070706:162:p,KIP:3070706:162,"블루투스 모듈, 핸즈프리",municipal_filing,3070706:162
+KIP:3070706:163:p,KIP:3070706:163,POS SYSTEM 및 주변기기,municipal_filing,3070706:163
+KIP:3070706:164:p,KIP:3070706:164,"의료용 가구 부품, 호이스트부품",municipal_filing,3070706:164
+KIP:3070706:165:p,KIP:3070706:165,축전지 및 휴대용 후레쉬,municipal_filing,3070706:165
+KIP:3070706:166:p,KIP:3070706:166,가죽 및 단백질 재질 세탁세제,municipal_filing,3070706:166
+KIP:3070706:167:p,KIP:3070706:167,레이저수술기,municipal_filing,3070706:167
+KIP:3070706:168:p,KIP:3070706:168,소독수(차아염소산수),municipal_filing,3070706:168
+KIP:3070706:169:p,KIP:3070706:169,"무대, 조명장치, 제어장치",municipal_filing,3070706:169
+KIP:3070706:170:p,KIP:3070706:170,"의류(등산복, 기타)",municipal_filing,3070706:170
+KIP:3070706:171:p,KIP:3070706:171,이동통신 케이블,municipal_filing,3070706:171
+KIP:3070706:172:p,KIP:3070706:172,"단독경보형감지기, 가스차단기",municipal_filing,3070706:172
+KIP:3070706:173:p,KIP:3070706:173,자동화 부품 및 설비,municipal_filing,3070706:173
+KIP:3070706:174:p,KIP:3070706:174,"Power Window s/w, Remote Control s/w, DMB Module, LED LAMP",municipal_filing,3070706:174
+KIP:3070706:175:p,KIP:3070706:175,제빵류,municipal_filing,3070706:175
+KIP:3070706:176:p,KIP:3070706:176,"브래지어날개, 컵가공",municipal_filing,3070706:176
+KIP:3070706:177:p,KIP:3070706:177,검사시험기,municipal_filing,3070706:177
+KIP:3070706:178:p,KIP:3070706:178,면류,municipal_filing,3070706:178
+KIP:3070706:179:p,KIP:3070706:179,조명등기구,municipal_filing,3070706:179
+KIP:3070706:180:p,KIP:3070706:180,휴대폰부품,municipal_filing,3070706:180
+KIP:3070706:181:p,KIP:3070706:181,"자동차용,전장품,적외선치료기",municipal_filing,3070706:181
+KIP:3070706:182:p,KIP:3070706:182,"인덕션, 공기청정기, 주방가전",municipal_filing,3070706:182
+KIP:3070706:183:p,KIP:3070706:183,금속창호,municipal_filing,3070706:183
+KIP:3070706:184:p,KIP:3070706:184,축산물 세절 가공품,municipal_filing,3070706:184
+KIP:3070706:185:p,KIP:3070706:185,조명기구,municipal_filing,3070706:185
+KIP:3070706:186:p,KIP:3070706:186,스팀 온풍기,municipal_filing,3070706:186
+KIP:3070706:187:p,KIP:3070706:187,인쇄물,municipal_filing,3070706:187
+KIP:3070706:188:p,KIP:3070706:188,전시체험물,municipal_filing,3070706:188
+KIP:3070706:189:p,KIP:3070706:189,극세사 걸레,municipal_filing,3070706:189
+KIP:3070706:190:p,KIP:3070706:190,"통합배선반, 영상감시장치",municipal_filing,3070706:190
+KIP:3070706:191:p,KIP:3070706:191,VR/AR 온라인 프리젠테이션 솔루션,municipal_filing,3070706:191
+KIP:3070706:192:p,KIP:3070706:192,"화재수신기, 발신기, 경종, 감지기, 비상콘센트, 시각경보기, 유도등, 표시등",municipal_filing,3070706:192
+KIP:3070706:193:p,KIP:3070706:193,"전자부품,악기부품",municipal_filing,3070706:193
+KIP:3070706:194:p,KIP:3070706:194,"신용카드조회기,무선호출기,무선전화기",municipal_filing,3070706:194
+KIP:3070706:195:p,KIP:3070706:195,자동제어 온도센서,municipal_filing,3070706:195
+KIP:3070706:196:p,KIP:3070706:196,스프링쿨시스템,municipal_filing,3070706:196
+KIP:3070706:197:p,KIP:3070706:197,"영상감시장치, 보안용카메라, 전광판, 열차행선안내장치",municipal_filing,3070706:197
+KIP:3070706:198:p,KIP:3070706:198,LED 조명기구,municipal_filing,3070706:198
+KIP:3070706:199:p,KIP:3070706:199,"주차관제기기, 주차관제시스템, CCTV, 방송설비, 통합배선, CATV",municipal_filing,3070706:199
+KIP:3070706:200:p,KIP:3070706:200,"영상정보디스플레이장치, 무인안내시스템, 영상감시장치, 보안용카메라, 출입통제시스템, 대기오염측정기",municipal_filing,3070706:200
+KIP:3070706:201:p,KIP:3070706:201,"CCTV, NVR, 컴퓨터, 미세먼지 측정기, 전광판, 적외선 카메라, 영상정보디스플레이장치",municipal_filing,3070706:201
+KIP:3070706:202:p,KIP:3070706:202,전기자동제어반,municipal_filing,3070706:202
+KIP:3070706:203:p,KIP:3070706:203,"향수, 토너",municipal_filing,3070706:203
+KIP:3070706:204:p,KIP:3070706:204,라벨부착기,municipal_filing,3070706:204
+KIP:3070706:205:p,KIP:3070706:205,데이터획득시스템외,municipal_filing,3070706:205
+KIP:3070706:206:p,KIP:3070706:206,자동제어반 및 배전반,municipal_filing,3070706:206
+KIP:3070706:207:p,KIP:3070706:207,광통신 점퍼코드,municipal_filing,3070706:207
+KIP:3070706:208:p,KIP:3070706:208,체외진단의약품,municipal_filing,3070706:208
+KIP:3070706:209:p,KIP:3070706:209,자동인증기,municipal_filing,3070706:209
+KIP:3070706:210:p,KIP:3070706:210,"닥트기구,송풍기",municipal_filing,3070706:210
+KIP:3070706:211:p,KIP:3070706:211,에너지 저장장치,municipal_filing,3070706:211
+KIP:3070706:212:p,KIP:3070706:212,METAL MASK,municipal_filing,3070706:212
+KIP:3070706:213:p,KIP:3070706:213,자동차용 LED PCB ASSY,municipal_filing,3070706:213
+KIP:3070706:214:p,KIP:3070706:214,자동문,municipal_filing,3070706:214
+KIP:3070706:215:p,KIP:3070706:215,산업용 자동차 분전반,municipal_filing,3070706:215
+KIP:3070706:216:p,KIP:3070706:216,"금형메인코어 ,슬라이스코어, 변형코어 등 금형관련 부품",municipal_filing,3070706:216
+KIP:3070706:217:p,KIP:3070706:217,"특수목적컴퓨터, 구내방송장치, 영상감시장치",municipal_filing,3070706:217
+KIP:3070706:218:p,KIP:3070706:218,"조명, 조명controller",municipal_filing,3070706:218
+KIP:3070706:219:p,KIP:3070706:219,자동제어반,municipal_filing,3070706:219
+KIP:3070706:220:p,KIP:3070706:220,LED조명기구,municipal_filing,3070706:220
+KIP:3070706:221:p,KIP:3070706:221,"빵류 및 과자, 초콜릿류",municipal_filing,3070706:221
+KIP:3070706:222:p,KIP:3070706:222,"모션제어시스템, 산업용컴퓨터",municipal_filing,3070706:222
+KIP:3070706:223:p,KIP:3070706:223,이동통신용 전력증폭기,municipal_filing,3070706:223
+KIP:3070706:224:p,KIP:3070706:224,티셔츠,municipal_filing,3070706:224
+KIP:3070706:225:p,KIP:3070706:225,"금속 문, 창, 셔터 외",municipal_filing,3070706:225
+KIP:3070706:226:p,KIP:3070706:226,"파워코드, 비타민샤워필터, 센서",municipal_filing,3070706:226
+KIP:3070706:227:p,KIP:3070706:227,콘베이어,municipal_filing,3070706:227
+KIP:3070706:228:p,KIP:3070706:228,필기구,municipal_filing,3070706:228
+KIP:3070706:229:p,KIP:3070706:229,"오디오앰프, 네트워크시스템장비용랙, 통신케이블어셈블리, 스피커, 영상정보디스플레이, 원격접속장치, 출입통제시스템, 전광판, 전원공급장치",municipal_filing,3070706:229
+KIP:3070706:230:p,KIP:3070706:230,"음수대, 조례대, 자전거보관대, 차양",municipal_filing,3070706:230
+KIP:3070706:231:p,KIP:3070706:231,"자동제어장치, 소프트웨어, 시스템",municipal_filing,3070706:231
+KIP:3070706:232:p,KIP:3070706:232,"미생물,미생물배양액,물벼룩경보장치",municipal_filing,3070706:232
+KIP:3070706:233:p,KIP:3070706:233,컴퓨터 및 주변기기,municipal_filing,3070706:233
+KIP:3070706:234:p,KIP:3070706:234,"오버헤드및특수도어,기계제작설치",municipal_filing,3070706:234
+KIP:3070706:235:p,KIP:3070706:235,"은행용CD용지, 영수증용지, 전산용지",municipal_filing,3070706:235
+KIP:3070706:236:p,KIP:3070706:236,"소형크러셔, 소형절단기, 집게,버켓",municipal_filing,3070706:236
+KIP:3070706:237:p,KIP:3070706:237,IPU(고속도로 자동차 번호인식 장치),municipal_filing,3070706:237
+KIP:3070706:238:p,KIP:3070706:238,접착제,municipal_filing,3070706:238
+KIP:3070706:239:p,KIP:3070706:239,"전기기기, 조명제어장치",municipal_filing,3070706:239
+KIP:3070706:240:p,KIP:3070706:240,"분전반, 등기구",municipal_filing,3070706:240
+KIP:3070706:241:p,KIP:3070706:241,"전열기, 전자제품",municipal_filing,3070706:241
+KIP:3070706:242:p,KIP:3070706:242,"묵제조(도토리묵, 올방개묵)",municipal_filing,3070706:242
+KIP:3070706:243:p,KIP:3070706:243,"산업용 무선통신부품, 모듈, 무선통신제품",municipal_filing,3070706:243
+KIP:3070706:244:p,KIP:3070706:244,"cable, wire harness",municipal_filing,3070706:244
+KIP:3070706:245:p,KIP:3070706:245,기계모니터링 및 공구류,municipal_filing,3070706:245
+KIP:3070706:246:p,KIP:3070706:246,천막 및 기타 캔버스제품,municipal_filing,3070706:246
+KIP:3070706:247:p,KIP:3070706:247,기타 특수 목적용 기계 제조업 외 2종,municipal_filing,3070706:247
+KIP:3070706:248:p,KIP:3070706:248,"CCTV제품, 차량번호식별 제품",municipal_filing,3070706:248
+KIP:3070706:249:p,KIP:3070706:249,전기자전거용 리튬이온배터리팩,municipal_filing,3070706:249
+KIP:3070706:250:p,KIP:3070706:250,"유치교구, 초등교구",municipal_filing,3070706:250
+KIP:3070706:251:p,KIP:3070706:251,"PSD 제어반, RTDB, WATER-EYE, RAIN-EYE, SNOW-EYE, PLC제어반",municipal_filing,3070706:251
+KIP:3070706:252:p,KIP:3070706:252,자동문,municipal_filing,3070706:252
+KIP:3070706:253:p,KIP:3070706:253,변압기(전자제품용),municipal_filing,3070706:253
+KIP:3070706:254:p,KIP:3070706:254,카본 제품,municipal_filing,3070706:254
+KIP:3070706:255:p,KIP:3070706:255,"승강기용 정보표시장치(LCD, LED)",municipal_filing,3070706:255
+KIP:3070706:256:p,KIP:3070706:256,태양광발전장치,municipal_filing,3070706:256
+KIP:3070706:257:p,KIP:3070706:257,"태양광발전시스템, 자동제어시스템",municipal_filing,3070706:257
+KIP:3070706:258:p,KIP:3070706:258,co2 센서,municipal_filing,3070706:258
+KIP:3070706:259:p,KIP:3070706:259,"조명, 컨트롤러",municipal_filing,3070706:259
+KIP:3070706:260:p,KIP:3070706:260,"광학, 전자제어장치",municipal_filing,3070706:260
+KIP:3070706:261:p,KIP:3070706:261,우편물봉함기,municipal_filing,3070706:261
+KIP:3070706:262:p,KIP:3070706:262,통신용 전원함,municipal_filing,3070706:262
+KIP:3070706:263:p,KIP:3070706:263,"셔츠, 블라우스, 봉제 의복",municipal_filing,3070706:263
+KIP:3070706:264:p,KIP:3070706:264,산업용전력제어기,municipal_filing,3070706:264
+KIP:3070706:265:p,KIP:3070706:265,"유아의복, 출산용품, 속옷, 요실금팬티, 잠옷 등",municipal_filing,3070706:265
+KIP:3070706:266:p,KIP:3070706:266,콘센트 멀티텝,municipal_filing,3070706:266
+KIP:3070706:267:p,KIP:3070706:267,"자동화기계장치(과학기기), 교육용기계장치",municipal_filing,3070706:267
+KIP:3070706:268:p,KIP:3070706:268,LED조명기구,municipal_filing,3070706:268
+KIP:3070706:269:p,KIP:3070706:269,"공기살균정화기, 공기살균LED램프, 금속산화물분말(이산화티타늄)",municipal_filing,3070706:269
+KIP:3070706:270:p,KIP:3070706:270,"led 조명기기, 전자기판 실장",municipal_filing,3070706:270
+KIP:3070706:271:p,KIP:3070706:271,"진단시약, 의료기기",municipal_filing,3070706:271
+KIP:3070706:272:p,KIP:3070706:272,통신전자부품,municipal_filing,3070706:272
+KIP:3070706:273:p,KIP:3070706:273,점검구겸세척밸브,municipal_filing,3070706:273
+KIP:3070706:274:p,KIP:3070706:274,분리막 모듈,municipal_filing,3070706:274
+KIP:3070706:275:p,KIP:3070706:275,"교통정보수집장치, 조명장치",municipal_filing,3070706:275
+KIP:3070706:276:p,KIP:3070706:276,"cctv,영상감시장치",municipal_filing,3070706:276
+KIP:3070706:277:p,KIP:3070706:277,"CCTV, 동작분석기",municipal_filing,3070706:277
+KIP:3070706:278:p,KIP:3070706:278,자동소화시스템,municipal_filing,3070706:278
+KIP:3070706:279:p,KIP:3070706:279,전동차용 DCDC 파워서플라이,municipal_filing,3070706:279
+KIP:3070706:280:p,KIP:3070706:280,"CCTV 등 영상감시장치, 인쇄물, 차량인식기, 장애인주차구역 단속시스템",municipal_filing,3070706:280
+KIP:3070706:281:p,KIP:3070706:281,자동화기계,municipal_filing,3070706:281
+KIP:3070706:282:p,KIP:3070706:282,스프레이노즐,municipal_filing,3070706:282
+KIP:3070706:283:p,KIP:3070706:283,공업용온도계.습도계,municipal_filing,3070706:283
+KIP:3070706:284:p,KIP:3070706:284,"금속가공품, 철구조물",municipal_filing,3070706:284
+KIP:3070706:285:p,KIP:3070706:285,열전대,municipal_filing,3070706:285
+KIP:3070706:286:p,KIP:3070706:286,"휴대폰 충전기, 휴대폰 케이스, 휴대폰 케이블",municipal_filing,3070706:286
+KIP:3070706:287:p,KIP:3070706:287,허브차,municipal_filing,3070706:287
+KIP:3070706:288:p,KIP:3070706:288,분쇄기제조.조립,municipal_filing,3070706:288
+KIP:3070706:289:p,KIP:3070706:289,"밧데리, 밧데리팩, 밧데리, 밧데리팩, 밧데리, 밧데리팩",municipal_filing,3070706:289
+KIP:3070706:290:p,KIP:3070706:290,"음식물쓰레기건조기, 정수기",municipal_filing,3070706:290
+KIP:3070706:291:p,KIP:3070706:291,방향제,municipal_filing,3070706:291
+KIP:3070706:292:p,KIP:3070706:292,"금속검출기, 이물선별기, 중량검사기, 컨베이어, 누유검사기",municipal_filing,3070706:292
+KIP:3070706:293:p,KIP:3070706:293,"저레벨전신조사기, 개인용 광선치료기, 고압산소챔버, 등",municipal_filing,3070706:293
+KIP:3070706:294:p,KIP:3070706:294,탁주,municipal_filing,3070706:294
+KIP:3070706:295:p,KIP:3070706:295,"잠바,코트,츄리닝,모자",municipal_filing,3070706:295
+KIP:3070706:296:p,KIP:3070706:296,"황동밸브, 배관자재",municipal_filing,3070706:296
+KIP:3070706:297:p,KIP:3070706:297,레이저의료기기,municipal_filing,3070706:297
+KIP:3070706:298:p,KIP:3070706:298,키오스크 및 영상정보 디스플레이장치,municipal_filing,3070706:298
+KIP:3070706:299:p,KIP:3070706:299,아파트 등기구,municipal_filing,3070706:299
+KIP:3070706:300:p,KIP:3070706:300,화장용솔,municipal_filing,3070706:300
+KIP:3070706:301:p,KIP:3070706:301,공기조화기,municipal_filing,3070706:301
+KIP:3070706:302:p,KIP:3070706:302,주차관제 설비,municipal_filing,3070706:302
+KIP:3070706:303:p,KIP:3070706:303,전광스코어보드,municipal_filing,3070706:303
+KIP:3070706:304:p,KIP:3070706:304,제약 및 식품기계,municipal_filing,3070706:304
+KIP:3070706:305:p,KIP:3070706:305,"청관제,방청제,냉각수처리제등",municipal_filing,3070706:305
+KIP:3070706:306:p,KIP:3070706:306,멀티미디어 학습장치,municipal_filing,3070706:306
+KIP:3070706:307:p,KIP:3070706:307,"범퍼스위치, 센싱에지스위치, 매트스위치, 안전스위치",municipal_filing,3070706:307
+KIP:3070706:308:p,KIP:3070706:308,금형부품,municipal_filing,3070706:308
+KIP:3070706:309:p,KIP:3070706:309,의류,municipal_filing,3070706:309
+KIP:3070706:310:p,KIP:3070706:310,마이크로스위치,municipal_filing,3070706:310
+KIP:3070706:311:p,KIP:3070706:311,기계부품,municipal_filing,3070706:311
+KIP:3070706:312:p,KIP:3070706:312,남성용 정장,municipal_filing,3070706:312
+KIP:3070706:313:p,KIP:3070706:313,후렉시블호스,municipal_filing,3070706:313
+KIP:3070706:314:p,KIP:3070706:314,금속인쇄 및 페파,municipal_filing,3070706:314
+KIP:3070706:315:p,KIP:3070706:315,"스티로폴감용기,밴드기,재생압축기,포장기",municipal_filing,3070706:315
+KIP:3070706:316:p,KIP:3070706:316,가정용유리식기및도자기식기,municipal_filing,3070706:316
+KIP:3070706:317:p,KIP:3070706:317,와이어커넥터,municipal_filing,3070706:317
+KIP:3070706:318:p,KIP:3070706:318,계랑기,municipal_filing,3070706:318
+KIP:3070706:319:p,KIP:3070706:319,남성복반코트,municipal_filing,3070706:319
+KIP:3070706:320:p,KIP:3070706:320,"에어호이스트, 에어바란스, 레일",municipal_filing,3070706:320
+KIP:3070706:321:p,KIP:3070706:321,베게및방석(수예소품),municipal_filing,3070706:321
+KIP:3070706:322:p,KIP:3070706:322,동파방지용밸브,municipal_filing,3070706:322
+KIP:3070706:323:p,KIP:3070706:323,음향기기및전원장치,municipal_filing,3070706:323
+KIP:3070706:324:p,KIP:3070706:324,포장지,municipal_filing,3070706:324
+KIP:3070706:325:p,KIP:3070706:325,도정,municipal_filing,3070706:325
+KIP:3070706:326:p,KIP:3070706:326,변압기,municipal_filing,3070706:326
+KIP:3070706:327:p,KIP:3070706:327,"볼스크류 가공, 기계부품 가공",municipal_filing,3070706:327
+KIP:3070706:328:p,KIP:3070706:328,간판 및 실내외사인물,municipal_filing,3070706:328
+KIP:3070706:329:p,KIP:3070706:329,금속성형기,municipal_filing,3070706:329
+KIP:3070706:330:p,KIP:3070706:330,"광통신용수동소자, RF커넥터",municipal_filing,3070706:330
+KIP:3070706:331:p,KIP:3070706:331,자동차번호판,municipal_filing,3070706:331
+KIP:3070706:332:p,KIP:3070706:332,"산화제기계, 세정제",municipal_filing,3070706:332
+KIP:3070706:333:p,KIP:3070706:333,"광고용 조명램프(콜드캐소드), 조명기구",municipal_filing,3070706:333
+KIP:3070706:334:p,KIP:3070706:334,T-SHIRTS,municipal_filing,3070706:334
+KIP:3070706:335:p,KIP:3070706:335,자동차,municipal_filing,3070706:335
+KIP:3070706:336:p,KIP:3070706:336,금형부품,municipal_filing,3070706:336
+KIP:3070706:337:p,KIP:3070706:337,자동화기계,municipal_filing,3070706:337
+KIP:3070706:338:p,KIP:3070706:338,답전소자,municipal_filing,3070706:338
+KIP:3070706:339:p,KIP:3070706:339,스티커,municipal_filing,3070706:339
+KIP:3070706:340:p,KIP:3070706:340,"항온항습조, 대형온습도환경조성실",municipal_filing,3070706:340
+KIP:3070706:341:p,KIP:3070706:341,스마트폰 기능성 복합시트,municipal_filing,3070706:341
+KIP:3070706:342:p,KIP:3070706:342,PLC 컨트롤러,municipal_filing,3070706:342
+KIP:3070706:343:p,KIP:3070706:343,"탁주, 청주, 보리소주, 고구마소주",municipal_filing,3070706:343
+KIP:3070706:344:p,KIP:3070706:344,"금속검출기, 산업용기기",municipal_filing,3070706:344
+KIP:3070706:345:p,KIP:3070706:345,침구류,municipal_filing,3070706:345
+KIP:3070706:346:p,KIP:3070706:346,의료용헤드램프,municipal_filing,3070706:346
+KIP:3070706:347:p,KIP:3070706:347,조미김,municipal_filing,3070706:347
+KIP:3070706:348:p,KIP:3070706:348,융착식테이프,municipal_filing,3070706:348
+KIP:3070706:349:p,KIP:3070706:349,동괴,municipal_filing,3070706:349
+KIP:3070706:350:p,KIP:3070706:350,스테인리스 철물,municipal_filing,3070706:350
+KIP:3070706:351:p,KIP:3070706:351,기계 부품,municipal_filing,3070706:351
+KIP:3070706:352:p,KIP:3070706:352,핫런너시스템,municipal_filing,3070706:352
+KIP:3070706:353:p,KIP:3070706:353,"의류,숙녀복",municipal_filing,3070706:353
+KIP:3070706:354:p,KIP:3070706:354,전기변환장치,municipal_filing,3070706:354
+KIP:3070706:355:p,KIP:3070706:355,비닐,municipal_filing,3070706:355
+KIP:3070706:356:p,KIP:3070706:356,"황동, 수도제품, 알미늄제품, 금형",municipal_filing,3070706:356
+KIP:3070706:357:p,KIP:3070706:357,"중량제어시스템,출하자동차",municipal_filing,3070706:357
+KIP:3070706:358:p,KIP:3070706:358,반도체용 금형부품,municipal_filing,3070706:358
+KIP:3070706:359:p,KIP:3070706:359,한약약탕기,municipal_filing,3070706:359
+KIP:3070706:360:p,KIP:3070706:360,"유닛,펌프",municipal_filing,3070706:360
+KIP:3070706:361:p,KIP:3070706:361,"매트조절기, 전립선비져케어",municipal_filing,3070706:361
+KIP:3070706:362:p,KIP:3070706:362,정제필터,municipal_filing,3070706:362
+KIP:3070706:363:p,KIP:3070706:363,"LED 경관조명기구, LED용 조명제어장치 외",municipal_filing,3070706:363
+KIP:3070706:364:p,KIP:3070706:364,주차관제시스템,municipal_filing,3070706:364
+KIP:3070706:365:p,KIP:3070706:365,에칭컨트롤러,municipal_filing,3070706:365
+KIP:3070706:366:p,KIP:3070706:366,스텐레스도어,municipal_filing,3070706:366
+KIP:3070706:367:p,KIP:3070706:367,공압식 및 전기식 액츄레이션,municipal_filing,3070706:367
+KIP:3070706:368:p,KIP:3070706:368,"금속현관문, 난간류",municipal_filing,3070706:368
+KIP:3070706:369:p,KIP:3070706:369,"합성수지,고무제품",municipal_filing,3070706:369
+KIP:3070706:370:p,KIP:3070706:370,"고추가루, 참깨가루, 들깨가루",municipal_filing,3070706:370
+KIP:3070706:371:p,KIP:3070706:371,"자동차,전자부품",municipal_filing,3070706:371
+KIP:3070706:372:p,KIP:3070706:372,"골프내의, 잠바,바지",municipal_filing,3070706:372
+KIP:3070706:373:p,KIP:3070706:373,레이저마킹 및 레이저용접 임가공,municipal_filing,3070706:373
+KIP:3070706:374:p,KIP:3070706:374,낚시용품,municipal_filing,3070706:374
+KIP:3070706:375:p,KIP:3070706:375,무늬결목재,municipal_filing,3070706:375
+KIP:3070706:376:p,KIP:3070706:376,금형제품,municipal_filing,3070706:376
+KIP:3070706:377:p,KIP:3070706:377,치과용 핸드피스,municipal_filing,3070706:377
+KIP:3070706:378:p,KIP:3070706:378,"필터, 산업기기부품",municipal_filing,3070706:378
+KIP:3070706:379:p,KIP:3070706:379,놀이터 설치 관련제품,municipal_filing,3070706:379
+KIP:3070706:380:p,KIP:3070706:380,"NVR, CCTV, PC",municipal_filing,3070706:380
+KIP:3070706:381:p,KIP:3070706:381,버스 및 차량정보 안내 LED 전광판,municipal_filing,3070706:381
+KIP:3070706:382:p,KIP:3070706:382,지관통,municipal_filing,3070706:382
+KIP:3070706:383:p,KIP:3070706:383,가스레귤레이터,municipal_filing,3070706:383
+KIP:3070706:384:p,KIP:3070706:384,"전력변환장치, 고속철도 동력차충전장치, 고속철도 객차충전장치, 무접접릴레이(난방접촉기), 리튬배터리 지게차 충전기",municipal_filing,3070706:384
+KIP:3070706:385:p,KIP:3070706:385,"LED조명, LED램프",municipal_filing,3070706:385
+KIP:3070706:386:p,KIP:3070706:386,디밍모뎀,municipal_filing,3070706:386
+KIP:3070706:387:p,KIP:3070706:387,의류,municipal_filing,3070706:387
+KIP:3070706:388:p,KIP:3070706:388,"코르크칩, 탄성칩",municipal_filing,3070706:388
+KIP:3070706:389:p,KIP:3070706:389,LED조명기구,municipal_filing,3070706:389
+KIP:3070706:390:p,KIP:3070706:390,알칼리 이온수기,municipal_filing,3070706:390
+KIP:3070706:391:p,KIP:3070706:391,플레인 식빵,municipal_filing,3070706:391
+KIP:3070706:392:p,KIP:3070706:392,포장기계,municipal_filing,3070706:392
+KIP:3070706:393:p,KIP:3070706:393,"FA 판넬, 컨베이어 장치",municipal_filing,3070706:393
+KIP:3070706:394:p,KIP:3070706:394,안경케이스,municipal_filing,3070706:394
+KIP:3070706:395:p,KIP:3070706:395,가발,municipal_filing,3070706:395
+KIP:3070706:396:p,KIP:3070706:396,스포츠의류,municipal_filing,3070706:396
+KIP:3070706:397:p,KIP:3070706:397,가죽BELT,municipal_filing,3070706:397
+KIP:3070706:398:p,KIP:3070706:398,자동제어 판넬,municipal_filing,3070706:398
+KIP:3070706:399:p,KIP:3070706:399,보건용 마스크,municipal_filing,3070706:399
+KIP:3070706:400:p,KIP:3070706:400,"밸브구동기, 온도조절기 및 난방시스템 관련 장비",municipal_filing,3070706:400
+KIP:3070706:401:p,KIP:3070706:401,"제본커버, 제본기, 클립보드",municipal_filing,3070706:401
+KIP:3070706:402:p,KIP:3070706:402,수분계(수분측정기),municipal_filing,3070706:402
+KIP:3070706:403:p,KIP:3070706:403,비철주물,municipal_filing,3070706:403
+KIP:3070706:404:p,KIP:3070706:404,무대조명 및 기계장치,municipal_filing,3070706:404
+KIP:3070706:405:p,KIP:3070706:405,의류,municipal_filing,3070706:405
+KIP:3070706:406:p,KIP:3070706:406,Ceramic SMD 양산용장비 및 기타생산용 Robot,municipal_filing,3070706:406
+KIP:3070706:407:p,KIP:3070706:407,"메인코어, 부품코어",municipal_filing,3070706:407
+KIP:3070706:408:p,KIP:3070706:408,"철판, 스테인레스판 절단/절곡 제품, 철판, 스테인레스판 절단/절곡 제품",municipal_filing,3070706:408
+KIP:3070706:409:p,KIP:3070706:409,커넥터,municipal_filing,3070706:409
+KIP:3070706:410:p,KIP:3070706:410,"기능성비누, 탈취제, 샴푸, 사료",municipal_filing,3070706:410
+KIP:3070706:411:p,KIP:3070706:411,"원두커피, 원두 가공품",municipal_filing,3070706:411
+KIP:3070706:412:p,KIP:3070706:412,"시즈열전대, 저항온도계",municipal_filing,3070706:412
+KIP:3070706:413:p,KIP:3070706:413,골판지상사,municipal_filing,3070706:413
+KIP:3070706:414:p,KIP:3070706:414,LCD(프레임),municipal_filing,3070706:414
+KIP:3070706:415:p,KIP:3070706:415,"컴퓨터, 주변기기 , Emebdded System",municipal_filing,3070706:415
+KIP:3070706:416:p,KIP:3070706:416,"통신장비, 음향기기",municipal_filing,3070706:416
+KIP:3070706:417:p,KIP:3070706:417,"철도차량부품, 인쇄회로기판",municipal_filing,3070706:417
+KIP:3070706:418:p,KIP:3070706:418,"인버터, 차량용시계",municipal_filing,3070706:418
+KIP:3070706:419:p,KIP:3070706:419,"진공포장컨트롤러, 세탁머신컨트롤러",municipal_filing,3070706:419
+KIP:3070706:420:p,KIP:3070706:420,찹쌀떡,municipal_filing,3070706:420
+KIP:3070706:421:p,KIP:3070706:421,"사무용 기계 및 장비, 자동판매기 및 화폐교환기",municipal_filing,3070706:421
+KIP:3070706:422:p,KIP:3070706:422,"스마트 전력안정기, 스마트 전기분배전반",municipal_filing,3070706:422
+KIP:3070706:423:p,KIP:3070706:423,"필터, 공기조화장치",municipal_filing,3070706:423
+KIP:3070706:424:p,KIP:3070706:424,주조셩금형제조,municipal_filing,3070706:424
+KIP:3070706:425:p,KIP:3070706:425,자동차부품,municipal_filing,3070706:425
+KIP:3070706:426:p,KIP:3070706:426,"깨스쇼파반제품,의자,자동차",municipal_filing,3070706:426
+KIP:3070706:427:p,KIP:3070706:427,무전기,municipal_filing,3070706:427
+KIP:3070706:428:p,KIP:3070706:428,"주방용유리제품, 산업용유리제품",municipal_filing,3070706:428
+KIP:3070706:429:p,KIP:3070706:429,"인쇄, 현수막",municipal_filing,3070706:429
+KIP:3070706:430:p,KIP:3070706:430,"액세사리ball,지압ball",municipal_filing,3070706:430
+KIP:3070706:431:p,KIP:3070706:431,"LED등기구, 방열제품",municipal_filing,3070706:431
+KIP:3070706:432:p,KIP:3070706:432,LED 조명,municipal_filing,3070706:432
+KIP:3070706:433:p,KIP:3070706:433,전기콘트롤박스 등,municipal_filing,3070706:433
+KIP:3070706:434:p,KIP:3070706:434,민속인형,municipal_filing,3070706:434
+KIP:3070706:435:p,KIP:3070706:435,검도용품,municipal_filing,3070706:435
+KIP:3070706:436:p,KIP:3070706:436,도시락,municipal_filing,3070706:436
+KIP:3070706:437:p,KIP:3070706:437,전자부품,municipal_filing,3070706:437
+KIP:3070706:438:p,KIP:3070706:438,세제류.비누,municipal_filing,3070706:438
+KIP:3070706:439:p,KIP:3070706:439,"구강용품, 치약",municipal_filing,3070706:439
+KIP:3070706:440:p,KIP:3070706:440,"전자부품(콘넥터), 시계부품",municipal_filing,3070706:440
+KIP:3070706:441:p,KIP:3070706:441,플라스틱 볼트캡,municipal_filing,3070706:441
+KIP:3070706:442:p,KIP:3070706:442,옥재문,municipal_filing,3070706:442
+KIP:3070706:443:p,KIP:3070706:443,"리더기, 컴퓨터, 모터사이클 LED지시등, 전자장치진단기,",municipal_filing,3070706:443
+KIP:3070706:444:p,KIP:3070706:444,전자부품(스윗치),municipal_filing,3070706:444
+KIP:3070706:445:p,KIP:3070706:445,함마분쇄기,municipal_filing,3070706:445
+KIP:3070706:446:p,KIP:3070706:446,기계부품,municipal_filing,3070706:446
+KIP:3070706:447:p,KIP:3070706:447,"시각장애인용음성안내기, 교통신호장치",municipal_filing,3070706:447
+KIP:3070706:448:p,KIP:3070706:448,"LEAD ASS'Y, CONNECTOR ASS'Y",municipal_filing,3070706:448
+KIP:3070706:449:p,KIP:3070706:449,"하네스,동전인식기",municipal_filing,3070706:449
+KIP:3070706:450:p,KIP:3070706:450,"전기배전반,MCC PANEL",municipal_filing,3070706:450
+KIP:3070706:451:p,KIP:3070706:451,공업용 전기히터 및 부품,municipal_filing,3070706:451
+KIP:3070706:452:p,KIP:3070706:452,의류,municipal_filing,3070706:452
+KIP:3070706:453:p,KIP:3070706:453,"어린이식기류, 산업용밸브류",municipal_filing,3070706:453
+KIP:3070706:454:p,KIP:3070706:454,"금속구조물, 창호",municipal_filing,3070706:454
+KIP:3070706:455:p,KIP:3070706:455,간판 현수막 안전용품,municipal_filing,3070706:455
+KIP:3070706:456:p,KIP:3070706:456,귀금속케이스,municipal_filing,3070706:456
+KIP:3070706:457:p,KIP:3070706:457,"전화기,리모콘",municipal_filing,3070706:457
+KIP:3070706:458:p,KIP:3070706:458,"글로우,스타아터",municipal_filing,3070706:458
+KIP:3070706:459:p,KIP:3070706:459,"GPS, 휴대폰 부품",municipal_filing,3070706:459
+KIP:3070706:460:p,KIP:3070706:460,의류(셔츠),municipal_filing,3070706:460
+KIP:3070706:461:p,KIP:3070706:461,"가로등, 보안등",municipal_filing,3070706:461
+KIP:3070706:462:p,KIP:3070706:462,Auto Packer (자동화기기),municipal_filing,3070706:462
+KIP:3070706:463:p,KIP:3070706:463,온도센서,municipal_filing,3070706:463
+KIP:3070706:464:p,KIP:3070706:464,금형제조,municipal_filing,3070706:464
+KIP:3070706:465:p,KIP:3070706:465,방화문,municipal_filing,3070706:465
+KIP:3070706:466:p,KIP:3070706:466,"고속디지탈,동기식광전송장치",municipal_filing,3070706:466
+KIP:3070706:467:p,KIP:3070706:467,"악세사리(14K,18K)",municipal_filing,3070706:467
+KIP:3070706:468:p,KIP:3070706:468,"물류운반장비, 자동화기기",municipal_filing,3070706:468
+KIP:3070706:469:p,KIP:3070706:469,온도센서,municipal_filing,3070706:469
+KIP:3070706:470:p,KIP:3070706:470,알루미늄프로파일(구조물),municipal_filing,3070706:470
+KIP:3070706:471:p,KIP:3070706:471,"건축, 인테리어 금속종류(샷시, 핸드레일,",municipal_filing,3070706:471
+KIP:3070706:472:p,KIP:3070706:472,내의,municipal_filing,3070706:472
+KIP:3070706:473:p,KIP:3070706:473,시각장애인용음성안내기 및 교통신호장치,municipal_filing,3070706:473
+KIP:3070706:474:p,KIP:3070706:474,"커스텀(디자인) 수냉 PC, 커스텀(디자인) 수냉 PC, 서버컴퓨터, 워크스테이션",municipal_filing,3070706:474
+KIP:3070706:475:p,KIP:3070706:475,체력관리시스템 장비,municipal_filing,3070706:475
+KIP:3070706:476:p,KIP:3070706:476,"반도체장비용 케이블, ass,y, LED랩프",municipal_filing,3070706:476
+KIP:3070706:477:p,KIP:3070706:477,신발,municipal_filing,3070706:477
+KIP:3070706:478:p,KIP:3070706:478,여성의류,municipal_filing,3070706:478
+KIP:3070706:479:p,KIP:3070706:479,유기농 솜사탕,municipal_filing,3070706:479
+KIP:3070706:480:p,KIP:3070706:480,"침구, 수예, 차렵이불",municipal_filing,3070706:480
+KIP:3070706:481:p,KIP:3070706:481,학생체육복,municipal_filing,3070706:481
+KIP:3070706:482:p,KIP:3070706:482,"숙녀복, 방호장갑, 작업복, 체육복",municipal_filing,3070706:482
+KIP:3070706:483:p,KIP:3070706:483,전기자동제어반,municipal_filing,3070706:483
+KIP:3070706:484:p,KIP:3070706:484,레미콘,municipal_filing,3070706:484
+KIP:3070706:485:p,KIP:3070706:485,산업용버너 및 버너관련부품,municipal_filing,3070706:485
+KIP:3070706:486:p,KIP:3070706:486,태양광발전기 세트,municipal_filing,3070706:486
+KIP:3070706:487:p,KIP:3070706:487,조명기구용 LED 모듈 및 LED 조명기구,municipal_filing,3070706:487
+KIP:3070706:488:p,KIP:3070706:488,미용용 접착제,municipal_filing,3070706:488
+KIP:3070706:489:p,KIP:3070706:489,"침구 및 관련제품, 자수제품, 세폭직물, 남자용 겉옷, 여자용 겉옷, 속옷 및 잠옷, 셔츠 및 블라우스, 근무복, 작업복 및 유사의복, 봉제의복, 편조의복, 가방 및 케이스, 고무 의류, 모자",municipal_filing,3070706:489
+KIP:3070706:490:p,KIP:3070706:490,"손목시계,벽시계",municipal_filing,3070706:490
+KIP:3070706:491:p,KIP:3070706:491,원격제어 및 검침 장치,municipal_filing,3070706:491
+KIP:3070706:492:p,KIP:3070706:492,액체여과기,municipal_filing,3070706:492
+KIP:3070706:493:p,KIP:3070706:493,"지하수위계, 기타수질분석기, 자료수집장치",municipal_filing,3070706:493
+KIP:3070706:494:p,KIP:3070706:494,LED네일아트 건조기,municipal_filing,3070706:494
+KIP:3070706:495:p,KIP:3070706:495,"방송장비, 음향기기",municipal_filing,3070706:495
+KIP:3070706:496:p,KIP:3070706:496,"냉동교육장비, 전기전자 교육장비, 표준냉동실습장치, 히트펌프실습장치, 공기조화실습장치",municipal_filing,3070706:496
+KIP:3070706:497:p,KIP:3070706:497,의료용기기,municipal_filing,3070706:497
+KIP:3070706:498:p,KIP:3070706:498,"주차관제기기, 주차관제기기, 주차관제기기, 주차관제기기, 주차관제기기",municipal_filing,3070706:498
+KIP:3070706:499:p,KIP:3070706:499,IoT(사물인테넷) RFID단말기,municipal_filing,3070706:499
+KIP:3070706:500:p,KIP:3070706:500,"컴퓨터서버, 소프트웨어, 냉각시스템",municipal_filing,3070706:500
+KIP:3070706:501:p,KIP:3070706:501,단독정화조용 산기장치,municipal_filing,3070706:501
+KIP:3070706:502:p,KIP:3070706:502,"유량계, 분석계, 계측기",municipal_filing,3070706:502
+KIP:3070706:503:p,KIP:3070706:503,"정량펌프, 계측기",municipal_filing,3070706:503
+KIP:3070706:504:p,KIP:3070706:504,자동충전캡핑포장기,municipal_filing,3070706:504
+KIP:3070706:505:p,KIP:3070706:505,송풍기,municipal_filing,3070706:505
+KIP:3070706:506:p,KIP:3070706:506,"소독제, 탈취제",municipal_filing,3070706:506
+KIP:3070706:507:p,KIP:3070706:507,정밀금속부품,municipal_filing,3070706:507
+KIP:3070706:508:p,KIP:3070706:508,"하우징살균기, 탱크제조",municipal_filing,3070706:508
+KIP:3070706:509:p,KIP:3070706:509,플라스틱사출금형기,municipal_filing,3070706:509
+KIP:3070706:510:p,KIP:3070706:510,줄기세포 치료제,municipal_filing,3070706:510
+KIP:3070706:511:p,KIP:3070706:511,자동차 부품,municipal_filing,3070706:511
+KIP:3070706:512:p,KIP:3070706:512,떡류,municipal_filing,3070706:512
+KIP:3070706:513:p,KIP:3070706:513,환경계측기,municipal_filing,3070706:513
+KIP:3070706:514:p,KIP:3070706:514,"반도체 증착/식각장비, 캐니스터, 초저온스테이지, 진공챔버",municipal_filing,3070706:514
+KIP:3070706:515:p,KIP:3070706:515,232/485통신카드,municipal_filing,3070706:515
+KIP:3070706:516:p,KIP:3070706:516,산업용 카메라,municipal_filing,3070706:516
+KIP:3070706:517:p,KIP:3070706:517,자동차용 냉온 겸용 컵받침대,municipal_filing,3070706:517
+KIP:3070706:518:p,KIP:3070706:518,"전기스탠드,미용기기(마사지기)",municipal_filing,3070706:518
+KIP:3070706:519:p,KIP:3070706:519,리니어스테이지,municipal_filing,3070706:519
+KIP:3070706:520:p,KIP:3070706:520,"이블,가정용전기매트",municipal_filing,3070706:520
+KIP:3070706:521:p,KIP:3070706:521,산업용전동셔터,municipal_filing,3070706:521
+KIP:3070706:522:p,KIP:3070706:522,PCB 아세이,municipal_filing,3070706:522
+KIP:3070706:523:p,KIP:3070706:523,에어필터 및 공조기기,municipal_filing,3070706:523
+KIP:3070706:524:p,KIP:3070706:524,"알루미늄, 철",municipal_filing,3070706:524
+KIP:3070706:525:p,KIP:3070706:525,"브라, 올인원",municipal_filing,3070706:525
+KIP:3070706:526:p,KIP:3070706:526,"간판, 현수막, 실사출력",municipal_filing,3070706:526
+KIP:3070706:527:p,KIP:3070706:527,"수도관정용비트,롯트,케이싱",municipal_filing,3070706:527
+KIP:3070706:528:p,KIP:3070706:528,스티커,municipal_filing,3070706:528
+KIP:3070706:529:p,KIP:3070706:529,산업용제어기기,municipal_filing,3070706:529
+KIP:3070706:530:p,KIP:3070706:530,"주차차단기, 주차요금계산기, 차번인식장치, 주차주제어장치, 주차전광판",municipal_filing,3070706:530
+KIP:3070706:531:p,KIP:3070706:531,"유도등, 감지기, 발신기 등",municipal_filing,3070706:531
+KIP:3070706:532:p,KIP:3070706:532,반도체검사기계,municipal_filing,3070706:532
+KIP:3070706:533:p,KIP:3070706:533,"압력전송장치,반도체장비",municipal_filing,3070706:533
+KIP:3070706:534:p,KIP:3070706:534,"에어호스, 닢플, 카플러",municipal_filing,3070706:534
+KIP:3070706:535:p,KIP:3070706:535,"진축,앙카",municipal_filing,3070706:535
+KIP:3070706:536:p,KIP:3070706:536,현수막,municipal_filing,3070706:536
+KIP:3070706:537:p,KIP:3070706:537,절연선 및 케이블,municipal_filing,3070706:537
+KIP:3070706:538:p,KIP:3070706:538,"LCD 전자 액자·시계·달력, LCD 전자 액자·시계·달력, LCD 전자 액자·시계·달력",municipal_filing,3070706:538
+KIP:3070706:539:p,KIP:3070706:539,기타기계 (PKG외),municipal_filing,3070706:539
+KIP:3070706:540:p,KIP:3070706:540,통신장비용 케이블 및 PCB조립,municipal_filing,3070706:540
+KIP:3070706:541:p,KIP:3070706:541,자동제어시설,municipal_filing,3070706:541
+KIP:3070706:542:p,KIP:3070706:542,"자동제어반, 제어장치",municipal_filing,3070706:542
+KIP:3070706:543:p,KIP:3070706:543,알루미늄명판,municipal_filing,3070706:543
+KIP:3070706:544:p,KIP:3070706:544,의류편직임가공,municipal_filing,3070706:544
+KIP:3070706:545:p,KIP:3070706:545,간판제조,municipal_filing,3070706:545
+KIP:3070706:546:p,KIP:3070706:546,"브레지어, 팬티",municipal_filing,3070706:546
+KIP:3070706:547:p,KIP:3070706:547,주형 및 금형,municipal_filing,3070706:547
+KIP:3070706:548:p,KIP:3070706:548,블랙박스,municipal_filing,3070706:548
+KIP:3070706:549:p,KIP:3070706:549,"배전반, 전기자동제어장치",municipal_filing,3070706:549
+KIP:3070706:550:p,KIP:3070706:550,"CCTV, 전광판, 주차관제장치, 차단기",municipal_filing,3070706:550
+KIP:3070706:551:p,KIP:3070706:551,기계공구,municipal_filing,3070706:551
+KIP:3070706:552:p,KIP:3070706:552,자동문오퍼레이터,municipal_filing,3070706:552
+KIP:3070706:553:p,KIP:3070706:553,"방향제, 탈취제, 소취제",municipal_filing,3070706:553
+KIP:3070706:554:p,KIP:3070706:554,자동제어반,municipal_filing,3070706:554
+KIP:3070706:555:p,KIP:3070706:555,흑연가공품,municipal_filing,3070706:555
+KIP:3070706:556:p,KIP:3070706:556,양념류,municipal_filing,3070706:556
+KIP:3070706:557:p,KIP:3070706:557,전기뜸질기,municipal_filing,3070706:557
+KIP:3070706:558:p,KIP:3070706:558,스프레이 물분사노즐,municipal_filing,3070706:558
+KIP:3070706:559:p,KIP:3070706:559,"스팀기, 보조사료, 보조사료, 변압기, 스팀기, 스팀기, 스팀기, 변압기, 자동전압조정기",municipal_filing,3070706:559
+KIP:3070706:560:p,KIP:3070706:560,"자동제어반, 프로세스제어반",municipal_filing,3070706:560
+KIP:3070706:561:p,KIP:3070706:561,"미디어 플레이어, CCTV 컨트롤러, 방송용 스피커, 플러그용잭",municipal_filing,3070706:561
+KIP:3070706:562:p,KIP:3070706:562,주차관제기기,municipal_filing,3070706:562
+KIP:3070706:563:p,KIP:3070706:563,"의류, 잡화, 넥타이, 스카프",municipal_filing,3070706:563
+KIP:3070706:564:p,KIP:3070706:564,생활용품(수돗물정수),municipal_filing,3070706:564
+KIP:3070706:565:p,KIP:3070706:565,"휴대용액체펌프, 휴대용 분체펌프, 액체펌프 및 토출기, 분체펌프 및 토출기",municipal_filing,3070706:565
+KIP:3070706:566:p,KIP:3070706:566,"도로표지명,교통표지판",municipal_filing,3070706:566
+KIP:3070706:567:p,KIP:3070706:567,"바코드스캐너, 모바일컴퓨터, 반도체장비 모듈, 바코드스캐너, 모바일컴퓨터, 반도체장비 모듈",municipal_filing,3070706:567
+KIP:3070706:568:p,KIP:3070706:568,살균소독제,municipal_filing,3070706:568
+KIP:3070706:569:p,KIP:3070706:569,LED 램프 및 조명기구,municipal_filing,3070706:569
+KIP:3070706:570:p,KIP:3070706:570,광학렌즈 및 광학부품,municipal_filing,3070706:570
+KIP:3070706:571:p,KIP:3070706:571,전기자동차,municipal_filing,3070706:571
+KIP:3070706:572:p,KIP:3070706:572,근로자 출입/안전관리 키오스크,municipal_filing,3070706:572
+KIP:3070706:573:p,KIP:3070706:573,"드론, 모형물",municipal_filing,3070706:573
+KIP:3070706:574:p,KIP:3070706:574,속옷 및 잠옷,municipal_filing,3070706:574
+KIP:3070706:575:p,KIP:3070706:575,"안내전광판, LED전광판",municipal_filing,3070706:575
+KIP:3070706:576:p,KIP:3070706:576,"정온식 감기지, 광전식 감지기 등",municipal_filing,3070706:576
+KIP:3070706:577:p,KIP:3070706:577,원적외선 온열찜질 사우나기,municipal_filing,3070706:577
+KIP:3070706:578:p,KIP:3070706:578,"보안용카메라, 영상감시장치",municipal_filing,3070706:578
+KIP:3070706:579:p,KIP:3070706:579,"식품첨가물(향료, 향료제제, 혼합제제)",municipal_filing,3070706:579
+KIP:3070706:580:p,KIP:3070706:580,조명기구,municipal_filing,3070706:580
+KIP:3070706:581:p,KIP:3070706:581,영상정보디스플레이장치,municipal_filing,3070706:581
+KIP:3070706:582:p,KIP:3070706:582,디지털 육분의,municipal_filing,3070706:582
+KIP:3070706:583:p,KIP:3070706:583,"DIY키트, 종이가구",municipal_filing,3070706:583
+KIP:3070706:584:p,KIP:3070706:584,금형가공품,municipal_filing,3070706:584
+KIP:3070706:585:p,KIP:3070706:585,"금속검출기, 금속검출기, 산업용기기, 금속검출기, 산업용기기, 금속검출기, 산업용기기, 금속검출기, 산업용기기, 산업용기기",municipal_filing,3070706:585
+KIP:3070706:586:p,KIP:3070706:586,전위발생기(의료기기),municipal_filing,3070706:586
+KIP:3070706:587:p,KIP:3070706:587,속옷 및 잠옷,municipal_filing,3070706:587
+KIP:3070706:588:p,KIP:3070706:588,"목재 조형물, 전시용 모형",municipal_filing,3070706:588
+KIP:3070706:589:p,KIP:3070706:589,"플라즈마 소형기기, LED 조명, 플라즈마 소형기기, LED 조명",municipal_filing,3070706:589
+KIP:3070706:590:p,KIP:3070706:590,반도체 및 바이오관련장치,municipal_filing,3070706:590
+KIP:3070706:591:p,KIP:3070706:591,CCTV 등,municipal_filing,3070706:591
+KIP:3070706:592:p,KIP:3070706:592,LED조명기구,municipal_filing,3070706:592
+KIP:3070706:593:p,KIP:3070706:593,"차량번호인식기, CCTV",municipal_filing,3070706:593
+KIP:3070706:594:p,KIP:3070706:594,자동화기계,municipal_filing,3070706:594
+KIP:3070706:595:p,KIP:3070706:595,머신비전용 광학 검사 모듈,municipal_filing,3070706:595
+KIP:3070706:596:p,KIP:3070706:596,방화유리문 프레임,municipal_filing,3070706:596
+KIP:3070706:597:p,KIP:3070706:597,"CCTV제품, 영상감시장치",municipal_filing,3070706:597
+KIP:3070706:598:p,KIP:3070706:598,"영상정보디스플레이장치, 무인안내시스템, 영상감시장치, 보안용카메라, 전광판",municipal_filing,3070706:598
+KIP:3070706:599:p,KIP:3070706:599,"영상정보디스플레이장치,영상감시장치, 무인안내시스템, 무인안내시스템, 보안용카메라, 무인안내시스템, 전광판",municipal_filing,3070706:599
+KIP:3070706:600:p,KIP:3070706:600,감압밸브,municipal_filing,3070706:600
+KIP:3070706:601:p,KIP:3070706:601,"ADAPTOR,TRANS, 마스크팩",municipal_filing,3070706:601
+KIP:3070706:602:p,KIP:3070706:602,"CCTV 영상감시장치, 컴퓨터 및 모니터제조",municipal_filing,3070706:602
+KIP:3070706:603:p,KIP:3070706:603,"살균소독제(살균, 소독, 탈취제)",municipal_filing,3070706:603
+KIP:3070706:604:p,KIP:3070706:604,전기자동차 충전장치,municipal_filing,3070706:604
+KIP:3070706:605:p,KIP:3070706:605,"오일분광분석기, 표준오일, 투광기",municipal_filing,3070706:605
+KIP:3070706:606:p,KIP:3070706:606,"고정밀 측위 RTK 디바이스, 게이트웨이, 융복합화재감지기",municipal_filing,3070706:606
+KIP:3070706:607:p,KIP:3070706:607,"워터클레이, 조색제, 조색제",municipal_filing,3070706:607
+KIP:3070706:608:p,KIP:3070706:608,"열열상카메라, 녹화기, 계전기시험기, 계측기, 열열상카메라, 녹화기, 계전기시험기, 계측기, 열열상카메라, 녹화기",municipal_filing,3070706:608
+KIP:3070706:609:p,KIP:3070706:609,미역진액,municipal_filing,3070706:609
+KIP:3070706:610:p,KIP:3070706:610,"로봇물고기, 수중로봇",municipal_filing,3070706:610
+KIP:3070706:611:p,KIP:3070706:611,"RGB Matrix Switcher, 영상투영기, DCU, NT Wall Controller",municipal_filing,3070706:611
+KIP:3070706:612:p,KIP:3070706:612,전자기기부품,municipal_filing,3070706:612
+KIP:3070706:613:p,KIP:3070706:613,통신장비,municipal_filing,3070706:613
+KIP:3070706:614:p,KIP:3070706:614,모형 기관차,municipal_filing,3070706:614
+KIP:3070706:615:p,KIP:3070706:615,"배터리팩,축전지",municipal_filing,3070706:615
+KIP:3070706:616:p,KIP:3070706:616,유무선 통신장비,municipal_filing,3070706:616
+KIP:3070706:617:p,KIP:3070706:617,"시각장애인용 음성안내기, 음향신호기",municipal_filing,3070706:617
+KIP:3070706:618:p,KIP:3070706:618,키오스크 및 산업용 모니터 외,municipal_filing,3070706:618
+KIP:3070706:619:p,KIP:3070706:619,"진공장비, 센서, 전장모듈",municipal_filing,3070706:619
+KIP:3070706:620:p,KIP:3070706:620,"Drill rod, Casing pipe",municipal_filing,3070706:620
+KIP:3070706:621:p,KIP:3070706:621,유·아동 대형 스마트 러닝 기기,municipal_filing,3070706:621
+KIP:3070706:622:p,KIP:3070706:622,유무선통신기기,municipal_filing,3070706:622
+KIP:3070706:623:p,KIP:3070706:623,패치판넬,municipal_filing,3070706:623
+KIP:3070706:624:p,KIP:3070706:624,"잉카블럭, 잉카바, 본딩스트랩외 기계제품",municipal_filing,3070706:624
+KIP:3070706:625:p,KIP:3070706:625,"비콘, 교육교재, 교육부자재",municipal_filing,3070706:625
+KIP:3070706:626:p,KIP:3070706:626,치과기공재료,municipal_filing,3070706:626
+KIP:3070706:627:p,KIP:3070706:627,일반조명장치,municipal_filing,3070706:627
+KIP:3070706:628:p,KIP:3070706:628,"CONTRLLER, UV FILTER, 실내환경측정장치 (미세먼지측정기), 안전운행정보수집장치",municipal_filing,3070706:628
+KIP:3070706:629:p,KIP:3070706:629,셔터전동기,municipal_filing,3070706:629
+KIP:3070706:630:p,KIP:3070706:630,"음성인식 비상벨, 재난예방 비상경보기, 방송수신기, 음성인식 비상벨, 재난예방 비상경보기, 방송수신기, 통합관제프로그램, 영상감시장치, 방송수신기",municipal_filing,3070706:630
+KIP:3070706:631:p,KIP:3070706:631,공업용 노즐,municipal_filing,3070706:631
+KIP:3070706:632:p,KIP:3070706:632,"산업용 필터, 여과기 필터",municipal_filing,3070706:632
+KIP:3070706:633:p,KIP:3070706:633,계측제어기기,municipal_filing,3070706:633
+KIP:3070706:634:p,KIP:3070706:634,수처리 여과장치,municipal_filing,3070706:634
+KIP:3070706:635:p,KIP:3070706:635,홍삼기타식품,municipal_filing,3070706:635
+KIP:3070706:636:p,KIP:3070706:636,산업용 로봇 부품,municipal_filing,3070706:636
+KIP:3070706:637:p,KIP:3070706:637,LED 조명,municipal_filing,3070706:637
+KIP:3070706:638:p,KIP:3070706:638,텔레비전,municipal_filing,3070706:638
+KIP:3070706:639:p,KIP:3070706:639,개인용 컴퓨터,municipal_filing,3070706:639
+KIP:3070706:640:p,KIP:3070706:640,산업처리공정 제어장치,municipal_filing,3070706:640
+KIP:3070706:641:p,KIP:3070706:641,산업용 정수기,municipal_filing,3070706:641
+KIP:3070706:642:p,KIP:3070706:642,펌프및그라우팅자재,municipal_filing,3070706:642
+KIP:3070706:643:p,KIP:3070706:643,"POE스플리터, POE스플리터",municipal_filing,3070706:643
+KIP:3070706:644:p,KIP:3070706:644,로봇팔,municipal_filing,3070706:644
+KIP:3070706:645:p,KIP:3070706:645,"LED 조명, 전자부품",municipal_filing,3070706:645
+KIP:3070706:646:p,KIP:3070706:646,반도체장비 부품,municipal_filing,3070706:646
+KIP:3070706:647:p,KIP:3070706:647,옥외광고물,municipal_filing,3070706:647
+KIP:3070706:648:p,KIP:3070706:648,"원격전원제어장치, 환경감시장치, 전원분배장치, 배터리방전시험기, 이중화전원절환장치",municipal_filing,3070706:648
+KIP:3070706:649:p,KIP:3070706:649,셋톱박스,municipal_filing,3070706:649
+KIP:3070706:650:p,KIP:3070706:650,방송통신장비,municipal_filing,3070706:650
+KIP:3070706:651:p,KIP:3070706:651,"인버터, 전력시험기, 자동차 전자식모의운전장치",municipal_filing,3070706:651
+KIP:3070706:652:p,KIP:3070706:652,가정용 미용기기,municipal_filing,3070706:652
+KIP:3070706:653:p,KIP:3070706:653,"창문용폐쇄장치, 배연창기기, 제어반 등",municipal_filing,3070706:653
+KIP:3070706:654:p,KIP:3070706:654,액체펌프,municipal_filing,3070706:654
+KIP:3070706:655:p,KIP:3070706:655,공기조화장치 제어반,municipal_filing,3070706:655
+KIP:3070706:656:p,KIP:3070706:656,자동제어반,municipal_filing,3070706:656
+KIP:3070706:657:p,KIP:3070706:657,"영상감시장치, 보안용카메라, 통합배선반",municipal_filing,3070706:657
+KIP:3070706:658:p,KIP:3070706:658,"제어기기, 신분증",municipal_filing,3070706:658
+KIP:3070706:659:p,KIP:3070706:659,세탁세제,municipal_filing,3070706:659
+KIP:3070706:660:p,KIP:3070706:660,컨트롤판넬,municipal_filing,3070706:660
+KIP:3070706:661:p,KIP:3070706:661,"전자부품(커넥터, 클램프)",municipal_filing,3070706:661
+KIP:3070706:662:p,KIP:3070706:662,태블릿충전보관함,municipal_filing,3070706:662
+KIP:3070706:663:p,KIP:3070706:663,전자기기.감지센서(pcs기지국),municipal_filing,3070706:663
+KIP:3070706:664:p,KIP:3070706:664,"26410, 멀티브로드캐스팅 터미널, 이동형기지국",municipal_filing,3070706:664
+KIP:3070706:665:p,KIP:3070706:665,일반용음식물쓰레기처리기,municipal_filing,3070706:665
+KIP:3070706:666:p,KIP:3070706:666,"학생복, 체육복",municipal_filing,3070706:666
+KIP:3070706:667:p,KIP:3070706:667,하네스,municipal_filing,3070706:667
+KIP:3070706:668:p,KIP:3070706:668,전기자동차 배터리 부품,municipal_filing,3070706:668
+KIP:3070706:669:p,KIP:3070706:669,화장품,municipal_filing,3070706:669
+KIP:3070706:670:p,KIP:3070706:670,"기록용지, 영수증",municipal_filing,3070706:670
+KIP:3070706:671:p,KIP:3070706:671,"양말,스타킹",municipal_filing,3070706:671
+KIP:3070706:672:p,KIP:3070706:672,"텐트,베낭",municipal_filing,3070706:672
+KIP:3070706:673:p,KIP:3070706:673,"매니큐어세트, 지갑",municipal_filing,3070706:673
+KIP:3070706:674:p,KIP:3070706:674,카오디오부품,municipal_filing,3070706:674
+KIP:3070706:675:p,KIP:3070706:675,하네스가공,municipal_filing,3070706:675
+KIP:3070706:676:p,KIP:3070706:676,지퍼류,municipal_filing,3070706:676
+KIP:3070706:677:p,KIP:3070706:677,면장갑,municipal_filing,3070706:677
+KIP:3070706:678:p,KIP:3070706:678,전기조명장치외 6종,municipal_filing,3070706:678
+KIP:3070706:679:p,KIP:3070706:679,"전두부, 전두부생산기계",municipal_filing,3070706:679
+KIP:3070706:680:p,KIP:3070706:680,"가스용품, 숯불지피기",municipal_filing,3070706:680
+KIP:3070706:681:p,KIP:3070706:681,"간판, 광고물",municipal_filing,3070706:681
+KIP:3070706:682:p,KIP:3070706:682,다이아공구,municipal_filing,3070706:682
+KIP:3070706:683:p,KIP:3070706:683,Connector,municipal_filing,3070706:683
+KIP:3070706:684:p,KIP:3070706:684,폐쇄회로카메라,municipal_filing,3070706:684
+KIP:3070706:685:p,KIP:3070706:685,자동차전원장치,municipal_filing,3070706:685
+KIP:3070706:686:p,KIP:3070706:686,전원공급장치,municipal_filing,3070706:686
+KIP:3070706:687:p,KIP:3070706:687,메인 밸브 조절기,municipal_filing,3070706:687
+KIP:3070706:688:p,KIP:3070706:688,환경계측기,municipal_filing,3070706:688
+KIP:3070706:689:p,KIP:3070706:689,"에어필터, 여과기",municipal_filing,3070706:689
+KIP:3070706:690:p,KIP:3070706:690,산업용작업등,municipal_filing,3070706:690
+KIP:3070706:691:p,KIP:3070706:691,의료기,municipal_filing,3070706:691
+KIP:3070706:692:p,KIP:3070706:692,"IP카메라 (CCTV), NVR / DVR",municipal_filing,3070706:692
+KIP:3070706:693:p,KIP:3070706:693,인덕션 레인지,municipal_filing,3070706:693
+KIP:3070706:694:p,KIP:3070706:694,통신부품,municipal_filing,3070706:694
+KIP:3070706:695:p,KIP:3070706:695,화장품,municipal_filing,3070706:695
+KIP:3070706:696:p,KIP:3070706:696,학생복,municipal_filing,3070706:696
+KIP:3070706:697:p,KIP:3070706:697,전기커넥터,municipal_filing,3070706:697
+KIP:3070706:698:p,KIP:3070706:698,"반도체장비, 제어반",municipal_filing,3070706:698
+KIP:3070706:699:p,KIP:3070706:699,폐종이수거분쇄및압축,municipal_filing,3070706:699
+KIP:3070706:700:p,KIP:3070706:700,"간판,후렝,현수막,led등기구",municipal_filing,3070706:700
+KIP:3070706:701:p,KIP:3070706:701,"pvc팬, 덕트",municipal_filing,3070706:701
+KIP:3070706:702:p,KIP:3070706:702,스위치,municipal_filing,3070706:702
+KIP:3070706:703:p,KIP:3070706:703,"모자, 양말, 장갑, 가방, 목도리, 의복등",municipal_filing,3070706:703
+KIP:3070706:704:p,KIP:3070706:704,전자부품 메인 보드,municipal_filing,3070706:704
+KIP:3070706:705:p,KIP:3070706:705,아동의류,municipal_filing,3070706:705
+KIP:3070706:706:p,KIP:3070706:706,LED 조명기구,municipal_filing,3070706:706
+KIP:3070706:707:p,KIP:3070706:707,전자집적회로,municipal_filing,3070706:707
+KIP:3070706:708:p,KIP:3070706:708,의류,municipal_filing,3070706:708
+KIP:3070706:709:p,KIP:3070706:709,"엔진브로어, 예초기, 산업용 냉장 및 냉동장비",municipal_filing,3070706:709
+KIP:3070706:710:p,KIP:3070706:710,자동소화기,municipal_filing,3070706:710
+KIP:3070706:711:p,KIP:3070706:711,컴퓨터전원공급장치,municipal_filing,3070706:711
+KIP:3070706:712:p,KIP:3070706:712,"방폭형발신기, 경종, 비상콘센트, 시각경보기, 표시등, 방폭형감지기",municipal_filing,3070706:712
+KIP:3070706:713:p,KIP:3070706:713,광고물,municipal_filing,3070706:713
+KIP:3070706:714:p,KIP:3070706:714,전자부품잭,municipal_filing,3070706:714
+KIP:3070706:715:p,KIP:3070706:715,치과용 레이저장비,municipal_filing,3070706:715
+KIP:3070706:716:p,KIP:3070706:716,하네스장비,municipal_filing,3070706:716
+KIP:3070706:717:p,KIP:3070706:717,"배기가스시험장비, 땅콩탈피기",municipal_filing,3070706:717
+KIP:3070706:718:p,KIP:3070706:718,"중앙감시반, 차량번호인식기, 차단기",municipal_filing,3070706:718
+KIP:3070706:719:p,KIP:3070706:719,고춧가루,municipal_filing,3070706:719
+KIP:3070706:720:p,KIP:3070706:720,VR AR 온라인 프레젠테이션 솔루션,municipal_filing,3070706:720
+KIP:3070706:721:p,KIP:3070706:721,FLEX CONVEYOR,municipal_filing,3070706:721
+KIP:3070706:722:p,KIP:3070706:722,"통신용 중계기, 터널지하재방송장치",municipal_filing,3070706:722
+KIP:3070706:723:p,KIP:3070706:723,온풍기,municipal_filing,3070706:723
+KIP:3070706:724:p,KIP:3070706:724,빔센서,municipal_filing,3070706:724
+KIP:3070706:725:p,KIP:3070706:725,배연창모터 및 자동폐쇄장치,municipal_filing,3070706:725
+KIP:3070706:726:p,KIP:3070706:726,"간판, 현수막",municipal_filing,3070706:726
+KIP:3070706:727:p,KIP:3070706:727,전신소독방역기 및 소독방역기,municipal_filing,3070706:727
+KIP:3070706:728:p,KIP:3070706:728,"필터, 정수기",municipal_filing,3070706:728
+KIP:3070706:729:p,KIP:3070706:729,"전동기, 발전기",municipal_filing,3070706:729
+KIP:3070706:730:p,KIP:3070706:730,PC 카메라,municipal_filing,3070706:730
+KIP:3070706:731:p,KIP:3070706:731,콘베어메쉬벨트,municipal_filing,3070706:731
+KIP:3070706:732:p,KIP:3070706:732,판넬,municipal_filing,3070706:732
+KIP:3070706:733:p,KIP:3070706:733,SWITCH<-S(전자부품),municipal_filing,3070706:733
+KIP:3070706:734:p,KIP:3070706:734,"수도계량기, 적산열량계",municipal_filing,3070706:734
+KIP:3070706:735:p,KIP:3070706:735,"간판, 광고물",municipal_filing,3070706:735
+KIP:3070706:736:p,KIP:3070706:736,"환풍기, 포충기, 전기스토브",municipal_filing,3070706:736
+KIP:3070706:737:p,KIP:3070706:737,전원코드가공,municipal_filing,3070706:737
+KIP:3070706:738:p,KIP:3070706:738,인쇄물,municipal_filing,3070706:738
+KIP:3070706:739:p,KIP:3070706:739,덕트,municipal_filing,3070706:739
+KIP:3070706:740:p,KIP:3070706:740,"화장비누, 화장품",municipal_filing,3070706:740
+KIP:3070706:741:p,KIP:3070706:741,양말,municipal_filing,3070706:741
+KIP:3070706:742:p,KIP:3070706:742,기계부품(정밀기계),municipal_filing,3070706:742
+KIP:3070706:743:p,KIP:3070706:743,산업용 접착제,municipal_filing,3070706:743
+KIP:3070706:744:p,KIP:3070706:744,금속부품조립 외,municipal_filing,3070706:744
+KIP:3070706:745:p,KIP:3070706:745,문구류.팬시용품,municipal_filing,3070706:745
+KIP:3070706:746:p,KIP:3070706:746,저항기,municipal_filing,3070706:746
+KIP:3070706:747:p,KIP:3070706:747,그리비아인쇄업,municipal_filing,3070706:747
+KIP:3070706:748:p,KIP:3070706:748,"수중펌프, 액체펌프, 소형 건설기계",municipal_filing,3070706:748
+KIP:3070706:749:p,KIP:3070706:749,"생산자동화시스템, 전자제품",municipal_filing,3070706:749
+KIP:3070706:750:p,KIP:3070706:750,조명장치,municipal_filing,3070706:750
+KIP:3070706:751:p,KIP:3070706:751,"콘센트, led조명",municipal_filing,3070706:751
+KIP:3080741:2:p,KIP:3080741:2,안내판,municipal_filing,3080741:2
+KIP:3080741:3:p,KIP:3080741:3,"화장실용 화장지 및 종이타올, , 전시모형",municipal_filing,3080741:3
+KIP:3080741:4:p,KIP:3080741:4,"영상감시장치(CCTV), LED조명기구",municipal_filing,3080741:4
+KIP:3080741:5:p,KIP:3080741:5,"인쇄, 사무용지류, 파일, 종이컵",municipal_filing,3080741:5
+KIP:3080741:6:p,KIP:3080741:6,"복사용지,프린트인쇄물,오프셋인쇄",municipal_filing,3080741:6
+KIP:3080741:7:p,KIP:3080741:7,인쇄(책자류),municipal_filing,3080741:7
+KIP:3080741:8:p,KIP:3080741:8,인쇄물,municipal_filing,3080741:8
+KIP:3080741:9:p,KIP:3080741:9,인쇄물,municipal_filing,3080741:9
+KIP:3080741:10:p,KIP:3080741:10,수영시설기구,municipal_filing,3080741:10
+KIP:3080741:11:p,KIP:3080741:11,"유공압자동제어밸브, 자동제어식 파열판 안전장치",municipal_filing,3080741:11
+KIP:3080741:12:p,KIP:3080741:12,가정용 정수기,municipal_filing,3080741:12
+KIP:3080741:13:p,KIP:3080741:13,"가정용 싱크대 제조(목제), 가정용 가구 제조(목제)",municipal_filing,3080741:13
+KIP:3080741:14:p,KIP:3080741:14,"학습지, 월간지, 리플렛, 전단, 단행본",municipal_filing,3080741:14
+KIP:3080741:15:p,KIP:3080741:15,유공압자동제어밸브,municipal_filing,3080741:15
+KIP:3080741:16:p,KIP:3080741:16,옥외광고물,municipal_filing,3080741:16
+KIP:3080741:17:p,KIP:3080741:17,"가로등주부속자재, 옥외광고물",municipal_filing,3080741:17
+KIP:3080741:18:p,KIP:3080741:18,Bag Filter,municipal_filing,3080741:18
+KIP:3080741:19:p,KIP:3080741:19,각종 봉제 제품,municipal_filing,3080741:19
+KIP:3080741:20:p,KIP:3080741:20,"휴지통 제조 등, 황토제 성형 건축제품 등, 금속제 구조물용 차양 등, 자전거 보관대 등, 금속제 조립식건물 등, 교통표지 금속판 등, 그네,철봉 등",municipal_filing,3080741:20
+KIP:3080741:21:p,KIP:3080741:21,목재관련 난연 및 방염액,municipal_filing,3080741:21
+KIP:3080741:22:p,KIP:3080741:22,모터,municipal_filing,3080741:22
+KIP:3080741:23:p,KIP:3080741:23,데시게이터,municipal_filing,3080741:23
+KIP:3080741:24:p,KIP:3080741:24,음향기기부품,municipal_filing,3080741:24
+KIP:3080741:25:p,KIP:3080741:25,전선케이블,municipal_filing,3080741:25
+KIP:3080741:26:p,KIP:3080741:26,흡착판,municipal_filing,3080741:26
+KIP:3080741:27:p,KIP:3080741:27,차전자피 분말,municipal_filing,3080741:27
+KIP:3080741:28:p,KIP:3080741:28,치과용 임플란트,municipal_filing,3080741:28
+KIP:3080741:29:p,KIP:3080741:29,"양수책상, 이동형서랍",municipal_filing,3080741:29
+KIP:3080741:30:p,KIP:3080741:30,"굴비, 손질생선",municipal_filing,3080741:30
+KIP:3080741:31:p,KIP:3080741:31,"개폐기,차단기",municipal_filing,3080741:31
+KIP:3080741:32:p,KIP:3080741:32,인쇄물,municipal_filing,3080741:32
+KIP:3080741:33:p,KIP:3080741:33,"식물표지판, 금연안내판 등, 마대, 기타 플라스틱제 봉재포대",municipal_filing,3080741:33
+KIP:3080741:34:p,KIP:3080741:34,"울타리, 기타플라스틱제품, 버스승강장",municipal_filing,3080741:34
+KIP:3080741:35:p,KIP:3080741:35,스피커,municipal_filing,3080741:35
+KIP:3080741:36:p,KIP:3080741:36,"경보장치,혼스피커, CCTV",municipal_filing,3080741:36
+KIP:3080741:37:p,KIP:3080741:37,벽돌,municipal_filing,3080741:37
+KIP:3080741:38:p,KIP:3080741:38,"수산물, 수산물가공품",municipal_filing,3080741:38
+KIP:3080741:39:p,KIP:3080741:39,"거즈, 반창고, 밴드",municipal_filing,3080741:39
+KIP:3080741:40:p,KIP:3080741:40,벽돌,municipal_filing,3080741:40
+KIP:3080741:41:p,KIP:3080741:41,"의복표백,단추구멍만들기",municipal_filing,3080741:41
+KIP:3080741:42:p,KIP:3080741:42,자동배연창개폐기,municipal_filing,3080741:42
+KIP:3080741:43:p,KIP:3080741:43,우레탄 발포 성형제품(티볼 등),municipal_filing,3080741:43
+KIP:3080741:44:p,KIP:3080741:44,두부류,municipal_filing,3080741:44
+KIP:3080741:45:p,KIP:3080741:45,"아크릴 가공품, 간판",municipal_filing,3080741:45
+KIP:3080741:46:p,KIP:3080741:46,"전자계측기, 전자계측기",municipal_filing,3080741:46
+KIP:3080741:47:p,KIP:3080741:47,배전반 및 전기 자동제어반,municipal_filing,3080741:47
+KIP:3080741:48:p,KIP:3080741:48,"차량차단기, 주차요금계산기, 차량인식기, 차량번호 판독기",municipal_filing,3080741:48
+KIP:3080741:49:p,KIP:3080741:49,air polisher,municipal_filing,3080741:49
+KIP:3080741:50:p,KIP:3080741:50,냉풍기,municipal_filing,3080741:50
+KIP:3080741:51:p,KIP:3080741:51,"간판,철구조물",municipal_filing,3080741:51
+KIP:3080741:52:p,KIP:3080741:52,"믹서기, 수중펌프, 엔진약수기, 목적용기계",municipal_filing,3080741:52
+KIP:3080741:53:p,KIP:3080741:53,일회용 종이네프킨,municipal_filing,3080741:53
+KIP:3080741:54:p,KIP:3080741:54,미션제제소,municipal_filing,3080741:54
+KIP:3080741:55:p,KIP:3080741:55,살균소독제,municipal_filing,3080741:55
+KIP:3080741:56:p,KIP:3080741:56,음악 및 기타 오디오물,municipal_filing,3080741:56
+KIP:3080741:57:p,KIP:3080741:57,교량신축이음,municipal_filing,3080741:57
+KIP:3080741:58:p,KIP:3080741:58,"포장용상자,봉투",municipal_filing,3080741:58
+KIP:3080741:59:p,KIP:3080741:59,"간판, 금속구조물, 창호",municipal_filing,3080741:59
+KIP:3080741:60:p,KIP:3080741:60,간판 광고물,municipal_filing,3080741:60
+KIP:3080741:61:p,KIP:3080741:61,조명기기,municipal_filing,3080741:61
+KIP:3080741:62:p,KIP:3080741:62,전광판,municipal_filing,3080741:62
+KIP:3080741:63:p,KIP:3080741:63,"금속문, 창, 셔터 및 일반 철 구조물",municipal_filing,3080741:63
+KIP:3080741:64:p,KIP:3080741:64,"책표지,바인더",municipal_filing,3080741:64
+KIP:3080741:65:p,KIP:3080741:65,LED 조명기구,municipal_filing,3080741:65
+KIP:3080741:66:p,KIP:3080741:66,에어필터,municipal_filing,3080741:66
+KIP:3080741:67:p,KIP:3080741:67,"이산화염소발생기, 해수담수화장치, 자외선소독기, 오존소독기, 수처리장비",municipal_filing,3080741:67
+KIP:3080741:68:p,KIP:3080741:68,"우편물, 우편물, 우편물",municipal_filing,3080741:68
+KIP:3080741:69:p,KIP:3080741:69,자동차용 허브 베어링(자동차용 허브 앗세이),municipal_filing,3080741:69
+KIP:3080741:70:p,KIP:3080741:70,철재사무용가구,municipal_filing,3080741:70
+KIP:3080741:71:p,KIP:3080741:71,옥외광고물 등,municipal_filing,3080741:71
+KIP:3080741:72:p,KIP:3080741:72,"건설장비부품 및 산업기계제작, 금속가공제품 등",municipal_filing,3080741:72
+KIP:3080741:73:p,KIP:3080741:73,진단용 엑스선 장치,municipal_filing,3080741:73
+KIP:3080741:74:p,KIP:3080741:74,"실시간 자동농도 분석 장치, 다채널 시료 변환기",municipal_filing,3080741:74
+KIP:3080741:75:p,KIP:3080741:75,선형조인트충전시스템,municipal_filing,3080741:75
+KIP:3080741:76:p,KIP:3080741:76,댐퍼,municipal_filing,3080741:76
+KIP:3080741:77:p,KIP:3080741:77,"PCB, CASE, encoder modulator, combiner 등",municipal_filing,3080741:77
+KIP:3080741:78:p,KIP:3080741:78,방열판,municipal_filing,3080741:78
+KIP:3080741:79:p,KIP:3080741:79,"환경조형물,미술장식품",municipal_filing,3080741:79
+KIP:3080741:80:p,KIP:3080741:80,옵셋인쇄외,municipal_filing,3080741:80
+KIP:3080741:81:p,KIP:3080741:81,"자전거 거치대 , 핸드레일, 주차표지판 등",municipal_filing,3080741:81
+KIP:3080741:82:p,KIP:3080741:82,"진공펌프, 마스크",municipal_filing,3080741:82
+KIP:3080741:83:p,KIP:3080741:83,"영상감시장치, CCTV카메라",municipal_filing,3080741:83
+KIP:3080741:84:p,KIP:3080741:84,"가발 유사장식품, 미용접착제",municipal_filing,3080741:84
+KIP:3080741:85:p,KIP:3080741:85,"인쇄(책자,포스터,리플렛 등)",municipal_filing,3080741:85
+KIP:3080741:86:p,KIP:3080741:86,인쇄물,municipal_filing,3080741:86
+KIP:3080741:87:p,KIP:3080741:87,"장애인 스포츠 종목 경기용구, 헬스기구 등",municipal_filing,3080741:87
+KIP:3080741:89:p,KIP:3080741:89,"바닥재, 탄성포장재, 도막형 바닥재 등",municipal_filing,3080741:89
+KIP:3080741:90:p,KIP:3080741:90,"교육/교시/전시용 실물모형, 안내간판, 책장(금속,목재), 의자 등 등",municipal_filing,3080741:90
+KIP:3080741:91:p,KIP:3080741:91,빵,municipal_filing,3080741:91
+KIP:3080741:92:p,KIP:3080741:92,청소용품 등,municipal_filing,3080741:92
+KIP:3080741:93:p,KIP:3080741:93,"벨로우즈(섬유제품 자바라), 소화용 담요",municipal_filing,3080741:93
+KIP:3080741:94:p,KIP:3080741:94,"모발 건조기, 전기 머리 인두",municipal_filing,3080741:94
+KIP:3080741:95:p,KIP:3080741:95,간판 및 광고물,municipal_filing,3080741:95
+KIP:3080741:96:p,KIP:3080741:96,음향기기,municipal_filing,3080741:96
+KIP:3080741:97:p,KIP:3080741:97,"아동가구,식탁,의자",municipal_filing,3080741:97
+KIP:3080741:98:p,KIP:3080741:98,"육류 가공처리 제품, 신선 육류 제품",municipal_filing,3080741:98
+KIP:3080741:99:p,KIP:3080741:99,"베이킹파우더, 곡물가공품",municipal_filing,3080741:99
+KIP:3080741:100:p,KIP:3080741:100,"전시모형, 홍보용 소도구, 간판 및 광고물 등",municipal_filing,3080741:100
+KIP:3080741:101:p,KIP:3080741:101,자동화 물류 이송장비,municipal_filing,3080741:101
+KIP:3080741:102:p,KIP:3080741:102,"데스크탑컴퓨터, 데스크탑컴퓨터 모니터",municipal_filing,3080741:102
+KIP:3080741:103:p,KIP:3080741:103,"액정모니터, 데스크탑컴퓨터",municipal_filing,3080741:103
+KIP:3080741:104:p,KIP:3080741:104,요실금 팬티,municipal_filing,3080741:104
+KIP:3080741:105:p,KIP:3080741:105,"믹스파우더G10, 믹스파우더G20, TB10분말",municipal_filing,3080741:105
+KIP:3080741:106:p,KIP:3080741:106,방사선장치제조업(진단용엑스선장치),municipal_filing,3080741:106
+KIP:3080741:107:p,KIP:3080741:107,"쏠라충전방식 도로안전표시등, 도로안전표지병, 델리네이터",municipal_filing,3080741:107
+KIP:3080741:108:p,KIP:3080741:108,용접기기 및 부품,municipal_filing,3080741:108
+KIP:3080741:109:p,KIP:3080741:109,인쇄물,municipal_filing,3080741:109
+KIP:3080741:110:p,KIP:3080741:110,"탈취제,세척제",municipal_filing,3080741:110
+KIP:3080741:111:p,KIP:3080741:111,"의료기기, 광선(적외선,자외선 등) 치료기",municipal_filing,3080741:111
+KIP:3080741:112:p,KIP:3080741:112,의료기기,municipal_filing,3080741:112
+KIP:3080741:113:p,KIP:3080741:113,여성의류,municipal_filing,3080741:113
+KIP:3080741:114:p,KIP:3080741:114,커피음료. 커피원두,municipal_filing,3080741:114
+KIP:3080741:115:p,KIP:3080741:115,연필 등,municipal_filing,3080741:115
+KIP:3080741:116:p,KIP:3080741:116,"저속전기차, 전기스쿠터, 차량제조, 저속전기차, 전기스쿠터, 차량제조, 저속전기차, 전기스쿠터, 차량제조, 저속전기차, 전기스쿠터, 차량제조, 저속전기차, 전기스쿠터, 차량제조",municipal_filing,3080741:116
+KIP:3080741:117:p,KIP:3080741:117,연무기,municipal_filing,3080741:117
+KIP:3080741:118:p,KIP:3080741:118,"CCTV, 영상기기",municipal_filing,3080741:118
+KIP:3080741:119:p,KIP:3080741:119,넘버링인쇄(난수인쇄),municipal_filing,3080741:119
+KIP:3080741:120:p,KIP:3080741:120,"칠판,교구,유아용품",municipal_filing,3080741:120
+KIP:3080741:121:p,KIP:3080741:121,"DC드라이브(직류드라이브) ,조명용제어장치, LED 조명기구 ,기타 조명기구 제조, 조명용 사인,광고용 간판 제조(조명식), 휴대용 조명장치 제조, 바닥형 보행신호등 제조",municipal_filing,3080741:121
+KIP:3080741:122:p,KIP:3080741:122,"자동제어장치,박물관전시물,배전반",municipal_filing,3080741:122
+KIP:3080741:123:p,KIP:3080741:123,빵류,municipal_filing,3080741:123
+KIP:3080741:124:p,KIP:3080741:124,"문풍지아, 계단논슬립, 다용도u자형 모서리보호대(플라스틱제), 벽 피복재",municipal_filing,3080741:124
+KIP:3080741:125:p,KIP:3080741:125,제연댐퍼,municipal_filing,3080741:125
+KIP:3080741:126:p,KIP:3080741:126,"금속제 창호, 알루미늄제 창호 제조",municipal_filing,3080741:126
+KIP:3080741:127:p,KIP:3080741:127,"간판, 광고물",municipal_filing,3080741:127
+KIP:3080741:128:p,KIP:3080741:128,"기타수산물가공품, 즉석조리식품, 조미건어포, 혼합양념",municipal_filing,3080741:128
+KIP:3080741:129:p,KIP:3080741:129,구조용 금속 판제품,municipal_filing,3080741:129
+KIP:3080741:130:p,KIP:3080741:130,차류,municipal_filing,3080741:130
+KIP:3080741:131:p,KIP:3080741:131,실크 인쇄,municipal_filing,3080741:131
+KIP:3080741:132:p,KIP:3080741:132,방향제,municipal_filing,3080741:132
+KIP:3080741:133:p,KIP:3080741:133,"디자인형울타리, 자전거보관대, 볼라드",municipal_filing,3080741:133
+KIP:3080741:134:p,KIP:3080741:134,"설치용 금속울타리 제조, 철제테이블, 가구(금속제), 금속제 구조물용 기둥제조, 조명기구 제조, 전기 제어반, 금속제품 연마처리",municipal_filing,3080741:134
+KIP:3080741:135:p,KIP:3080741:135,"LED가로 보안등기구, 가로, 보안등주",municipal_filing,3080741:135
+KIP:3080741:136:p,KIP:3080741:136,목재 가공,municipal_filing,3080741:136
+KIP:3080741:137:p,KIP:3080741:137,PIOGEN-I(지방분리용기구),municipal_filing,3080741:137
+KIP:3080741:138:p,KIP:3080741:138,배합사료,municipal_filing,3080741:138
+KIP:3080741:139:p,KIP:3080741:139,중성펜,municipal_filing,3080741:139
+KIP:3080741:140:p,KIP:3080741:140,"간판,광고물",municipal_filing,3080741:140
+KIP:3080741:141:p,KIP:3080741:141,인쇄물,municipal_filing,3080741:141
+KIP:3080741:142:p,KIP:3080741:142,"전시용 모형, 금속제 장식용품",municipal_filing,3080741:142
+KIP:3080741:143:p,KIP:3080741:143,"케이크, 카스테라",municipal_filing,3080741:143
+KIP:3080741:144:p,KIP:3080741:144,"로메인슬라이스, 가공버터, 가공유크림, 케이크, 시트, 카스테라, 머핀 등, 혼합소스",municipal_filing,3080741:144
+KIP:3080741:145:p,KIP:3080741:145,코르크 가공품,municipal_filing,3080741:145
+KIP:3080741:146:p,KIP:3080741:146,냉각장치,municipal_filing,3080741:146
+KIP:3080741:147:p,KIP:3080741:147,엘리베이터및스크린도어(PSD)부품,municipal_filing,3080741:147
+KIP:3080741:148:p,KIP:3080741:148,"육류(돈육,우육) 가공, 육류(계육) 가공",municipal_filing,3080741:148
+KIP:3080741:149:p,KIP:3080741:149,바닥세정기,municipal_filing,3080741:149
+KIP:3080741:150:p,KIP:3080741:150,"클린부스, 공기조화장치 등",municipal_filing,3080741:150
+KIP:3080741:151:p,KIP:3080741:151,키팩,municipal_filing,3080741:151
+KIP:3080741:152:p,KIP:3080741:152,"옥내외 간판 광고물, 경량철골 및 금속, 목제품 등",municipal_filing,3080741:152
+KIP:3080741:153:p,KIP:3080741:153,스텐트,municipal_filing,3080741:153
+KIP:3080741:154:p,KIP:3080741:154,커피원두,municipal_filing,3080741:154
+KIP:3080741:155:p,KIP:3080741:155,"인터폰 통화주장치, 리모트 앰프, 무선 모듈 및 리모콘, Auto Code S/w 영상선택기., 신호 경보제어기(전호설비), 양방향 비상게이트장치, 자동개집표기",municipal_filing,3080741:155
+KIP:3080741:156:p,KIP:3080741:156,의료용 교육기자재,municipal_filing,3080741:156
+KIP:3080741:157:p,KIP:3080741:157,"차량번호인식기,차량차단기,무인정산기,주차권발권기",municipal_filing,3080741:157
+KIP:3080741:158:p,KIP:3080741:158,전동롤스크린,municipal_filing,3080741:158
+KIP:3080741:159:p,KIP:3080741:159,"간판, 광고물",municipal_filing,3080741:159
+KIP:3080741:160:p,KIP:3080741:160,보드게임,municipal_filing,3080741:160
+KIP:3080741:161:p,KIP:3080741:161,"계량기, 자동제어장치, 태양광발전장치, 전력차단기 제조, 접속함, 배전반, 가로등용자동점멸장치, 지지대 제조, 무정전전원장치 및 충전장치",municipal_filing,3080741:161
+KIP:3080741:162:p,KIP:3080741:162,필기용잉크,municipal_filing,3080741:162
+KIP:3080741:163:p,KIP:3080741:163,진열대 및 냉동냉장기기,municipal_filing,3080741:163
+KIP:3080741:164:p,KIP:3080741:164,"보안용 카메라, 영상감시장치, 차량번호판독기, 보행신호음성안내 보조장치, 전광판, 계장제어장치 등",municipal_filing,3080741:164
+KIP:3080741:165:p,KIP:3080741:165,인쇄물,municipal_filing,3080741:165
+KIP:3080741:166:p,KIP:3080741:166,인쇄,municipal_filing,3080741:166
+KIP:3080741:167:p,KIP:3080741:167,"입간판 엘이디간판 후렉스 간판 등 , 금속제 조립식건물, 캐노피, 지붕 등 , 건물용 금속 계단 , 울타리 ,사다리 , 베란다 등",municipal_filing,3080741:167
+KIP:3080741:168:p,KIP:3080741:168,영수증용지,municipal_filing,3080741:168
+KIP:3080741:169:p,KIP:3080741:169,PVC매트 등,municipal_filing,3080741:169
+KIP:3080741:170:p,KIP:3080741:170,레미콘,municipal_filing,3080741:170
+KIP:3080741:171:p,KIP:3080741:171,주차차단기,municipal_filing,3080741:171
+KIP:3080741:172:p,KIP:3080741:172,전시용집기-목재,municipal_filing,3080741:172
+KIP:3080741:173:p,KIP:3080741:173,"지수프럭, 관구마개, 케이블(단자) 취부밴드 등",municipal_filing,3080741:173
+KIP:3080741:174:p,KIP:3080741:174,소파,municipal_filing,3080741:174
+KIP:3080741:175:p,KIP:3080741:175,제어 계기판 케이스,municipal_filing,3080741:175
+KIP:3080741:176:p,KIP:3080741:176,"전기식 교통신호장치 제조(28903), 전기감지장치(제조)(26295), 모뎀제조(26299), 감시용카메라 전용부품 제조(26421), 비디오 및 기타 영상기기 제조(26519), 인버터(무정전전원장치, UPS) 제조(28119)",municipal_filing,3080741:176
+KIP:3080741:177:p,KIP:3080741:177,재생용합성수지,municipal_filing,3080741:177
+KIP:3080741:178:p,KIP:3080741:178,가스계량기,municipal_filing,3080741:178
+KIP:3080741:179:p,KIP:3080741:179,"단과자빵류, 쿠키, 단과자, 캔디",municipal_filing,3080741:179
+KIP:3080741:180:p,KIP:3080741:180,마스크,municipal_filing,3080741:180
+KIP:3080741:182:p,KIP:3080741:182,자동제어반,municipal_filing,3080741:182
+KIP:3080741:183:p,KIP:3080741:183,"전광판, CCTV, 방송장비, 무인안내시스템, 버스차량정보안내장치, 동보장치, 주차관제장치",municipal_filing,3080741:183
+KIP:3080741:184:p,KIP:3080741:184,광고물제작,municipal_filing,3080741:184
+KIP:3080741:185:p,KIP:3080741:185,"금형,주형",municipal_filing,3080741:185
+KIP:3080741:186:p,KIP:3080741:186,간판 및 광고물,municipal_filing,3080741:186
+KIP:3080741:187:p,KIP:3080741:187,보안카메라,municipal_filing,3080741:187
+KIP:3080741:188:p,KIP:3080741:188,제책용기계및 트윈링,municipal_filing,3080741:188
+KIP:3080741:189:p,KIP:3080741:189,"바인더, 지함 등",municipal_filing,3080741:189
+KIP:3080741:190:p,KIP:3080741:190,"치약,비누 등",municipal_filing,3080741:190
+KIP:3080741:191:p,KIP:3080741:191,"다이어리, 캘린더",municipal_filing,3080741:191
+KIP:3080741:193:p,KIP:3080741:193,"기능성 연수기, 친환경 에너지 제품 등",municipal_filing,3080741:193
+KIP:3080741:194:p,KIP:3080741:194,플라스터,municipal_filing,3080741:194
+KIP:3080741:195:p,KIP:3080741:195,CCTV,municipal_filing,3080741:195
+KIP:3080741:196:p,KIP:3080741:196,안전삼각대,municipal_filing,3080741:196
+KIP:3080741:197:p,KIP:3080741:197,봉제업,municipal_filing,3080741:197
+KIP:3080741:198:p,KIP:3080741:198,전병 등,municipal_filing,3080741:198
+KIP:3080741:199:p,KIP:3080741:199,전기 집진기,municipal_filing,3080741:199
+KIP:3080741:200:p,KIP:3080741:200,"플라스틱바구니, 포장용기, 가방부자재, 플라스틱 칸막이(화장실) 등, 비가림막브라켓, 카스토퍼, 가구 부착구 - 책장레일 , 책상다리, 케이블타이",municipal_filing,3080741:200
+KIP:3080741:201:p,KIP:3080741:201,센서 시스템,municipal_filing,3080741:201
+KIP:3080741:202:p,KIP:3080741:202,마스크,municipal_filing,3080741:202
+KIP:3080741:203:p,KIP:3080741:203,"안내전광판, 영상정보디스플레이장치",municipal_filing,3080741:203
+KIP:3080741:204:p,KIP:3080741:204,"스마트의료기기, 기타무선통신장비",municipal_filing,3080741:204
+KIP:3080741:205:p,KIP:3080741:205,"버스정보안내단말기, 컴퓨터 조립, 무선 통신기기, CCTV, 광고판, 교통신호등 제어기",municipal_filing,3080741:205
+KIP:3080741:206:p,KIP:3080741:206,배전반 및 전기 자동제어반,municipal_filing,3080741:206
+KIP:3080741:207:p,KIP:3080741:207,"운동장비, 놀이기구, 목재 조경시설 등",municipal_filing,3080741:207
+KIP:3080741:208:p,KIP:3080741:208,"철제및스텐가로등주,가로등기구,보안등기구,터널등기구,경관조명기구",municipal_filing,3080741:208
+KIP:3080741:209:p,KIP:3080741:209,"서적,인쇄물",municipal_filing,3080741:209
+KIP:3080741:210:p,KIP:3080741:210,플라스틱 절삭가공품,municipal_filing,3080741:210
+KIP:3080741:211:p,KIP:3080741:211,신발,municipal_filing,3080741:211
+KIP:3080741:212:p,KIP:3080741:212,"종이 디스플레이, 종이가구",municipal_filing,3080741:212
+KIP:3080741:213:p,KIP:3080741:213,광고물,municipal_filing,3080741:213
+KIP:3080741:214:p,KIP:3080741:214,"광물(석탄)선별기,피자도우 생산자동화 기계",municipal_filing,3080741:214
+KIP:3080741:215:p,KIP:3080741:215,"준공도면,준공도서",municipal_filing,3080741:215
+KIP:3080741:216:p,KIP:3080741:216,인쇄물,municipal_filing,3080741:216
+KIP:3080741:217:p,KIP:3080741:217,물티슈,municipal_filing,3080741:217
+KIP:3080741:218:p,KIP:3080741:218,건축자재,municipal_filing,3080741:218
+KIP:3080741:219:p,KIP:3080741:219,"DID DISPLAY/컴퓨터프로그램/정보통신, 전광판운영, 전광판",municipal_filing,3080741:219
+KIP:3080741:220:p,KIP:3080741:220,"조명기구, 조명기구",municipal_filing,3080741:220
+KIP:3080741:221:p,KIP:3080741:221,발전기 케이스 제작,municipal_filing,3080741:221
+KIP:3080741:222:p,KIP:3080741:222,컴퓨터주변기기용토너카트리지,municipal_filing,3080741:222
+KIP:3080741:223:p,KIP:3080741:223,"컴퓨터 영상공급장치, 영상정보디스플레이장치",municipal_filing,3080741:223
+KIP:3080741:224:p,KIP:3080741:224,지류상자,municipal_filing,3080741:224
+KIP:3080741:225:p,KIP:3080741:225,"놀이대제조, 목재함제조, 조각상, 건축장식용금속제품",municipal_filing,3080741:225
+KIP:3080741:226:p,KIP:3080741:226,"인쇄, 판촉물 등",municipal_filing,3080741:226
+KIP:3080741:227:p,KIP:3080741:227,"전시용모형제작, 사인물, 광고물",municipal_filing,3080741:227
+KIP:3080741:228:p,KIP:3080741:228,전자오락기,municipal_filing,3080741:228
+KIP:3080741:229:p,KIP:3080741:229,아케이드 게임기기,municipal_filing,3080741:229
+KIP:3080741:230:p,KIP:3080741:230,침구류,municipal_filing,3080741:230
+KIP:3080741:231:p,KIP:3080741:231,터치스크린제품,municipal_filing,3080741:231
+KIP:3080741:232:p,KIP:3080741:232,치과재료,municipal_filing,3080741:232
+KIP:3080741:233:p,KIP:3080741:233,간판 및 광고물,municipal_filing,3080741:233
+KIP:3080741:234:p,KIP:3080741:234,음식물처리기(교반기 포함),municipal_filing,3080741:234
+KIP:3080741:235:p,KIP:3080741:235,"간판 , 광고물, 이동식상용 및 산업용조립구조물",municipal_filing,3080741:235
+KIP:3080741:236:p,KIP:3080741:236,주방기기,municipal_filing,3080741:236
+KIP:3080741:237:p,KIP:3080741:237,"배터리팩, 보호회로, 충전회로, 기타기기",municipal_filing,3080741:237
+KIP:3080741:238:p,KIP:3080741:238,오븐 (치기공용),municipal_filing,3080741:238
+KIP:3080741:239:p,KIP:3080741:239,"방송장비, 기타 영상 기기, 기타 유선통신 기기(동보장치), 비디오및기타영상기기, 기상관측장비",municipal_filing,3080741:239
+KIP:3080741:240:p,KIP:3080741:240,"고부블럭,고무칩, 고부블럭,고무칩, 고부블럭,고무칩",municipal_filing,3080741:240
+KIP:3080741:241:p,KIP:3080741:241,"IoT롤필터, 환기시스템, 공기살균기",municipal_filing,3080741:241
+KIP:3080741:242:p,KIP:3080741:242,"반도체 소켓, 반도체 금형(MOLD)",municipal_filing,3080741:242
+KIP:3080741:243:p,KIP:3080741:243,의료용 산소발생기,municipal_filing,3080741:243
+KIP:3080741:244:p,KIP:3080741:244,차량및산업용프레온가스회수재생충전기,municipal_filing,3080741:244
+KIP:3080741:245:p,KIP:3080741:245,간판,municipal_filing,3080741:245
+KIP:3080741:246:p,KIP:3080741:246,"자동제어반(전기) 등, 온수순환 제설시스템",municipal_filing,3080741:246
+KIP:3080741:247:p,KIP:3080741:247,"4면검사장비, UT검사시스템 및 특수카메라",municipal_filing,3080741:247
+KIP:3080741:248:p,KIP:3080741:248,전시용 모형 제조업,municipal_filing,3080741:248
+KIP:3080741:249:p,KIP:3080741:249,라미네이팅기,municipal_filing,3080741:249
+KIP:3080741:250:p,KIP:3080741:250,공기청정기 필터,municipal_filing,3080741:250
+KIP:3080741:251:p,KIP:3080741:251,"웨딩앨범, 포토북(사진집), 화보집",municipal_filing,3080741:251
+KIP:3080741:252:p,KIP:3080741:252,"광고물, 실사출력, 간판 등",municipal_filing,3080741:252
+KIP:3080741:253:p,KIP:3080741:253,"안내전광판, 비디오 및 기타 영상수신기기 제조",municipal_filing,3080741:253
+KIP:3080741:254:p,KIP:3080741:254,전자카드 등,municipal_filing,3080741:254
+KIP:3080741:255:p,KIP:3080741:255,커피 원두,municipal_filing,3080741:255
+KIP:3080741:256:p,KIP:3080741:256,"짐벌, cctv 제어용 컨트롤러, 게이트웨이",municipal_filing,3080741:256
+KIP:3080741:257:p,KIP:3080741:257,원목도어,municipal_filing,3080741:257
+KIP:3080741:258:p,KIP:3080741:258,"쥬얼리, 예술품, 목업용시제품, 피규어 등",municipal_filing,3080741:258
+KIP:3080741:259:p,KIP:3080741:259,전단인쇄,municipal_filing,3080741:259
+KIP:3080741:260:p,KIP:3080741:260,플라스틱성형용금형,municipal_filing,3080741:260
+KIP:3080741:261:p,KIP:3080741:261,"의료기기, 임플란트",municipal_filing,3080741:261
+KIP:3080741:262:p,KIP:3080741:262,통합배선반(유선통신),municipal_filing,3080741:262
+KIP:3080741:263:p,KIP:3080741:263,간판,municipal_filing,3080741:263
+KIP:3080741:264:p,KIP:3080741:264,"누수, 누액, 누유감지기, 컨트롤판넬 등",municipal_filing,3080741:264
+KIP:3080741:265:p,KIP:3080741:265,항공전자부품(패널),municipal_filing,3080741:265
+KIP:3080741:266:p,KIP:3080741:266,"보안용카메라, 보행신호음성안내보조장치, 바닥형보행신호등, 무인교통감시장치, 컴퓨터",municipal_filing,3080741:266
+KIP:3080741:267:p,KIP:3080741:267,스웨터,municipal_filing,3080741:267
+KIP:3080741:268:p,KIP:3080741:268,수배전반,municipal_filing,3080741:268
+KIP:3080741:269:p,KIP:3080741:269,"방석, 등받이쿠션",municipal_filing,3080741:269
+KIP:3080741:270:p,KIP:3080741:270,"속옷류, 마스크, 안대, 티셔츠, 양말, 봉제용 장갑",municipal_filing,3080741:270
+KIP:3080741:271:p,KIP:3080741:271,"led 광고판, -, -, -",municipal_filing,3080741:271
+KIP:3080741:272:p,KIP:3080741:272,치과용 핸드피스,municipal_filing,3080741:272
+KIP:3080741:273:p,KIP:3080741:273,기상장비(멀티포인트 레이저 적설계),municipal_filing,3080741:273
+KIP:3080741:274:p,KIP:3080741:274,"전기식 교통신호장치, 금속제 장식품",municipal_filing,3080741:274
+KIP:3080741:275:p,KIP:3080741:275,"에코백, 핸드백, 지갑, 엘이디 조명",municipal_filing,3080741:275
+KIP:3080741:276:p,KIP:3080741:276,냉동수산식품,municipal_filing,3080741:276
+KIP:3080741:277:p,KIP:3080741:277,브래지어컵외 란제리제조,municipal_filing,3080741:277
+KIP:3080741:278:p,KIP:3080741:278,"LED조명, 백열등 기구",municipal_filing,3080741:278
+KIP:3080741:279:p,KIP:3080741:279,지함,municipal_filing,3080741:279
+KIP:3080741:280:p,KIP:3080741:280,숙녀화,municipal_filing,3080741:280
+KIP:3080741:281:p,KIP:3080741:281,주차주제어장치,municipal_filing,3080741:281
+KIP:3080741:282:p,KIP:3080741:282,"고무PLUG류, GAS SEAL, SEAL RING, O-RING, 고무와샤 등",municipal_filing,3080741:282
+KIP:3080741:283:p,KIP:3080741:283,"산소발생기, 공기청정기",municipal_filing,3080741:283
+KIP:3080741:284:p,KIP:3080741:284,"무인기 제조 및 수리, 프로펠러 및 로터, 기타 부분품 등",municipal_filing,3080741:284
+KIP:3080741:285:p,KIP:3080741:285,"접착테이프, 포장자재",municipal_filing,3080741:285
+KIP:3080741:286:p,KIP:3080741:286,"로션, 크림, 에멀젼",municipal_filing,3080741:286
+KIP:3080741:287:p,KIP:3080741:287,마스크,municipal_filing,3080741:287
+KIP:3080741:288:p,KIP:3080741:288,"신품 및 재제조 자동차용 교류발전기, 신품 및 재제조 자동차용 시동모터",municipal_filing,3080741:288
+KIP:3080741:289:p,KIP:3080741:289,"발전소 부하 변동 측정 및 터빈 자동조절장치 제조, 설계용구 제조, 발전소·무선국용 제어반 제조",municipal_filing,3080741:289
+KIP:3080741:290:p,KIP:3080741:290,철도 안전통제용 기기 제조(승강장안전문),municipal_filing,3080741:290
+KIP:3080741:291:p,KIP:3080741:291,에코폴리싱,municipal_filing,3080741:291
+KIP:3080741:292:p,KIP:3080741:292,콘크리트 연삭 기계,municipal_filing,3080741:292
+KIP:3080741:293:p,KIP:3080741:293,소화용구,municipal_filing,3080741:293
+KIP:3080741:294:p,KIP:3080741:294,프라스틱 창호,municipal_filing,3080741:294
+KIP:3080741:295:p,KIP:3080741:295,합성수지제창,municipal_filing,3080741:295
+KIP:3080741:296:p,KIP:3080741:296,플라스틱제품,municipal_filing,3080741:296
+KIP:3080741:297:p,KIP:3080741:297,"장애인 운송차량 개조, 순찰차 개조 등",municipal_filing,3080741:297
+KIP:3080741:298:p,KIP:3080741:298,욕실용기구,municipal_filing,3080741:298
+KIP:3080741:299:p,KIP:3080741:299,"항온항습챔버, 산업용 칠러, 산업용 건조기",municipal_filing,3080741:299
+KIP:3080741:300:p,KIP:3080741:300,라벨스티커,municipal_filing,3080741:300
+KIP:3080741:301:p,KIP:3080741:301,조명기구,municipal_filing,3080741:301
+KIP:3080741:302:p,KIP:3080741:302,냅킨 제조,municipal_filing,3080741:302
+KIP:3080741:303:p,KIP:3080741:303,키친타올,municipal_filing,3080741:303
+KIP:3080741:304:p,KIP:3080741:304,종이네프킨,municipal_filing,3080741:304
+KIP:3080741:305:p,KIP:3080741:305,개인용컴퓨터,municipal_filing,3080741:305
+KIP:3080741:306:p,KIP:3080741:306,냉동피자,municipal_filing,3080741:306
+KIP:3080741:307:p,KIP:3080741:307,"알쓰패치, 노담패치",municipal_filing,3080741:307
+KIP:3080741:308:p,KIP:3080741:308,오프셋 인쇄물(양식류 및 전표류),municipal_filing,3080741:308
+KIP:3080741:309:p,KIP:3080741:309,싱크대 등 부엌가구,municipal_filing,3080741:309
+KIP:3080741:310:p,KIP:3080741:310,헤어드라이어 등,municipal_filing,3080741:310
+KIP:3080741:311:p,KIP:3080741:311,곡류 가공품,municipal_filing,3080741:311
+KIP:3080741:312:p,KIP:3080741:312,전기이온정수기,municipal_filing,3080741:312
+KIP:3080741:313:p,KIP:3080741:313,시험 및 분석기구,municipal_filing,3080741:313
+KIP:3080741:314:p,KIP:3080741:314,"엘이디, 엘이디 모듈, 교통신호등",municipal_filing,3080741:314
+KIP:3080741:315:p,KIP:3080741:315,"아날로그 혈압계, 수동",municipal_filing,3080741:315
+KIP:3080741:316:p,KIP:3080741:316,"AI분석영상기기, 레이더장비, 스포터렌즈, 보안카메라, 광케이블, 영상 멀티 송수신시스템(유선/무선), 휴대용 랜턴, 태양광 발전장치, 레이더테스터, 관측용 기기, 군용서치, 스포터(반사경) 렌즈, 전원 제어 보드, 무인항공기, 비디오월, 렌턴",municipal_filing,3080741:316
+KIP:3080741:317:p,KIP:3080741:317,인쇄물,municipal_filing,3080741:317
+KIP:3080741:318:p,KIP:3080741:318,전자카드,municipal_filing,3080741:318
+KIP:3080741:319:p,KIP:3080741:319,"광학실험장비, 풍동실험장치",municipal_filing,3080741:319
+KIP:3080741:320:p,KIP:3080741:320,"스마트주차차단기, 장애인주차단말기,응급돌보미시스템, 장애인주차구역통합시스템(무선통신 방식)",municipal_filing,3080741:320
+KIP:3080741:321:p,KIP:3080741:321,"인쇄물, 인쇄물",municipal_filing,3080741:321
+KIP:3080741:322:p,KIP:3080741:322,"경 인쇄(프린트), 기타 인쇄물(전사처리)",municipal_filing,3080741:322
+KIP:3080741:323:p,KIP:3080741:323,"PVC,데코시트",municipal_filing,3080741:323
+KIP:3080741:324:p,KIP:3080741:324,"유압다목적테스터기, 오일여과장치, 자동제어PLC제작및프로그램설계, 멀티테스터기(전압,전류측정기)",municipal_filing,3080741:324
+KIP:3080741:325:p,KIP:3080741:325,"전자회로용 스위치 및 릴레이 제조(26429), 트랜시버(transceiver, 휴대용 무선기) 제조(무선)(26299)",municipal_filing,3080741:325
+KIP:3080741:326:p,KIP:3080741:326,"고압 제트 세척기, 농업용 분무기, 돌 콘크리트 가공용 기계",municipal_filing,3080741:326
+KIP:3080741:327:p,KIP:3080741:327,초음파 탐지기,municipal_filing,3080741:327
+KIP:3080741:328:p,KIP:3080741:328,"시소,철봉, 시소,철봉",municipal_filing,3080741:328
+KIP:3080741:329:p,KIP:3080741:329,"경인쇄(책자, 명함, 카달로그, 팜플렛 ,포스터)",municipal_filing,3080741:329
+KIP:3080741:330:p,KIP:3080741:330,의약품 주입기,municipal_filing,3080741:330
+KIP:3080741:331:p,KIP:3080741:331,의료기기부품,municipal_filing,3080741:331
+KIP:3080741:332:p,KIP:3080741:332,"유니폼,침구",municipal_filing,3080741:332
+KIP:3080741:334:p,KIP:3080741:334,"블라인드류(롤스크린,콤비,트리플,버티컬)",municipal_filing,3080741:334
+KIP:3080741:335:p,KIP:3080741:335,조명기구,municipal_filing,3080741:335
+KIP:3080741:336:p,KIP:3080741:336,산업용전기제어장비,municipal_filing,3080741:336
+KIP:3080741:337:p,KIP:3080741:337,"스텐휀스, 하이브리드 가로등",municipal_filing,3080741:337
+KIP:3080741:338:p,KIP:3080741:338,자동제어기기 TX350,municipal_filing,3080741:338
+KIP:3080741:339:p,KIP:3080741:339,"시스템 제어장치 판넬, 계장제어장치, 빌딩자동제어장치 등",municipal_filing,3080741:339
+KIP:3080741:340:p,KIP:3080741:340,단행본 인쇄믈,municipal_filing,3080741:340
+KIP:3080741:341:p,KIP:3080741:341,운동용 실내자전거,municipal_filing,3080741:341
+KIP:3080741:342:p,KIP:3080741:342,"군용물품 및 장구류(군용 명찰, 베낭, 헬멧, 위장포, 철제 휘장, 나염인쇄, 귀금속 상패 등)",municipal_filing,3080741:342
+KIP:3080741:343:p,KIP:3080741:343,대시보드 커버 등,municipal_filing,3080741:343
+KIP:3080741:344:p,KIP:3080741:344,건설중장비 부품,municipal_filing,3080741:344
+KIP:3080741:345:p,KIP:3080741:345,액정,municipal_filing,3080741:345
+KIP:3080741:346:p,KIP:3080741:346,어댑터,municipal_filing,3080741:346
+KIP:3080741:347:p,KIP:3080741:347,떡류,municipal_filing,3080741:347
+KIP:3080741:348:p,KIP:3080741:348,"하이샤시, 복층유리",municipal_filing,3080741:348
+KIP:3080741:349:p,KIP:3080741:349,"마스크, -, -",municipal_filing,3080741:349
+KIP:3080741:350:p,KIP:3080741:350,"토너,카트리지",municipal_filing,3080741:350
+KIP:3080741:351:p,KIP:3080741:351,"자동식 소형 살포기, 유선 통신장비 등",municipal_filing,3080741:351
+KIP:3080741:352:p,KIP:3080741:352,간판 및 광고물제작,municipal_filing,3080741:352
+KIP:3080741:353:p,KIP:3080741:353,"싸바리 상자, 표지상자싸바리",municipal_filing,3080741:353
+KIP:3080741:354:p,KIP:3080741:354,"배전반, 분전반, 전동기제어반",municipal_filing,3080741:354
+KIP:3080741:355:p,KIP:3080741:355,견과류 가공품,municipal_filing,3080741:355
+KIP:3080741:356:p,KIP:3080741:356,"간판,전광판",municipal_filing,3080741:356
+KIP:3080741:357:p,KIP:3080741:357,"간판,전광판",municipal_filing,3080741:357
+KIP:3080741:358:p,KIP:3080741:358,"컴퓨터, 노트북, 컴퓨터 모니터",municipal_filing,3080741:358
+KIP:3080741:359:p,KIP:3080741:359,"사진인화자판기, 포토부스 등",municipal_filing,3080741:359
+KIP:3080741:360:p,KIP:3080741:360,면역혈청,municipal_filing,3080741:360
+KIP:3080741:361:p,KIP:3080741:361,"오프셋 인쇄 및 각종 인쇄물, 인쇄물",municipal_filing,3080741:361
+KIP:3080741:362:p,KIP:3080741:362,유아교구,municipal_filing,3080741:362
+KIP:3080741:363:p,KIP:3080741:363,"요실금팬티, 위생팬티",municipal_filing,3080741:363
+KIP:3080741:364:p,KIP:3080741:364,금형부품 및 금형부품 절삭 가공,municipal_filing,3080741:364
+KIP:3080741:365:p,KIP:3080741:365,"유선통신장비, 방송장비, 무선통신장비, 녹음및재생기기, 기타음향기기(스피커등), 출입통제시스템 등",municipal_filing,3080741:365
+KIP:3080741:366:p,KIP:3080741:366,"교통신호제어시스템, 가로등 및 도로시설물",municipal_filing,3080741:366
+KIP:3080741:367:p,KIP:3080741:367,기타 전기 변환장치,municipal_filing,3080741:367
+KIP:3080741:368:p,KIP:3080741:368,"차량용 ANPR CAMERA, RF",municipal_filing,3080741:368
+KIP:3080741:369:p,KIP:3080741:369,기계장치 제조,municipal_filing,3080741:369
+KIP:3080741:370:p,KIP:3080741:370,김,municipal_filing,3080741:370
+KIP:3080741:371:p,KIP:3080741:371,"강화도어, 세이프도어, 자동문, 단열바 등",municipal_filing,3080741:371
+KIP:3080741:372:p,KIP:3080741:372,인쇄물,municipal_filing,3080741:372
+KIP:3080741:373:p,KIP:3080741:373,전분제품,municipal_filing,3080741:373
+KIP:3080741:374:p,KIP:3080741:374,"수배전반, 충전기반(밧데리반)",municipal_filing,3080741:374
+KIP:3080741:375:p,KIP:3080741:375,가금류가공및저장처리업,municipal_filing,3080741:375
+KIP:3080741:376:p,KIP:3080741:376,"코코아제품, 설탕과자",municipal_filing,3080741:376
+KIP:3080741:377:p,KIP:3080741:377,초콜릿 가공품(쿠키류 등),municipal_filing,3080741:377
+KIP:3080741:378:p,KIP:3080741:378,"종이케이스, 리플렛, 스티커 등",municipal_filing,3080741:378
+KIP:3080741:379:p,KIP:3080741:379,전기절감기,municipal_filing,3080741:379
+KIP:3080741:380:p,KIP:3080741:380,상업 인쇄물 등,municipal_filing,3080741:380
+KIP:3080741:381:p,KIP:3080741:381,배전반 및 전기 자동제어반,municipal_filing,3080741:381
+KIP:3080741:382:p,KIP:3080741:382,금속조형물,municipal_filing,3080741:382
+KIP:3080741:384:p,KIP:3080741:384,"조립식 구조물등, 가로등, 조립식 구조물 등, 조명기기, 조명타워, 조명기기, 기타조경시설(옥외용 벤치), 채널간판(비조명형). 옥외광고물 제조(비전기식",municipal_filing,3080741:384
+KIP:3080741:385:p,KIP:3080741:385,"액체여과기, 제빙기, 음식료가공기계, 금속탱크저장용기",municipal_filing,3080741:385
+KIP:3080741:386:p,KIP:3080741:386,"수위측정기,가스측정기 외 맨홀내 환경모니터링 시스템",municipal_filing,3080741:386
+KIP:3080741:387:p,KIP:3080741:387,LED광고판 제조,municipal_filing,3080741:387
+KIP:3080741:388:p,KIP:3080741:388,기기용 자동측정 및 제어장치,municipal_filing,3080741:388
+KIP:3080741:389:p,KIP:3080741:389,인쇄물,municipal_filing,3080741:389
+KIP:3080741:390:p,KIP:3080741:390,런닝머신,municipal_filing,3080741:390
+KIP:3080741:391:p,KIP:3080741:391,영상감시장치,municipal_filing,3080741:391
+KIP:3080741:392:p,KIP:3080741:392,"농후발효유, 크림치즈, 버터",municipal_filing,3080741:392
+KIP:3080741:393:p,KIP:3080741:393,"교육용캔위성, 휴대용기상관측장비(AWS), 드론 및 드론시스템",municipal_filing,3080741:393
+KIP:3080741:394:p,KIP:3080741:394,배너(현수막),municipal_filing,3080741:394
+KIP:3080741:395:p,KIP:3080741:395,LED조명기구,municipal_filing,3080741:395
+KIP:3080741:396:p,KIP:3080741:396,신발세탁기,municipal_filing,3080741:396
+KIP:3080741:397:p,KIP:3080741:397,인쇄물,municipal_filing,3080741:397
+KIP:3080741:398:p,KIP:3080741:398,키토산관련제품,municipal_filing,3080741:398
+KIP:3080741:399:p,KIP:3080741:399,금속 파스너 및 나사,municipal_filing,3080741:399
+KIP:3080741:400:p,KIP:3080741:400,건설현장용 분전반,municipal_filing,3080741:400
+KIP:3080741:401:p,KIP:3080741:401,수예품,municipal_filing,3080741:401
+KIP:3080741:402:p,KIP:3080741:402,상하수도기계및두부기계,municipal_filing,3080741:402
+KIP:3080741:403:p,KIP:3080741:403,"방범,방재,통신기기",municipal_filing,3080741:403
+KIP:3080741:404:p,KIP:3080741:404,먹태,municipal_filing,3080741:404
+KIP:3080741:405:p,KIP:3080741:405,알루미늄 로드,municipal_filing,3080741:405
+KIP:3080741:406:p,KIP:3080741:406,"스티커, 라벨, 패키지, 기타 인쇄물",municipal_filing,3080741:406
+KIP:3080741:407:p,KIP:3080741:407,욕실장,municipal_filing,3080741:407
+KIP:3080741:408:p,KIP:3080741:408,"무선통신 측정장비(LTE, 5G , AUDIO계측장비 )",municipal_filing,3080741:408
+KIP:3080741:409:p,KIP:3080741:409,"항온항습기, 시험장치등",municipal_filing,3080741:409
+KIP:3080741:410:p,KIP:3080741:410,골프장갑,municipal_filing,3080741:410
+KIP:3080741:411:p,KIP:3080741:411,"보리가루,녹두가루,생콩가루,참쌀가루,들깨가루 등",municipal_filing,3080741:411
+KIP:3080741:412:p,KIP:3080741:412,컴퓨터 등,municipal_filing,3080741:412
+KIP:3080741:413:p,KIP:3080741:413,라인조명 기구 생산,municipal_filing,3080741:413
+KIP:3080741:414:p,KIP:3080741:414,유선 통신장비,municipal_filing,3080741:414
+KIP:3080741:415:p,KIP:3080741:415,책장,municipal_filing,3080741:415
+KIP:3080741:416:p,KIP:3080741:416,마스크,municipal_filing,3080741:416
+KIP:3080741:417:p,KIP:3080741:417,"음향기기, LED 전광패널",municipal_filing,3080741:417
+KIP:3080741:418:p,KIP:3080741:418,천연비누,municipal_filing,3080741:418
+KIP:3080741:419:p,KIP:3080741:419,그릭요거트,municipal_filing,3080741:419
+KIP:3080741:420:p,KIP:3080741:420,수도꼭지,municipal_filing,3080741:420
+KIP:3080741:421:p,KIP:3080741:421,"깃발, 배너, 현수막",municipal_filing,3080741:421
+KIP:3080741:422:p,KIP:3080741:422,"진열장, 간판",municipal_filing,3080741:422
+KIP:3080741:423:p,KIP:3080741:423,플라스틱창호,municipal_filing,3080741:423
+KIP:3080741:424:p,KIP:3080741:424,"각종 토치, 화염방사기(화염제초기, 화염방역 소독기)",municipal_filing,3080741:424
+KIP:3080741:425:p,KIP:3080741:425,"경보창, 고장기록장치반",municipal_filing,3080741:425
+KIP:3080741:426:p,KIP:3080741:426,"스크린골프 시스템, 골프 자동볼공급기 등",municipal_filing,3080741:426
+KIP:3080741:427:p,KIP:3080741:427,단미사료 및 보조사료,municipal_filing,3080741:427
+KIP:3080741:428:p,KIP:3080741:428,"전기목책기, 조류퇴치기",municipal_filing,3080741:428
+KIP:3080741:429:p,KIP:3080741:429,"영상감시장치, 마운트, 브라켓",municipal_filing,3080741:429
+KIP:3080741:430:p,KIP:3080741:430,"옥외광고물, 현수막, 간판, 전시대, 간판(조명용), 실사출력물",municipal_filing,3080741:430
+KIP:3080741:431:p,KIP:3080741:431,"알루미늄 경사로, 플라스틱 경사로",municipal_filing,3080741:431
+KIP:3080741:432:p,KIP:3080741:432,"제독제(ds-2), 제독제(ds-2)",municipal_filing,3080741:432
+KIP:3080741:433:p,KIP:3080741:433,인쇄물,municipal_filing,3080741:433
+KIP:3080741:434:p,KIP:3080741:434,자동라벨러포장기계,municipal_filing,3080741:434
+KIP:3080741:435:p,KIP:3080741:435,기계류 가공품,municipal_filing,3080741:435
+KIP:3080741:436:p,KIP:3080741:436,"CCTV, 원격검침기",municipal_filing,3080741:436
+KIP:3080741:437:p,KIP:3080741:437,의료용저압지속흡인기,municipal_filing,3080741:437
+KIP:3080741:438:p,KIP:3080741:438,"엠보싱가공, 톰슨 가공물 등",municipal_filing,3080741:438
+KIP:3080741:439:p,KIP:3080741:439,특장차제조,municipal_filing,3080741:439
+KIP:3080741:440:p,KIP:3080741:440,"번스토스터기,열수기 등",municipal_filing,3080741:440
+KIP:3080741:441:p,KIP:3080741:441,"전기온수기, 전기온수기, 전기온수기",municipal_filing,3080741:441
+KIP:3080741:442:p,KIP:3080741:442,식품첨가물,municipal_filing,3080741:442
+KIP:3080741:443:p,KIP:3080741:443,인쇄물,municipal_filing,3080741:443
+KIP:3080741:444:p,KIP:3080741:444,출판물,municipal_filing,3080741:444
+KIP:3080741:445:p,KIP:3080741:445,지붕 및 외장재,municipal_filing,3080741:445
+KIP:3080741:446:p,KIP:3080741:446,고무제품,municipal_filing,3080741:446
+KIP:3080741:447:p,KIP:3080741:447,안전복,municipal_filing,3080741:447
+KIP:3080741:448:p,KIP:3080741:448,정수기,municipal_filing,3080741:448
+KIP:3080741:449:p,KIP:3080741:449,동력예취기,municipal_filing,3080741:449
+KIP:3080741:450:p,KIP:3080741:450,파쇄기,municipal_filing,3080741:450
+KIP:3080741:451:p,KIP:3080741:451,"팜플렛, 책자, 리플렛 등",municipal_filing,3080741:451
+KIP:3080741:452:p,KIP:3080741:452,아크릴가구,municipal_filing,3080741:452
+KIP:3080741:453:p,KIP:3080741:453,의료용공기압축기,municipal_filing,3080741:453
+KIP:3080741:454:p,KIP:3080741:454,노면형 태양광발전모듈,municipal_filing,3080741:454
+KIP:3080741:455:p,KIP:3080741:455,"교육, 전시, 교시용 실물모형, 광고물",municipal_filing,3080741:455
+KIP:3080741:456:p,KIP:3080741:456,송수신기,municipal_filing,3080741:456
+KIP:3080741:457:p,KIP:3080741:457,인쇄물,municipal_filing,3080741:457
+KIP:3080741:458:p,KIP:3080741:458,화장품원료,municipal_filing,3080741:458
+KIP:3080741:459:p,KIP:3080741:459,헬스기구,municipal_filing,3080741:459
+KIP:3080741:460:p,KIP:3080741:460,"골판지, 골판지 상자",municipal_filing,3080741:460
+KIP:3080741:461:p,KIP:3080741:461,인쇄물,municipal_filing,3080741:461
+KIP:3080741:462:p,KIP:3080741:462,화장지,municipal_filing,3080741:462
+KIP:3080741:463:p,KIP:3080741:463,전력제어반,municipal_filing,3080741:463
+KIP:3080741:464:p,KIP:3080741:464,석제품,municipal_filing,3080741:464
+KIP:3080741:465:p,KIP:3080741:465,칫솔,municipal_filing,3080741:465
+KIP:3080741:466:p,KIP:3080741:466,"임무용 드론, 무인선",municipal_filing,3080741:466
+KIP:3080741:467:p,KIP:3080741:467,합성수지 비닐류,municipal_filing,3080741:467
+KIP:3080741:468:p,KIP:3080741:468,영상감시 장치,municipal_filing,3080741:468
+KIP:3080741:469:p,KIP:3080741:469,수배전반,municipal_filing,3080741:469
+KIP:3080741:470:p,KIP:3080741:470,전자칠판(인터랙티브 화이트보드),municipal_filing,3080741:470
+KIP:3080741:471:p,KIP:3080741:471,의류용라벨,municipal_filing,3080741:471
+KIP:3080741:472:p,KIP:3080741:472,치과용주조기,municipal_filing,3080741:472
+KIP:3080741:473:p,KIP:3080741:473,"탁상캘린더, 다이어리, 스프링노트",municipal_filing,3080741:473
+KIP:3080741:474:p,KIP:3080741:474,재생 카트리지,municipal_filing,3080741:474
+KIP:3080741:475:p,KIP:3080741:475,"프린터 잉크, 토너카트리지",municipal_filing,3080741:475
+KIP:3080741:476:p,KIP:3080741:476,"이산화염소발생기, 차아염소산발생기",municipal_filing,3080741:476
+KIP:3080741:477:p,KIP:3080741:477,플라스틱 용기 제조업,municipal_filing,3080741:477
+KIP:3080741:478:p,KIP:3080741:478,음식물 처리기,municipal_filing,3080741:478
+KIP:3080741:479:p,KIP:3080741:479,문구,municipal_filing,3080741:479
+KIP:3080741:480:p,KIP:3080741:480,종이봉투,municipal_filing,3080741:480
+KIP:3080741:481:p,KIP:3080741:481,귀금속 디스플레이 케이스,municipal_filing,3080741:481
+KIP:3080741:482:p,KIP:3080741:482,데스크용품,municipal_filing,3080741:482
+KIP:3080741:483:p,KIP:3080741:483,가방,municipal_filing,3080741:483
+KIP:3080741:484:p,KIP:3080741:484,간판 제조 및 디자인,municipal_filing,3080741:484
+KIP:3080741:485:p,KIP:3080741:485,발전기,municipal_filing,3080741:485
+KIP:3080741:486:p,KIP:3080741:486,출판물 및 상업물제본,municipal_filing,3080741:486
+KIP:3080741:487:p,KIP:3080741:487,간판 채널,municipal_filing,3080741:487
+KIP:3080741:488:p,KIP:3080741:488,배전반,municipal_filing,3080741:488
+KIP:3080741:489:p,KIP:3080741:489,인버터,municipal_filing,3080741:489
+KIP:3080741:490:p,KIP:3080741:490,포장용 상자(종이 상자),municipal_filing,3080741:490
+KIP:3080741:491:p,KIP:3080741:491,구조용스텐엘보,municipal_filing,3080741:491
+KIP:3080741:492:p,KIP:3080741:492,"일체형 수배전반, 분전반 등",municipal_filing,3080741:492
+KIP:3080741:493:p,KIP:3080741:493,"인쇄, 제책",municipal_filing,3080741:493
+KIP:3080741:494:p,KIP:3080741:494,포장재,municipal_filing,3080741:494
+KIP:3080741:495:p,KIP:3080741:495,서적,municipal_filing,3080741:495
+KIP:3080741:496:p,KIP:3080741:496,인쇄물제작,municipal_filing,3080741:496
+KIP:3080741:497:p,KIP:3080741:497,"스폰지가방,배낭",municipal_filing,3080741:497
+KIP:3080741:498:p,KIP:3080741:498,구두부속,municipal_filing,3080741:498
+KIP:3080741:499:p,KIP:3080741:499,포대및봉투,municipal_filing,3080741:499
+KIP:3080741:500:p,KIP:3080741:500,패키지 가공,municipal_filing,3080741:500
+KIP:3080741:501:p,KIP:3080741:501,목공예품,municipal_filing,3080741:501
+KIP:3080741:502:p,KIP:3080741:502,대기전력차단 콘센트,municipal_filing,3080741:502
+KIP:3080741:503:p,KIP:3080741:503,"LED 조명기구, 일반용 전기조명장치, 광고용 조명",municipal_filing,3080741:503
+KIP:3080741:504:p,KIP:3080741:504,현미백미,municipal_filing,3080741:504
+KIP:3080741:505:p,KIP:3080741:505,"자수명찰, 장식용 자수제품 외, 근무복 및 작업복",municipal_filing,3080741:505
+KIP:3080741:506:p,KIP:3080741:506,가축용(소)단미사료,municipal_filing,3080741:506
+KIP:3080741:507:p,KIP:3080741:507,탁주,municipal_filing,3080741:507
+KIP:3080741:508:p,KIP:3080741:508,콘넥터,municipal_filing,3080741:508
+KIP:3080741:509:p,KIP:3080741:509,서적,municipal_filing,3080741:509
+KIP:3080741:510:p,KIP:3080741:510,인쇄물,municipal_filing,3080741:510
+KIP:3080741:511:p,KIP:3080741:511,인쇄기계 부속품,municipal_filing,3080741:511
+KIP:3080741:512:p,KIP:3080741:512,포장용박스,municipal_filing,3080741:512
+KIP:3080741:513:p,KIP:3080741:513,구조용 금속 판제품(지붕 등),municipal_filing,3080741:513
+KIP:3080741:514:p,KIP:3080741:514,"노트,문구,포장지",municipal_filing,3080741:514
+KIP:3080741:515:p,KIP:3080741:515,"아크릴재단기, 아크릴경면기,알루미늄절단기",municipal_filing,3080741:515
+KIP:3080741:516:p,KIP:3080741:516,"서적,책자",municipal_filing,3080741:516
+KIP:3080741:517:p,KIP:3080741:517,골판지박스,municipal_filing,3080741:517
+KIP:3080741:518:p,KIP:3080741:518,"장류, 우뭇가사리 묵 등",municipal_filing,3080741:518
+KIP:3080741:519:p,KIP:3080741:519,도정곡물,municipal_filing,3080741:519
+KIP:3080741:520:p,KIP:3080741:520,"콩고물,미숫가루",municipal_filing,3080741:520
+KIP:3080741:521:p,KIP:3080741:521,미숫가루,municipal_filing,3080741:521
+KIP:3080741:522:p,KIP:3080741:522,"버킷 수리,리퍼 수리,유압호스 수리 등",municipal_filing,3080741:522
+KIP:3080741:523:p,KIP:3080741:523,"인쇄물,현상",municipal_filing,3080741:523
+KIP:3080741:524:p,KIP:3080741:524,책,municipal_filing,3080741:524
+KIP:3080741:525:p,KIP:3080741:525,"구명조끼, 구명용품",municipal_filing,3080741:525
+KIP:3080741:526:p,KIP:3080741:526,구명조끼/ 팽창식구명조끼,municipal_filing,3080741:526
+KIP:3080741:527:p,KIP:3080741:527,이화학실험기기,municipal_filing,3080741:527
+KIP:3080741:528:p,KIP:3080741:528,"통합배선반, 안테나, 정보수집기, 패치판넬, FDF 광케이블수용장치",municipal_filing,3080741:528
+KIP:3080741:529:p,KIP:3080741:529,봉제의복제조업,municipal_filing,3080741:529
+KIP:3080741:530:p,KIP:3080741:530,"수량계 보호통, 수도미터 등",municipal_filing,3080741:530
+KIP:3080741:531:p,KIP:3080741:531,LED 전기조명장치,municipal_filing,3080741:531
+KIP:3080741:532:p,KIP:3080741:532,인쇄,municipal_filing,3080741:532
+KIP:3080741:533:p,KIP:3080741:533,"이불 등, 커튼",municipal_filing,3080741:533
+KIP:3080741:534:p,KIP:3080741:534,"다이어리, 카렌다",municipal_filing,3080741:534
+KIP:3080741:535:p,KIP:3080741:535,주방기구,municipal_filing,3080741:535
+KIP:3080741:536:p,KIP:3080741:536,"다이어리,노트",municipal_filing,3080741:536
+KIP:3080741:537:p,KIP:3080741:537,공정제어시스템,municipal_filing,3080741:537
+KIP:3080741:538:p,KIP:3080741:538,유리 가공품,municipal_filing,3080741:538
+KIP:3080741:539:p,KIP:3080741:539,제책,municipal_filing,3080741:539
+KIP:3080741:540:p,KIP:3080741:540,"어린이보드북, 종이패키지, 보드게임",municipal_filing,3080741:540
+KIP:3080741:541:p,KIP:3080741:541,"문구팬시봉투, 서류봉투, 캘린더 봉투, 편지지, 카드 등 제조",municipal_filing,3080741:541
+KIP:3080741:542:p,KIP:3080741:542,"CCTV,카드키,경보기",municipal_filing,3080741:542
+KIP:3080741:543:p,KIP:3080741:543,PVC 비닐 가공품,municipal_filing,3080741:543
+KIP:3080741:544:p,KIP:3080741:544,인쇄용사진제판,municipal_filing,3080741:544
+KIP:3080741:545:p,KIP:3080741:545,"자전거 보관대, 분리수거함 등",municipal_filing,3080741:545
+KIP:3080741:546:p,KIP:3080741:546,"정장, 셔츠및 블라우스, 드레스, 치마, 바지, 한복",municipal_filing,3080741:546
+KIP:3080741:547:p,KIP:3080741:547,"손톱깎이세트 외, 냄비받침 등",municipal_filing,3080741:547
+KIP:3080741:548:p,KIP:3080741:548,"간판, 현수막",municipal_filing,3080741:548
+KIP:3080741:549:p,KIP:3080741:549,"자전거보관대, 파고라",municipal_filing,3080741:549
+KIP:3080741:550:p,KIP:3080741:550,복층유리,municipal_filing,3080741:550
+KIP:3080741:551:p,KIP:3080741:551,인쇄물,municipal_filing,3080741:551
+KIP:3080741:552:p,KIP:3080741:552,"의료기,이미용기구",municipal_filing,3080741:552
+KIP:3080741:553:p,KIP:3080741:553,정밀가공기,municipal_filing,3080741:553
+KIP:3080741:554:p,KIP:3080741:554,인쇄물,municipal_filing,3080741:554
+KIP:3080741:555:p,KIP:3080741:555,"감자플레이크, 감자분말",municipal_filing,3080741:555
+KIP:3080741:556:p,KIP:3080741:556,양념육류,municipal_filing,3080741:556
+KIP:3080741:557:p,KIP:3080741:557,"오골계,오리,닭",municipal_filing,3080741:557
+KIP:3080741:558:p,KIP:3080741:558,"축산물 가공, 가금류 가공",municipal_filing,3080741:558
+KIP:3080741:559:p,KIP:3080741:559,김치류제조,municipal_filing,3080741:559
+KIP:3080741:560:p,KIP:3080741:560,제주진한우사골육수,municipal_filing,3080741:560
+KIP:3080741:561:p,KIP:3080741:561,육류가공,municipal_filing,3080741:561
+KIP:3080741:562:p,KIP:3080741:562,"건토마토,반건조토마토,기타국내산건과일",municipal_filing,3080741:562
+KIP:3080741:563:p,KIP:3080741:563,"포장육, 고추장불고기, 간장불고기, 돈가스",municipal_filing,3080741:563
+KIP:3080741:564:p,KIP:3080741:564,생와사비페이스트,municipal_filing,3080741:564
+KIP:3080741:565:p,KIP:3080741:565,상황버섯 추출액 등,municipal_filing,3080741:565
+KIP:3080741:566:p,KIP:3080741:566,"가금류가공(닭,오리)",municipal_filing,3080741:566
+KIP:3080741:567:p,KIP:3080741:567,채소건조(대파채),municipal_filing,3080741:567
+KIP:3080741:568:p,KIP:3080741:568,냉동식품 제조,municipal_filing,3080741:568
+KIP:3080741:569:p,KIP:3080741:569,"양파초핑, 간마늘",municipal_filing,3080741:569
+KIP:3080741:570:p,KIP:3080741:570,"복사용지,감열지,재생토너",municipal_filing,3080741:570
+KIP:3080741:571:p,KIP:3080741:571,"주방가구, 인테리어가구 등",municipal_filing,3080741:571
+KIP:3080741:572:p,KIP:3080741:572,"칠판, 게시판, 영사용스크린유리",municipal_filing,3080741:572
+KIP:3080741:573:p,KIP:3080741:573,식품첨가물(조미료),municipal_filing,3080741:573
+KIP:3080741:574:p,KIP:3080741:574,가시캡,municipal_filing,3080741:574
+KIP:3080741:575:p,KIP:3080741:575,난방용전열관,municipal_filing,3080741:575
+KIP:3080741:576:p,KIP:3080741:576,재제조토너카트리지,municipal_filing,3080741:576
+KIP:3080741:577:p,KIP:3080741:577,냉동생지,municipal_filing,3080741:577
+KIP:3080741:578:p,KIP:3080741:578,튀김가루,municipal_filing,3080741:578
+KIP:3080741:579:p,KIP:3080741:579,식생토낭(기타플라스틱포대),municipal_filing,3080741:579
+KIP:3080741:580:p,KIP:3080741:580,교량용신축이음장치,municipal_filing,3080741:580
+KIP:3080741:581:p,KIP:3080741:581,종이봉투,municipal_filing,3080741:581
+KIP:3080741:582:p,KIP:3080741:582,악세사리,municipal_filing,3080741:582
+KIP:3080741:583:p,KIP:3080741:583,"단추,지퍼",municipal_filing,3080741:583
+KIP:3080741:584:p,KIP:3080741:584,엘이디 조명장치,municipal_filing,3080741:584
+KIP:3080741:585:p,KIP:3080741:585,"PT OA 상판, 인조대리석가공",municipal_filing,3080741:585
+KIP:3080741:586:p,KIP:3080741:586,난좌,municipal_filing,3080741:586
+KIP:3080741:587:p,KIP:3080741:587,"창문,창틀",municipal_filing,3080741:587
+KIP:3080741:588:p,KIP:3080741:588,양장책표지,municipal_filing,3080741:588
+KIP:3080741:589:p,KIP:3080741:589,액자 거울,municipal_filing,3080741:589
+KIP:3080741:590:p,KIP:3080741:590,자동변속기 재제조,municipal_filing,3080741:590
+KIP:3080741:591:p,KIP:3080741:591,쇼핑백 및 패키지,municipal_filing,3080741:591
+KIP:3080741:592:p,KIP:3080741:592,"샷시,창호",municipal_filing,3080741:592
+KIP:3080741:593:p,KIP:3080741:593,"로드블럭, 자동볼라드, 바리케이드, 전기제어시스템, 유압시스템, 타이어 킬러, 보안제품 등",municipal_filing,3080741:593
+KIP:3080741:594:p,KIP:3080741:594,식품포장기계,municipal_filing,3080741:594
+KIP:3080741:595:p,KIP:3080741:595,"철문, 창호, 철구조물",municipal_filing,3080741:595
+KIP:3080741:596:p,KIP:3080741:596,바인더장식,municipal_filing,3080741:596
+KIP:3080741:597:p,KIP:3080741:597,"금형,프라스틱덮개",municipal_filing,3080741:597
+KIP:3080741:598:p,KIP:3080741:598,"보안경, 안전모, 작업복, 특수 의복, 가방",municipal_filing,3080741:598
+KIP:3080741:599:p,KIP:3080741:599,198,municipal_filing,3080741:599
+KIP:3080741:600:p,KIP:3080741:600,"디자인형 울타리, 볼라드, 전기식 도로 교통신호기 제조 (도로표지병)",municipal_filing,3080741:600
+KIP:3080741:601:p,KIP:3080741:601,상자,municipal_filing,3080741:601
+KIP:3080741:602:p,KIP:3080741:602,목간판,municipal_filing,3080741:602
+KIP:3080741:603:p,KIP:3080741:603,책,municipal_filing,3080741:603
+KIP:3080741:604:p,KIP:3080741:604,호이스트컨트롤박스,municipal_filing,3080741:604
+KIP:3080741:605:p,KIP:3080741:605,콘크리트 박리제(이형제),municipal_filing,3080741:605
+KIP:3080741:606:p,KIP:3080741:606,떡,municipal_filing,3080741:606
+KIP:3080741:607:p,KIP:3080741:607,"거울유리,착색유리",municipal_filing,3080741:607
+KIP:3080741:608:p,KIP:3080741:608,"문구용 종이제품 제조, 경 인쇄, 오프셋 인쇄, 기타 인쇄",municipal_filing,3080741:608
+KIP:3080741:609:p,KIP:3080741:609,"기타인쇄물, 교재, 봉투",municipal_filing,3080741:609
+KIP:3080741:610:p,KIP:3080741:610,식품 용기 캡금형,municipal_filing,3080741:610
+KIP:3080741:611:p,KIP:3080741:611,인쇄물,municipal_filing,3080741:611
+KIP:3080741:612:p,KIP:3080741:612,방송기기 및 음향기기,municipal_filing,3080741:612
+KIP:3080741:613:p,KIP:3080741:613,"간판, 광고물",municipal_filing,3080741:613
+KIP:3080741:614:p,KIP:3080741:614,정미,municipal_filing,3080741:614
+KIP:3080741:615:p,KIP:3080741:615,유리가공품,municipal_filing,3080741:615
+KIP:3080741:616:p,KIP:3080741:616,LED조명 기구,municipal_filing,3080741:616
+KIP:3080741:617:p,KIP:3080741:617,"뚜껑,마개",municipal_filing,3080741:617
+KIP:3080741:618:p,KIP:3080741:618,산업용기름걸레(보루),municipal_filing,3080741:618
+KIP:3080741:619:p,KIP:3080741:619,에어버트,municipal_filing,3080741:619
+KIP:3080741:620:p,KIP:3080741:620,압축폐지,municipal_filing,3080741:620
+KIP:3080741:621:p,KIP:3080741:621,"복사용지, 국기",municipal_filing,3080741:621
+KIP:3080741:622:p,KIP:3080741:622,지함,municipal_filing,3080741:622
+KIP:3080741:623:p,KIP:3080741:623,금형,municipal_filing,3080741:623
+KIP:3080741:624:p,KIP:3080741:624,"침대,책장",municipal_filing,3080741:624
+KIP:3080741:625:p,KIP:3080741:625,"현수막,pop",municipal_filing,3080741:625
+KIP:3080741:626:p,KIP:3080741:626,수배전반,municipal_filing,3080741:626
+KIP:3080741:627:p,KIP:3080741:627,"펌프 , 파쇄기",municipal_filing,3080741:627
+KIP:3080741:628:p,KIP:3080741:628,"전기경보및신호장치,휀스,자전거보관대,도로표지병",municipal_filing,3080741:628
+KIP:3080741:629:p,KIP:3080741:629,간판,municipal_filing,3080741:629
+KIP:3080741:630:p,KIP:3080741:630,학교 졸업앨범,municipal_filing,3080741:630
+KIP:3080741:631:p,KIP:3080741:631,에어휠타,municipal_filing,3080741:631
+KIP:3080741:632:p,KIP:3080741:632,"공기필터,공기충진기(컴프레셔),방폭안전함",municipal_filing,3080741:632
+KIP:3080741:633:p,KIP:3080741:633,금형,municipal_filing,3080741:633
+KIP:3080741:634:p,KIP:3080741:634,서적,municipal_filing,3080741:634
+KIP:3080741:635:p,KIP:3080741:635,혼합양념,municipal_filing,3080741:635
+KIP:3080741:636:p,KIP:3080741:636,목재가구,municipal_filing,3080741:636
+KIP:3080741:637:p,KIP:3080741:637,"양말, 작업복 등",municipal_filing,3080741:637
+KIP:3080741:638:p,KIP:3080741:638,"다중화장치, 일반용전기조명장치, CCTV용 카메라, 차량용 배터리 충전기 제조",municipal_filing,3080741:638
+KIP:3080741:639:p,KIP:3080741:639,"금속창호, 합성수지제창",municipal_filing,3080741:639
+KIP:3080741:640:p,KIP:3080741:640,금속제창,municipal_filing,3080741:640
+KIP:3080741:641:p,KIP:3080741:641,전자응용 의료기계 제조(범용전기수술기),municipal_filing,3080741:641
+KIP:3080741:642:p,KIP:3080741:642,자동제어반,municipal_filing,3080741:642
+KIP:3080741:643:p,KIP:3080741:643,데코타일 샘플북,municipal_filing,3080741:643
+KIP:3080741:644:p,KIP:3080741:644,스케치북,municipal_filing,3080741:644
+KIP:3080741:645:p,KIP:3080741:645,전신소독기,municipal_filing,3080741:645
+KIP:3080741:646:p,KIP:3080741:646,식품제조용 기계(초밥제조기 등),municipal_filing,3080741:646
+KIP:3080741:647:p,KIP:3080741:647,식품제조용 기계(초밥제조기 등),municipal_filing,3080741:647
+KIP:3080741:648:p,KIP:3080741:648,믹서기,municipal_filing,3080741:648
+KIP:3080741:649:p,KIP:3080741:649,도자기,municipal_filing,3080741:649
+KIP:3080741:650:p,KIP:3080741:650,씽크대,municipal_filing,3080741:650
+KIP:3080741:651:p,KIP:3080741:651,박스제조,municipal_filing,3080741:651
+KIP:3080741:652:p,KIP:3080741:652,제책,municipal_filing,3080741:652
+KIP:3080741:653:p,KIP:3080741:653,"강아지 하네스, 강아지 목줄, 강아지 리드줄",municipal_filing,3080741:653
+KIP:3080741:654:p,KIP:3080741:654,식사대용 즉석섭취식품,municipal_filing,3080741:654
+KIP:3080741:655:p,KIP:3080741:655,제빵용 반죽제조,municipal_filing,3080741:655
+KIP:3080741:656:p,KIP:3080741:656,"영화, 드라마 목제 소품 제작(문, 서랍장, 의자 등)",municipal_filing,3080741:656
+KIP:3080741:657:p,KIP:3080741:657,전기조명기구,municipal_filing,3080741:657
+KIP:3080741:658:p,KIP:3080741:658,도시락,municipal_filing,3080741:658
+KIP:3080741:659:p,KIP:3080741:659,책자,municipal_filing,3080741:659
+KIP:3080741:660:p,KIP:3080741:660,"브라인드,커튼",municipal_filing,3080741:660
+KIP:3080741:661:p,KIP:3080741:661,사진틀제조,municipal_filing,3080741:661
+KIP:3080741:662:p,KIP:3080741:662,제약사 각종지류 포장재,municipal_filing,3080741:662
+KIP:3080741:663:p,KIP:3080741:663,복사물 제본,municipal_filing,3080741:663
+KIP:3080741:664:p,KIP:3080741:664,상업용인쇄물,municipal_filing,3080741:664
+KIP:3080741:665:p,KIP:3080741:665,목공예,municipal_filing,3080741:665
+KIP:3080741:666:p,KIP:3080741:666,디지털폭포,municipal_filing,3080741:666
+KIP:3080741:667:p,KIP:3080741:667,"카렌다제본,문구팬시제본",municipal_filing,3080741:667
+KIP:3080741:668:p,KIP:3080741:668,인쇄물,municipal_filing,3080741:668
+KIP:3080741:669:p,KIP:3080741:669,베란다 난간,municipal_filing,3080741:669
+KIP:3080741:670:p,KIP:3080741:670,순대 및 부산물,municipal_filing,3080741:670
+KIP:3080741:671:p,KIP:3080741:671,비누,municipal_filing,3080741:671
+KIP:3080741:672:p,KIP:3080741:672,간판 및 광고물,municipal_filing,3080741:672
+KIP:3080741:673:p,KIP:3080741:673,덕트기구 절곡조립,municipal_filing,3080741:673
+KIP:3080741:674:p,KIP:3080741:674,기타보호용케이스,municipal_filing,3080741:674
+KIP:3080741:675:p,KIP:3080741:675,비닐봉투류,municipal_filing,3080741:675
+KIP:3080741:676:p,KIP:3080741:676,가스오븐기기,municipal_filing,3080741:676
+KIP:3080741:677:p,KIP:3080741:677,"비내화 모르타르, 건축자재",municipal_filing,3080741:677
+KIP:3080741:678:p,KIP:3080741:678,"헬스 장비, 체력단련기, 야외용 헬스기구",municipal_filing,3080741:678
+KIP:3080741:679:p,KIP:3080741:679,"구두 제조, 신발(운동화 등) 제조",municipal_filing,3080741:679
+KIP:3080741:680:p,KIP:3080741:680,발보조기,municipal_filing,3080741:680
+KIP:3080741:681:p,KIP:3080741:681,자동차부품,municipal_filing,3080741:681
+KIP:3080741:682:p,KIP:3080741:682,"ps판, 필름",municipal_filing,3080741:682
+KIP:3080741:683:p,KIP:3080741:683,인쇄물,municipal_filing,3080741:683
+KIP:3080741:684:p,KIP:3080741:684,인쇄용 스티커,municipal_filing,3080741:684
+KIP:3080741:685:p,KIP:3080741:685,인쇄,municipal_filing,3080741:685
+KIP:3080741:686:p,KIP:3080741:686,"산업용냉장및냉동장비, FILTER, 상하수처리설비",municipal_filing,3080741:686
+KIP:3080741:687:p,KIP:3080741:687,가구류,municipal_filing,3080741:687
+KIP:3080741:688:p,KIP:3080741:688,폴리에틸렌필름,municipal_filing,3080741:688
+KIP:3080741:689:p,KIP:3080741:689,동물진단키트,municipal_filing,3080741:689
+KIP:3080741:690:p,KIP:3080741:690,발효퇴비,municipal_filing,3080741:690
+KIP:3080741:691:p,KIP:3080741:691,"칠판, 영사용스크린, 게시판, 교단, 금속제가구",municipal_filing,3080741:691
+KIP:3080741:692:p,KIP:3080741:692,"인쇄, 제책용 기계",municipal_filing,3080741:692
+KIP:3080741:693:p,KIP:3080741:693,"농구대, 체육기구, 운동용 매트",municipal_filing,3080741:693
+KIP:3080741:694:p,KIP:3080741:694,금속절삭가공,municipal_filing,3080741:694
+KIP:3080741:695:p,KIP:3080741:695,스치로폴재생,municipal_filing,3080741:695
+KIP:3080741:696:p,KIP:3080741:696,인쇄책자,municipal_filing,3080741:696
+KIP:3080741:697:p,KIP:3080741:697,복층유리,municipal_filing,3080741:697
+KIP:3080741:698:p,KIP:3080741:698,비닐쇼핑백,municipal_filing,3080741:698
+KIP:3080741:699:p,KIP:3080741:699,자동차 재제조 부품(미션),municipal_filing,3080741:699
+KIP:3080741:700:p,KIP:3080741:700,"광고물, 간판, 표지판, 안내판 외 금속공작물, 조립식 구조물 등",municipal_filing,3080741:700
+KIP:3080741:701:p,KIP:3080741:701,인쇄,municipal_filing,3080741:701
+KIP:3080741:702:p,KIP:3080741:702,사료 첨가제,municipal_filing,3080741:702
+KIP:3080741:703:p,KIP:3080741:703,간판 프래임,municipal_filing,3080741:703
+KIP:3080741:704:p,KIP:3080741:704,케이스 톰슨,municipal_filing,3080741:704
+KIP:3080741:705:p,KIP:3080741:705,축산기계,municipal_filing,3080741:705
+KIP:3080741:706:p,KIP:3080741:706,진열케이스,municipal_filing,3080741:706
+KIP:3080741:707:p,KIP:3080741:707,테이프,municipal_filing,3080741:707
+KIP:3080741:708:p,KIP:3080741:708,내구성시험기,municipal_filing,3080741:708
+KIP:3080741:709:p,KIP:3080741:709,모조목걸이,municipal_filing,3080741:709
+KIP:3080741:710:p,KIP:3080741:710,펌프 및 제어시스템,municipal_filing,3080741:710
+KIP:3080741:711:p,KIP:3080741:711,"사무용지, 봉투, 종이 쇼핑백, 순백지,달력, 다이어리, 구매표, 고지서, 고무판 인쇄, 재단 가공",municipal_filing,3080741:711
+KIP:3080741:712:p,KIP:3080741:712,"자동제어반, 계장제어반, LED경관조명",municipal_filing,3080741:712
+KIP:3080741:713:p,KIP:3080741:713,"빵류, 떡류, 빵류, 떡류, 빵류, 떡류",municipal_filing,3080741:713
+KIP:3080741:714:p,KIP:3080741:714,도자기,municipal_filing,3080741:714
+KIP:3080741:715:p,KIP:3080741:715,"포토샌드블래스터, 건축용 내외장재, 비석용사진조각,유리소재 식각제품 LED조명 등",municipal_filing,3080741:715
+KIP:3080741:716:p,KIP:3080741:716,옥미장,municipal_filing,3080741:716
+KIP:3080741:717:p,KIP:3080741:717,인쇄물,municipal_filing,3080741:717
+KIP:3080741:718:p,KIP:3080741:718,민속인형,municipal_filing,3080741:718
+KIP:3080741:719:p,KIP:3080741:719,인쇄물,municipal_filing,3080741:719
+KIP:3080741:720:p,KIP:3080741:720,"앨범,문구용테이프",municipal_filing,3080741:720
+KIP:3080741:721:p,KIP:3080741:721,분전반 및 배전반,municipal_filing,3080741:721
+KIP:3080741:722:p,KIP:3080741:722,"배전반,UPS,POWER SUPLY, 정류기, 태양전지조절기",municipal_filing,3080741:722
+KIP:3080741:723:p,KIP:3080741:723,전산용지,municipal_filing,3080741:723
+KIP:3080741:724:p,KIP:3080741:724,핸드파렛트.이동대차,municipal_filing,3080741:724
+KIP:3080741:725:p,KIP:3080741:725,"자동기록기계용지제품, 옵셋인쇄물",municipal_filing,3080741:725
+KIP:3080741:726:p,KIP:3080741:726,인쇄물,municipal_filing,3080741:726
+KIP:3080741:727:p,KIP:3080741:727,케이박스,municipal_filing,3080741:727
+KIP:3080741:728:p,KIP:3080741:728,골판지,municipal_filing,3080741:728
+KIP:3080741:729:p,KIP:3080741:729,지도,municipal_filing,3080741:729
+KIP:3080741:730:p,KIP:3080741:730,"콘크리트혼화제, 콘크리트혼화제",municipal_filing,3080741:730
+KIP:3080741:731:p,KIP:3080741:731,인쇄물,municipal_filing,3080741:731
+KIP:3080741:732:p,KIP:3080741:732,"작업대, 싱크대",municipal_filing,3080741:732
+KIP:3080741:733:p,KIP:3080741:733,박스,municipal_filing,3080741:733
+KIP:3080741:734:p,KIP:3080741:734,"악세사리목걸이,팔찌",municipal_filing,3080741:734
+KIP:3080741:735:p,KIP:3080741:735,금박인쇄물,municipal_filing,3080741:735
+KIP:3080741:736:p,KIP:3080741:736,"윙바디, 냉동탑 등 각종 탑차",municipal_filing,3080741:736
+KIP:3080741:737:p,KIP:3080741:737,금형,municipal_filing,3080741:737
+KIP:3080741:738:p,KIP:3080741:738,종이상자 등,municipal_filing,3080741:738
+KIP:3080741:739:p,KIP:3080741:739,간판 및 광고물,municipal_filing,3080741:739
+KIP:3080741:740:p,KIP:3080741:740,책,municipal_filing,3080741:740
+KIP:3080741:741:p,KIP:3080741:741,인쇄물,municipal_filing,3080741:741
+KIP:3080741:742:p,KIP:3080741:742,인쇄물,municipal_filing,3080741:742
+KIP:3080741:743:p,KIP:3080741:743,플라스틱성형제품,municipal_filing,3080741:743
+KIP:3080741:744:p,KIP:3080741:744,"주차경보등 , cctv카메라",municipal_filing,3080741:744
+KIP:3080741:745:p,KIP:3080741:745,산업용 저울,municipal_filing,3080741:745
+KIP:3080741:746:p,KIP:3080741:746,금속 조형물,municipal_filing,3080741:746
+KIP:3080741:747:p,KIP:3080741:747,골판지,municipal_filing,3080741:747
+KIP:3080741:748:p,KIP:3080741:748,인쇄물,municipal_filing,3080741:748
+KIP:3080741:749:p,KIP:3080741:749,"인쇄물(양식, 스티커 등)",municipal_filing,3080741:749
+KIP:3080741:750:p,KIP:3080741:750,화장품케이스 옵셋인쇄,municipal_filing,3080741:750
+KIP:3080741:751:p,KIP:3080741:751,목재 가공,municipal_filing,3080741:751
+KIP:3080741:752:p,KIP:3080741:752,진열장(가구),municipal_filing,3080741:752
+KIP:3080741:753:p,KIP:3080741:753,지함코팅,municipal_filing,3080741:753
+KIP:3080741:754:p,KIP:3080741:754,"서적, 은행양식",municipal_filing,3080741:754
+KIP:3080741:755:p,KIP:3080741:755,탈,municipal_filing,3080741:755
+KIP:3080741:756:p,KIP:3080741:756,"열량계, 항온항습기",municipal_filing,3080741:756
+KIP:3080741:757:p,KIP:3080741:757,"찻상,보석함",municipal_filing,3080741:757
+KIP:3080741:758:p,KIP:3080741:758,"제본, 책",municipal_filing,3080741:758
+KIP:3080741:759:p,KIP:3080741:759,목제품,municipal_filing,3080741:759
+KIP:3080741:760:p,KIP:3080741:760,기타 인쇄물,municipal_filing,3080741:760
+KIP:3080741:761:p,KIP:3080741:761,"철제침대,탁자",municipal_filing,3080741:761
+KIP:3080741:762:p,KIP:3080741:762,LED조명기구,municipal_filing,3080741:762
+KIP:3080741:763:p,KIP:3080741:763,방화문,municipal_filing,3080741:763
+KIP:3080741:764:p,KIP:3080741:764,경첩,municipal_filing,3080741:764
+KIP:3080741:765:p,KIP:3080741:765,금속제품,municipal_filing,3080741:765
+KIP:3080741:766:p,KIP:3080741:766,"압축기, 폐기물처리기기, 컨베이어, 유압기기",municipal_filing,3080741:766
+KIP:3080741:767:p,KIP:3080741:767,"카다록,리플렛, 전단지,책자인쇄 등",municipal_filing,3080741:767
+KIP:3080741:768:p,KIP:3080741:768,"커텐트랙, 커튼, 계단 미끄럼방지 제품, 그레이팅 안전덮개(폴리우레탄) 등",municipal_filing,3080741:768
+KIP:3080741:769:p,KIP:3080741:769,산업용냉장고,municipal_filing,3080741:769
+KIP:3080741:770:p,KIP:3080741:770,"세척기, 건조기, 음식물처리기, 초음파세척기 등",municipal_filing,3080741:770
+KIP:3080741:771:p,KIP:3080741:771,"인쇄물,카드인쇄,플라스틱카드",municipal_filing,3080741:771
+KIP:3080741:772:p,KIP:3080741:772,"감시제어시스템, SCADA, 전기변환 장치, 태양광 발전장치 등",municipal_filing,3080741:772
+KIP:3080741:773:p,KIP:3080741:773,"스테인리스 가로등주, 철재 가로등주, LED 투광등, LED 가로등",municipal_filing,3080741:773
+KIP:3080741:774:p,KIP:3080741:774,재생프라스틱원료,municipal_filing,3080741:774
+KIP:3080741:775:p,KIP:3080741:775,노트,municipal_filing,3080741:775
+KIP:3080741:776:p,KIP:3080741:776,히트펌프외,municipal_filing,3080741:776
+KIP:3080741:777:p,KIP:3080741:777,"스티커 라벨, 종이 인쇄",municipal_filing,3080741:777
+KIP:3080741:778:p,KIP:3080741:778,초고주파 융착기기,municipal_filing,3080741:778
+KIP:3080741:779:p,KIP:3080741:779,알루미늄케이스,municipal_filing,3080741:779
+KIP:3080741:780:p,KIP:3080741:780,모션제어기기,municipal_filing,3080741:780
+KIP:3080741:781:p,KIP:3080741:781,신발창,municipal_filing,3080741:781
+KIP:3080741:782:p,KIP:3080741:782,악기부품,municipal_filing,3080741:782
+KIP:3080741:783:p,KIP:3080741:783,실리콘,municipal_filing,3080741:783
+KIP:3080741:784:p,KIP:3080741:784,실리콘,municipal_filing,3080741:784
+KIP:3080741:785:p,KIP:3080741:785,"LED전광판, 음식물처리기",municipal_filing,3080741:785
+KIP:3080741:786:p,KIP:3080741:786,인쇄물,municipal_filing,3080741:786
+KIP:3080741:787:p,KIP:3080741:787,배터리 제어 시스템,municipal_filing,3080741:787
+KIP:3080741:788:p,KIP:3080741:788,"광전식발전기(태양광발전장치), 금속지지대, 전기접속함",municipal_filing,3080741:788
+KIP:3080741:789:p,KIP:3080741:789,냅킨,municipal_filing,3080741:789
+KIP:3080741:790:p,KIP:3080741:790,보리가루 등,municipal_filing,3080741:790
+KIP:3080741:791:p,KIP:3080741:791,정미,municipal_filing,3080741:791
+KIP:3080741:792:p,KIP:3080741:792,"분전반, 큐비클, 태양광 발전세트",municipal_filing,3080741:792
+KIP:3080741:793:p,KIP:3080741:793,코팅인쇄,municipal_filing,3080741:793
+KIP:3080741:794:p,KIP:3080741:794,"떡, 빵",municipal_filing,3080741:794
+KIP:3080741:795:p,KIP:3080741:795,오프셋 인쇄,municipal_filing,3080741:795
+KIP:3080741:796:p,KIP:3080741:796,"불소구리스, 불소코팅제",municipal_filing,3080741:796
+KIP:3080741:797:p,KIP:3080741:797,체외형의료용카메라,municipal_filing,3080741:797
+KIP:3080741:798:p,KIP:3080741:798,"남성용, 여성용 운동복(편조), 교복, 근무복 및 작업복, 기동복, 전투복, 남성용 외투, 여성용 외투",municipal_filing,3080741:798
+KIP:3080741:799:p,KIP:3080741:799,재단한 종이류,municipal_filing,3080741:799
+KIP:3080741:800:p,KIP:3080741:800,"블라인드,롤스크린",municipal_filing,3080741:800
+KIP:3080741:801:p,KIP:3080741:801,제책용기계,municipal_filing,3080741:801
+KIP:3080741:802:p,KIP:3080741:802,"우편물수취함, 이동식휀스",municipal_filing,3080741:802
+KIP:3080741:803:p,KIP:3080741:803,"커튼,블라인드,버티칼, 커튼봉",municipal_filing,3080741:803
+KIP:3080741:804:p,KIP:3080741:804,각종쇠톱대 및 장금형프레스,municipal_filing,3080741:804
+KIP:3080741:805:p,KIP:3080741:805,인쇄물,municipal_filing,3080741:805
+KIP:3080741:806:p,KIP:3080741:806,"겨자,천연향신",municipal_filing,3080741:806
+KIP:3080741:807:p,KIP:3080741:807,포장재및케이스,municipal_filing,3080741:807
+KIP:3080741:808:p,KIP:3080741:808,레미콘,municipal_filing,3080741:808
+KIP:3080741:809:p,KIP:3080741:809,"책표지,바인더",municipal_filing,3080741:809
+KIP:3080741:810:p,KIP:3080741:810,"창호,샷시",municipal_filing,3080741:810
+KIP:3080741:811:p,KIP:3080741:811,업소용 주방기구,municipal_filing,3080741:811
+KIP:3080741:812:p,KIP:3080741:812,"버켓, 리퍼, 지게발, 덧발 등",municipal_filing,3080741:812
+KIP:3080741:813:p,KIP:3080741:813,"아크릴 제품(박스, 선반 등)",municipal_filing,3080741:813
+KIP:3080741:814:p,KIP:3080741:814,진단시약,municipal_filing,3080741:814
+KIP:3080741:815:p,KIP:3080741:815,애견용품 및 봉제,municipal_filing,3080741:815
+KIP:3080741:816:p,KIP:3080741:816,"인쇄물 금박처리, 재단 및 인쇄물 가공",municipal_filing,3080741:816
+KIP:3080741:817:p,KIP:3080741:817,정수기조립,municipal_filing,3080741:817
+KIP:3080741:818:p,KIP:3080741:818,"식품위생용 종이상자, 상품 포장용기",municipal_filing,3080741:818
+KIP:3080741:819:p,KIP:3080741:819,건설용고무피스톤,municipal_filing,3080741:819
+KIP:3080741:820:p,KIP:3080741:820,BOX용 목형틀,municipal_filing,3080741:820
+KIP:3080741:821:p,KIP:3080741:821,종이 천공기,municipal_filing,3080741:821
+KIP:3080741:822:p,KIP:3080741:822,재활용품 분리수거용 마대 거치대,municipal_filing,3080741:822
+KIP:3080741:823:p,KIP:3080741:823,건포류,municipal_filing,3080741:823
+KIP:3080741:824:p,KIP:3080741:824,교복,municipal_filing,3080741:824
+KIP:3080741:825:p,KIP:3080741:825,"도어락, 문 잠금장치 및 개폐장치",municipal_filing,3080741:825
+KIP:3080741:826:p,KIP:3080741:826,인쇄 후가공용 코팅장치,municipal_filing,3080741:826
+KIP:3080741:827:p,KIP:3080741:827,의료용 바늘,municipal_filing,3080741:827
+KIP:3080741:828:p,KIP:3080741:828,"경인쇄, 현수막",municipal_filing,3080741:828
+KIP:3080741:829:p,KIP:3080741:829,물티슈,municipal_filing,3080741:829
+KIP:3080741:830:p,KIP:3080741:830,베개,municipal_filing,3080741:830
+KIP:3080741:831:p,KIP:3080741:831,제어반,municipal_filing,3080741:831
+KIP:3080741:832:p,KIP:3080741:832,간판 및 광고물,municipal_filing,3080741:832
+KIP:3080741:833:p,KIP:3080741:833,골판지 박스,municipal_filing,3080741:833
+KIP:3080741:834:p,KIP:3080741:834,알루미늄채널,municipal_filing,3080741:834
+KIP:3080741:835:p,KIP:3080741:835,"오프셋 인쇄(단행본, 전단지, 전공서적, 세팅지, 카탈로그 등)",municipal_filing,3080741:835
+KIP:3080741:836:p,KIP:3080741:836,"납땜인두기,전동공구",municipal_filing,3080741:836
+KIP:3080741:837:p,KIP:3080741:837,스텐레스제품,municipal_filing,3080741:837
+KIP:3080741:838:p,KIP:3080741:838,"스콘,쿠키",municipal_filing,3080741:838
+KIP:3080741:839:p,KIP:3080741:839,"휀스, 울타리, 금속구조물",municipal_filing,3080741:839
+KIP:3080741:840:p,KIP:3080741:840,레미콘,municipal_filing,3080741:840
+KIP:3080741:841:p,KIP:3080741:841,간판,municipal_filing,3080741:841
+KIP:3080741:842:p,KIP:3080741:842,광고물,municipal_filing,3080741:842
+KIP:3080741:843:p,KIP:3080741:843,도자기,municipal_filing,3080741:843
+KIP:3080741:844:p,KIP:3080741:844,"LED전기조명장치, LED경관조명장치, LED기타조명장치",municipal_filing,3080741:844
+KIP:3080741:845:p,KIP:3080741:845,"LED전기조명장치, LED경관조명장치, LED기타조명장치",municipal_filing,3080741:845
+KIP:3080741:846:p,KIP:3080741:846,"인디케이터, 축중기",municipal_filing,3080741:846
+KIP:3080741:847:p,KIP:3080741:847,편직의류,municipal_filing,3080741:847
+KIP:3080741:848:p,KIP:3080741:848,재생에너지 제어 모듈,municipal_filing,3080741:848
+KIP:3080741:849:p,KIP:3080741:849,배전반 및 전기 자동제어반,municipal_filing,3080741:849
+KIP:3080741:850:p,KIP:3080741:850,"칠판, 게시판, 교단",municipal_filing,3080741:850
+KIP:3080741:851:p,KIP:3080741:851,"청바지 제조(남성용), 면바지 제조(여성용), 티셔츠 제조(남,녀), 체육복제조(남, 녀), 바지제조(유아복)",municipal_filing,3080741:851
+KIP:3080741:852:p,KIP:3080741:852,기타 인쇄물,municipal_filing,3080741:852
+KIP:3080741:853:p,KIP:3080741:853,"벽돌, 블럭",municipal_filing,3080741:853
+KIP:3080741:854:p,KIP:3080741:854,"운동복, 체육복",municipal_filing,3080741:854
+KIP:3080741:855:p,KIP:3080741:855,감시용 카메라,municipal_filing,3080741:855
+KIP:3080741:856:p,KIP:3080741:856,"약품장,스크린,한자블럭등",municipal_filing,3080741:856
+KIP:3080741:857:p,KIP:3080741:857,화장품 용기,municipal_filing,3080741:857
+KIP:3080741:858:p,KIP:3080741:858,선반브라켓,municipal_filing,3080741:858
+KIP:3080741:859:p,KIP:3080741:859,"차량용 비닐시트커버, 매트커버",municipal_filing,3080741:859
+KIP:3080741:861:p,KIP:3080741:861,약물주입기,municipal_filing,3080741:861
+KIP:3080741:862:p,KIP:3080741:862,가죽지갑,municipal_filing,3080741:862
+KIP:3080741:863:p,KIP:3080741:863,"물티슈, 휴지, 위생용품",municipal_filing,3080741:863
+KIP:3080741:864:p,KIP:3080741:864,"인버터, 발전기, 배전반, 플라즈마",municipal_filing,3080741:864
+KIP:3080741:865:p,KIP:3080741:865,조명용 광고박스,municipal_filing,3080741:865
+KIP:3080741:866:p,KIP:3080741:866,자동차용 점화 배선세트,municipal_filing,3080741:866
+KIP:3080741:867:p,KIP:3080741:867,전기찜질기,municipal_filing,3080741:867
+KIP:3080741:868:p,KIP:3080741:868,"접지봉, 피뢰침",municipal_filing,3080741:868
+KIP:3080741:869:p,KIP:3080741:869,라벨지,municipal_filing,3080741:869
+KIP:3080741:870:p,KIP:3080741:870,보일러용 과열기,municipal_filing,3080741:870
+KIP:3080741:871:p,KIP:3080741:871,LED조명 및 LED모듈,municipal_filing,3080741:871
+KIP:3080741:872:p,KIP:3080741:872,차량용 대쉬보드 커버,municipal_filing,3080741:872
+KIP:3080741:873:p,KIP:3080741:873,"비대면 발열체크장치, 자동제어반",municipal_filing,3080741:873
+KIP:3080741:874:p,KIP:3080741:874,"유압유니트, 유압실린더, 물질검사기, 측정 및 분석기기",municipal_filing,3080741:874
+KIP:3080741:875:p,KIP:3080741:875,"캘린더, 동화책, 서적, 브르셔 등 인쇄물",municipal_filing,3080741:875
+KIP:3080741:876:p,KIP:3080741:876,"긴의자, 식탁, 나이트테이블(침대옆 테이블), 강화 플라스틱제 가구, 사진틀, 간판 (비전기식), 그네 (놀이터용), 금속제 선반식 가구, 개집",municipal_filing,3080741:876
+KIP:3080741:877:p,KIP:3080741:877,"사무용가구,씽크대,붙박이장",municipal_filing,3080741:877
+KIP:3080741:878:p,KIP:3080741:878,재단가공(홍보물),municipal_filing,3080741:878
+KIP:3080741:879:p,KIP:3080741:879,수도꼭지,municipal_filing,3080741:879
+KIP:3080741:880:p,KIP:3080741:880,"금속 구조물, 금속창호, 컨테이너, 체육시설물, 정자 등",municipal_filing,3080741:880
+KIP:3080741:881:p,KIP:3080741:881,조명,municipal_filing,3080741:881
+KIP:3080741:882:p,KIP:3080741:882,광섬유 광고조명,municipal_filing,3080741:882
+KIP:3080741:883:p,KIP:3080741:883,펌프 및 시추기,municipal_filing,3080741:883
+KIP:3080741:884:p,KIP:3080741:884,소형 시추기,municipal_filing,3080741:884
+KIP:3080741:885:p,KIP:3080741:885,포장용상자,municipal_filing,3080741:885
+KIP:3080741:886:p,KIP:3080741:886,골판지,municipal_filing,3080741:886
+KIP:3080741:887:p,KIP:3080741:887,"캔알콜연료,내프킨",municipal_filing,3080741:887
+KIP:3080741:888:p,KIP:3080741:888,"인쇄물,서적",municipal_filing,3080741:888
+KIP:3080741:889:p,KIP:3080741:889,라미네이팅 인쇄물,municipal_filing,3080741:889
+KIP:3080741:890:p,KIP:3080741:890,공예품,municipal_filing,3080741:890
+KIP:3080741:891:p,KIP:3080741:891,"데스크톱컴퓨터, 액정모니터 , 옥외용벤치, 안내전광판",municipal_filing,3080741:891
+KIP:3080741:892:p,KIP:3080741:892,"멀티미디어영상현미경, 실물화상기, 광학현미경, 약품장",municipal_filing,3080741:892
+KIP:3080741:893:p,KIP:3080741:893,기계적 요법기구(관상동맥용 스텐트),municipal_filing,3080741:893
+KIP:3080741:894:p,KIP:3080741:894,위생마스크,municipal_filing,3080741:894
+KIP:3080741:895:p,KIP:3080741:895,자동차 재제조 부품(미션),municipal_filing,3080741:895
+KIP:3080741:896:p,KIP:3080741:896,"트레드밀, 근력 강화기",municipal_filing,3080741:896
+KIP:3080741:897:p,KIP:3080741:897,플라스틱 창호,municipal_filing,3080741:897
+KIP:3080741:898:p,KIP:3080741:898,가정용 가구,municipal_filing,3080741:898
+KIP:3080741:899:p,KIP:3080741:899,"에어방석, 에어매트리스",municipal_filing,3080741:899
+KIP:3080741:900:p,KIP:3080741:900,"목재 안내판, 간판, 도로표지판, 현수막, 광고판, 조립식 구조물, 인쇄물 등",municipal_filing,3080741:900
+KIP:3080741:901:p,KIP:3080741:901,"안내판,옥외광고물",municipal_filing,3080741:901
+KIP:3080741:902:p,KIP:3080741:902,"냉동기 유니트, 전선 가공",municipal_filing,3080741:902
+KIP:3080741:903:p,KIP:3080741:903,"칠판, 영사용 스크린, 화이트보드, 게시판",municipal_filing,3080741:903
+KIP:3080741:904:p,KIP:3080741:904,종이봉투,municipal_filing,3080741:904
+KIP:3080741:905:p,KIP:3080741:905,기타 인쇄믈,municipal_filing,3080741:905
+KIP:3080741:906:p,KIP:3080741:906,제책,municipal_filing,3080741:906
+KIP:3080741:907:p,KIP:3080741:907,"드라이어, 볼펜",municipal_filing,3080741:907
+KIP:3080741:908:p,KIP:3080741:908,"깃발인쇄, 현수막",municipal_filing,3080741:908
+KIP:3080741:909:p,KIP:3080741:909,"고무링, 고무링",municipal_filing,3080741:909
+KIP:3080741:910:p,KIP:3080741:910,건조제(실리카겔),municipal_filing,3080741:910
+KIP:3080741:911:p,KIP:3080741:911,건축용 칸막이 제조(목제),municipal_filing,3080741:911
+KIP:3080741:912:p,KIP:3080741:912,레미콘,municipal_filing,3080741:912
+KIP:3080741:913:p,KIP:3080741:913,목상자,municipal_filing,3080741:913
+KIP:3080741:914:p,KIP:3080741:914,포장용 종이박스,municipal_filing,3080741:914
+KIP:3080741:915:p,KIP:3080741:915,책표지,municipal_filing,3080741:915
+KIP:3080741:916:p,KIP:3080741:916,책표지,municipal_filing,3080741:916
+KIP:3080741:917:p,KIP:3080741:917,냅킨,municipal_filing,3080741:917
+KIP:3080741:918:p,KIP:3080741:918,"소파 가구, 컨테이너",municipal_filing,3080741:918
+KIP:3080741:919:p,KIP:3080741:919,방범용 스마트 호신기,municipal_filing,3080741:919
+KIP:3080741:920:p,KIP:3080741:920,스마트폰 충전장치,municipal_filing,3080741:920
+KIP:3080741:921:p,KIP:3080741:921,"데스크톱 컴퓨터, 액정 모니터, 문서세단기",municipal_filing,3080741:921
+KIP:3080741:922:p,KIP:3080741:922,"실내조명기구, 경관조명기구",municipal_filing,3080741:922
+KIP:3080741:923:p,KIP:3080741:923,쿠키류,municipal_filing,3080741:923
+KIP:3080741:924:p,KIP:3080741:924,"농구대, 멀티스포츠골시스템",municipal_filing,3080741:924
+KIP:3080741:925:p,KIP:3080741:925,블라인드.커튼,municipal_filing,3080741:925
+KIP:3080741:926:p,KIP:3080741:926,인쇄,municipal_filing,3080741:926
+KIP:3080741:927:p,KIP:3080741:927,창호제조,municipal_filing,3080741:927
+KIP:3080741:928:p,KIP:3080741:928,"하수도 준설기, 강판맨홀뚜껑 등",municipal_filing,3080741:928
+KIP:3080741:929:p,KIP:3080741:929,발판 매트(방풍실용),municipal_filing,3080741:929
+KIP:3080741:930:p,KIP:3080741:930,금속가구및소파,municipal_filing,3080741:930
+KIP:3080741:931:p,KIP:3080741:931,MgO Bobbin,municipal_filing,3080741:931
+KIP:3080741:932:p,KIP:3080741:932,"소방경보기, 동영상 유도등",municipal_filing,3080741:932
+KIP:3080741:933:p,KIP:3080741:933,"인쇄물, 수첩",municipal_filing,3080741:933
+KIP:3080741:934:p,KIP:3080741:934,전자통신 및 계량장비,municipal_filing,3080741:934
+KIP:3080741:935:p,KIP:3080741:935,"스탠, 샷시",municipal_filing,3080741:935
+KIP:3080741:936:p,KIP:3080741:936,"종이컵, 복사용지, 신문용지 등",municipal_filing,3080741:936
+KIP:3080741:937:p,KIP:3080741:937,정수장용 여과기제조,municipal_filing,3080741:937
+KIP:3080741:938:p,KIP:3080741:938,도자기,municipal_filing,3080741:938
+KIP:3080741:939:p,KIP:3080741:939,천막,municipal_filing,3080741:939
+KIP:3080741:940:p,KIP:3080741:940,"체육시설물, 간판",municipal_filing,3080741:940
+KIP:3080741:941:p,KIP:3080741:941,레미콘,municipal_filing,3080741:941
+KIP:3080741:942:p,KIP:3080741:942,"카렌다, 각종인쇄물",municipal_filing,3080741:942
+KIP:3080741:943:p,KIP:3080741:943,커넥터,municipal_filing,3080741:943
+KIP:3080741:944:p,KIP:3080741:944,"물티슈, 부직포",municipal_filing,3080741:944
+KIP:3080741:945:p,KIP:3080741:945,"무인항공기 시스템 일체, 전시용 무인항공기 모형",municipal_filing,3080741:945
+KIP:3080741:946:p,KIP:3080741:946,용접토치,municipal_filing,3080741:946
+KIP:3080741:947:p,KIP:3080741:947,퇴비,municipal_filing,3080741:947
+KIP:3080741:948:p,KIP:3080741:948,"인터렉티브화이트보드, 태블릿모니터",municipal_filing,3080741:948
+KIP:3080741:949:p,KIP:3080741:949,유리스크렙,municipal_filing,3080741:949
+KIP:3080741:950:p,KIP:3080741:950,자동제어장치,municipal_filing,3080741:950
+KIP:3080741:951:p,KIP:3080741:951,"영상감시장치, 통합배선반",municipal_filing,3080741:951
+KIP:3080741:952:p,KIP:3080741:952,조명기구,municipal_filing,3080741:952
+KIP:3080741:953:p,KIP:3080741:953,"피막양생제, 철근녹제거제",municipal_filing,3080741:953
+KIP:3080741:954:p,KIP:3080741:954,"영상감시장치, 보안용카메라, 차량번호판독기, 버스및차량정보안내장치, 무인안내시스템, 영상정보디스플레이장치, 안내전광판, 교통정보전광판, 기상전광판",municipal_filing,3080741:954
+KIP:3080741:955:p,KIP:3080741:955,학습용 점토,municipal_filing,3080741:955
+KIP:3080741:956:p,KIP:3080741:956,남여운동복,municipal_filing,3080741:956
+KIP:3080741:957:p,KIP:3080741:957,"운동기구(암벽등반용 머신제조), 압축기",municipal_filing,3080741:957
+KIP:3080741:958:p,KIP:3080741:958,쏙싹(SSOG SSAG) : 텀블러 자동살균 세척기,municipal_filing,3080741:958
+KIP:3080741:959:p,KIP:3080741:959,"버섯효모, 인삼효모, 산약초효모",municipal_filing,3080741:959
+KIP:3080741:960:p,KIP:3080741:960,옥외광고,municipal_filing,3080741:960
+KIP:3080741:961:p,KIP:3080741:961,"소방방화댐퍼, 객실제어함, 온도조절스위치, 조명제어스위치, 층 중계기 등",municipal_filing,3080741:961
+KIP:3080741:962:p,KIP:3080741:962,방향제,municipal_filing,3080741:962
+KIP:3080741:963:p,KIP:3080741:963,"링카드포켓, 손수건, 휴대용 스피커 등",municipal_filing,3080741:963
+KIP:3080741:964:p,KIP:3080741:964,방수제,municipal_filing,3080741:964
+KIP:3080741:965:p,KIP:3080741:965,치아모형,municipal_filing,3080741:965
+KIP:3080741:966:p,KIP:3080741:966,조명기구,municipal_filing,3080741:966
+KIP:3080741:967:p,KIP:3080741:967,문구제책,municipal_filing,3080741:967
+KIP:3080741:968:p,KIP:3080741:968,프라스틱사출물,municipal_filing,3080741:968
+KIP:3080741:969:p,KIP:3080741:969,"시계, 엘이디손전등, 손전등, 등명기",municipal_filing,3080741:969
+KIP:3080741:970:p,KIP:3080741:970,감속기,municipal_filing,3080741:970
+KIP:3080741:971:p,KIP:3080741:971,책자,municipal_filing,3080741:971
+KIP:3080741:972:p,KIP:3080741:972,소용돌이 욕조 조립,municipal_filing,3080741:972
+KIP:3080741:973:p,KIP:3080741:973,모유저장팩,municipal_filing,3080741:973
+KIP:3080741:974:p,KIP:3080741:974,"혼합양념(육수용 소스, 김치 양념 등)",municipal_filing,3080741:974
+KIP:3080741:975:p,KIP:3080741:975,철판절곡 가공품,municipal_filing,3080741:975
+KIP:3080741:976:p,KIP:3080741:976,만두,municipal_filing,3080741:976
+KIP:3080741:977:p,KIP:3080741:977,철물,municipal_filing,3080741:977
+KIP:3080741:978:p,KIP:3080741:978,니트장갑,municipal_filing,3080741:978
+KIP:3080741:979:p,KIP:3080741:979,코팅지,municipal_filing,3080741:979
+KIP:3080741:980:p,KIP:3080741:980,책,municipal_filing,3080741:980
+KIP:3080741:981:p,KIP:3080741:981,"건축, 기계 각종 부품 외, 금속 절곡가공",municipal_filing,3080741:981
+KIP:3080741:982:p,KIP:3080741:982,쇼핑백,municipal_filing,3080741:982
+KIP:3080741:983:p,KIP:3080741:983,"탈취제, 수처리제",municipal_filing,3080741:983
+KIP:3080741:984:p,KIP:3080741:984,"수.배전반,분전반,자동제어판넬",municipal_filing,3080741:984
+KIP:3080741:985:p,KIP:3080741:985,곰탕용육수,municipal_filing,3080741:985
+KIP:3080741:986:p,KIP:3080741:986,금속가공품,municipal_filing,3080741:986
+KIP:3080741:987:p,KIP:3080741:987,전자부품,municipal_filing,3080741:987
+KIP:3080741:988:p,KIP:3080741:988,모터수리 및 조립,municipal_filing,3080741:988
+KIP:3080741:989:p,KIP:3080741:989,산업용송풍기,municipal_filing,3080741:989
+KIP:3080741:990:p,KIP:3080741:990,스폰지 가공품,municipal_filing,3080741:990
+KIP:3080741:991:p,KIP:3080741:991,떡,municipal_filing,3080741:991
+KIP:3080741:992:p,KIP:3080741:992,"겨냥대 삼발이되, 탐침봉",municipal_filing,3080741:992
+KIP:3080741:993:p,KIP:3080741:993,칠판,municipal_filing,3080741:993
+KIP:3080741:994:p,KIP:3080741:994,공기조화장치,municipal_filing,3080741:994
+KIP:3080741:995:p,KIP:3080741:995,승강기도어제조,municipal_filing,3080741:995
+KIP:3080741:996:p,KIP:3080741:996,"감지기,CCTV,녹화장치,출입통제,LPR,주차관제",municipal_filing,3080741:996
+KIP:3080741:997:p,KIP:3080741:997,"씽크대, 붙박이장",municipal_filing,3080741:997
+KIP:3080741:998:p,KIP:3080741:998,CCTV 카메라,municipal_filing,3080741:998
+KIP:3080741:999:p,KIP:3080741:999,원두커피,municipal_filing,3080741:999
+KIP:3080741:1000:p,KIP:3080741:1000,골판지상자,municipal_filing,3080741:1000
+KIP:3080741:1001:p,KIP:3080741:1001,경사계제조(레일변위측정기),municipal_filing,3080741:1001
+KIP:3080741:1002:p,KIP:3080741:1002,LED DISPLAYER,municipal_filing,3080741:1002
+KIP:3080741:1003:p,KIP:3080741:1003,금속선반 받침대,municipal_filing,3080741:1003
+KIP:3080741:1004:p,KIP:3080741:1004,"캠핑트레일러,캠핑카",municipal_filing,3080741:1004
+KIP:3080741:1005:p,KIP:3080741:1005,"미끄럼방지포장재, 도막형바닥재",municipal_filing,3080741:1005
+KIP:3080741:1006:p,KIP:3080741:1006,"투광등기구, 건축용 각재, 견본 목공물 제조",municipal_filing,3080741:1006
+KIP:3080741:1007:p,KIP:3080741:1007,"스크린골프, 파크스크린골프 키오스크및 기타 용품",municipal_filing,3080741:1007
+KIP:3080741:1008:p,KIP:3080741:1008,"알루미늄 폴딩(이동식) 문, 창, 셔터 등 관련제품",municipal_filing,3080741:1008
+KIP:3080741:1009:p,KIP:3080741:1009,"싱크대, 신발장",municipal_filing,3080741:1009
+KIP:3080741:1010:p,KIP:3080741:1010,"버스승강장, 디자인형 울타리 외, 광고물(실사출력, 간판, 현수막)",municipal_filing,3080741:1010
+KIP:3080741:1011:p,KIP:3080741:1011,종이포장제(박스형),municipal_filing,3080741:1011
+KIP:3080741:1012:p,KIP:3080741:1012,"컴퓨터 주변기기, 컴퓨터 주변기기",municipal_filing,3080741:1012
+KIP:3080741:1013:p,KIP:3080741:1013,금속천장재,municipal_filing,3080741:1013
+KIP:3080741:1015:p,KIP:3080741:1015,맥주,municipal_filing,3080741:1015
+KIP:3080741:1016:p,KIP:3080741:1016,은주괴(실버바),municipal_filing,3080741:1016
+KIP:3080741:1017:p,KIP:3080741:1017,"아크릴 간판, CNC 가공",municipal_filing,3080741:1017
+KIP:3080741:1018:p,KIP:3080741:1018,"단미사료, 단미사료",municipal_filing,3080741:1018
+KIP:3080741:1019:p,KIP:3080741:1019,"방음판(플라스틱), (강화/일반)유리 및 유리 접합, (강화/일반)유리 표면처리 및 인쇄, 반사형방음벽 및 방음판, 흡음형방음벽 및 방음판",municipal_filing,3080741:1019
+KIP:3080741:1020:p,KIP:3080741:1020,"인쇄물(튜브, 라벨 인쇄 등)",municipal_filing,3080741:1020
+KIP:3080741:1021:p,KIP:3080741:1021,실리콘 접착제,municipal_filing,3080741:1021
+KIP:3080741:1022:p,KIP:3080741:1022,"가죽벨트, 모포류, 배지, 커튼, 기계용 커버, 신반류 끈, 단추구멍 내기, 남자용 바지, 바지류(여자용), 팬티, 와이셔츠, 근무복, 가죽의류, 바지(유아복), 교통안전용 야광복, 니트스웨터, 모자, 모자 부분품, 가죽벨트(의복용), 가방",municipal_filing,3080741:1022
+KIP:3080741:1023:p,KIP:3080741:1023,"경사계(수평면과 비교하여 수평을 검사하거나 또는 면의 경사를 측정하는 것) , 측정용 기기 제조, 게이지(조정 가능 측정장치를 갖는것) 제조",municipal_filing,3080741:1023
+KIP:3080741:1024:p,KIP:3080741:1024,"간판, 안내판-옥내안내(표지)판에 한함, 현수막-옥외용(옥내용포함)에 한함",municipal_filing,3080741:1024
+KIP:3080741:1025:p,KIP:3080741:1025,화장지류 (일회용종이냅킨등),municipal_filing,3080741:1025
+KIP:3080741:1026:p,KIP:3080741:1026,"네프킨,화장지,잡화",municipal_filing,3080741:1026
+KIP:3080741:1027:p,KIP:3080741:1027,위생용품 (화장지류),municipal_filing,3080741:1027
+KIP:3080741:1028:p,KIP:3080741:1028,광섬유 전송시스템 전용부품 제조(F.D.F),municipal_filing,3080741:1028
+KIP:3080741:1029:p,KIP:3080741:1029,"문구용 바인더, 휴대폰 종이 케이스",municipal_filing,3080741:1029
+KIP:3080741:1030:p,KIP:3080741:1030,"실물모형(평판,니쥬)",municipal_filing,3080741:1030
+KIP:3080741:1031:p,KIP:3080741:1031,"과자류(롤케익), 과자류(롤케익)",municipal_filing,3080741:1031
+KIP:3080741:1032:p,KIP:3080741:1032,"원목가구 제조, 씽크대상부장",municipal_filing,3080741:1032
+KIP:3080741:1033:p,KIP:3080741:1033,견과류 가공품,municipal_filing,3080741:1033
+KIP:3080741:1034:p,KIP:3080741:1034,"명함 제조, 가공 종이 제조, 레이저 디지털 인쇄",municipal_filing,3080741:1034
+KIP:3080741:1035:p,KIP:3080741:1035,"금속제창, 디자인형울타리, 금속기둥",municipal_filing,3080741:1035
+KIP:3080741:1036:p,KIP:3080741:1036,방향제,municipal_filing,3080741:1036
+KIP:3080741:1037:p,KIP:3080741:1037,"자동제어반, 계장제어장치, 프로세스제어반 등",municipal_filing,3080741:1037
+KIP:3080741:1038:p,KIP:3080741:1038,"칠판, 행사용 게시판, 영사용 스크린 등",municipal_filing,3080741:1038
+KIP:3080741:1039:p,KIP:3080741:1039,"데이터 수집보드, 항행용 무선기기 및 측정기구, 연구시험장비 제작, 산업안전체험장비 제작",municipal_filing,3080741:1039
+KIP:3080741:1040:p,KIP:3080741:1040,"간판 제조, 장식용 석재 가공품 제조, FRP용 금형제조, 네온사인간판 제조(전기식), 간판 프레임 제조(금속제), 도로 안전보호책 제조(금속제), 옥외용벤치",municipal_filing,3080741:1040
+KIP:3080741:1041:p,KIP:3080741:1041,내장 가구 전체,municipal_filing,3080741:1041
+KIP:3080741:1042:p,KIP:3080741:1042,"전력원격검침기, 누수검지기, 수위조절기, 게이트웨이, 탱크레벨게이지, 벨, 비상경보기",municipal_filing,3080741:1042
+KIP:3080741:1043:p,KIP:3080741:1043,"소변감지기, 감지 장치",municipal_filing,3080741:1043
+KIP:3080741:1044:p,KIP:3080741:1044,금속검출기,municipal_filing,3080741:1044
+KIP:3080741:1045:p,KIP:3080741:1045,광고물.간판.실내사인 등,municipal_filing,3080741:1045
+KIP:3080741:1046:p,KIP:3080741:1046,"싱크대수납장, 맞춤수납장",municipal_filing,3080741:1046
+KIP:3080741:1047:p,KIP:3080741:1047,목제보관함,municipal_filing,3080741:1047
+KIP:3080741:1048:p,KIP:3080741:1048,"금속 문, 창, 셔터 및 관련제품, 볼라드, 기타(조형물) 외",municipal_filing,3080741:1048
+KIP:3080741:1049:p,KIP:3080741:1049,광고물,municipal_filing,3080741:1049
+KIP:3080741:1050:p,KIP:3080741:1050,"스피커 가공, 무선 마이크, 파워앰프, 음향 기기 가방, 포장",municipal_filing,3080741:1050
+KIP:3080741:1051:p,KIP:3080741:1051,볶은 커피 제조,municipal_filing,3080741:1051
+KIP:3080741:1052:p,KIP:3080741:1052,LED 손전등,municipal_filing,3080741:1052
+KIP:3080741:1053:p,KIP:3080741:1053,스티커,municipal_filing,3080741:1053
+KIP:3080741:1054:p,KIP:3080741:1054,조명기구(LED 다운라이트),municipal_filing,3080741:1054
+KIP:3080741:1055:p,KIP:3080741:1055,"계장제어장치, 빌딩자동제어장치",municipal_filing,3080741:1055
+KIP:3080741:1056:p,KIP:3080741:1056,"LED투광기, LED전광판, 조형물",municipal_filing,3080741:1056
+KIP:3080741:1057:p,KIP:3080741:1057,"공기정화식물 재배장치(공기청정기), 공기정화식물 재배함(금속판)",municipal_filing,3080741:1057
+KIP:3080741:1058:p,KIP:3080741:1058,멀티미디어학습시스템,municipal_filing,3080741:1058
+KIP:3080741:1059:p,KIP:3080741:1059,여자용팬티제조,municipal_filing,3080741:1059
+KIP:3080741:1060:p,KIP:3080741:1060,"캐노피, 점검통로 나선형사다리, 디자인휀스 등받이사다리",municipal_filing,3080741:1060
+KIP:3080741:1061:p,KIP:3080741:1061,PVC시트,municipal_filing,3080741:1061
+KIP:3080741:1062:p,KIP:3080741:1062,"LED조명장치(식물재배용), 농업용 분사기",municipal_filing,3080741:1062
+KIP:3080741:1063:p,KIP:3080741:1063,데스크톱컴퓨터,municipal_filing,3080741:1063
+KIP:3080741:1064:p,KIP:3080741:1064,금속 파티션,municipal_filing,3080741:1064
+KIP:3080741:1065:p,KIP:3080741:1065,조명기구,municipal_filing,3080741:1065
+KIP:3080741:1066:p,KIP:3080741:1066,물휴지,municipal_filing,3080741:1066
+KIP:3080741:1067:p,KIP:3080741:1067,배연창 개폐장치,municipal_filing,3080741:1067
+KIP:3080741:1068:p,KIP:3080741:1068,"기타호흡용기기, 체력단련용 기계 및 기구, 실물 설명 모형, 안전등, 기계용커버(컨버스 제품), 경보장치 (싸이렌), 가방, 근무복, 구명조끼",municipal_filing,3080741:1068
+KIP:3080741:1069:p,KIP:3080741:1069,"항온항습기, 공기조화기, 공기제습기, 항온항습기",municipal_filing,3080741:1069
+KIP:3080741:1070:p,KIP:3080741:1070,기타 보조 기억장치,municipal_filing,3080741:1070
+KIP:3080741:1071:p,KIP:3080741:1071,LED전광판,municipal_filing,3080741:1071
+KIP:3080741:1072:p,KIP:3080741:1072,"패치판넬,패치코드,광분배함 OFD,FDF",municipal_filing,3080741:1072
+KIP:3080741:1073:p,KIP:3080741:1073,다중화장치,municipal_filing,3080741:1073
+KIP:3080741:1074:p,KIP:3080741:1074,"순살간장,양념게장, 간장,양념 새우장, 간장,양념 연어장, 껍질 간장꽃게장,양념꽃게장",municipal_filing,3080741:1074
+KIP:3080741:1075:p,KIP:3080741:1075,"자동벨트차단봉, 실크스크린 인쇄",municipal_filing,3080741:1075
+KIP:3080741:1076:p,KIP:3080741:1076,반려동물 사료,municipal_filing,3080741:1076
+KIP:3080741:1077:p,KIP:3080741:1077,"여과기 제조(공기,기체용)",municipal_filing,3080741:1077
+KIP:3080741:1078:p,KIP:3080741:1078,원두커피,municipal_filing,3080741:1078
+KIP:3080741:1079:p,KIP:3080741:1079,기능성 베개(7조각 베개),municipal_filing,3080741:1079
+KIP:3080741:1080:p,KIP:3080741:1080,인쇄물,municipal_filing,3080741:1080
+KIP:3080741:1081:p,KIP:3080741:1081,"유니폼, 근무복,작업복",municipal_filing,3080741:1081
+KIP:3080741:1082:p,KIP:3080741:1082,박스,municipal_filing,3080741:1082
+KIP:3080741:1083:p,KIP:3080741:1083,램방열판,municipal_filing,3080741:1083
+KIP:3080741:1084:p,KIP:3080741:1084,PPF 재단 필름,municipal_filing,3080741:1084
+KIP:3080741:1085:p,KIP:3080741:1085,산업용세탁기 및 건조기,municipal_filing,3080741:1085
+KIP:3080741:1086:p,KIP:3080741:1086,전시용 실물 모형,municipal_filing,3080741:1086
+KIP:3080741:1087:p,KIP:3080741:1087,"쭈구미볶음,수산물밀키트,수산물절임류",municipal_filing,3080741:1087
+KIP:3080741:1088:p,KIP:3080741:1088,"커피가공, 건강기능식품제조, 과실주스제조",municipal_filing,3080741:1088
+KIP:3080741:1089:p,KIP:3080741:1089,유아동 발레복,municipal_filing,3080741:1089
+KIP:3080741:1090:p,KIP:3080741:1090,"의료용 레이져기기(PICOPLUS, 외, 의료용 기기(HEALIT,외)",municipal_filing,3080741:1090
+KIP:3080741:1091:p,KIP:3080741:1091,"LED전광판, 버스정보안내기,지하철행선안내기, CCTV용 카메라",municipal_filing,3080741:1091
+KIP:3080741:1092:p,KIP:3080741:1092,"도장, 분체",municipal_filing,3080741:1092
+KIP:3080741:1093:p,KIP:3080741:1093,타이밍벨트,municipal_filing,3080741:1093
+KIP:3080741:1094:p,KIP:3080741:1094,"인쇄기 기기 , 전기 부품, 부속설비 가공",municipal_filing,3080741:1094
+KIP:3080741:1095:p,KIP:3080741:1095,"자급식 호흡기기, 보관함",municipal_filing,3080741:1095
+KIP:3080741:1096:p,KIP:3080741:1096,인쇄,municipal_filing,3080741:1096
+KIP:3080741:1097:p,KIP:3080741:1097,실크스크린 인쇄물,municipal_filing,3080741:1097
+KIP:3080741:1098:p,KIP:3080741:1098,"전기집진기, 전기필터",municipal_filing,3080741:1098
+KIP:3080741:1099:p,KIP:3080741:1099,전기식 교통신호장치,municipal_filing,3080741:1099
+KIP:3080741:1100:p,KIP:3080741:1100,스마트 보행자 교통사고 예방 시스템,municipal_filing,3080741:1100
+KIP:3080741:1101:p,KIP:3080741:1101,"무선마이크, 영상분배기",municipal_filing,3080741:1101
+KIP:3080741:1102:p,KIP:3080741:1102,현수막,municipal_filing,3080741:1102
+KIP:3080741:1103:p,KIP:3080741:1103,구강인두기도기,municipal_filing,3080741:1103
+KIP:3080741:1104:p,KIP:3080741:1104,"IOT연동 충전시스템등, 스마트기기 충전 보관함등",municipal_filing,3080741:1104
+KIP:3080741:1105:p,KIP:3080741:1105,전원공급장치,municipal_filing,3080741:1105
+KIP:3080741:1106:p,KIP:3080741:1106,"조경시설물, 간판",municipal_filing,3080741:1106
+KIP:3080741:1107:p,KIP:3080741:1107,"암치료용 멸균기기, 전기수술기",municipal_filing,3080741:1107
+KIP:3080741:1108:p,KIP:3080741:1108,"LED라인조명, LED투광등",municipal_filing,3080741:1108
+KIP:3080741:1109:p,KIP:3080741:1109,"바리케이드, 자동볼라드, 자동제어반, 유압시스템",municipal_filing,3080741:1109
+KIP:3080741:1110:p,KIP:3080741:1110,"알루미늄(스텐레스)LED조명 간판, 실내 사인(POP물), 전시및광고용 조명장치",municipal_filing,3080741:1110
+KIP:3080741:1111:p,KIP:3080741:1111,"면류,만두피",municipal_filing,3080741:1111
+KIP:3080741:1112:p,KIP:3080741:1112,"분전반 및 열선 제어반, 눈녹임, 고드름 방지 열선",municipal_filing,3080741:1112
+KIP:3080741:1113:p,KIP:3080741:1113,"골드바, 기념코인",municipal_filing,3080741:1113
+KIP:3080741:1114:p,KIP:3080741:1114,폴딩도어,municipal_filing,3080741:1114
+KIP:3080741:1115:p,KIP:3080741:1115,"전기매트, 사우나기",municipal_filing,3080741:1115
+KIP:3080741:1116:p,KIP:3080741:1116,"CCTV(카메라), 경보기 제조",municipal_filing,3080741:1116
+KIP:3080741:1117:p,KIP:3080741:1117,CCTV 카메라,municipal_filing,3080741:1117
+KIP:3080741:1118:p,KIP:3080741:1118,실물모형 및 전시물,municipal_filing,3080741:1118
+KIP:3080741:1119:p,KIP:3080741:1119,광학현미경,municipal_filing,3080741:1119
+KIP:3080741:1120:p,KIP:3080741:1120,"안내전광판, 데스크톱컴퓨터",municipal_filing,3080741:1120
+KIP:3080741:1121:p,KIP:3080741:1121,종이,municipal_filing,3080741:1121
+KIP:3080741:1122:p,KIP:3080741:1122,"무인교통감시장치, 전광판, 출입통제, 영상감시장치, BIT 버스차량정보안내장치 , 차량속도측정기",municipal_filing,3080741:1122
+KIP:3080741:1123:p,KIP:3080741:1123,금속기둥(함체부착형 포함),municipal_filing,3080741:1123
+KIP:3080741:1124:p,KIP:3080741:1124,배전반및전기자동제어,municipal_filing,3080741:1124
+KIP:3080741:1125:p,KIP:3080741:1125,주방가구,municipal_filing,3080741:1125
+KIP:3080741:1126:p,KIP:3080741:1126,"기타 축제 및 카니발용품, 금속제 장식품, 전시용 모형",municipal_filing,3080741:1126
+KIP:3080741:1127:p,KIP:3080741:1127,"로드셀, 산업용 중량 표시기",municipal_filing,3080741:1127
+KIP:3080741:1128:p,KIP:3080741:1128,금속재패널,municipal_filing,3080741:1128
+KIP:3080741:1129:p,KIP:3080741:1129,배너 및 현수막,municipal_filing,3080741:1129
+KIP:3080741:1130:p,KIP:3080741:1130,냅킨,municipal_filing,3080741:1130
+KIP:3080741:1131:p,KIP:3080741:1131,기록계측기,municipal_filing,3080741:1131
+KIP:3080741:1133:p,KIP:3080741:1133,운송장비용 축전지전용 부분품,municipal_filing,3080741:1133
+KIP:3080741:1134:p,KIP:3080741:1134,족발,municipal_filing,3080741:1134
+KIP:3080741:1135:p,KIP:3080741:1135,차수판,municipal_filing,3080741:1135
+KIP:3080741:1136:p,KIP:3080741:1136,"휀스,인조커런덤(강옥),비내화 모르타르",municipal_filing,3080741:1136
+KIP:3080741:1137:p,KIP:3080741:1137,과자,municipal_filing,3080741:1137
+KIP:3080741:1138:p,KIP:3080741:1138,통합배선반,municipal_filing,3080741:1138
+KIP:3080741:1139:p,KIP:3080741:1139,"스피커제조, 경보장치제조, 기타유선통신장비제조",municipal_filing,3080741:1139
+KIP:3080741:1140:p,KIP:3080741:1140,의료용압력분산매트리스,municipal_filing,3080741:1140
+KIP:3080741:1141:p,KIP:3080741:1141,티켓 출력기,municipal_filing,3080741:1141
+KIP:3080741:1142:p,KIP:3080741:1142,"교류용 회전식 전동기 제조, 직류용 회전식 전동기 제조",municipal_filing,3080741:1142
+KIP:3080741:1143:p,KIP:3080741:1143,"구내방송장치, 영상정보 디스플레이 장치, 경관조명 LED, 실물모형",municipal_filing,3080741:1143
+KIP:3080741:1144:p,KIP:3080741:1144,악취저감장치,municipal_filing,3080741:1144
+KIP:3080741:1145:p,KIP:3080741:1145,떡(개성주악),municipal_filing,3080741:1145
+KIP:3080741:1146:p,KIP:3080741:1146,IAQ Station(스텐드형 전열교환기),municipal_filing,3080741:1146
+KIP:3080741:1147:p,KIP:3080741:1147,"축광블록, 태양광스마트벤치",municipal_filing,3080741:1147
+KIP:3080741:1148:p,KIP:3080741:1148,목재상자(포장 및 운반용),municipal_filing,3080741:1148
+KIP:3080741:1149:p,KIP:3080741:1149,"빵, 과자(쿠키)",municipal_filing,3080741:1149
+KIP:3080741:1150:p,KIP:3080741:1150,무선 마이크로폰 세트 제조,municipal_filing,3080741:1150
+KIP:3080741:1151:p,KIP:3080741:1151,교통시각신호장치,municipal_filing,3080741:1151
+KIP:3080741:1152:p,KIP:3080741:1152,"주차장용 전기식 신호기기, 안전기기, 교통관제용 기기제조, 막대식 교통 통제기",municipal_filing,3080741:1152
+KIP:3080741:1153:p,KIP:3080741:1153,직물포대(식생토낭),municipal_filing,3080741:1153
+KIP:3080741:1154:p,KIP:3080741:1154,"기초 화장품, 조직수복용 생체재료, 체외 진단 시약 제조업",municipal_filing,3080741:1154
+KIP:3080741:1155:p,KIP:3080741:1155,"단열필름, 광고물 부착물",municipal_filing,3080741:1155
+KIP:3080741:1156:p,KIP:3080741:1156,통신변조기,municipal_filing,3080741:1156
+KIP:3080741:1157:p,KIP:3080741:1157,"우편 자동화 기기 의 부속품, 스캐너",municipal_filing,3080741:1157
+KIP:3080741:1158:p,KIP:3080741:1158,가정용오물분쇄기,municipal_filing,3080741:1158
+KIP:3080741:1159:p,KIP:3080741:1159,치즈볼,municipal_filing,3080741:1159
+KIP:3080741:1160:p,KIP:3080741:1160,포세린타일 가공품,municipal_filing,3080741:1160
+KIP:3080741:1161:p,KIP:3080741:1161,신발중창,municipal_filing,3080741:1161
+KIP:3080741:1162:p,KIP:3080741:1162,인쇄물 등,municipal_filing,3080741:1162
+KIP:3080741:1163:p,KIP:3080741:1163,"전자식 스위치, 보안용 카메라 (주차유도 카메라)",municipal_filing,3080741:1163
+KIP:3080741:1164:p,KIP:3080741:1164,"CCTV, 전광판, 무선통신장비, 교통통제용장비",municipal_filing,3080741:1164
+KIP:3080741:1165:p,KIP:3080741:1165,정량주입기,municipal_filing,3080741:1165
+KIP:3080741:1166:p,KIP:3080741:1166,"멀티미디어학습장치, 미세먼지알리미, 간판 및 광고물",municipal_filing,3080741:1166
+KIP:3080741:1167:p,KIP:3080741:1167,헬스기구,municipal_filing,3080741:1167
+KIP:3080741:1168:p,KIP:3080741:1168,"간판,안내판",municipal_filing,3080741:1168
+KIP:3080741:1169:p,KIP:3080741:1169,"실사출력, 간판 및 광고물",municipal_filing,3080741:1169
+KIP:3080741:1170:p,KIP:3080741:1170,"독서대 및 목재를 이용한 나무제품, 수납장, 장식장 등",municipal_filing,3080741:1170
+KIP:3080741:1171:p,KIP:3080741:1171,"PC 조립 제작, 스피커 제작",municipal_filing,3080741:1171
+KIP:3080741:1172:p,KIP:3080741:1172,"전기통신기기 시험장치 및 인식표지 제조, 유선 통신장비 제조, 텔레비전 방송장치 제조, 무선통신 응용장치 제조, 비디오 및 기타 영상기기 제조, 파고 또는 조류 기록계 제조, 자동측정 및 제어장치 제조, 자동 제어장치 제조, 컴퓨터 제조, 자동제어장치 제조, 기타기기 및 장치 측정 시험기 제조, RFID 리더기 제조, 교통 관제용 신호기기 제조(표시장치)",municipal_filing,3080741:1172
+KIP:3080741:1173:p,KIP:3080741:1173,패치판넬,municipal_filing,3080741:1173
+KIP:3080741:1174:p,KIP:3080741:1174,자동차 부품,municipal_filing,3080741:1174
+KIP:3080741:1175:p,KIP:3080741:1175,사무용봉투개봉기 부품(스테커),municipal_filing,3080741:1175
+KIP:3080741:1177:p,KIP:3080741:1177,airtact sensor(비접촉 센서 버튼),municipal_filing,3080741:1177
+KIP:3080741:1178:p,KIP:3080741:1178,"카다로그, 리플렛, 전단지, 포스터",municipal_filing,3080741:1178
+KIP:3080741:1179:p,KIP:3080741:1179,무선통신장치,municipal_filing,3080741:1179
+KIP:3080741:1180:p,KIP:3080741:1180,금속제 식탁 용품,municipal_filing,3080741:1180
+KIP:3080741:1181:p,KIP:3080741:1181,LED 경관조명제품,municipal_filing,3080741:1181
+KIP:3080741:1182:p,KIP:3080741:1182,조명장치,municipal_filing,3080741:1182
+KIP:3080741:1183:p,KIP:3080741:1183,"생지, 와플, 고구마무스, 치즈스틱",municipal_filing,3080741:1183
+KIP:3080741:1184:p,KIP:3080741:1184,"전자기 측정, 시험 및 분석기구",municipal_filing,3080741:1184
+KIP:3080741:1185:p,KIP:3080741:1185,"쓰레기봉투, 영상감시장치, 인터랙티브화이트보드, 안내전광판",municipal_filing,3080741:1185
+KIP:3080741:1186:p,KIP:3080741:1186,컴퓨터서버,municipal_filing,3080741:1186
+KIP:3080741:1187:p,KIP:3080741:1187,"무선통신기기, 재난방송기기",municipal_filing,3080741:1187
+KIP:3080741:1188:p,KIP:3080741:1188,살균장치(AOP살균시스템),municipal_filing,3080741:1188
+KIP:3080741:1189:p,KIP:3080741:1189,"무대장치, 무대용 모형 등",municipal_filing,3080741:1189
+KIP:3080741:1190:p,KIP:3080741:1190,현수막,municipal_filing,3080741:1190
+KIP:3080741:1191:p,KIP:3080741:1191,"기념패 (귀금속 및 관련제품) , 메달, 반지, 기념패 (그외 기타 분류 안된 금속 가공 제품)",municipal_filing,3080741:1191
+KIP:3080741:1192:p,KIP:3080741:1192,출입통제시스템,municipal_filing,3080741:1192
+KIP:3080741:1193:p,KIP:3080741:1193,각종 BOX,municipal_filing,3080741:1193
+KIP:3080741:1194:p,KIP:3080741:1194,"가로등주, 보안등주, 일반 조명기구 및 장치, 경관조명장치, 채널간판 제조",municipal_filing,3080741:1194
+KIP:3080741:1195:p,KIP:3080741:1195,"간판, 옥외광고물",municipal_filing,3080741:1195
+KIP:3080741:1196:p,KIP:3080741:1196,기초화장품 등,municipal_filing,3080741:1196
+KIP:3080741:1197:p,KIP:3080741:1197,버섯재배용 목재 등,municipal_filing,3080741:1197
+KIP:3080741:1198:p,KIP:3080741:1198,"간판, 안내판, 현수막외",municipal_filing,3080741:1198
+KIP:3080741:1199:p,KIP:3080741:1199,"고무분말, 미끄럼방지포장재, 플라스틱 바닥재",municipal_filing,3080741:1199
+KIP:3080741:1200:p,KIP:3080741:1200,"염수분사기함체, 통신변조기, 도로제설용 소금및염화칼슘 살포기",municipal_filing,3080741:1200
+KIP:3080741:1201:p,KIP:3080741:1201,엘리베이터 부품(천장 구조물),municipal_filing,3080741:1201
+KIP:3080741:1202:p,KIP:3080741:1202,가로등,municipal_filing,3080741:1202
+KIP:3080741:1203:p,KIP:3080741:1203,금속절삭 가공품,municipal_filing,3080741:1203
+KIP:3080741:1204:p,KIP:3080741:1204,"EXO SILK, EXO17S, EXO17V, LIPO-V 2nd Geneation",municipal_filing,3080741:1204
+KIP:3080741:1205:p,KIP:3080741:1205,"의료용키트,반창고",municipal_filing,3080741:1205
+KIP:3080741:1206:p,KIP:3080741:1206,"태양광모듈, 건물일체형태양광모듈, 기기용 자동측정 및 제어장치(태양광모듈용)",municipal_filing,3080741:1206
+KIP:3080741:1207:p,KIP:3080741:1207,"자동세제투입기, 키오스크",municipal_filing,3080741:1207
+KIP:3080741:1208:p,KIP:3080741:1208,노인보행기,municipal_filing,3080741:1208
+KIP:3080741:1209:p,KIP:3080741:1209,미용비누,municipal_filing,3080741:1209
+KIP:3080741:1210:p,KIP:3080741:1210,조형물,municipal_filing,3080741:1210
+KIP:3080741:1211:p,KIP:3080741:1211,"광고용 조명장치, 배너간판(banner)",municipal_filing,3080741:1211
+KIP:3080741:1212:p,KIP:3080741:1212,digital 8vsb / re-modulator,municipal_filing,3080741:1212
+KIP:3080741:1213:p,KIP:3080741:1213,자동차 시트 관련 부품,municipal_filing,3080741:1213
+KIP:3080741:1214:p,KIP:3080741:1214,"데스크톱컴퓨터, 디스크어레이",municipal_filing,3080741:1214
+KIP:3080741:1215:p,KIP:3080741:1215,"간판, 실사출력, 전사지부착인쇄",municipal_filing,3080741:1215
+KIP:3080741:1216:p,KIP:3080741:1216,"간판, 조형물 (석재), 네온사인간판, 간판 프레임, 조형물 (FRP)",municipal_filing,3080741:1216
+KIP:3080741:1217:p,KIP:3080741:1217,NCT 가공품,municipal_filing,3080741:1217
+KIP:3080741:1218:p,KIP:3080741:1218,콘솔용 거치 트레이,municipal_filing,3080741:1218
+KIP:3080741:1219:p,KIP:3080741:1219,무선랜엑세스포인트,municipal_filing,3080741:1219
+KIP:3080741:1220:p,KIP:3080741:1220,"CCTV(폐쇄회로 텔레비전) 제조, 기타 무선 통신장비용 전용 부분품 제조",municipal_filing,3080741:1220
+KIP:3080741:1221:p,KIP:3080741:1221,현미경,municipal_filing,3080741:1221
+KIP:3080741:1222:p,KIP:3080741:1222,기타조명기기,municipal_filing,3080741:1222
+KIP:3080741:1223:p,KIP:3080741:1223,워터세퍼레이터,municipal_filing,3080741:1223
+KIP:3080741:1224:p,KIP:3080741:1224,"LED전광판, 컴퓨터 시스템, 영상정보디스플레이장치",municipal_filing,3080741:1224
+KIP:3080741:1225:p,KIP:3080741:1225,"LED 전광판, 공작물 제조, 컴퓨터 조립, 비디오 및 영상기기 제조, 간판 및 광고물 제조",municipal_filing,3080741:1225
+KIP:3080741:1226:p,KIP:3080741:1226,"AV스위쳐, 무대조명기구, AV스위쳐",municipal_filing,3080741:1226
+KIP:3080741:1227:p,KIP:3080741:1227,LED전광판,municipal_filing,3080741:1227
+KIP:3080741:1228:p,KIP:3080741:1228,"가정용 사무실용 조명기구, 가로등기구, 투광등기구, LED등기구",municipal_filing,3080741:1228
+KIP:3080741:1229:p,KIP:3080741:1229,"붙박이장(목제), 주방가구(목제), 싱크대(목제)",municipal_filing,3080741:1229
+KIP:3080741:1230:p,KIP:3080741:1230,콘크리트 급속 발열양생시스템,municipal_filing,3080741:1230
+KIP:3080741:1231:p,KIP:3080741:1231,모니터 보안필름 거치대(클립형),municipal_filing,3080741:1231
+KIP:3080741:1232:p,KIP:3080741:1232,"컴퓨터(노트북,태블릿PC,데스크탑), 인터랙티브화이트보드, 영상재생기, 요실금치료기기, 전광판",municipal_filing,3080741:1232
+KIP:3080741:1233:p,KIP:3080741:1233,양념육 및 분쇄가공육,municipal_filing,3080741:1233
+KIP:3080741:1234:p,KIP:3080741:1234,"태양광 LED 도로표지병, 일반용 LED 조명기구, 경관용 LED 조명기구",municipal_filing,3080741:1234
+KIP:3080741:1235:p,KIP:3080741:1235,인쇄물,municipal_filing,3080741:1235
+KIP:3080741:1236:p,KIP:3080741:1236,"리플릿, 브로우셔, 명함",municipal_filing,3080741:1236
+KIP:3080741:1237:p,KIP:3080741:1237,맥주,municipal_filing,3080741:1237
+KIP:3080741:1238:p,KIP:3080741:1238,광고물,municipal_filing,3080741:1238
+KIP:3080741:1239:p,KIP:3080741:1239,기타 전기 변환장치 제조,municipal_filing,3080741:1239
+KIP:3080741:1240:p,KIP:3080741:1240,"계급장, 계급장, 통신장비카바류, 수기, 계급장 테두리, 가방끈, 세탁망, 정복(남성), 정복(여성), 전투복/근무복, 우의, 넥타이, 넥워머, 모자, 전투모, 허리띠, 지갑, 소형가방, 가죽요대, 명찰, 명찰, 완장, 버클, 메달",municipal_filing,3080741:1240
+KIP:3080741:1241:p,KIP:3080741:1241,알루미늄창호,municipal_filing,3080741:1241
+KIP:3080741:1242:p,KIP:3080741:1242,"음료물병(빨대컵), 수유용 젖병(플라스틱제), 유아용 완구, 가정용 브러쉬(식기세정용, 세면대용 브러쉬)",municipal_filing,3080741:1242
+KIP:3080741:1243:p,KIP:3080741:1243,"골드바, 실버바, 구리바, 기념메달",municipal_filing,3080741:1243
+KIP:3080741:1244:p,KIP:3080741:1244,문구,municipal_filing,3080741:1244
+KIP:3080741:1245:p,KIP:3080741:1245,"주차관제시스템, 소화용담요",municipal_filing,3080741:1245
+KIP:3080741:1246:p,KIP:3080741:1246,"조명, LED조명",municipal_filing,3080741:1246
+KIP:3080741:1247:p,KIP:3080741:1247,산업용고무제품,municipal_filing,3080741:1247
+KIP:3080741:1248:p,KIP:3080741:1248,"서적,책자",municipal_filing,3080741:1248
+KIP:3080741:1249:p,KIP:3080741:1249,인쇄물,municipal_filing,3080741:1249
+KIP:3080741:1250:p,KIP:3080741:1250,내화채움구조(댐퍼형),municipal_filing,3080741:1250
+KIP:3080741:1251:p,KIP:3080741:1251,누룽지,municipal_filing,3080741:1251
+KIP:3080741:1252:p,KIP:3080741:1252,"방향제, 방향제",municipal_filing,3080741:1252
+KIP:3080741:1253:p,KIP:3080741:1253,"건물번호판,도로명판,안내판,조형물(목재 콘크리트 석재 등)",municipal_filing,3080741:1253
+KIP:3080741:1254:p,KIP:3080741:1254,"커피 원두 분배기 (WDT 툴), 도징링 (도징 퍼널), 포터필터 스탠드, 수동식 에스프레소 추출기구 부품, 원두 보관함 건조대",municipal_filing,3080741:1254
+KIP:3080741:1255:p,KIP:3080741:1255,인쇄회로기판,municipal_filing,3080741:1255
+KIP:3080741:1256:p,KIP:3080741:1256,"공기배기장치, 공기조화장치, 공기조화장치",municipal_filing,3080741:1256
+KIP:3080741:1257:p,KIP:3080741:1257,"화장품패키지, 쇼핑백, 달력 등 인쇄",municipal_filing,3080741:1257
+KIP:3080741:1259:p,KIP:3080741:1259,"커튼, 침구",municipal_filing,3080741:1259
+KIP:3080741:1260:p,KIP:3080741:1260,스테인리스 작업대,municipal_filing,3080741:1260
+KIP:3080741:1261:p,KIP:3080741:1261,떡,municipal_filing,3080741:1261
+KIP:3080741:1262:p,KIP:3080741:1262,"샤브용 소고기, 우사골",municipal_filing,3080741:1262
+KIP:3080741:1263:p,KIP:3080741:1263,전열마루,municipal_filing,3080741:1263
+KIP:3080741:1264:p,KIP:3080741:1264,박스인쇄,municipal_filing,3080741:1264
+KIP:3080741:1265:p,KIP:3080741:1265,"판서모니터, 음향기기, 와이파이 리시버, 실물화상기, 가구보조장, 전동식 별자리, 안내전광판",municipal_filing,3080741:1265
+KIP:3080741:1266:p,KIP:3080741:1266,라미네이팅기계,municipal_filing,3080741:1266
+KIP:3080741:1267:p,KIP:3080741:1267,써지보호기,municipal_filing,3080741:1267
+KIP:3080741:1268:p,KIP:3080741:1268,수배전반,municipal_filing,3080741:1268
+KIP:3080741:1269:p,KIP:3080741:1269,철도차량용품,municipal_filing,3080741:1269
+KIP:3080741:1270:p,KIP:3080741:1270,가스저장탱크제작,municipal_filing,3080741:1270
+KIP:3080741:1271:p,KIP:3080741:1271,"어닝,간판,인테리어천막외",municipal_filing,3080741:1271
+KIP:3080741:1272:p,KIP:3080741:1272,건국수,municipal_filing,3080741:1272
+KIP:3080741:1273:p,KIP:3080741:1273,블라인드부속외,municipal_filing,3080741:1273
+KIP:3080741:1274:p,KIP:3080741:1274,각종 간판광고,municipal_filing,3080741:1274
+KIP:3080741:1275:p,KIP:3080741:1275,인쇄물,municipal_filing,3080741:1275
+KIP:3080741:1276:p,KIP:3080741:1276,플라스틱제품,municipal_filing,3080741:1276
+KIP:3080741:1277:p,KIP:3080741:1277,"종이상자,지함",municipal_filing,3080741:1277
+KIP:3080741:1278:p,KIP:3080741:1278,"창호용방풍부재,안전방충망",municipal_filing,3080741:1278
+KIP:3080741:1279:p,KIP:3080741:1279,칠판,municipal_filing,3080741:1279
+KIP:3080741:1280:p,KIP:3080741:1280,배전반,municipal_filing,3080741:1280
+KIP:3080741:1281:p,KIP:3080741:1281,골판지,municipal_filing,3080741:1281
+KIP:3080741:1282:p,KIP:3080741:1282,"생칼국수, 생중사리, 생소면, 생메밀국수, 생찹쌀만두피",municipal_filing,3080741:1282
+KIP:3080741:1283:p,KIP:3080741:1283,전기온풍기,municipal_filing,3080741:1283
+KIP:3080741:1284:p,KIP:3080741:1284,서적,municipal_filing,3080741:1284
+KIP:3080741:1285:p,KIP:3080741:1285,팬시용품,municipal_filing,3080741:1285
+KIP:3080741:1286:p,KIP:3080741:1286,살균소독기,municipal_filing,3080741:1286
+KIP:3080741:1287:p,KIP:3080741:1287,"수배전반,CCTV",municipal_filing,3080741:1287
+KIP:3080741:1288:p,KIP:3080741:1288,"주방용 목재 싱크대, 가정용,산업용 목재가구",municipal_filing,3080741:1288
+KIP:3080741:1289:p,KIP:3080741:1289,"커튼, 롤스크린, 콤비셰이드",municipal_filing,3080741:1289
+KIP:3080741:1290:p,KIP:3080741:1290,"다리미판,씽크매트",municipal_filing,3080741:1290
+KIP:3080741:1291:p,KIP:3080741:1291,동파방지컨트롤판넬,municipal_filing,3080741:1291
+KIP:3080741:1292:p,KIP:3080741:1292,문서 세단기,municipal_filing,3080741:1292
+KIP:3080741:1293:p,KIP:3080741:1293,"폴리카보네이트 가림막, 캐노피",municipal_filing,3080741:1293
+KIP:3080741:1294:p,KIP:3080741:1294,"셔터용전동기,전기기기",municipal_filing,3080741:1294
+KIP:3080741:1295:p,KIP:3080741:1295,전동기제어반,municipal_filing,3080741:1295
+KIP:3080741:1296:p,KIP:3080741:1296,"스피커, 체인 컨베이어, 벨트 컨베이어, 청정부스, 세병기, 종자 발아기, 병세척기, 혼합기 등",municipal_filing,3080741:1296
+KIP:3080741:1297:p,KIP:3080741:1297,승하강 조명 콘센트,municipal_filing,3080741:1297
+KIP:3080741:1298:p,KIP:3080741:1298,집게트럭,municipal_filing,3080741:1298
+KIP:3080741:1299:p,KIP:3080741:1299,국내산 생닭 부위별 절단 및 포장,municipal_filing,3080741:1299
+KIP:3080741:1300:p,KIP:3080741:1300,"감시용카메라, 투광조명, 주차차단기",municipal_filing,3080741:1300
+KIP:3080741:1301:p,KIP:3080741:1301,헬스기구제조,municipal_filing,3080741:1301
+KIP:3080741:1303:p,KIP:3080741:1303,팩키지종이박스,municipal_filing,3080741:1303
+KIP:3080741:1304:p,KIP:3080741:1304,재생용 토너 카트리지,municipal_filing,3080741:1304
+KIP:3080741:1305:p,KIP:3080741:1305,목재가구(책선반),municipal_filing,3080741:1305
+KIP:3080741:1306:p,KIP:3080741:1306,고추가루,municipal_filing,3080741:1306
+KIP:3080741:1307:p,KIP:3080741:1307,"보호용필름, E.V.A필름",municipal_filing,3080741:1307
+KIP:3080741:1308:p,KIP:3080741:1308,전화기케이스,municipal_filing,3080741:1308
+KIP:3080741:1309:p,KIP:3080741:1309,"냉동기부품, 콘덴싱유니트자동제어",municipal_filing,3080741:1309
+KIP:3080741:1310:p,KIP:3080741:1310,"인쇄출력물, 간판",municipal_filing,3080741:1310
+KIP:3080741:1311:p,KIP:3080741:1311,서류함,municipal_filing,3080741:1311
+KIP:3080741:1312:p,KIP:3080741:1312,박스,municipal_filing,3080741:1312
+KIP:3080741:1313:p,KIP:3080741:1313,의류부자재,municipal_filing,3080741:1313
+KIP:3080741:1314:p,KIP:3080741:1314,인쇄물,municipal_filing,3080741:1314
+KIP:3080741:1315:p,KIP:3080741:1315,소화전함,municipal_filing,3080741:1315
+KIP:3080741:1316:p,KIP:3080741:1316,종이,municipal_filing,3080741:1316
+KIP:3080741:1317:p,KIP:3080741:1317,조향장치,municipal_filing,3080741:1317
+KIP:3080741:1318:p,KIP:3080741:1318,냉동수산물,municipal_filing,3080741:1318
+KIP:3080741:1319:p,KIP:3080741:1319,집어등,municipal_filing,3080741:1319
+KIP:3080741:1320:p,KIP:3080741:1320,"침구,섬유,수예",municipal_filing,3080741:1320
+KIP:3080741:1321:p,KIP:3080741:1321,조명기구,municipal_filing,3080741:1321
+KIP:3080741:1322:p,KIP:3080741:1322,육류 소분 및 포장처리,municipal_filing,3080741:1322
+KIP:3080741:1323:p,KIP:3080741:1323,비점오염 저감장치,municipal_filing,3080741:1323
+KIP:3080741:1324:p,KIP:3080741:1324,"재킷, 점퍼, 바지, 파카, 티셔츠, 단체복, 장갑, 모자, 스카프, 숄, 에코백 등",municipal_filing,3080741:1324
+KIP:3080741:1325:p,KIP:3080741:1325,"큐티클 니퍼, 큐티클 푸셔, 트위져",municipal_filing,3080741:1325
+KIP:3080741:1326:p,KIP:3080741:1326,냉동수산식품,municipal_filing,3080741:1326
+KIP:3080741:1327:p,KIP:3080741:1327,인쇄물 제본(약품설명서),municipal_filing,3080741:1327
+KIP:3080741:1328:p,KIP:3080741:1328,기능성맞춤인솔,municipal_filing,3080741:1328
+KIP:3080741:1329:p,KIP:3080741:1329,금박인쇄물,municipal_filing,3080741:1329
+KIP:3080741:1330:p,KIP:3080741:1330,"구내방송장비, 비디오스위쳐",municipal_filing,3080741:1330
+KIP:3080741:1331:p,KIP:3080741:1331,"블라인드 제조(섬유제품), 커튼 유사제품 제조, 목재 가구 제조",municipal_filing,3080741:1331
+KIP:3080741:1332:p,KIP:3080741:1332,"가정용 전기오븐, 베이커리용 가스오븐",municipal_filing,3080741:1332
+KIP:3080741:1333:p,KIP:3080741:1333,플라스틱끈,municipal_filing,3080741:1333
+KIP:3080741:1334:p,KIP:3080741:1334,금형밀핀,municipal_filing,3080741:1334
+KIP:3080741:1335:p,KIP:3080741:1335,문구,municipal_filing,3080741:1335
+KIP:3080741:1336:p,KIP:3080741:1336,인쇄물,municipal_filing,3080741:1336
+KIP:3080741:1337:p,KIP:3080741:1337,원두커피,municipal_filing,3080741:1337
+KIP:3080741:1338:p,KIP:3080741:1338,유량계(流量計),municipal_filing,3080741:1338
+KIP:3080741:1339:p,KIP:3080741:1339,봉투 끈손잡이,municipal_filing,3080741:1339
+KIP:3080741:1340:p,KIP:3080741:1340,블라인드 제조(섬유제품),municipal_filing,3080741:1340
+KIP:3080741:1341:p,KIP:3080741:1341,"메카니칼씰, 펌프",municipal_filing,3080741:1341
+KIP:3080741:1342:p,KIP:3080741:1342,"교복, 체육복",municipal_filing,3080741:1342
+KIP:3080741:1343:p,KIP:3080741:1343,"cctv, cctv, cctv",municipal_filing,3080741:1343
+KIP:3080741:1344:p,KIP:3080741:1344,"메모지, 전단지",municipal_filing,3080741:1344
+KIP:3080741:1345:p,KIP:3080741:1345,금속인테리어,municipal_filing,3080741:1345
+KIP:3080741:1346:p,KIP:3080741:1346,공기살균기,municipal_filing,3080741:1346
+KIP:3080741:1347:p,KIP:3080741:1347,"블라인드, 커튼봉",municipal_filing,3080741:1347
+KIP:3080741:1348:p,KIP:3080741:1348,"블루투스 스마트 보청기, 베이커리 기기 및 다용도 메이커",municipal_filing,3080741:1348
+KIP:3080741:1349:p,KIP:3080741:1349,과자류,municipal_filing,3080741:1349
+KIP:3080741:1350:p,KIP:3080741:1350,"CCTV, 전자감지장치, 전자기 측정시험 및 분석기구, 컴퓨터 입출력 장치, DVR, 비상경보기",municipal_filing,3080741:1350
+KIP:3080741:1351:p,KIP:3080741:1351,"교통신호등,제어기,CCTV,경관 조명기구,금속안전표지, -, -, -, -, -",municipal_filing,3080741:1351
+KIP:3080741:1352:p,KIP:3080741:1352,"창호 , 배연창 개폐기",municipal_filing,3080741:1352
+KIP:3080741:1353:p,KIP:3080741:1353,전기차완속충전기,municipal_filing,3080741:1353
+KIP:3080741:1354:p,KIP:3080741:1354,과학키트,municipal_filing,3080741:1354
+KIP:3080741:1355:p,KIP:3080741:1355,"민원서식, 모조지, 색지 프린트",municipal_filing,3080741:1355
+KIP:3080741:1356:p,KIP:3080741:1356,간판 현수막,municipal_filing,3080741:1356
+KIP:3080741:1357:p,KIP:3080741:1357,"목재 식탁, 의자, 파고라",municipal_filing,3080741:1357
+KIP:3080741:1358:p,KIP:3080741:1358,POLY BAG,municipal_filing,3080741:1358
+KIP:3080741:1359:p,KIP:3080741:1359,"머리염색용 빗, 플라스틱 용기",municipal_filing,3080741:1359
+KIP:3080741:1360:p,KIP:3080741:1360,인쇄물,municipal_filing,3080741:1360
+KIP:3080741:1361:p,KIP:3080741:1361,포장육,municipal_filing,3080741:1361
+KIP:3080741:1362:p,KIP:3080741:1362,의료용구,municipal_filing,3080741:1362
+KIP:3080741:1363:p,KIP:3080741:1363,"이동용치과진료장비, 의학교육용마네킹",municipal_filing,3080741:1363
+KIP:3080741:1364:p,KIP:3080741:1364,"전산폼지 인쇄 및 인쇄물, 복사지 등",municipal_filing,3080741:1364
+KIP:3080741:1365:p,KIP:3080741:1365,책자,municipal_filing,3080741:1365
+KIP:3080741:1366:p,KIP:3080741:1366,변압기용부품,municipal_filing,3080741:1366
+KIP:3080741:1367:p,KIP:3080741:1367,적외선치료기,municipal_filing,3080741:1367
+KIP:3080741:1368:p,KIP:3080741:1368,감자 껍질 제거 (전처리),municipal_filing,3080741:1368
+KIP:3080741:1369:p,KIP:3080741:1369,재생카트리지,municipal_filing,3080741:1369
+KIP:3080741:1370:p,KIP:3080741:1370,cctv,municipal_filing,3080741:1370
+KIP:3080741:1371:p,KIP:3080741:1371,빵,municipal_filing,3080741:1371
+KIP:3080741:1372:p,KIP:3080741:1372,"명함, 스티커, 소량 인쇄물, 라벨, , 우산, 에코백, 현수막, 사인물, 플라스틱 및 금속",municipal_filing,3080741:1372
+KIP:3080741:1373:p,KIP:3080741:1373,수하물태그 및 탑승권,municipal_filing,3080741:1373
+KIP:3080741:1374:p,KIP:3080741:1374,제과 제빵,municipal_filing,3080741:1374
+KIP:3080741:1375:p,KIP:3080741:1375,PS판,municipal_filing,3080741:1375
+KIP:3080741:1376:p,KIP:3080741:1376,"수험서 , 일반 서적 및 다이어리 등",municipal_filing,3080741:1376
+KIP:3080741:1377:p,KIP:3080741:1377,기체 여과기 필터,municipal_filing,3080741:1377
+KIP:3080741:1378:p,KIP:3080741:1378,"골판지,상자",municipal_filing,3080741:1378
+KIP:3080741:1379:p,KIP:3080741:1379,"통합배선반, CCTV, 유량계, 프로세스제어반, 태양광발전장치, 배전반 및 계장제어장치, 교통정보전광판, 펌프",municipal_filing,3080741:1379
+KIP:3080741:1380:p,KIP:3080741:1380,진열장,municipal_filing,3080741:1380
+KIP:3080741:1381:p,KIP:3080741:1381,인쇄물,municipal_filing,3080741:1381
+KIP:3080741:1382:p,KIP:3080741:1382,가방,municipal_filing,3080741:1382
+KIP:3080741:1383:p,KIP:3080741:1383,간판제작,municipal_filing,3080741:1383
+KIP:3080741:1384:p,KIP:3080741:1384,공기압축기,municipal_filing,3080741:1384
+KIP:3080741:1385:p,KIP:3080741:1385,전시용진열대,municipal_filing,3080741:1385
+KIP:3080741:1386:p,KIP:3080741:1386,"청소용 고리, 무소음 트렌치",municipal_filing,3080741:1386
+KIP:3080741:1387:p,KIP:3080741:1387,"문구용품,노트",municipal_filing,3080741:1387
+KIP:3080741:1388:p,KIP:3080741:1388,배관자재,municipal_filing,3080741:1388
+KIP:3080741:1389:p,KIP:3080741:1389,"노트, 다이어리",municipal_filing,3080741:1389

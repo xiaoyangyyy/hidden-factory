@@ -1,0 +1,7 @@
+dataset,municipality,inventory,reference_date,input_records,url
+15126550,Yeosu,전남광주통합특별시 여수시_화양농공단지 입주업체 현황_20260722,2026-07-22,20,https://www.data.go.kr/data/15126550/fileData.do
+15126552,Yeosu,전남광주통합특별시 여수시_오천일반산업단지 입주업체 현황_20260722,2026-07-22,40,https://www.data.go.kr/data/15126552/fileData.do
+15169726,Ulsan,울산광역시_산업단지 정보_20260806,2026-08-06,587,https://www.data.go.kr/data/15169726/fileData.do
+3037359,Hapcheon,경상남도 합천군_산업 농공단지 현황_20260526,2026-05-26,3,https://www.data.go.kr/data/3037359/fileData.do
+3070706,Gwangmyeong,경기도 광명시_공장등록현황_20261208,2026-12-08,775,https://www.data.go.kr/data/3070706/fileData.do
+3080741,Goyang,경기도 고양시_공장_20261210,2026-12-10,1388,https://www.data.go.kr/data/3080741/fileData.do

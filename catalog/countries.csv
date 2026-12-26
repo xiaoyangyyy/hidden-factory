@@ -1,4 +1,6 @@
 ﻿collection,country_code,country_name,sites
+china_industrial_gazetteer,CN,China,4319
+china_industrial_gazetteer,HK,Hong Kong,12
 climate_trace,,,1
 climate_trace,AE,United Arab Emirates,24
 climate_trace,AF,Afghanistan,4
@@ -545,6 +547,7 @@ industrial_assets_2022,YE,Yemen,6
 industrial_assets_2022,ZA,South Africa,50
 industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
+korea_industrial_parks,KR,South Korea,2810
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
 open_supply_hub_2022,AI,Anguilla,2

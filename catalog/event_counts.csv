@@ -1,4 +1,6 @@
 ﻿collection,event_type,events
+china_industrial_gazetteer,founding_recorded,2328
+china_industrial_gazetteer,reorganization_recorded,1
 documented_events,acquisition_announced,1
 documented_events,approved,2
 documented_events,automation_upgrade,1
@@ -18,6 +20,8 @@ documented_events,resumed,2
 documented_events,site_agreement_signed,1
 documented_events,suspended,2
 global_energy_monitor,production_started,3973
+korea_industrial_parks,factory_registration,2162
+korea_industrial_parks,park_listing_registration,587
 san_francisco_manufacturing,registered_location_end,519
 san_francisco_manufacturing,registered_location_start,1498
 seoul_permits,licence_issued,10936
