@@ -1,0 +1,8 @@
+entry_reference,value_type,action,reason
+MNAL:I:36:52,validity,omitted,period absent from row segment or inconsistent
+MNAL:I:38:3,validity,omitted,period absent from row segment or inconsistent
+MNAL:I:36:65,validity,omitted,period absent from row segment or inconsistent
+MNAL:I:36:82,validity,omitted,period absent from row segment or inconsistent
+MNAL:II:8:2,address,reviewed_boundary,terminal part of first address aligned to first entry
+MNAL:II:5:1,address,postal_code_joined,final postal code printed below row boundary
+MNAL:II:8:1,address,reviewed_boundary,terminal part of first address aligned to first entry

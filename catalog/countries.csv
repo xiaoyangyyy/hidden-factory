@@ -523,6 +523,7 @@ global_energy_monitor,ZA,South Africa,26
 global_energy_monitor,ZM,Zambia,8
 global_energy_monitor,ZW,Zimbabwe,14
 honda_production,JP,Japan,18
+in_solar_manufacturing,IN,India,160
 industrial_assets_2022,,,30
 industrial_assets_2022,AE,United Arab Emirates,46
 industrial_assets_2022,AF,Afghanistan,2
@@ -701,7 +702,7 @@ industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
 korea_industrial_parks,KR,South Korea,2810
 melbourne_clue,AU,Australia,883
-mexico_denue,MX,Mexico,97536
+mexico_denue,MX,Mexico,111853
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
 open_supply_hub_2022,AI,Anguilla,2
@@ -1048,223 +1049,225 @@ osm_history,ZA,South Africa,1065
 osm_history,ZM,Zambia,365
 osm_history,ZW,Zimbabwe,55
 overture,,,4
-overture,AD,Andorra,9
-overture,AE,United Arab Emirates,802
-overture,AF,Afghanistan,15
-overture,AG,Antigua & Barbuda,6
-overture,AL,Albania,105
-overture,AM,Armenia,86
-overture,AO,Angola,42
-overture,AR,Argentina,4362
+overture,AD,Andorra,12
+overture,AE,United Arab Emirates,1062
+overture,AF,Afghanistan,18
+overture,AG,Antigua & Barbuda,7
+overture,AL,Albania,146
+overture,AM,Armenia,117
+overture,AO,Angola,57
+overture,AR,Argentina,5981
 overture,AS,American Samoa,2
-overture,AT,Austria,2394
-overture,AU,Australia,7260
-overture,AW,Aruba,18
+overture,AT,Austria,3255
+overture,AU,Australia,9734
+overture,AW,Aruba,20
 overture,AX,Åland Islands,2
-overture,AZ,Azerbaijan,98
-overture,BA,Bosnia,188
-overture,BB,Barbados,12
-overture,BD,Bangladesh,1539
-overture,BE,Belgium,3557
-overture,BF,Burkina Faso,21
-overture,BG,Bulgaria,559
-overture,BH,Bahrain,40
-overture,BI,Burundi,6
-overture,BJ,Benin,13
-overture,BM,Bermuda,4
-overture,BN,Brunei,22
-overture,BO,Bolivia,439
-overture,BQ,Caribbean Netherlands,3
-overture,BR,Brazil,33251
-overture,BS,Bahamas,16
-overture,BT,Bhutan,11
-overture,BW,Botswana,60
-overture,BY,Belarus,141
-overture,BZ,Belize,24
-overture,CA,Canada,9521
-overture,CD,Congo - Kinshasa,23
+overture,AZ,Azerbaijan,136
+overture,BA,Bosnia,261
+overture,BB,Barbados,18
+overture,BD,Bangladesh,2076
+overture,BE,Belgium,4788
+overture,BF,Burkina Faso,34
+overture,BG,Bulgaria,779
+overture,BH,Bahrain,55
+overture,BI,Burundi,9
+overture,BJ,Benin,16
+overture,BM,Bermuda,8
+overture,BN,Brunei,28
+overture,BO,Bolivia,599
+overture,BQ,Caribbean Netherlands,7
+overture,BR,Brazil,45459
+overture,BS,Bahamas,22
+overture,BT,Bhutan,17
+overture,BW,Botswana,80
+overture,BY,Belarus,207
+overture,BZ,Belize,35
+overture,CA,Canada,12929
+overture,CD,Congo - Kinshasa,30
 overture,CF,Central African Republic,1
-overture,CG,Congo - Brazzaville,9
-overture,CH,Switzerland,3947
-overture,CI,Côte d’Ivoire,55
+overture,CG,Congo - Brazzaville,13
+overture,CH,Switzerland,5415
+overture,CI,Côte d’Ivoire,70
 overture,CK,Cook Islands,1
-overture,CL,Chile,1546
-overture,CM,Cameroon,27
-overture,CN,China,1284
-overture,CO,Colombia,3582
-overture,CR,Costa Rica,444
-overture,CU,Cuba,16
-overture,CV,Cape Verde,7
-overture,CW,Curaçao,10
-overture,CY,Cyprus,178
-overture,CZ,Czechia,1843
-overture,DE,Germany,26944
-overture,DJ,Djibouti,1
-overture,DK,Denmark,2219
-overture,DM,Dominica,3
-overture,DO,Dominican Republic,253
-overture,DZ,Algeria,327
-overture,EC,Ecuador,1098
-overture,EE,Estonia,321
-overture,EG,Egypt,1350
-overture,ES,Spain,16035
-overture,ET,Ethiopia,29
-overture,FI,Finland,1733
-overture,FJ,Fiji,28
+overture,CL,Chile,2108
+overture,CM,Cameroon,39
+overture,CN,China,1744
+overture,CO,Colombia,4827
+overture,CR,Costa Rica,574
+overture,CU,Cuba,23
+overture,CV,Cape Verde,16
+overture,CW,Curaçao,15
+overture,CY,Cyprus,265
+overture,CZ,Czechia,2472
+overture,DE,Germany,36864
+overture,DJ,Djibouti,3
+overture,DK,Denmark,3009
+overture,DM,Dominica,4
+overture,DO,Dominican Republic,364
+overture,DZ,Algeria,460
+overture,EC,Ecuador,1543
+overture,EE,Estonia,448
+overture,EG,Egypt,1813
+overture,ES,Spain,22007
+overture,ET,Ethiopia,43
+overture,FI,Finland,2382
+overture,FJ,Fiji,43
 overture,FK,Falkland Islands,1
-overture,FO,Faroe Islands,4
-overture,FR,France,15303
-overture,GA,Gabon,7
-overture,GB,UK,19629
-overture,GD,Grenada,9
-overture,GE,Georgia,133
-overture,GF,French Guiana,16
-overture,GG,Guernsey,2
-overture,GH,Ghana,108
-overture,GI,Gibraltar,2
-overture,GM,Gambia,3
-overture,GN,Guinea,13
-overture,GP,Guadeloupe,24
+overture,FO,Faroe Islands,9
+overture,FR,France,21054
+overture,GA,Gabon,9
+overture,GB,UK,26734
+overture,GD,Grenada,12
+overture,GE,Georgia,184
+overture,GF,French Guiana,19
+overture,GG,Guernsey,4
+overture,GH,Ghana,150
+overture,GI,Gibraltar,5
+overture,GL,Greenland,2
+overture,GM,Gambia,6
+overture,GN,Guinea,21
+overture,GP,Guadeloupe,30
 overture,GQ,Equatorial Guinea,1
-overture,GR,Greece,1696
-overture,GT,Guatemala,383
-overture,GU,Guam,4
-overture,GY,Guyana,31
-overture,HK,Hong Kong,347
-overture,HN,Honduras,181
-overture,HR,Croatia,564
-overture,HT,Haiti,8
-overture,HU,Hungary,1355
-overture,ID,Indonesia,9170
-overture,IE,Ireland,581
-overture,IL,Israel,421
-overture,IM,Isle of Man,11
-overture,IN,India,29684
-overture,IQ,Iraq,146
-overture,IR,Iran,97
-overture,IS,Iceland,60
-overture,IT,Italy,22812
-overture,JE,Jersey,7
-overture,JM,Jamaica,47
-overture,JO,Jordan,248
-overture,JP,Japan,8955
-overture,KE,Kenya,342
-overture,KG,Kyrgyzstan,18
-overture,KH,Cambodia,243
-overture,KN,St. Kitts & Nevis,3
+overture,GR,Greece,2331
+overture,GT,Guatemala,526
+overture,GU,Guam,7
+overture,GY,Guyana,43
+overture,HK,Hong Kong,460
+overture,HN,Honduras,236
+overture,HR,Croatia,780
+overture,HT,Haiti,11
+overture,HU,Hungary,1848
+overture,ID,Indonesia,12538
+overture,IE,Ireland,778
+overture,IL,Israel,578
+overture,IM,Isle of Man,16
+overture,IN,India,40609
+overture,IQ,Iraq,201
+overture,IR,Iran,133
+overture,IS,Iceland,86
+overture,IT,Italy,31146
+overture,JE,Jersey,9
+overture,JM,Jamaica,65
+overture,JO,Jordan,332
+overture,JP,Japan,12187
+overture,KE,Kenya,459
+overture,KG,Kyrgyzstan,23
+overture,KH,Cambodia,319
+overture,KN,St. Kitts & Nevis,4
 overture,KP,North Korea,1
-overture,KR,South Korea,3519
-overture,KW,Kuwait,51
-overture,KY,Cayman Islands,6
-overture,KZ,Kazakhstan,134
-overture,LA,Laos,52
-overture,LB,Lebanon,199
-overture,LC,St. Lucia,4
-overture,LI,Liechtenstein,11
-overture,LK,Sri Lanka,672
-overture,LR,Liberia,11
-overture,LS,Lesotho,12
-overture,LT,Lithuania,447
-overture,LU,Luxembourg,148
-overture,LV,Latvia,465
-overture,LY,Libya,87
-overture,MA,Morocco,304
-overture,MC,Monaco,10
-overture,MD,Moldova,129
-overture,ME,Montenegro,38
+overture,KR,South Korea,4877
+overture,KW,Kuwait,75
+overture,KY,Cayman Islands,9
+overture,KZ,Kazakhstan,194
+overture,LA,Laos,77
+overture,LB,Lebanon,275
+overture,LC,St. Lucia,6
+overture,LI,Liechtenstein,15
+overture,LK,Sri Lanka,917
+overture,LR,Liberia,15
+overture,LS,Lesotho,14
+overture,LT,Lithuania,595
+overture,LU,Luxembourg,205
+overture,LV,Latvia,607
+overture,LY,Libya,129
+overture,MA,Morocco,409
+overture,MC,Monaco,14
+overture,MD,Moldova,172
+overture,ME,Montenegro,48
 overture,MF,St. Martin,4
-overture,MG,Madagascar,16
-overture,MK,North Macedonia,169
-overture,ML,Mali,14
-overture,MM,Myanmar,274
-overture,MN,Mongolia,58
-overture,MO,Macao,13
-overture,MQ,Martinique,26
-overture,MR,Mauritania,6
-overture,MT,Malta,87
-overture,MU,Mauritius,95
-overture,MV,Maldives,14
-overture,MW,Malawi,26
-overture,MX,Mexico,15744
-overture,MY,Malaysia,4079
-overture,MZ,Mozambique,56
-overture,NA,Namibia,61
-overture,NC,New Caledonia,34
-overture,NE,Niger,1
-overture,NG,Nigeria,601
-overture,NI,Nicaragua,146
-overture,NL,Netherlands,5749
-overture,NO,Norway,1796
-overture,NP,Nepal,203
-overture,NZ,New Zealand,1450
-overture,OM,Oman,67
-overture,PA,Panama,108
-overture,PE,Peru,2582
-overture,PF,French Polynesia,17
-overture,PG,Papua New Guinea,16
-overture,PH,Philippines,4071
-overture,PK,Pakistan,1700
-overture,PL,Poland,4345
+overture,MG,Madagascar,25
+overture,MK,North Macedonia,228
+overture,ML,Mali,16
+overture,MM,Myanmar,365
+overture,MN,Mongolia,78
+overture,MO,Macao,17
+overture,MQ,Martinique,34
+overture,MR,Mauritania,10
+overture,MT,Malta,119
+overture,MU,Mauritius,129
+overture,MV,Maldives,16
+overture,MW,Malawi,36
+overture,MX,Mexico,21291
+overture,MY,Malaysia,5503
+overture,MZ,Mozambique,81
+overture,NA,Namibia,81
+overture,NC,New Caledonia,38
+overture,NE,Niger,2
+overture,NG,Nigeria,785
+overture,NI,Nicaragua,199
+overture,NL,Netherlands,7820
+overture,NO,Norway,2410
+overture,NP,Nepal,283
+overture,NZ,New Zealand,2032
+overture,OM,Oman,87
+overture,PA,Panama,153
+overture,PE,Peru,3561
+overture,PF,French Polynesia,23
+overture,PG,Papua New Guinea,20
+overture,PH,Philippines,5496
+overture,PK,Pakistan,2335
+overture,PL,Poland,5963
 overture,PM,St. Pierre & Miquelon,1
-overture,PR,Puerto Rico,262
-overture,PS,Palestine,68
-overture,PT,Portugal,1685
-overture,PW,Palau,1
-overture,PY,Paraguay,460
-overture,QA,Qatar,91
-overture,RE,Réunion,61
-overture,RO,Romania,1344
-overture,RS,Serbia,636
-overture,RU,Russia,1407
-overture,RW,Rwanda,12
-overture,SA,Saudi Arabia,408
-overture,SB,Solomon Islands,4
-overture,SC,Seychelles,2
-overture,SD,Sudan,33
-overture,SE,Sweden,3239
-overture,SG,Singapore,906
-overture,SI,Slovenia,273
+overture,PR,Puerto Rico,361
+overture,PS,Palestine,103
+overture,PT,Portugal,2325
+overture,PW,Palau,2
+overture,PY,Paraguay,620
+overture,QA,Qatar,135
+overture,RE,Réunion,74
+overture,RO,Romania,1855
+overture,RS,Serbia,878
+overture,RU,Russia,1898
+overture,RW,Rwanda,19
+overture,SA,Saudi Arabia,559
+overture,SB,Solomon Islands,5
+overture,SC,Seychelles,3
+overture,SD,Sudan,45
+overture,SE,Sweden,4521
+overture,SG,Singapore,1208
+overture,SI,Slovenia,354
 overture,SJ,Svalbard & Jan Mayen,1
-overture,SK,Slovakia,616
-overture,SL,Sierra Leone,6
-overture,SM,San Marino,24
-overture,SN,Senegal,33
-overture,SO,Somalia,11
-overture,SR,Suriname,35
-overture,SS,South Sudan,6
-overture,SV,El Salvador,207
-overture,SX,Sint Maarten,2
-overture,SY,Syria,36
-overture,SZ,Eswatini,15
-overture,TD,Chad,4
-overture,TG,Togo,15
-overture,TH,Thailand,7484
-overture,TL,Timor-Leste,5
+overture,SK,Slovakia,813
+overture,SL,Sierra Leone,8
+overture,SM,San Marino,28
+overture,SN,Senegal,44
+overture,SO,Somalia,16
+overture,SR,Suriname,46
+overture,SS,South Sudan,12
+overture,SV,El Salvador,288
+overture,SX,Sint Maarten,3
+overture,SY,Syria,56
+overture,SZ,Eswatini,22
+overture,TD,Chad,6
+overture,TG,Togo,19
+overture,TH,Thailand,10249
+overture,TL,Timor-Leste,7
 overture,TM,Turkmenistan,2
-overture,TN,Tunisia,187
-overture,TO,Tonga,1
-overture,TR,Türkiye,15878
-overture,TT,Trinidad & Tobago,103
+overture,TN,Tunisia,255
+overture,TO,Tonga,3
+overture,TR,Türkiye,21594
+overture,TT,Trinidad & Tobago,153
 overture,TV,Tuvalu,1
-overture,TW,Taiwan,5174
-overture,TZ,Tanzania,76
-overture,UA,Ukraine,1148
-overture,UG,Uganda,110
-overture,US,US,80124
-overture,UY,Uruguay,212
-overture,UZ,Uzbekistan,140
-overture,VE,Venezuela,315
-overture,VG,British Virgin Islands,3
-overture,VI,U.S. Virgin Islands,8
-overture,VN,Vietnam,5722
+overture,TW,Taiwan,7042
+overture,TZ,Tanzania,106
+overture,UA,Ukraine,1572
+overture,UG,Uganda,145
+overture,US,US,109067
+overture,UY,Uruguay,305
+overture,UZ,Uzbekistan,179
+overture,VC,St. Vincent & Grenadines,3
+overture,VE,Venezuela,427
+overture,VG,British Virgin Islands,5
+overture,VI,U.S. Virgin Islands,13
+overture,VN,Vietnam,7840
 overture,VU,Vanuatu,1
 overture,WS,Samoa,2
-overture,XK,Kosovo,147
-overture,YE,Yemen,19
-overture,YT,Mayotte,7
-overture,ZA,South Africa,5448
-overture,ZM,Zambia,95
-overture,ZW,Zimbabwe,166
+overture,XK,Kosovo,212
+overture,YE,Yemen,22
+overture,YT,Mayotte,9
+overture,ZA,South Africa,7477
+overture,ZM,Zambia,139
+overture,ZW,Zimbabwe,212
 san_francisco_manufacturing,US,US,1164
 seoul_permits,KR,South Korea,10553
 shanghai_hong_list,CN,China,507

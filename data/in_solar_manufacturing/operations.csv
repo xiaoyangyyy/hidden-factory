@@ -1,0 +1,161 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+MNAL:O:M:72013790,MNAL:L:M:72013790,MNAL,R-72013790,MNAL:M:M:72013790,Army Solar Energy Pvt Ltd,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72011754,MNAL:L:M:72011754,MNAL,R-72011754,MNAL:M:M:72011754,Asote Solutions Private Limited,115,photovoltaic modules,2025-03-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:62002976,MNAL:L:M:62002976,MNAL,R-62002976,MNAL:M:M:62002976,Emmvee Photovoltaic Power Limited,115,photovoltaic modules,2025-03-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:62006050,MNAL:L:M:62006050,MNAL,R-62006050,MNAL:M:M:62006050,Emmvee Energy Private Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:62006025,MNAL:L:M:62006025,MNAL,R-62006025,MNAL:M:M:62006025,Sudhanva Industries - Unit 2,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:63005711,MNAL:L:M:63005711,MNAL,R-63005711,MNAL:M:M:63005711,Junna Solar Systems Limited Unit - III,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:91017728,MNAL:L:M:91017728,MNAL,R-91017728,MNAL:M:M:91017728,Loom Solar Private Limited,115,photovoltaic modules,2025-04-21,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:93032417,MNAL:L:M:93032417,MNAL,R-93032417,MNAL:M:M:93032417,BVG INDIA LIMITED,115,photovoltaic modules,2025-03-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72015660,MNAL:L:M:72015660,MNAL,R-72015660,MNAL:M:M:72015660,Sunlight Infra Energy Private Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:91021903,MNAL:L:M:91021903,MNAL,R-91021903,MNAL:M:M:91021903,SSSV Textile Industries,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:83011410,MNAL:L:M:83011410,MNAL,R-83011410,MNAL:M:M:83011410,Luminous Power Technologies Private Limited,115,photovoltaic modules,2025-03-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:71045160,MNAL:L:M:71045160,MNAL,R-71045160,MNAL:M:M:71045160,Renewsys India Pvt. Ltd.,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72015253,MNAL:L:M:72015253,MNAL,R-72015253,MNAL:M:M:72015253,Silver Consumer Electricals Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72015911,MNAL:L:M:72015911,MNAL,R-72015911,MNAL:M:M:72015911,Unique Sun Power Private Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:93030724,MNAL:L:M:93030724,MNAL,R-93030724,MNAL:M:M:93030724,Avaada Electro Limited,115,photovoltaic modules,2025-03-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72012343,MNAL:L:M:72012343,MNAL,R-72012343,MNAL:M:M:72012343,Macwin Solar Energy Private Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:59000710,MNAL:L:M:59000710,MNAL,R-59000710,MNAL:M:M:59000710,Levant Solar Private Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72016268,MNAL:L:M:72016268,MNAL,R-72016268,MNAL:M:M:72016268,Sunfina Solar LLP,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72016527,MNAL:L:M:72016527,MNAL,R-72016527,MNAL:M:M:72016527,GB Solar Technologies Private Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72015539,MNAL:L:M:72015539,MNAL,R-72015539,MNAL:M:M:72015539,Hanu Green Energy Private Limited,115,photovoltaic modules,2026-11-27,2026-11-27,first_bis_registration_per_row
+MNAL:O:M:72012661,MNAL:L:M:72012661,MNAL,R-72012661,MNAL:M:M:72012661,Arkalight Solar Private Limited,115,photovoltaic modules,2025-08-13,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:91017639,MNAL:L:M:91017639,MNAL,R-91017639,MNAL:M:M:91017639,MKTEK Solpower India Private Limited,115,photovoltaic modules,2025-08-13,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72012360,MNAL:L:M:72012360,MNAL,R-72012360,MNAL:M:M:72012360,Onix-Tech Renewable Private Limited,115,photovoltaic modules,2025-08-13,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72008532,MNAL:L:M:72008532,MNAL,R-72008532,MNAL:M:M:72008532,Mundra Solar PV Limited,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72006165,MNAL:L:M:72006165,MNAL,R-72006165,MNAL:M:M:72006165,Credence Solar Panels Private Limited,115,photovoltaic modules,2025-04-21,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:61004316,MNAL:L:M:61004316,MNAL,R-61004316,MNAL:M:M:61004316,FS India Solar Ventures Private Limited,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72009903,MNAL:L:M:72009903,MNAL,R-72009903,MNAL:M:M:72009903,ReNew Photovoltaics Private Limited,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:66003000,MNAL:L:M:66003000,MNAL,R-66003000,MNAL:M:M:66003000,Indosol Solar Private Limited,115,photovoltaic modules,2025-05-21,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72012432,MNAL:L:M:72012432,MNAL,R-72012432,MNAL:M:M:72012432,Avco Power Private Limited,115,photovoltaic modules,2025-08-13,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72011339,MNAL:L:M:72011339,MNAL,R-72011339,MNAL:M:M:72011339,Northgreen Energy Pvt Ltd,115,photovoltaic modules,2025-08-13,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72005886,MNAL:L:M:72005886,MNAL,R-72005886,MNAL:M:M:72005886,"Ganesh Green Bharat Limited, Mehsna, Gujarat",115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:93017612,MNAL:L:M:93017612,MNAL,R-93017612,MNAL:M:M:93017612,"Integrated Batteries India Pvt Ltd, Greater Noida, Uttar Pradesh",115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:71012220,MNAL:L:M:71012220,MNAL,R-71012220,MNAL:M:M:71012220,"ECE (India) Energies Pvt. Ltd, Amravati, Maharashtra",115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:71010499,MNAL:L:M:71010499,MNAL,R-71010499,MNAL:M:M:71010499,Novasys Greenergy Limited (Formerly known as M/s. Novasys Greenergy Private Limited),115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72001929,MNAL:L:M:72001929,MNAL,R-72001929,MNAL:M:M:72001929,Citizen Solar Private Limited,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72001775,MNAL:L:M:72001775,MNAL,R-72001775,MNAL:M:M:72001775,Redren Energy Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:51000566,MNAL:L:M:51000566,MNAL,R-51000566,MNAL:M:M:51000566,Vikram Solar Ltd.,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:51001686,MNAL:L:M:51001686,MNAL,R-51001686,MNAL:M:M:51001686,H R Solar Solution Private Limited,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:91017981,MNAL:L:M:91017981,MNAL,R-91017981,MNAL:M:M:91017981,Saatvik Solar Industries Private Limited,115,photovoltaic modules,2025-08-13,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:93006483,MNAL:L:M:93006483,MNAL,R-93006483,MNAL:M:M:93006483,Matri Shree Techno Industries,115,photovoltaic modules,2025-08-13,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:58000140,MNAL:L:M:58000140,MNAL,R-58000140,MNAL:M:M:58000140,Abhishek Solar Industries Private Limited Unit II,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:72012467,MNAL:L:M:72012467,MNAL,R-72012467,MNAL:M:M:72012467,Goldi Sun Private Limited,115,photovoltaic modules,2025-03-27,2025-08-13,first_bis_registration_per_row
+MNAL:O:M:93005959,MNAL:L:M:93005959,MNAL,R-93005959,MNAL:M:M:93005959,Jakson Engineers Ltd.,115,photovoltaic modules,2025-03-27,2025-06-30,first_bis_registration_per_row
+MNAL:O:M:62005509,MNAL:L:M:62005509,MNAL,R-62005509,MNAL:M:M:62005509,Nithin Sai Renewables Private Limited,115,photovoltaic modules,2025-06-30,2025-06-30,first_bis_registration_per_row
+MNAL:O:M:62001708,MNAL:L:M:62001708,MNAL,R-62001708,MNAL:M:M:62001708,Orb Energy Private Limited,115,photovoltaic modules,2025-03-27,2025-06-30,first_bis_registration_per_row
+MNAL:O:M:71039837,MNAL:L:M:71039837,MNAL,R-71039837,MNAL:M:M:71039837,Worldone Energies Private Limited,115,photovoltaic modules,2025-06-30,2025-06-30,first_bis_registration_per_row
+MNAL:O:M:72001848,MNAL:L:M:72001848,MNAL,R-72001848,MNAL:M:M:72001848,Pahal Solar Private Limited,115,photovoltaic modules,2025-03-27,2025-06-30,first_bis_registration_per_row
+MNAL:O:M:61004146,MNAL:L:M:61004146,MNAL,R-61004146,MNAL:M:M:61004146,TP Solar Limited,115,photovoltaic modules,2025-03-27,2025-06-30,first_bis_registration_per_row
+MNAL:O:M:61003433,MNAL:L:M:61003433,MNAL,R-61003433,MNAL:M:M:61003433,Swelect HHV Solar Photovoltaics Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-06-30,first_bis_registration_per_row
+MNAL:O:M:71040312,MNAL:L:M:71040312,MNAL,R-71040312,MNAL:M:M:71040312,Avaada Electro Private Limited,115,photovoltaic modules,2025-06-05,2025-06-05,first_bis_registration_per_row
+MNAL:O:M:72005681,MNAL:L:M:72005681,MNAL,R-72005681,MNAL:M:M:72005681,SASA Energy LLP,115,photovoltaic modules,2025-03-27,2025-06-05,first_bis_registration_per_row
+MNAL:O:M:72011452,MNAL:L:M:72011452,MNAL,R-72011452,MNAL:M:M:72011452,Reliance Industries Limited,115,photovoltaic modules,2025-06-05,2025-06-05,first_bis_registration_per_row
+MNAL:O:M:71013536,MNAL:L:M:71013536,MNAL,R-71013536,MNAL:M:M:71013536,Agrawal Renewable Energy Pvt. Ltd,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:84003778,MNAL:L:M:84003778,MNAL,R-84003778,MNAL:M:M:84003778,ReNew Photovoltaics Private Limited,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:91013935,MNAL:L:M:91013935,MNAL,R-91013935,MNAL:M:M:91013935,Oswal Solar Structure Pvt Ltd,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72005550,MNAL:L:M:72005550,MNAL,R-72005550,MNAL:M:M:72005550,Unique Sun Power LLP,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:84003549,MNAL:L:M:84003549,MNAL,R-84003549,MNAL:M:M:84003549,Insolation Green Energy Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72003140,MNAL:L:M:72003140,MNAL,R-72003140,MNAL:M:M:72003140,Navitas Green Solutions Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:53000221,MNAL:L:M:53000221,MNAL,R-53000221,MNAL:M:M:53000221,SAN Energy and Solution,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:52000175,MNAL:L:M:52000175,MNAL,R-52000175,MNAL:M:M:52000175,Surya International Enterprise Private Limited,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72008125,MNAL:L:M:72008125,MNAL,R-72008125,MNAL:M:M:72008125,Solex Energy Limited,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:83011754,MNAL:L:M:83011754,MNAL,R-83011754,MNAL:M:M:83011754,Pravanya Solar India Private Limited,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:63000760,MNAL:L:M:63000760,MNAL,R-63000760,MNAL:M:M:63000760,Renewsys India Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:63004740,MNAL:L:M:63004740,MNAL,R-63004740,MNAL:M:M:63004740,Premier Energies Global Environment (P) Limited,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:93011576,MNAL:L:M:93011576,MNAL,R-93011576,MNAL:M:M:93011576,ADM Solar Power & Infrastructure Pvt Ltd.,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72002119,MNAL:L:M:72002119,MNAL,R-72002119,MNAL:M:M:72002119,Green Brilliance Renewable Energy LLP,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:91017574,MNAL:L:M:91017574,MNAL,R-91017574,MNAL:M:M:91017574,Gautam Solar Pvt. Ltd.,115,photovoltaic modules,2025-04-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72012700,MNAL:L:M:72012700,MNAL,R-72012700,MNAL:M:M:72012700,Contendre Greenergy Pvt. Ltd.,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:93035440,MNAL:L:M:93035440,MNAL,R-93035440,MNAL:M:M:93035440,Nextbrio Industries Private Limited,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72006793,MNAL:L:M:72006793,MNAL,R-72006793,MNAL:M:M:72006793,Amrut Energy Private Limited,115,photovoltaic modules,2025-05-21,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72005533,MNAL:L:M:72005533,MNAL,R-72005533,MNAL:M:M:72005533,Waaree Energies Limited,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72003085,MNAL:L:M:72003085,MNAL,R-72003085,MNAL:M:M:72003085,Waaree Energies Limited,115,photovoltaic modules,2025-03-27,2025-05-21,first_bis_registration_per_row
+MNAL:O:M:72003379,MNAL:L:M:72003379,MNAL,R-72003379,MNAL:M:M:72003379,Raajratna Ventures Limited,115,photovoltaic modules,2025-03-27,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:71018970,MNAL:L:M:71018970,MNAL,R-71018970,MNAL:M:M:71018970,Renewsys India Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:59000140,MNAL:L:M:59000140,MNAL,R-59000140,MNAL:M:M:59000140,Icon Solar En Power Technologies Private Limited,115,photovoltaic modules,2025-03-27,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:72011258,MNAL:L:M:72011258,MNAL,R-72011258,MNAL:M:M:72011258,FS Green Energies Private Limited,115,photovoltaic modules,2025-03-27,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:72005800,MNAL:L:M:72005800,MNAL,R-72005800,MNAL:M:M:72005800,Sunify Solar LLP,115,photovoltaic modules,2025-04-21,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:51000698,MNAL:L:M:51000698,MNAL,R-51000698,MNAL:M:M:51000698,Websol Energy System Limited,115,photovoltaic modules,2025-04-21,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:93009695,MNAL:L:M:93009695,MNAL,R-93009695,MNAL:M:M:93009695,Ankur Traders & Engineers Private Limited,115,photovoltaic modules,2025-04-21,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:93022209,MNAL:L:M:93022209,MNAL,R-93022209,MNAL:M:M:93022209,Fujiyama Power Systems Private Limited,115,photovoltaic modules,2025-04-21,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:72005940,MNAL:L:M:72005940,MNAL,R-72005940,MNAL:M:M:72005940,Aatmanirbhar Solar Pvt. Ltd.,115,photovoltaic modules,2025-04-21,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:62004626,MNAL:L:M:62004626,MNAL,R-62004626,MNAL:M:M:62004626,Emmvee Energy Private Limited,115,photovoltaic modules,2025-03-27,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:72012319,MNAL:L:M:72012319,MNAL,R-72012319,MNAL:M:M:72012319,Knack Energy Private Limited,115,photovoltaic modules,2025-04-21,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:71036293,MNAL:L:M:71036293,MNAL,R-71036293,MNAL:M:M:71036293,Rayon Illuminations Solar Solutions Private Limited,115,photovoltaic modules,2025-04-21,2025-04-21,first_bis_registration_per_row
+MNAL:O:M:62001074,MNAL:L:M:62001074,MNAL,R-62001074,MNAL:M:M:62001074,Emmvee Photovoltaic Power Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:51000590,MNAL:L:M:51000590,MNAL,R-51000590,MNAL:M:M:51000590,Sova Solar Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72002577,MNAL:L:M:72002577,MNAL,R-72002577,MNAL:M:M:72002577,Solex Energy Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:91003670,MNAL:L:M:91003670,MNAL,R-91003670,MNAL:M:M:91003670,Saatvik Green Energy Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:84002330,MNAL:L:M:84002330,MNAL,R-84002330,MNAL:M:M:84002330,Insolation Energy Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:83006041,MNAL:L:M:83006041,MNAL,R-83006041,MNAL:M:M:83006041,Gautam Solar Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72004570,MNAL:L:M:72004570,MNAL,R-72004570,MNAL:M:M:72004570,Pixon Green Energy Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:93007480,MNAL:L:M:93007480,MNAL,R-93007480,MNAL:M:M:93007480,Alpex Solar Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:61002070,MNAL:L:M:61002070,MNAL,R-61002070,MNAL:M:M:61002070,Vikram Solar Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:71013196,MNAL:L:M:71013196,MNAL,R-71013196,MNAL:M:M:71013196,Contendre Greenergy Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72002305,MNAL:L:M:72002305,MNAL,R-72002305,MNAL:M:M:72002305,Rayzon Solar Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72003417,MNAL:L:M:72003417,MNAL,R-72003417,MNAL:M:M:72003417,Kosol Energie Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:63002356,MNAL:L:M:63002356,MNAL,R-63002356,MNAL:M:M:63002356,Premier Energies Photovoltaic Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:63000922,MNAL:L:M:63000922,MNAL,R-63000922,MNAL:M:M:63000922,Sri Savitr Solar Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:93014680,MNAL:L:M:93014680,MNAL,R-93014680,MNAL:M:M:93014680,Bluebird Solar Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:84003077,MNAL:L:M:84003077,MNAL,R-84003077,MNAL:M:M:84003077,Rajasthan Electronics and Instruments Limited (REIL),115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72005630,MNAL:L:M:72005630,MNAL,R-72005630,MNAL:M:M:72005630,Sahaj Solar Private Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72005460,MNAL:L:M:72005460,MNAL,R-72005460,MNAL:M:M:72005460,Mundra Solar Energy Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72006149,MNAL:L:M:72006149,MNAL,R-72006149,MNAL:M:M:72006149,Goldi Sun Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72005762,MNAL:L:M:72005762,MNAL,R-72005762,MNAL:M:M:72005762,SUNBOND Energy Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:71023310,MNAL:L:M:71023310,MNAL,R-71023310,MNAL:M:M:71023310,Spark Solar Technologies Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:91008249,MNAL:L:M:91008249,MNAL,R-91008249,MNAL:M:M:91008249,Rhine Solar Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:97001058,MNAL:L:M:97001058,MNAL,R-97001058,MNAL:M:M:97001058,SAEL Solar Mfg Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72001791,MNAL:L:M:72001791,MNAL,R-72001791,MNAL:M:M:72001791,Australian Premium Solar (India) Pvt. Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72001805,MNAL:L:M:72001805,MNAL,R-72001805,MNAL:M:M:72001805,Goldi Solar Pvt Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:62001090,MNAL:L:M:62001090,MNAL,R-62001090,MNAL:M:M:62001090,Tata Power Renewable Energy Limited (Formerly M/s. Tata Power Solar Systems Ltd),115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:97001139,MNAL:L:M:97001139,MNAL,R-97001139,MNAL:M:M:97001139,Inter Solar Systems Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72002038,MNAL:L:M:72002038,MNAL,R-72002038,MNAL:M:M:72002038,Waaree Energies Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72009490,MNAL:L:M:72009490,MNAL,R-72009490,MNAL:M:M:72009490,Solberry Energy Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:63003719,MNAL:L:M:63003719,MNAL,R-63003719,MNAL:M:M:63003719,Premier Energies International Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72009466,MNAL:L:M:72009466,MNAL,R-72009466,MNAL:M:M:72009466,Total Solar Technologies Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:84004332,MNAL:L:M:84004332,MNAL,R-84004332,MNAL:M:M:84004332,Grew Energy Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:52000205,MNAL:L:M:52000205,MNAL,R-52000205,MNAL:M:M:52000205,AG Solar Urja Udyog,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:91014206,MNAL:L:M:91014206,MNAL,R-91014206,MNAL:M:M:91014206,HQ Lamps Manufacturing Co Pvt Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72009539,MNAL:L:M:72009539,MNAL,R-72009539,MNAL:M:M:72009539,Cosmic PV Power Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:62002585,MNAL:L:M:62002585,MNAL,R-62002585,MNAL:M:M:62002585,Tata Power Renewable Energy Limited (Formerly M/s. Tata Power Solar Systems Ltd),115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:71007650,MNAL:L:M:71007650,MNAL,R-71007650,MNAL:M:M:71007650,PV Power Technologies Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72002380,MNAL:L:M:72002380,MNAL,R-72002380,MNAL:M:M:72002380,Lubi Electronics,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:59000442,MNAL:L:M:59000442,MNAL,R-59000442,MNAL:M:M:59000442,Laxmi Solar Power System Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72010081,MNAL:L:M:72010081,MNAL,R-72010081,MNAL:M:M:72010081,Uratom Solar (India) Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72007269,MNAL:L:M:72007269,MNAL,R-72007269,MNAL:M:M:72007269,Powertrac Solar Pojects Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:91004529,MNAL:L:M:91004529,MNAL,R-91004529,MNAL:M:M:91004529,Sun N Sand Exim (India) Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:63004146,MNAL:L:M:63004146,MNAL,R-63004146,MNAL:M:M:63004146,Junna Solar Systems Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:84004898,MNAL:L:M:84004898,MNAL,R-84004898,MNAL:M:M:84004898,SAEL Solar P6 Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72010715,MNAL:L:M:72010715,MNAL,R-72010715,MNAL:M:M:72010715,Hexatron Industries Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:93032344,MNAL:L:M:93032344,MNAL,R-93032344,MNAL:M:M:93032344,Indosolar Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:63000795,MNAL:L:M:63000795,MNAL,R-63000795,MNAL:M:M:63000795,Visaka Industries Limited (ATUM Division),115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:93024279,MNAL:L:M:93024279,MNAL,R-93024279,MNAL:M:M:93024279,KLK Ventures Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:93023272,MNAL:L:M:93023272,MNAL,R-93023272,MNAL:M:M:93023272,Easy Photo Voltech Pvt. Ltd.,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:63000825,MNAL:L:M:63000825,MNAL,R-63000825,MNAL:M:M:63000825,Akshaya Solar Power (India) Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:84005282,MNAL:L:M:84005282,MNAL,R-84005282,MNAL:M:M:84005282,MKU Holdings Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:72011657,MNAL:L:M:72011657,MNAL,R-72011657,MNAL:M:M:72011657,Navitas Solar Private Limited,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:M:61005258,MNAL:L:M:61005258,MNAL,R-61005258,MNAL:M:M:61005258,Axitec Energy India Pvt Ltd,115,photovoltaic modules,2025-03-27,2025-03-27,first_bis_registration_per_row
+MNAL:O:C:gopin,MNAL:L:C:gopin,MNAL,MNAL:II:15:1,MNAL:M:C:gopin,Gopin Semicon Private Limited,115,photovoltaic cells,2026-10-08,2026-11-26,reviewed_manufacturer_unit_and_address
+MNAL:O:C:reliance,MNAL:L:C:reliance,MNAL,MNAL:II:14:1,MNAL:M:C:reliance,Reliance Industries Limited,115,photovoltaic cells,2026-04-13,2026-11-06,reviewed_manufacturer_unit_and_address
+MNAL:O:C:grew,MNAL:L:C:grew,MNAL,MNAL:II:13:1,MNAL:M:C:grew,Grew Energy Private Limited,115,photovoltaic cells,2026-10-28,2026-10-28,reviewed_manufacturer_unit_and_address
+MNAL:O:C:ampin,MNAL:L:C:ampin,MNAL,MNAL:II:13:2,MNAL:M:C:ampin,Ampin Solar One Private Limited,115,photovoltaic cells,2026-10-28,2026-10-28,reviewed_manufacturer_unit_and_address
+MNAL:O:C:avaada,MNAL:L:C:avaada,MNAL,MNAL:II:13:3,MNAL:M:C:avaada,Avaada Electro Limited,115,photovoltaic cells,2026-07-22,2026-10-28,reviewed_manufacturer_unit_and_address
+MNAL:O:C:premier_pv,MNAL:L:C:premier_pv,MNAL,MNAL:II:11:1,MNAL:M:C:premier_pv,Premier Energies Photovoltaic Private Limited,115,photovoltaic cells,2025-07-31,2026-10-05,reviewed_manufacturer_unit_and_address
+MNAL:O:C:jupiter_iv,MNAL:L:C:jupiter_iv,MNAL,MNAL:II:10:1,MNAL:M:C:jupiter_iv,Jupiter Solartech Private Limited,115,photovoltaic cells,2026-09-28,2026-09-28,reviewed_manufacturer_unit_and_address
+MNAL:O:C:renewsys,MNAL:L:C:renewsys,MNAL,MNAL:II:10:2,MNAL:M:C:renewsys,Renewsys India Pvt. Ltd.,115,photovoltaic cells,2026-04-30,2026-09-28,reviewed_manufacturer_unit_and_address
+MNAL:O:C:waaree,MNAL:L:C:waaree,MNAL,MNAL:II:9:1,MNAL:M:C:waaree,Waaree Energies Limited,115,photovoltaic cells,2025-12-15,2026-08-21,reviewed_manufacturer_unit_and_address
+MNAL:O:C:emmvee,MNAL:L:C:emmvee,MNAL,MNAL:II:9:2,MNAL:M:C:emmvee,EMMVEE Energy Private Limited,115,photovoltaic cells,2025-07-31,2026-08-21,reviewed_manufacturer_unit_and_address
+MNAL:O:C:fujiyama,MNAL:L:C:fujiyama,MNAL,MNAL:II:8:1,MNAL:M:C:fujiyama,Fujiyama Power Systems Limited,115,photovoltaic cells,2026-02-13,2026-07-22,reviewed_manufacturer_unit_and_address
+MNAL:O:C:jupiter_iii,MNAL:L:C:jupiter_iii,MNAL,MNAL:II:6:2,MNAL:M:C:jupiter_iii,Jupiter Solartech Private Limited,115,photovoltaic cells,2026-04-13,2026-04-13,reviewed_manufacturer_unit_and_address
+MNAL:O:C:websol,MNAL:L:C:websol,MNAL,MNAL:II:6:3,MNAL:M:C:websol,Websol Energy System Limited,115,photovoltaic cells,2025-11-24,2026-04-13,reviewed_manufacturer_unit_and_address
+MNAL:O:C:evervolt,MNAL:L:C:evervolt,MNAL,MNAL:II:4:1,MNAL:M:C:evervolt,Evervolt Solar Technology India Pvt. Ltd.,115,photovoltaic cells,2026-02-05,2026-02-05,reviewed_manufacturer_unit_and_address
+MNAL:O:C:mundra_pv,MNAL:L:C:mundra_pv,MNAL,MNAL:II:4:2,MNAL:M:C:mundra_pv,Mundra Solar PV Limited,115,photovoltaic cells,2025-07-31,2026-02-05,reviewed_manufacturer_unit_and_address
+MNAL:O:C:fs,MNAL:L:C:fs,MNAL,MNAL:II:4:4,MNAL:M:C:fs,FS India Solar Ventures Private Limited,115,photovoltaic cells,2025-07-31,2026-02-05,reviewed_manufacturer_unit_and_address
+MNAL:O:C:tpsolar,MNAL:L:C:tpsolar,MNAL,MNAL:II:1:1,MNAL:M:C:tpsolar,TP Solar Ltd.,115,photovoltaic cells,2025-09-23,2025-09-23,reviewed_manufacturer_unit_and_address
+MNAL:O:C:tata,MNAL:L:C:tata,MNAL,MNAL:II:1:2,MNAL:M:C:tata,Tata Power Renewable Energy Limited,115,photovoltaic cells,2025-09-23,2025-09-23,reviewed_manufacturer_unit_and_address
+MNAL:O:C:premier_int,MNAL:L:C:premier_int,MNAL,MNAL:II:0:3,MNAL:M:C:premier_int,Premier Energies International Pvt Ltd,115,photovoltaic cells,2025-07-31,2025-07-31,reviewed_manufacturer_unit_and_address
+MNAL:O:C:mundra_energy,MNAL:L:C:mundra_energy,MNAL,MNAL:II:0:4,MNAL:M:C:mundra_energy,Mundra Solar Energy Limited,115,photovoltaic cells,2025-07-31,2025-07-31,reviewed_manufacturer_unit_and_address
+MNAL:O:C:renew,MNAL:L:C:renew,MNAL,MNAL:II:0:6,MNAL:M:C:renew,ReNew Photovoltaics Pvt Ltd,115,photovoltaic cells,2025-07-31,2025-07-31,reviewed_manufacturer_unit_and_address
+MNAL:O:C:jupiter_i,MNAL:L:C:jupiter_i,MNAL,MNAL:II:0:7,MNAL:M:C:jupiter_i,Jupiter International Limited (Unit 1),115,photovoltaic cells,2025-07-31,2025-07-31,reviewed_manufacturer_unit_and_address
+MNAL:O:C:jupiter_ii,MNAL:L:C:jupiter_ii,MNAL,MNAL:II:0:8,MNAL:M:C:jupiter_ii,Jupiter International Limited (Unit 2),115,photovoltaic cells,2025-07-31,2025-07-31,reviewed_manufacturer_unit_and_address

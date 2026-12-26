@@ -1,0 +1,161 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+MNAL:M:M:72013790,MNAL,MNAL:I:52:1,Army Solar Energy Pvt Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:72011754,MNAL,MNAL:I:52:2,Asote Solutions Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:62002976,MNAL,MNAL:I:52:3,Emmvee Photovoltaic Power Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:62006050,MNAL,MNAL:I:52:4,Emmvee Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:62006025,MNAL,MNAL:I:52:5,Sudhanva Industries - Unit 2,IN,listed_manufacturer_at_unit
+MNAL:M:M:63005711,MNAL,MNAL:I:52:6,Junna Solar Systems Limited Unit - III,IN,listed_manufacturer_at_unit
+MNAL:M:M:91017728,MNAL,MNAL:I:52:7,Loom Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93032417,MNAL,MNAL:I:52:8,BVG INDIA LIMITED,IN,listed_manufacturer_at_unit
+MNAL:M:M:72015660,MNAL,MNAL:I:52:9,Sunlight Infra Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:91021903,MNAL,MNAL:I:52:10,SSSV Textile Industries,IN,listed_manufacturer_at_unit
+MNAL:M:M:83011410,MNAL,MNAL:I:52:11,Luminous Power Technologies Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:71045160,MNAL,MNAL:I:52:12,Renewsys India Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72015253,MNAL,MNAL:I:52:13,Silver Consumer Electricals Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72015911,MNAL,MNAL:I:52:14,Unique Sun Power Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93030724,MNAL,MNAL:I:52:15,Avaada Electro Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72012343,MNAL,MNAL:I:52:16,Macwin Solar Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:59000710,MNAL,MNAL:I:52:17,Levant Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72016268,MNAL,MNAL:I:52:18,Sunfina Solar LLP,IN,listed_manufacturer_at_unit
+MNAL:M:M:72016527,MNAL,MNAL:I:52:19,GB Solar Technologies Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72015539,MNAL,MNAL:I:52:20,Hanu Green Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72012661,MNAL,MNAL:I:41:1,Arkalight Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:91017639,MNAL,MNAL:I:41:2,MKTEK Solpower India Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72012360,MNAL,MNAL:I:41:3,Onix-Tech Renewable Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72008532,MNAL,MNAL:I:41:4,Mundra Solar PV Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72006165,MNAL,MNAL:I:41:5,Credence Solar Panels Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:61004316,MNAL,MNAL:I:41:6,FS India Solar Ventures Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72009903,MNAL,MNAL:I:41:7,ReNew Photovoltaics Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:66003000,MNAL,MNAL:I:41:8,Indosol Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72012432,MNAL,MNAL:I:41:9,Avco Power Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72011339,MNAL,MNAL:I:41:10,Northgreen Energy Pvt Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005886,MNAL,MNAL:I:41:11,"Ganesh Green Bharat Limited, Mehsna, Gujarat",IN,listed_manufacturer_at_unit
+MNAL:M:M:93017612,MNAL,MNAL:I:41:12,"Integrated Batteries India Pvt Ltd, Greater Noida, Uttar Pradesh",IN,listed_manufacturer_at_unit
+MNAL:M:M:71012220,MNAL,MNAL:I:41:13,"ECE (India) Energies Pvt. Ltd, Amravati, Maharashtra",IN,listed_manufacturer_at_unit
+MNAL:M:M:71010499,MNAL,MNAL:I:41:15,Novasys Greenergy Limited (Formerly known as M/s. Novasys Greenergy Private Limited),IN,listed_manufacturer_at_unit
+MNAL:M:M:72001929,MNAL,MNAL:I:41:17,Citizen Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72001775,MNAL,MNAL:I:41:18,Redren Energy Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:51000566,MNAL,MNAL:I:41:19,Vikram Solar Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:51001686,MNAL,MNAL:I:41:20,H R Solar Solution Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:91017981,MNAL,MNAL:I:41:21,Saatvik Solar Industries Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93006483,MNAL,MNAL:I:41:22,Matri Shree Techno Industries,IN,listed_manufacturer_at_unit
+MNAL:M:M:58000140,MNAL,MNAL:I:41:23,Abhishek Solar Industries Private Limited Unit II,IN,listed_manufacturer_at_unit
+MNAL:M:M:72012467,MNAL,MNAL:I:41:24,Goldi Sun Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93005959,MNAL,MNAL:I:40:1,Jakson Engineers Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:62005509,MNAL,MNAL:I:40:2,Nithin Sai Renewables Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:62001708,MNAL,MNAL:I:40:3,Orb Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:71039837,MNAL,MNAL:I:40:4,Worldone Energies Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72001848,MNAL,MNAL:I:40:5,Pahal Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:61004146,MNAL,MNAL:I:40:6,TP Solar Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:61003433,MNAL,MNAL:I:40:8,Swelect HHV Solar Photovoltaics Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:71040312,MNAL,MNAL:I:39:1,Avaada Electro Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005681,MNAL,MNAL:I:39:2,SASA Energy LLP,IN,listed_manufacturer_at_unit
+MNAL:M:M:72011452,MNAL,MNAL:I:39:3,Reliance Industries Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:71013536,MNAL,MNAL:I:38:1,Agrawal Renewable Energy Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:84003778,MNAL,MNAL:I:38:2,ReNew Photovoltaics Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:91013935,MNAL,MNAL:I:38:3,Oswal Solar Structure Pvt Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005550,MNAL,MNAL:I:38:4,Unique Sun Power LLP,IN,listed_manufacturer_at_unit
+MNAL:M:M:84003549,MNAL,MNAL:I:38:5,Insolation Green Energy Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:72003140,MNAL,MNAL:I:38:7,Navitas Green Solutions Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:53000221,MNAL,MNAL:I:38:10,SAN Energy and Solution,IN,listed_manufacturer_at_unit
+MNAL:M:M:52000175,MNAL,MNAL:I:38:11,Surya International Enterprise Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72008125,MNAL,MNAL:I:38:13,Solex Energy Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:83011754,MNAL,MNAL:I:38:15,Pravanya Solar India Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:63000760,MNAL,MNAL:I:38:16,Renewsys India Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:63004740,MNAL,MNAL:I:38:17,Premier Energies Global Environment (P) Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93011576,MNAL,MNAL:I:38:18,ADM Solar Power & Infrastructure Pvt Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72002119,MNAL,MNAL:I:38:19,Green Brilliance Renewable Energy LLP,IN,listed_manufacturer_at_unit
+MNAL:M:M:91017574,MNAL,MNAL:I:38:21,Gautam Solar Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72012700,MNAL,MNAL:I:38:22,Contendre Greenergy Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:93035440,MNAL,MNAL:I:38:23,Nextbrio Industries Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72006793,MNAL,MNAL:I:38:25,Amrut Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005533,MNAL,MNAL:I:38:26,Waaree Energies Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72003085,MNAL,MNAL:I:38:27,Waaree Energies Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72003379,MNAL,MNAL:I:37:2,Raajratna Ventures Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:71018970,MNAL,MNAL:I:37:3,Renewsys India Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:59000140,MNAL,MNAL:I:37:4,Icon Solar En Power Technologies Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72011258,MNAL,MNAL:I:37:6,FS Green Energies Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005800,MNAL,MNAL:I:37:8,Sunify Solar LLP,IN,listed_manufacturer_at_unit
+MNAL:M:M:51000698,MNAL,MNAL:I:37:9,Websol Energy System Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93009695,MNAL,MNAL:I:37:10,Ankur Traders & Engineers Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93022209,MNAL,MNAL:I:37:11,Fujiyama Power Systems Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005940,MNAL,MNAL:I:37:12,Aatmanirbhar Solar Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:62004626,MNAL,MNAL:I:37:13,Emmvee Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72012319,MNAL,MNAL:I:37:16,Knack Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:71036293,MNAL,MNAL:I:37:18,Rayon Illuminations Solar Solutions Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:62001074,MNAL,MNAL:I:36:1,Emmvee Photovoltaic Power Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:51000590,MNAL,MNAL:I:36:2,Sova Solar Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72002577,MNAL,MNAL:I:36:3,Solex Energy Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:91003670,MNAL,MNAL:I:36:4,Saatvik Green Energy Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:84002330,MNAL,MNAL:I:36:7,Insolation Energy Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:83006041,MNAL,MNAL:I:36:8,Gautam Solar Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72004570,MNAL,MNAL:I:36:11,Pixon Green Energy Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:93007480,MNAL,MNAL:I:36:12,Alpex Solar Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:61002070,MNAL,MNAL:I:36:13,Vikram Solar Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:71013196,MNAL,MNAL:I:36:14,Contendre Greenergy Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72002305,MNAL,MNAL:I:36:16,Rayzon Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72003417,MNAL,MNAL:I:36:17,Kosol Energie Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:63002356,MNAL,MNAL:I:36:20,Premier Energies Photovoltaic Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:63000922,MNAL,MNAL:I:36:21,Sri Savitr Solar Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:93014680,MNAL,MNAL:I:36:22,Bluebird Solar Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:84003077,MNAL,MNAL:I:36:23,Rajasthan Electronics and Instruments Limited (REIL),IN,listed_manufacturer_at_unit
+MNAL:M:M:72005630,MNAL,MNAL:I:36:24,Sahaj Solar Private Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005460,MNAL,MNAL:I:36:26,Mundra Solar Energy Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:72006149,MNAL,MNAL:I:36:29,Goldi Sun Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72005762,MNAL,MNAL:I:36:31,SUNBOND Energy Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:71023310,MNAL,MNAL:I:36:35,Spark Solar Technologies Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:91008249,MNAL,MNAL:I:36:36,Rhine Solar Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:97001058,MNAL,MNAL:I:36:38,SAEL Solar Mfg Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72001791,MNAL,MNAL:I:36:40,Australian Premium Solar (India) Pvt. Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:M:72001805,MNAL,MNAL:I:36:43,Goldi Solar Pvt Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:62001090,MNAL,MNAL:I:36:44,Tata Power Renewable Energy Limited (Formerly M/s. Tata Power Solar Systems Ltd),IN,listed_manufacturer_at_unit
+MNAL:M:M:97001139,MNAL,MNAL:I:36:46,Inter Solar Systems Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72002038,MNAL,MNAL:I:36:51,Waaree Energies Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72009490,MNAL,MNAL:I:36:55,Solberry Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:63003719,MNAL,MNAL:I:36:56,Premier Energies International Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72009466,MNAL,MNAL:I:36:57,Total Solar Technologies Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:84004332,MNAL,MNAL:I:36:60,Grew Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:52000205,MNAL,MNAL:I:36:61,AG Solar Urja Udyog,IN,listed_manufacturer_at_unit
+MNAL:M:M:91014206,MNAL,MNAL:I:36:65,HQ Lamps Manufacturing Co Pvt Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72009539,MNAL,MNAL:I:36:67,Cosmic PV Power Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:62002585,MNAL,MNAL:I:36:69,Tata Power Renewable Energy Limited (Formerly M/s. Tata Power Solar Systems Ltd),IN,listed_manufacturer_at_unit
+MNAL:M:M:71007650,MNAL,MNAL:I:36:70,PV Power Technologies Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72002380,MNAL,MNAL:I:36:72,Lubi Electronics,IN,listed_manufacturer_at_unit
+MNAL:M:M:59000442,MNAL,MNAL:I:36:74,Laxmi Solar Power System Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72010081,MNAL,MNAL:I:36:75,Uratom Solar (India) Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72007269,MNAL,MNAL:I:36:76,Powertrac Solar Pojects Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:91004529,MNAL,MNAL:I:36:77,Sun N Sand Exim (India) Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:63004146,MNAL,MNAL:I:36:78,Junna Solar Systems Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:84004898,MNAL,MNAL:I:36:79,SAEL Solar P6 Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:72010715,MNAL,MNAL:I:36:81,Hexatron Industries Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:93032344,MNAL,MNAL:I:36:82,Indosolar Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:63000795,MNAL,MNAL:I:36:83,Visaka Industries Limited (ATUM Division),IN,listed_manufacturer_at_unit
+MNAL:M:M:93024279,MNAL,MNAL:I:36:85,KLK Ventures Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:93023272,MNAL,MNAL:I:36:87,Easy Photo Voltech Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:M:63000825,MNAL,MNAL:I:36:88,Akshaya Solar Power (India) Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:84005282,MNAL,MNAL:I:36:90,MKU Holdings Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:72011657,MNAL,MNAL:I:36:91,Navitas Solar Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:M:61005258,MNAL,MNAL:I:36:93,Axitec Energy India Pvt Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:C:gopin,MNAL,MNAL:II:15:1,Gopin Semicon Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:reliance,MNAL,MNAL:II:14:1,Reliance Industries Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:grew,MNAL,MNAL:II:13:1,Grew Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:ampin,MNAL,MNAL:II:13:2,Ampin Solar One Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:avaada,MNAL,MNAL:II:13:3,Avaada Electro Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:premier_pv,MNAL,MNAL:II:11:1,Premier Energies Photovoltaic Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:jupiter_iv,MNAL,MNAL:II:10:1,Jupiter Solartech Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:renewsys,MNAL,MNAL:II:10:2,Renewsys India Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:C:waaree,MNAL,MNAL:II:9:1,Waaree Energies Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:emmvee,MNAL,MNAL:II:9:2,EMMVEE Energy Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:fujiyama,MNAL,MNAL:II:8:1,Fujiyama Power Systems Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:jupiter_iii,MNAL,MNAL:II:6:2,Jupiter Solartech Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:websol,MNAL,MNAL:II:6:3,Websol Energy System Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:evervolt,MNAL,MNAL:II:4:1,Evervolt Solar Technology India Pvt. Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:C:mundra_pv,MNAL,MNAL:II:4:2,Mundra Solar PV Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:fs,MNAL,MNAL:II:4:4,FS India Solar Ventures Private Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:tpsolar,MNAL,MNAL:II:1:1,TP Solar Ltd.,IN,listed_manufacturer_at_unit
+MNAL:M:C:tata,MNAL,MNAL:II:1:2,Tata Power Renewable Energy Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:premier_int,MNAL,MNAL:II:0:3,Premier Energies International Pvt Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:C:mundra_energy,MNAL,MNAL:II:0:4,Mundra Solar Energy Limited,IN,listed_manufacturer_at_unit
+MNAL:M:C:renew,MNAL,MNAL:II:0:6,ReNew Photovoltaics Pvt Ltd,IN,listed_manufacturer_at_unit
+MNAL:M:C:jupiter_i,MNAL,MNAL:II:0:7,Jupiter International Limited (Unit 1),IN,listed_manufacturer_at_unit
+MNAL:M:C:jupiter_ii,MNAL,MNAL:II:0:8,Jupiter International Limited (Unit 2),IN,listed_manufacturer_at_unit

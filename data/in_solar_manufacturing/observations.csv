@@ -1,0 +1,227 @@
+observation_id,operation_id,site_id,observed_at,observation_type,status,industry_code,name_at_observation,source_id,evidence
+MNAL:I:52:1,MNAL:O:M:72013790,MNAL:L:M:72013790,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Army Solar Energy Pvt Ltd,MNAL:I:52:1,MNRE_ALMM_I/52
+MNAL:I:36:89,MNAL:O:M:72011754,MNAL:L:M:72011754,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Asote Solutions Private Limited,MNAL:I:36:89,MNRE_ALMM_I/36
+MNAL:I:52:2,MNAL:O:M:72011754,MNAL:L:M:72011754,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Asote Solutions Private Limited,MNAL:I:52:2,MNRE_ALMM_I/52
+MNAL:I:36:32,MNAL:O:M:62002976,MNAL:L:M:62002976,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Emmvee Photovoltaic Power Private Limited,MNAL:I:36:32,MNRE_ALMM_I/36
+MNAL:I:37:14,MNAL:O:M:62002976,MNAL:L:M:62002976,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Emmvee Photovoltaic Power Private Limited,MNAL:I:37:14,MNRE_ALMM_I/37
+MNAL:I:52:3,MNAL:O:M:62002976,MNAL:L:M:62002976,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Emmvee Photovoltaic Power Limited,MNAL:I:52:3,MNRE_ALMM_I/52
+MNAL:I:52:4,MNAL:O:M:62006050,MNAL:L:M:62006050,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Emmvee Energy Private Limited,MNAL:I:52:4,MNRE_ALMM_I/52
+MNAL:I:52:5,MNAL:O:M:62006025,MNAL:L:M:62006025,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Sudhanva Industries - Unit 2,MNAL:I:52:5,MNRE_ALMM_I/52
+MNAL:I:52:6,MNAL:O:M:63005711,MNAL:L:M:63005711,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Junna Solar Systems Limited Unit - III,MNAL:I:52:6,MNRE_ALMM_I/52
+MNAL:I:37:17,MNAL:O:M:91017728,MNAL:L:M:91017728,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Loom Solar Private Limited,MNAL:I:37:17,MNRE_ALMM_I/37
+MNAL:I:52:7,MNAL:O:M:91017728,MNAL:L:M:91017728,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Loom Solar Private Limited,MNAL:I:52:7,MNRE_ALMM_I/52
+MNAL:I:36:84,MNAL:O:M:93032417,MNAL:L:M:93032417,2025-03-27,listed_equipment_manufacturing_unit,listed,115,BVG India Limited,MNAL:I:36:84,MNRE_ALMM_I/36
+MNAL:I:52:8,MNAL:O:M:93032417,MNAL:L:M:93032417,2026-11-27,listed_equipment_manufacturing_unit,listed,115,BVG INDIA LIMITED,MNAL:I:52:8,MNRE_ALMM_I/52
+MNAL:I:52:9,MNAL:O:M:72015660,MNAL:L:M:72015660,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Sunlight Infra Energy Private Limited,MNAL:I:52:9,MNRE_ALMM_I/52
+MNAL:I:52:10,MNAL:O:M:91021903,MNAL:L:M:91021903,2026-11-27,listed_equipment_manufacturing_unit,listed,115,SSSV Textile Industries,MNAL:I:52:10,MNRE_ALMM_I/52
+MNAL:I:36:68,MNAL:O:M:83011410,MNAL:L:M:83011410,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Luminous Power Technologies Pvt. Ltd.,MNAL:I:36:68,MNRE_ALMM_I/36
+MNAL:I:38:24,MNAL:O:M:83011410,MNAL:L:M:83011410,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Luminous Power Technologies Pvt. Ltd.,MNAL:I:38:24,MNRE_ALMM_I/38
+MNAL:I:52:11,MNAL:O:M:83011410,MNAL:L:M:83011410,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Luminous Power Technologies Private Limited,MNAL:I:52:11,MNRE_ALMM_I/52
+MNAL:I:52:12,MNAL:O:M:71045160,MNAL:L:M:71045160,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Renewsys India Pvt. Ltd.,MNAL:I:52:12,MNRE_ALMM_I/52
+MNAL:I:52:13,MNAL:O:M:72015253,MNAL:L:M:72015253,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Silver Consumer Electricals Limited,MNAL:I:52:13,MNRE_ALMM_I/52
+MNAL:I:52:14,MNAL:O:M:72015911,MNAL:L:M:72015911,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Unique Sun Power Private Limited,MNAL:I:52:14,MNRE_ALMM_I/52
+MNAL:I:36:73,MNAL:O:M:93030724,MNAL:L:M:93030724,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Avaada Electro Private Limited,MNAL:I:36:73,MNRE_ALMM_I/36
+MNAL:I:41:16,MNAL:O:M:93030724,MNAL:L:M:93030724,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Avaada Electro Private Limited,MNAL:I:41:16,MNRE_ALMM_I/41
+MNAL:I:52:15,MNAL:O:M:93030724,MNAL:L:M:93030724,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Avaada Electro Limited,MNAL:I:52:15,MNRE_ALMM_I/52
+MNAL:I:52:16,MNAL:O:M:72012343,MNAL:L:M:72012343,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Macwin Solar Energy Private Limited,MNAL:I:52:16,MNRE_ALMM_I/52
+MNAL:I:52:17,MNAL:O:M:59000710,MNAL:L:M:59000710,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Levant Solar Private Limited,MNAL:I:52:17,MNRE_ALMM_I/52
+MNAL:I:52:18,MNAL:O:M:72016268,MNAL:L:M:72016268,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Sunfina Solar LLP,MNAL:I:52:18,MNRE_ALMM_I/52
+MNAL:I:52:19,MNAL:O:M:72016527,MNAL:L:M:72016527,2026-11-27,listed_equipment_manufacturing_unit,listed,115,GB Solar Technologies Private Limited,MNAL:I:52:19,MNRE_ALMM_I/52
+MNAL:I:52:20,MNAL:O:M:72015539,MNAL:L:M:72015539,2026-11-27,listed_equipment_manufacturing_unit,listed,115,Hanu Green Energy Private Limited,MNAL:I:52:20,MNRE_ALMM_I/52
+MNAL:I:41:1,MNAL:O:M:72012661,MNAL:L:M:72012661,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Arkalight Solar Private Limited,MNAL:I:41:1,MNRE_ALMM_I/41
+MNAL:I:41:2,MNAL:O:M:91017639,MNAL:L:M:91017639,2025-08-13,listed_equipment_manufacturing_unit,listed,115,MKTEK Solpower India Private Limited,MNAL:I:41:2,MNRE_ALMM_I/41
+MNAL:I:41:3,MNAL:O:M:72012360,MNAL:L:M:72012360,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Onix-Tech Renewable Private Limited,MNAL:I:41:3,MNRE_ALMM_I/41
+MNAL:I:36:52,MNAL:O:M:72008532,MNAL:L:M:72008532,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Mundra Solar PV Limited,MNAL:I:36:52,MNRE_ALMM_I/36
+MNAL:I:41:4,MNAL:O:M:72008532,MNAL:L:M:72008532,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Mundra Solar PV Limited,MNAL:I:41:4,MNRE_ALMM_I/41
+MNAL:I:37:7,MNAL:O:M:72006165,MNAL:L:M:72006165,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Credence Solar Panels Private Limited,MNAL:I:37:7,MNRE_ALMM_I/37
+MNAL:I:41:5,MNAL:O:M:72006165,MNAL:L:M:72006165,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Credence Solar Panels Private Limited,MNAL:I:41:5,MNRE_ALMM_I/41
+MNAL:I:36:62,MNAL:O:M:61004316,MNAL:L:M:61004316,2025-03-27,listed_equipment_manufacturing_unit,listed,115,FS India Solar Ventures Private Limited,MNAL:I:36:62,MNRE_ALMM_I/36
+MNAL:I:41:6,MNAL:O:M:61004316,MNAL:L:M:61004316,2025-08-13,listed_equipment_manufacturing_unit,listed,115,FS India Solar Ventures Private Limited,MNAL:I:41:6,MNRE_ALMM_I/41
+MNAL:I:36:59,MNAL:O:M:72009903,MNAL:L:M:72009903,2025-03-27,listed_equipment_manufacturing_unit,listed,115,ReNew Photovoltaics Private Limited,MNAL:I:36:59,MNRE_ALMM_I/36
+MNAL:I:38:9,MNAL:O:M:72009903,MNAL:L:M:72009903,2025-05-21,listed_equipment_manufacturing_unit,listed,115,ReNew Photovoltaics Private Limited,MNAL:I:38:9,MNRE_ALMM_I/38
+MNAL:I:41:7,MNAL:O:M:72009903,MNAL:L:M:72009903,2025-08-13,listed_equipment_manufacturing_unit,listed,115,ReNew Photovoltaics Private Limited,MNAL:I:41:7,MNRE_ALMM_I/41
+MNAL:I:38:12,MNAL:O:M:66003000,MNAL:L:M:66003000,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Indosol Solar Private Limited,MNAL:I:38:12,MNRE_ALMM_I/38
+MNAL:I:41:8,MNAL:O:M:66003000,MNAL:L:M:66003000,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Indosol Solar Private Limited,MNAL:I:41:8,MNRE_ALMM_I/41
+MNAL:I:41:9,MNAL:O:M:72012432,MNAL:L:M:72012432,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Avco Power Private Limited,MNAL:I:41:9,MNRE_ALMM_I/41
+MNAL:I:41:10,MNAL:O:M:72011339,MNAL:L:M:72011339,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Northgreen Energy Pvt Ltd,MNAL:I:41:10,MNRE_ALMM_I/41
+MNAL:I:36:33,MNAL:O:M:72005886,MNAL:L:M:72005886,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Ganesh Green Bharat Limited (Formaly Known as M/s. Ganesh Electrical Pvt. Ltd.),MNAL:I:36:33,MNRE_ALMM_I/36
+MNAL:I:41:11,MNAL:O:M:72005886,MNAL:L:M:72005886,2025-08-13,listed_equipment_manufacturing_unit,listed,115,"Ganesh Green Bharat Limited, Mehsna, Gujarat",MNAL:I:41:11,MNRE_ALMM_I/41
+MNAL:I:36:58,MNAL:O:M:93017612,MNAL:L:M:93017612,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Integrated Batteries India Pvt Ltd,MNAL:I:36:58,MNRE_ALMM_I/36
+MNAL:I:38:6,MNAL:O:M:93017612,MNAL:L:M:93017612,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Integrated Batteries India Pvt Ltd,MNAL:I:38:6,MNRE_ALMM_I/38
+MNAL:I:41:12,MNAL:O:M:93017612,MNAL:L:M:93017612,2025-08-13,listed_equipment_manufacturing_unit,listed,115,"Integrated Batteries India Pvt Ltd, Greater Noida, Uttar Pradesh",MNAL:I:41:12,MNRE_ALMM_I/41
+MNAL:I:36:15,MNAL:O:M:71012220,MNAL:L:M:71012220,2025-03-27,listed_equipment_manufacturing_unit,listed,115,ECE (India) Energies Pvt. Ltd.,MNAL:I:36:15,MNRE_ALMM_I/36
+MNAL:I:41:13,MNAL:O:M:71012220,MNAL:L:M:71012220,2025-08-13,listed_equipment_manufacturing_unit,listed,115,"ECE (India) Energies Pvt. Ltd, Amravati, Maharashtra",MNAL:I:41:13,MNRE_ALMM_I/41
+MNAL:I:36:9,MNAL:O:M:71010499,MNAL:L:M:71010499,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Novasys Greenergy Pvt. Ltd,MNAL:I:36:9,MNRE_ALMM_I/36
+MNAL:I:41:15,MNAL:O:M:71010499,MNAL:L:M:71010499,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Novasys Greenergy Limited (Formerly known as M/s. Novasys Greenergy Private Limited),MNAL:I:41:15,MNRE_ALMM_I/41
+MNAL:I:36:18,MNAL:O:M:72001929,MNAL:L:M:72001929,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Citizen Solar Pvt. Ltd.,MNAL:I:36:18,MNRE_ALMM_I/36
+MNAL:I:41:17,MNAL:O:M:72001929,MNAL:L:M:72001929,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Citizen Solar Private Limited,MNAL:I:41:17,MNRE_ALMM_I/41
+MNAL:I:36:19,MNAL:O:M:72001775,MNAL:L:M:72001775,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Redren Energy Pvt. Ltd,MNAL:I:36:19,MNRE_ALMM_I/36
+MNAL:I:37:1,MNAL:O:M:72001775,MNAL:L:M:72001775,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Redren Energy Pvt. Ltd,MNAL:I:37:1,MNRE_ALMM_I/37
+MNAL:I:41:18,MNAL:O:M:72001775,MNAL:L:M:72001775,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Redren Energy Pvt. Ltd,MNAL:I:41:18,MNRE_ALMM_I/41
+MNAL:I:36:53,MNAL:O:M:51000566,MNAL:L:M:51000566,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Vikram Solar Ltd.,MNAL:I:36:53,MNRE_ALMM_I/36
+MNAL:I:41:19,MNAL:O:M:51000566,MNAL:L:M:51000566,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Vikram Solar Ltd.,MNAL:I:41:19,MNRE_ALMM_I/41
+MNAL:I:36:34,MNAL:O:M:51001686,MNAL:L:M:51001686,2025-03-27,listed_equipment_manufacturing_unit,listed,115,H R Solar Solution Private Limited,MNAL:I:36:34,MNRE_ALMM_I/36
+MNAL:I:41:20,MNAL:O:M:51001686,MNAL:L:M:51001686,2025-08-13,listed_equipment_manufacturing_unit,listed,115,H R Solar Solution Private Limited,MNAL:I:41:20,MNRE_ALMM_I/41
+MNAL:I:41:21,MNAL:O:M:91017981,MNAL:L:M:91017981,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Saatvik Solar Industries Private Limited,MNAL:I:41:21,MNRE_ALMM_I/41
+MNAL:I:41:22,MNAL:O:M:93006483,MNAL:L:M:93006483,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Matri Shree Techno Industries,MNAL:I:41:22,MNRE_ALMM_I/41
+MNAL:I:36:48,MNAL:O:M:58000140,MNAL:L:M:58000140,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Abhishek Solar Industries Private Limited Unit II,MNAL:I:36:48,MNRE_ALMM_I/36
+MNAL:I:41:23,MNAL:O:M:58000140,MNAL:L:M:58000140,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Abhishek Solar Industries Private Limited Unit II,MNAL:I:41:23,MNRE_ALMM_I/41
+MNAL:I:36:92,MNAL:O:M:72012467,MNAL:L:M:72012467,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Goldi Sun Private Limited,MNAL:I:36:92,MNRE_ALMM_I/36
+MNAL:I:38:20,MNAL:O:M:72012467,MNAL:L:M:72012467,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Goldi Sun Private Limited,MNAL:I:38:20,MNRE_ALMM_I/38
+MNAL:I:41:24,MNAL:O:M:72012467,MNAL:L:M:72012467,2025-08-13,listed_equipment_manufacturing_unit,listed,115,Goldi Sun Private Limited,MNAL:I:41:24,MNRE_ALMM_I/41
+MNAL:I:36:6,MNAL:O:M:93005959,MNAL:L:M:93005959,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Jakson Engineers Ltd.,MNAL:I:36:6,MNRE_ALMM_I/36
+MNAL:I:40:1,MNAL:O:M:93005959,MNAL:L:M:93005959,2025-06-30,listed_equipment_manufacturing_unit,listed,115,Jakson Engineers Ltd.,MNAL:I:40:1,MNRE_ALMM_I/40
+MNAL:I:40:2,MNAL:O:M:62005509,MNAL:L:M:62005509,2025-06-30,listed_equipment_manufacturing_unit,listed,115,Nithin Sai Renewables Private Limited,MNAL:I:40:2,MNRE_ALMM_I/40
+MNAL:I:36:41,MNAL:O:M:62001708,MNAL:L:M:62001708,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Orb Energy Private Limited,MNAL:I:36:41,MNRE_ALMM_I/36
+MNAL:I:40:3,MNAL:O:M:62001708,MNAL:L:M:62001708,2025-06-30,listed_equipment_manufacturing_unit,listed,115,Orb Energy Private Limited,MNAL:I:40:3,MNRE_ALMM_I/40
+MNAL:I:40:4,MNAL:O:M:71039837,MNAL:L:M:71039837,2025-06-30,listed_equipment_manufacturing_unit,listed,115,Worldone Energies Private Limited,MNAL:I:40:4,MNRE_ALMM_I/40
+MNAL:I:36:10,MNAL:O:M:72001848,MNAL:L:M:72001848,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Pahal Solar Private Limited,MNAL:I:36:10,MNRE_ALMM_I/36
+MNAL:I:38:8,MNAL:O:M:72001848,MNAL:L:M:72001848,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Pahal Solar Private Limited,MNAL:I:38:8,MNRE_ALMM_I/38
+MNAL:I:40:5,MNAL:O:M:72001848,MNAL:L:M:72001848,2025-06-30,listed_equipment_manufacturing_unit,listed,115,Pahal Solar Private Limited,MNAL:I:40:5,MNRE_ALMM_I/40
+MNAL:I:36:54,MNAL:O:M:61004146,MNAL:L:M:61004146,2025-03-27,listed_equipment_manufacturing_unit,listed,115,TP Solar Limited,MNAL:I:36:54,MNRE_ALMM_I/36
+MNAL:I:37:5,MNAL:O:M:61004146,MNAL:L:M:61004146,2025-04-21,listed_equipment_manufacturing_unit,listed,115,TP Solar Limited,MNAL:I:37:5,MNRE_ALMM_I/37
+MNAL:I:40:6,MNAL:O:M:61004146,MNAL:L:M:61004146,2025-06-30,listed_equipment_manufacturing_unit,listed,115,TP Solar Limited,MNAL:I:40:6,MNRE_ALMM_I/40
+MNAL:I:36:37,MNAL:O:M:61003433,MNAL:L:M:61003433,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Swelect HHV Solar Photovoltaics Pvt. Ltd,MNAL:I:36:37,MNRE_ALMM_I/36
+MNAL:I:40:8,MNAL:O:M:61003433,MNAL:L:M:61003433,2025-06-30,listed_equipment_manufacturing_unit,listed,115,Swelect HHV Solar Photovoltaics Pvt. Ltd,MNAL:I:40:8,MNRE_ALMM_I/40
+MNAL:I:39:1,MNAL:O:M:71040312,MNAL:L:M:71040312,2025-06-05,listed_equipment_manufacturing_unit,listed,115,Avaada Electro Private Limited,MNAL:I:39:1,MNRE_ALMM_I/39
+MNAL:I:36:30,MNAL:O:M:72005681,MNAL:L:M:72005681,2025-03-27,listed_equipment_manufacturing_unit,listed,115,SASA Energy LLP,MNAL:I:36:30,MNRE_ALMM_I/36
+MNAL:I:39:2,MNAL:O:M:72005681,MNAL:L:M:72005681,2025-06-05,listed_equipment_manufacturing_unit,listed,115,SASA Energy LLP,MNAL:I:39:2,MNRE_ALMM_I/39
+MNAL:I:39:3,MNAL:O:M:72011452,MNAL:L:M:72011452,2025-06-05,listed_equipment_manufacturing_unit,listed,115,Reliance Industries Limited,MNAL:I:39:3,MNRE_ALMM_I/39
+MNAL:I:38:1,MNAL:O:M:71013536,MNAL:L:M:71013536,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Agrawal Renewable Energy Pvt. Ltd,MNAL:I:38:1,MNRE_ALMM_I/38
+MNAL:I:36:47,MNAL:O:M:84003778,MNAL:L:M:84003778,2025-03-27,listed_equipment_manufacturing_unit,listed,115,ReNew Photovolotics Private Limited,MNAL:I:36:47,MNRE_ALMM_I/36
+MNAL:I:38:2,MNAL:O:M:84003778,MNAL:L:M:84003778,2025-05-21,listed_equipment_manufacturing_unit,listed,115,ReNew Photovoltaics Private Limited,MNAL:I:38:2,MNRE_ALMM_I/38
+MNAL:I:36:64,MNAL:O:M:91013935,MNAL:L:M:91013935,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Oswal Solar Structure Pvt. Ltd.,MNAL:I:36:64,MNRE_ALMM_I/36
+MNAL:I:38:3,MNAL:O:M:91013935,MNAL:L:M:91013935,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Oswal Solar Structure Pvt Ltd,MNAL:I:38:3,MNRE_ALMM_I/38
+MNAL:I:38:4,MNAL:O:M:72005550,MNAL:L:M:72005550,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Unique Sun Power LLP,MNAL:I:38:4,MNRE_ALMM_I/38
+MNAL:I:36:39,MNAL:O:M:84003549,MNAL:L:M:84003549,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Insolation Green Energy Pvt. Ltd,MNAL:I:36:39,MNRE_ALMM_I/36
+MNAL:I:38:5,MNAL:O:M:84003549,MNAL:L:M:84003549,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Insolation Green Energy Pvt. Ltd,MNAL:I:38:5,MNRE_ALMM_I/38
+MNAL:I:36:5,MNAL:O:M:72003140,MNAL:L:M:72003140,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Navitas Green Solutions Pvt. Ltd.,MNAL:I:36:5,MNRE_ALMM_I/36
+MNAL:I:38:7,MNAL:O:M:72003140,MNAL:L:M:72003140,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Navitas Green Solutions Pvt. Ltd.,MNAL:I:38:7,MNRE_ALMM_I/38
+MNAL:I:36:86,MNAL:O:M:53000221,MNAL:L:M:53000221,2025-03-27,listed_equipment_manufacturing_unit,listed,115,SAN Energy and Solution,MNAL:I:36:86,MNRE_ALMM_I/36
+MNAL:I:38:10,MNAL:O:M:53000221,MNAL:L:M:53000221,2025-05-21,listed_equipment_manufacturing_unit,listed,115,SAN Energy and Solution,MNAL:I:38:10,MNRE_ALMM_I/38
+MNAL:I:36:45,MNAL:O:M:52000175,MNAL:L:M:52000175,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Surya International Enterprise Private Limited,MNAL:I:36:45,MNRE_ALMM_I/36
+MNAL:I:38:11,MNAL:O:M:52000175,MNAL:L:M:52000175,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Surya International Enterprise Private Limited,MNAL:I:38:11,MNRE_ALMM_I/38
+MNAL:I:36:42,MNAL:O:M:72008125,MNAL:L:M:72008125,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Solex Energy Limited,MNAL:I:36:42,MNRE_ALMM_I/36
+MNAL:I:38:13,MNAL:O:M:72008125,MNAL:L:M:72008125,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Solex Energy Limited,MNAL:I:38:13,MNRE_ALMM_I/38
+MNAL:I:38:15,MNAL:O:M:83011754,MNAL:L:M:83011754,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Pravanya Solar India Private Limited,MNAL:I:38:15,MNRE_ALMM_I/38
+MNAL:I:36:63,MNAL:O:M:63000760,MNAL:L:M:63000760,2025-03-27,listed_equipment_manufacturing_unit,listed,115,RenewSys India Pvt Ltd,MNAL:I:36:63,MNRE_ALMM_I/36
+MNAL:I:38:16,MNAL:O:M:63000760,MNAL:L:M:63000760,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Renewsys India Pvt. Ltd,MNAL:I:38:16,MNRE_ALMM_I/38
+MNAL:I:38:17,MNAL:O:M:63004740,MNAL:L:M:63004740,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Premier Energies Global Environment (P) Limited,MNAL:I:38:17,MNRE_ALMM_I/38
+MNAL:I:36:66,MNAL:O:M:93011576,MNAL:L:M:93011576,2025-03-27,listed_equipment_manufacturing_unit,listed,115,ADM Solar Power & Infrastructure Pvt. Ltd.,MNAL:I:36:66,MNRE_ALMM_I/36
+MNAL:I:38:18,MNAL:O:M:93011576,MNAL:L:M:93011576,2025-05-21,listed_equipment_manufacturing_unit,listed,115,ADM Solar Power & Infrastructure Pvt Ltd.,MNAL:I:38:18,MNRE_ALMM_I/38
+MNAL:I:38:19,MNAL:O:M:72002119,MNAL:L:M:72002119,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Green Brilliance Renewable Energy LLP,MNAL:I:38:19,MNRE_ALMM_I/38
+MNAL:I:37:15,MNAL:O:M:91017574,MNAL:L:M:91017574,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Gautam Solar Private Limited,MNAL:I:37:15,MNRE_ALMM_I/37
+MNAL:I:38:21,MNAL:O:M:91017574,MNAL:L:M:91017574,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Gautam Solar Pvt. Ltd.,MNAL:I:38:21,MNRE_ALMM_I/38
+MNAL:I:38:22,MNAL:O:M:72012700,MNAL:L:M:72012700,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Contendre Greenergy Pvt. Ltd.,MNAL:I:38:22,MNRE_ALMM_I/38
+MNAL:I:38:23,MNAL:O:M:93035440,MNAL:L:M:93035440,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Nextbrio Industries Private Limited,MNAL:I:38:23,MNRE_ALMM_I/38
+MNAL:I:38:25,MNAL:O:M:72006793,MNAL:L:M:72006793,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Amrut Energy Private Limited,MNAL:I:38:25,MNRE_ALMM_I/38
+MNAL:I:36:28,MNAL:O:M:72005533,MNAL:L:M:72005533,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Waaree Energies Limited,MNAL:I:36:28,MNRE_ALMM_I/36
+MNAL:I:38:26,MNAL:O:M:72005533,MNAL:L:M:72005533,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Waaree Energies Limited,MNAL:I:38:26,MNRE_ALMM_I/38
+MNAL:I:36:50,MNAL:O:M:72003085,MNAL:L:M:72003085,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Waaree Energies Limited,MNAL:I:36:50,MNRE_ALMM_I/36
+MNAL:I:38:27,MNAL:O:M:72003085,MNAL:L:M:72003085,2025-05-21,listed_equipment_manufacturing_unit,listed,115,Waaree Energies Limited,MNAL:I:38:27,MNRE_ALMM_I/38
+MNAL:I:36:25,MNAL:O:M:72003379,MNAL:L:M:72003379,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Raajratna Ventures Limited,MNAL:I:36:25,MNRE_ALMM_I/36
+MNAL:I:37:2,MNAL:O:M:72003379,MNAL:L:M:72003379,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Raajratna Ventures Limited,MNAL:I:37:2,MNRE_ALMM_I/37
+MNAL:I:36:27,MNAL:O:M:71018970,MNAL:L:M:71018970,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Renewsys India Pvt. Ltd,MNAL:I:36:27,MNRE_ALMM_I/36
+MNAL:I:37:3,MNAL:O:M:71018970,MNAL:L:M:71018970,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Renewsys India Pvt. Ltd,MNAL:I:37:3,MNRE_ALMM_I/37
+MNAL:I:36:49,MNAL:O:M:59000140,MNAL:L:M:59000140,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Icon Solar En Power Technologies Private Limited,MNAL:I:36:49,MNRE_ALMM_I/36
+MNAL:I:37:4,MNAL:O:M:59000140,MNAL:L:M:59000140,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Icon Solar En Power Technologies Private Limited,MNAL:I:37:4,MNRE_ALMM_I/37
+MNAL:I:36:80,MNAL:O:M:72011258,MNAL:L:M:72011258,2025-03-27,listed_equipment_manufacturing_unit,listed,115,FS Green Energies Private Limited,MNAL:I:36:80,MNRE_ALMM_I/36
+MNAL:I:37:6,MNAL:O:M:72011258,MNAL:L:M:72011258,2025-04-21,listed_equipment_manufacturing_unit,listed,115,FS Green Energies Private Limited,MNAL:I:37:6,MNRE_ALMM_I/37
+MNAL:I:37:8,MNAL:O:M:72005800,MNAL:L:M:72005800,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Sunify Solar LLP,MNAL:I:37:8,MNRE_ALMM_I/37
+MNAL:I:37:9,MNAL:O:M:51000698,MNAL:L:M:51000698,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Websol Energy System Limited,MNAL:I:37:9,MNRE_ALMM_I/37
+MNAL:I:37:10,MNAL:O:M:93009695,MNAL:L:M:93009695,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Ankur Traders & Engineers Private Limited,MNAL:I:37:10,MNRE_ALMM_I/37
+MNAL:I:37:11,MNAL:O:M:93022209,MNAL:L:M:93022209,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Fujiyama Power Systems Private Limited,MNAL:I:37:11,MNRE_ALMM_I/37
+MNAL:I:37:12,MNAL:O:M:72005940,MNAL:L:M:72005940,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Aatmanirbhar Solar Pvt. Ltd.,MNAL:I:37:12,MNRE_ALMM_I/37
+MNAL:I:36:71,MNAL:O:M:62004626,MNAL:L:M:62004626,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Emmvee Energy Private Limited,MNAL:I:36:71,MNRE_ALMM_I/36
+MNAL:I:37:13,MNAL:O:M:62004626,MNAL:L:M:62004626,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Emmvee Energy Private Limited,MNAL:I:37:13,MNRE_ALMM_I/37
+MNAL:I:37:16,MNAL:O:M:72012319,MNAL:L:M:72012319,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Knack Energy Private Limited,MNAL:I:37:16,MNRE_ALMM_I/37
+MNAL:I:37:18,MNAL:O:M:71036293,MNAL:L:M:71036293,2025-04-21,listed_equipment_manufacturing_unit,listed,115,Rayon Illuminations Solar Solutions Private Limited,MNAL:I:37:18,MNRE_ALMM_I/37
+MNAL:I:36:1,MNAL:O:M:62001074,MNAL:L:M:62001074,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Emmvee Photovoltaic Power Pvt. Ltd.,MNAL:I:36:1,MNRE_ALMM_I/36
+MNAL:I:36:2,MNAL:O:M:51000590,MNAL:L:M:51000590,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Sova Solar Ltd.,MNAL:I:36:2,MNRE_ALMM_I/36
+MNAL:I:36:3,MNAL:O:M:72002577,MNAL:L:M:72002577,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Solex Energy Ltd,MNAL:I:36:3,MNRE_ALMM_I/36
+MNAL:I:36:4,MNAL:O:M:91003670,MNAL:L:M:91003670,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Saatvik Green Energy Pvt. Ltd.,MNAL:I:36:4,MNRE_ALMM_I/36
+MNAL:I:36:7,MNAL:O:M:84002330,MNAL:L:M:84002330,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Insolation Energy Pvt. Ltd,MNAL:I:36:7,MNRE_ALMM_I/36
+MNAL:I:36:8,MNAL:O:M:83006041,MNAL:L:M:83006041,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Gautam Solar Pvt. Ltd.,MNAL:I:36:8,MNRE_ALMM_I/36
+MNAL:I:36:11,MNAL:O:M:72004570,MNAL:L:M:72004570,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Pixon Green Energy Pvt. Ltd.,MNAL:I:36:11,MNRE_ALMM_I/36
+MNAL:I:36:12,MNAL:O:M:93007480,MNAL:L:M:93007480,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Alpex Solar Pvt. Ltd.,MNAL:I:36:12,MNRE_ALMM_I/36
+MNAL:I:36:13,MNAL:O:M:61002070,MNAL:L:M:61002070,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Vikram Solar Ltd.,MNAL:I:36:13,MNRE_ALMM_I/36
+MNAL:I:36:14,MNAL:O:M:71013196,MNAL:L:M:71013196,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Contendre Greenergy Pvt. Ltd.,MNAL:I:36:14,MNRE_ALMM_I/36
+MNAL:I:36:16,MNAL:O:M:72002305,MNAL:L:M:72002305,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Rayzon Solar Private Limited,MNAL:I:36:16,MNRE_ALMM_I/36
+MNAL:I:36:17,MNAL:O:M:72003417,MNAL:L:M:72003417,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Kosol Energie Pvt. Ltd.,MNAL:I:36:17,MNRE_ALMM_I/36
+MNAL:I:36:20,MNAL:O:M:63002356,MNAL:L:M:63002356,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Premier Energies Photovoltaic Pvt. Ltd,MNAL:I:36:20,MNRE_ALMM_I/36
+MNAL:I:36:21,MNAL:O:M:63000922,MNAL:L:M:63000922,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Sri Savitr Solar Pvt. Ltd,MNAL:I:36:21,MNRE_ALMM_I/36
+MNAL:I:36:22,MNAL:O:M:93014680,MNAL:L:M:93014680,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Bluebird Solar Pvt. Ltd,MNAL:I:36:22,MNRE_ALMM_I/36
+MNAL:I:36:23,MNAL:O:M:84003077,MNAL:L:M:84003077,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Rajasthan Electronics and Instruments Limited (REIL),MNAL:I:36:23,MNRE_ALMM_I/36
+MNAL:I:36:24,MNAL:O:M:72005630,MNAL:L:M:72005630,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Sahaj Solar Private Ltd,MNAL:I:36:24,MNRE_ALMM_I/36
+MNAL:I:36:26,MNAL:O:M:72005460,MNAL:L:M:72005460,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Mundra Solar Energy Ltd,MNAL:I:36:26,MNRE_ALMM_I/36
+MNAL:I:36:29,MNAL:O:M:72006149,MNAL:L:M:72006149,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Goldi Sun Private Limited,MNAL:I:36:29,MNRE_ALMM_I/36
+MNAL:I:36:31,MNAL:O:M:72005762,MNAL:L:M:72005762,2025-03-27,listed_equipment_manufacturing_unit,listed,115,SUNBOND Energy Pvt. Ltd.,MNAL:I:36:31,MNRE_ALMM_I/36
+MNAL:I:36:35,MNAL:O:M:71023310,MNAL:L:M:71023310,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Spark Solar Technologies Pvt. Ltd.,MNAL:I:36:35,MNRE_ALMM_I/36
+MNAL:I:36:36,MNAL:O:M:91008249,MNAL:L:M:91008249,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Rhine Solar Limited,MNAL:I:36:36,MNRE_ALMM_I/36
+MNAL:I:36:38,MNAL:O:M:97001058,MNAL:L:M:97001058,2025-03-27,listed_equipment_manufacturing_unit,listed,115,SAEL Solar Mfg Private Limited,MNAL:I:36:38,MNRE_ALMM_I/36
+MNAL:I:36:40,MNAL:O:M:72001791,MNAL:L:M:72001791,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Australian Premium Solar (India) Pvt. Ltd,MNAL:I:36:40,MNRE_ALMM_I/36
+MNAL:I:36:43,MNAL:O:M:72001805,MNAL:L:M:72001805,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Goldi Solar Pvt Limited,MNAL:I:36:43,MNRE_ALMM_I/36
+MNAL:I:36:44,MNAL:O:M:62001090,MNAL:L:M:62001090,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Tata Power Renewable Energy Limited (Formerly M/s. Tata Power Solar Systems Ltd),MNAL:I:36:44,MNRE_ALMM_I/36
+MNAL:I:36:46,MNAL:O:M:97001139,MNAL:L:M:97001139,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Inter Solar Systems Private Limited,MNAL:I:36:46,MNRE_ALMM_I/36
+MNAL:I:36:51,MNAL:O:M:72002038,MNAL:L:M:72002038,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Waaree Energies Limited,MNAL:I:36:51,MNRE_ALMM_I/36
+MNAL:I:36:55,MNAL:O:M:72009490,MNAL:L:M:72009490,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Solberry Energy Private Limited,MNAL:I:36:55,MNRE_ALMM_I/36
+MNAL:I:36:56,MNAL:O:M:63003719,MNAL:L:M:63003719,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Premier Energies International Private Limited,MNAL:I:36:56,MNRE_ALMM_I/36
+MNAL:I:36:57,MNAL:O:M:72009466,MNAL:L:M:72009466,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Total Solar Technologies Private Limited,MNAL:I:36:57,MNRE_ALMM_I/36
+MNAL:I:36:60,MNAL:O:M:84004332,MNAL:L:M:84004332,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Grew Energy Private Limited,MNAL:I:36:60,MNRE_ALMM_I/36
+MNAL:I:36:61,MNAL:O:M:52000205,MNAL:L:M:52000205,2025-03-27,listed_equipment_manufacturing_unit,listed,115,AG Solar Urja Udyog,MNAL:I:36:61,MNRE_ALMM_I/36
+MNAL:I:36:65,MNAL:O:M:91014206,MNAL:L:M:91014206,2025-03-27,listed_equipment_manufacturing_unit,listed,115,HQ Lamps Manufacturing Co Pvt Ltd.,MNAL:I:36:65,MNRE_ALMM_I/36
+MNAL:I:36:67,MNAL:O:M:72009539,MNAL:L:M:72009539,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Cosmic PV Power Pvt. Ltd.,MNAL:I:36:67,MNRE_ALMM_I/36
+MNAL:I:36:69,MNAL:O:M:62002585,MNAL:L:M:62002585,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Tata Power Renewable Energy Limited (Formerly M/s. Tata Power Solar Systems Ltd),MNAL:I:36:69,MNRE_ALMM_I/36
+MNAL:I:36:70,MNAL:O:M:71007650,MNAL:L:M:71007650,2025-03-27,listed_equipment_manufacturing_unit,listed,115,PV Power Technologies Private Limited,MNAL:I:36:70,MNRE_ALMM_I/36
+MNAL:I:36:72,MNAL:O:M:72002380,MNAL:L:M:72002380,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Lubi Electronics,MNAL:I:36:72,MNRE_ALMM_I/36
+MNAL:I:36:74,MNAL:O:M:59000442,MNAL:L:M:59000442,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Laxmi Solar Power System Private Limited,MNAL:I:36:74,MNRE_ALMM_I/36
+MNAL:I:36:75,MNAL:O:M:72010081,MNAL:L:M:72010081,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Uratom Solar (India) Private Limited,MNAL:I:36:75,MNRE_ALMM_I/36
+MNAL:I:36:76,MNAL:O:M:72007269,MNAL:L:M:72007269,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Powertrac Solar Pojects Limited,MNAL:I:36:76,MNRE_ALMM_I/36
+MNAL:I:36:77,MNAL:O:M:91004529,MNAL:L:M:91004529,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Sun N Sand Exim (India) Pvt. Ltd.,MNAL:I:36:77,MNRE_ALMM_I/36
+MNAL:I:36:78,MNAL:O:M:63004146,MNAL:L:M:63004146,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Junna Solar Systems Limited,MNAL:I:36:78,MNRE_ALMM_I/36
+MNAL:I:36:79,MNAL:O:M:84004898,MNAL:L:M:84004898,2025-03-27,listed_equipment_manufacturing_unit,listed,115,SAEL Solar P6 Pvt. Ltd.,MNAL:I:36:79,MNRE_ALMM_I/36
+MNAL:I:36:81,MNAL:O:M:72010715,MNAL:L:M:72010715,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Hexatron Industries Limited,MNAL:I:36:81,MNRE_ALMM_I/36
+MNAL:I:36:82,MNAL:O:M:93032344,MNAL:L:M:93032344,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Indosolar Limited,MNAL:I:36:82,MNRE_ALMM_I/36
+MNAL:I:36:83,MNAL:O:M:63000795,MNAL:L:M:63000795,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Visaka Industries Limited (ATUM Division),MNAL:I:36:83,MNRE_ALMM_I/36
+MNAL:I:36:85,MNAL:O:M:93024279,MNAL:L:M:93024279,2025-03-27,listed_equipment_manufacturing_unit,listed,115,KLK Ventures Pvt. Ltd.,MNAL:I:36:85,MNRE_ALMM_I/36
+MNAL:I:36:87,MNAL:O:M:93023272,MNAL:L:M:93023272,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Easy Photo Voltech Pvt. Ltd.,MNAL:I:36:87,MNRE_ALMM_I/36
+MNAL:I:36:88,MNAL:O:M:63000825,MNAL:L:M:63000825,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Akshaya Solar Power (India) Private Limited,MNAL:I:36:88,MNRE_ALMM_I/36
+MNAL:I:36:90,MNAL:O:M:84005282,MNAL:L:M:84005282,2025-03-27,listed_equipment_manufacturing_unit,listed,115,MKU Holdings Private Limited,MNAL:I:36:90,MNRE_ALMM_I/36
+MNAL:I:36:91,MNAL:O:M:72011657,MNAL:L:M:72011657,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Navitas Solar Private Limited,MNAL:I:36:91,MNRE_ALMM_I/36
+MNAL:I:36:93,MNAL:O:M:61005258,MNAL:L:M:61005258,2025-03-27,listed_equipment_manufacturing_unit,listed,115,Axitec Energy India Pvt Ltd,MNAL:I:36:93,MNRE_ALMM_I/36
+MNAL:II:12:1,MNAL:O:C:gopin,MNAL:L:C:gopin,2026-10-08,listed_equipment_manufacturing_unit,listed,115,Gopin Semicon Private Limited,MNAL:II:12:1,MNRE_ALMM_II/12
+MNAL:II:15:1,MNAL:O:C:gopin,MNAL:L:C:gopin,2026-11-26,listed_equipment_manufacturing_unit,listed,115,Gopin Semicon Private Limited,MNAL:II:15:1,MNRE_ALMM_II/15
+MNAL:II:6:1,MNAL:O:C:reliance,MNAL:L:C:reliance,2026-04-13,listed_equipment_manufacturing_unit,listed,115,"Reliance Industries Limited, Jamnagar, Gujarat",MNAL:II:6:1,MNRE_ALMM_II/6
+MNAL:II:14:1,MNAL:O:C:reliance,MNAL:L:C:reliance,2026-11-06,listed_equipment_manufacturing_unit,listed,115,Reliance Industries Limited,MNAL:II:14:1,MNRE_ALMM_II/14
+MNAL:II:13:1,MNAL:O:C:grew,MNAL:L:C:grew,2026-10-28,listed_equipment_manufacturing_unit,listed,115,Grew Energy Private Limited,MNAL:II:13:1,MNRE_ALMM_II/13
+MNAL:II:13:2,MNAL:O:C:ampin,MNAL:L:C:ampin,2026-10-28,listed_equipment_manufacturing_unit,listed,115,Ampin Solar One Private Limited,MNAL:II:13:2,MNRE_ALMM_II/13
+MNAL:II:8:2,MNAL:O:C:avaada,MNAL:L:C:avaada,2026-07-22,listed_equipment_manufacturing_unit,listed,115,Avaada Electro Limited,MNAL:II:8:2,MNRE_ALMM_II/8
+MNAL:II:9:3,MNAL:O:C:avaada,MNAL:L:C:avaada,2026-08-21,listed_equipment_manufacturing_unit,listed,115,Avaada Electro Limited,MNAL:II:9:3,MNRE_ALMM_II/9
+MNAL:II:13:3,MNAL:O:C:avaada,MNAL:L:C:avaada,2026-10-28,listed_equipment_manufacturing_unit,listed,115,Avaada Electro Limited,MNAL:II:13:3,MNRE_ALMM_II/13
+MNAL:II:0:2,MNAL:O:C:premier_pv,MNAL:L:C:premier_pv,2025-07-31,listed_equipment_manufacturing_unit,listed,115,Premier Energies Photovoltaic Pvt Ltd,MNAL:II:0:2,MNRE_ALMM_II/0
+MNAL:II:4:3,MNAL:O:C:premier_pv,MNAL:L:C:premier_pv,2026-02-05,listed_equipment_manufacturing_unit,listed,115,Premier Energies Photovoltaic Private Limited,MNAL:II:4:3,MNRE_ALMM_II/4
+MNAL:II:11:1,MNAL:O:C:premier_pv,MNAL:L:C:premier_pv,2026-10-05,listed_equipment_manufacturing_unit,listed,115,Premier Energies Photovoltaic Private Limited,MNAL:II:11:1,MNRE_ALMM_II/11
+MNAL:II:10:1,MNAL:O:C:jupiter_iv,MNAL:L:C:jupiter_iv,2026-09-28,listed_equipment_manufacturing_unit,listed,115,Jupiter Solartech Private Limited,MNAL:II:10:1,MNRE_ALMM_II/10
+MNAL:II:7:1,MNAL:O:C:renewsys,MNAL:L:C:renewsys,2026-04-30,listed_equipment_manufacturing_unit,listed,115,Renewsys India Pvt. Ltd.,MNAL:II:7:1,MNRE_ALMM_II/7
+MNAL:II:10:2,MNAL:O:C:renewsys,MNAL:L:C:renewsys,2026-09-28,listed_equipment_manufacturing_unit,listed,115,Renewsys India Pvt. Ltd.,MNAL:II:10:2,MNRE_ALMM_II/10
+MNAL:II:3:1,MNAL:O:C:waaree,MNAL:L:C:waaree,2025-12-15,listed_equipment_manufacturing_unit,listed,115,Waaree Energies Limited,MNAL:II:3:1,MNRE_ALMM_II/3
+MNAL:II:9:1,MNAL:O:C:waaree,MNAL:L:C:waaree,2026-08-21,listed_equipment_manufacturing_unit,listed,115,Waaree Energies Limited,MNAL:II:9:1,MNRE_ALMM_II/9
+MNAL:II:0:1,MNAL:O:C:emmvee,MNAL:L:C:emmvee,2025-07-31,listed_equipment_manufacturing_unit,listed,115,Emmvee Energy Pvt. Ltd.,MNAL:II:0:1,MNRE_ALMM_II/0
+MNAL:II:9:2,MNAL:O:C:emmvee,MNAL:L:C:emmvee,2026-08-21,listed_equipment_manufacturing_unit,listed,115,EMMVEE Energy Private Limited,MNAL:II:9:2,MNRE_ALMM_II/9
+MNAL:II:5:1,MNAL:O:C:fujiyama,MNAL:L:C:fujiyama,2026-02-13,listed_equipment_manufacturing_unit,listed,115,Fujiyama Power Systems Limited,MNAL:II:5:1,MNRE_ALMM_II/5
+MNAL:II:8:1,MNAL:O:C:fujiyama,MNAL:L:C:fujiyama,2026-07-22,listed_equipment_manufacturing_unit,listed,115,Fujiyama Power Systems Limited,MNAL:II:8:1,MNRE_ALMM_II/8
+MNAL:II:6:2,MNAL:O:C:jupiter_iii,MNAL:L:C:jupiter_iii,2026-04-13,listed_equipment_manufacturing_unit,listed,115,Jupiter Solartech Private Limited,MNAL:II:6:2,MNRE_ALMM_II/6
+MNAL:II:2:1,MNAL:O:C:websol,MNAL:L:C:websol,2025-11-24,listed_equipment_manufacturing_unit,listed,115,Websol Energy System Limited,MNAL:II:2:1,MNRE_ALMM_II/2
+MNAL:II:6:3,MNAL:O:C:websol,MNAL:L:C:websol,2026-04-13,listed_equipment_manufacturing_unit,listed,115,Websol Energy System Limited,MNAL:II:6:3,MNRE_ALMM_II/6
+MNAL:II:4:1,MNAL:O:C:evervolt,MNAL:L:C:evervolt,2026-02-05,listed_equipment_manufacturing_unit,listed,115,Evervolt Solar Technology India Pvt. Ltd.,MNAL:II:4:1,MNRE_ALMM_II/4
+MNAL:II:0:5,MNAL:O:C:mundra_pv,MNAL:L:C:mundra_pv,2025-07-31,listed_equipment_manufacturing_unit,listed,115,Mundra Solar PV Limited,MNAL:II:0:5,MNRE_ALMM_II/0
+MNAL:II:4:2,MNAL:O:C:mundra_pv,MNAL:L:C:mundra_pv,2026-02-05,listed_equipment_manufacturing_unit,listed,115,Mundra Solar PV Limited,MNAL:II:4:2,MNRE_ALMM_II/4
+MNAL:II:0:9,MNAL:O:C:fs,MNAL:L:C:fs,2025-07-31,listed_equipment_manufacturing_unit,listed,115,FS India Solar Ventures Private Limited,MNAL:II:0:9,MNRE_ALMM_II/0
+MNAL:II:4:4,MNAL:O:C:fs,MNAL:L:C:fs,2026-02-05,listed_equipment_manufacturing_unit,listed,115,FS India Solar Ventures Private Limited,MNAL:II:4:4,MNRE_ALMM_II/4
+MNAL:II:1:1,MNAL:O:C:tpsolar,MNAL:L:C:tpsolar,2025-09-23,listed_equipment_manufacturing_unit,listed,115,TP Solar Ltd.,MNAL:II:1:1,MNRE_ALMM_II/1
+MNAL:II:1:2,MNAL:O:C:tata,MNAL:L:C:tata,2025-09-23,listed_equipment_manufacturing_unit,listed,115,Tata Power Renewable Energy Limited,MNAL:II:1:2,MNRE_ALMM_II/1
+MNAL:II:0:3,MNAL:O:C:premier_int,MNAL:L:C:premier_int,2025-07-31,listed_equipment_manufacturing_unit,listed,115,Premier Energies International Pvt Ltd,MNAL:II:0:3,MNRE_ALMM_II/0
+MNAL:II:0:4,MNAL:O:C:mundra_energy,MNAL:L:C:mundra_energy,2025-07-31,listed_equipment_manufacturing_unit,listed,115,Mundra Solar Energy Limited,MNAL:II:0:4,MNRE_ALMM_II/0
+MNAL:II:0:6,MNAL:O:C:renew,MNAL:L:C:renew,2025-07-31,listed_equipment_manufacturing_unit,listed,115,ReNew Photovoltaics Pvt Ltd,MNAL:II:0:6,MNRE_ALMM_II/0
+MNAL:II:0:7,MNAL:O:C:jupiter_i,MNAL:L:C:jupiter_i,2025-07-31,listed_equipment_manufacturing_unit,listed,115,Jupiter International Limited (Unit 1),MNAL:II:0:7,MNRE_ALMM_II/0
+MNAL:II:0:8,MNAL:O:C:jupiter_ii,MNAL:L:C:jupiter_ii,2025-07-31,listed_equipment_manufacturing_unit,listed,115,Jupiter International Limited (Unit 2),MNAL:II:0:8,MNRE_ALMM_II/0

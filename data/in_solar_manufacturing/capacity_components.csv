@@ -1,0 +1,6 @@
+observation_id,technology,capacity_mw_year,capacity_scope
+MNAL:II:3:1,mono_PERC,1328,separate_technologies
+MNAL:II:3:1,TOPCon,3923,separate_technologies
+MNAL:II:9:1,TOPCon,4021,excludes_previously_listed_mono_PERC
+MNAL:II:1:1,mono_PERC,4480,separate_technologies
+MNAL:II:1:1,TOPCon,53,separate_technologies
