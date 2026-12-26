@@ -1,0 +1,7 @@
+site_id,year,name,context
+HM:L:takanezawa,1990,"Saitama Factory, Tochigi Plant",original
+HM:L:takanezawa,1992,"Tochigi Factory, Takanezawa Plant",renamed
+HM:L:moka,1986,Moka Parts Factory,renamed
+HM:L:moka,1992,"Tochigi Factory, Moka Plant",renamed
+HM:L:aoi,1954,"Hamamatsu Factory, Aoi Plant",part_of_HM:L:hamamatsu
+HM:L:machinery,1964,"Sayama Factory, Industrial Machinery Plant",part_of_HM:L:sayama

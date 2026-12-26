@@ -1,0 +1,13 @@
+event_id,origin_site_id,destination_site_id,origin_operation_id,destination_operation_id,transfer_scope,transferred_item,date_min,date_max,proof_type,document_id,transfer_group_id,destinations_in_group
+HM:E010,HM:L:tokyo,HM:L:shirako,HM:O:tokyo,HM:O:shirako,plant_operations,plant operations,1952-01-01,1952-12-31,explicit_company_transfer_record,HM:P8,HM:T1,1
+HM:E012,HM:L:noguchi,HM:L:aoi,HM:O:noguchi,HM:O:aoi,plant_operations,production,1954-01-01,1954-12-31,explicit_company_transfer_record,HM:P8,HM:T2,1
+HM:E014,HM:L:yamashita,HM:L:aoi,HM:O:yamashita,HM:O:aoi,plant_operations,production,1954-01-01,1954-12-31,explicit_company_transfer_record,HM:P8,HM:T3,1
+HM:E016,HM:L:sumiyoshi,HM:L:aoi,HM:O:sumiyoshi,HM:O:aoi,plant_operations,production,1956-01-01,1956-12-31,explicit_company_transfer_record,HM:P8,HM:T4,1
+HM:E020,HM:L:shirako,HM:L:machinery,HM:O:shirako,HM:O:machinery,industrial_machinery_plant,industrial machinery plant,1964-01-01,1964-12-31,explicit_company_transfer_record,HM:P2,HM:T5,1
+HM:E027,HM:L:sayama,HM:L:hamamatsu,HM:O:sayama,HM:O:hamamatsu,production_line,motorcycles,1984-01-01,1984-12-31,explicit_company_transfer_record,HM:P8,HM:T6,1
+HM:E030,HM:L:suzuka,HM:L:kumamoto,HM:O:suzuka,HM:O:kumamoto,production_split,motorcycles,1991-01-01,1991-12-31,explicit_company_transfer_record,HM:P8,HM:T7,2
+HM:E031,HM:L:suzuka,HM:L:hamamatsu,HM:O:suzuka,HM:O:hamamatsu,production_split,motorcycles,1991-01-01,1991-12-31,explicit_company_transfer_record,HM:P8,HM:T7,2
+HM:E037,HM:L:wako,HM:L:sayama,HM:O:wako,HM:O:sayama,production_line,powertrains,2002-01-01,2002-12-31,explicit_company_transfer_record,HM:P8,HM:T8,1
+HM:E039,HM:L:takanezawa,HM:L:suzuka,HM:O:takanezawa,HM:O:suzuka,model_lines,"NSX, Insight and S2000",2004-01-01,2004-12-31,explicit_company_transfer_record,HM:P8,HM:T9,1
+HM:E041,HM:L:hamamatsu,HM:L:kumamoto,HM:O:hamamatsu,HM:O:kumamoto,production_line,completed motorcycles,2008-01-01,2008-12-31,explicit_company_transfer_record,HM:P8,HM:T10,1
+HM:E042,HM:L:hamamatsu,HM:L:kumamoto,HM:O:hamamatsu,HM:O:kumamoto,production_line,motorcycle engines,2009-01-01,2009-12-31,explicit_company_transfer_record,HM:P8,HM:T11,1

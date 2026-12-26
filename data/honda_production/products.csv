@@ -1,0 +1,27 @@
+product_id,operation_id,product,product_basis,source_id
+HM:O:yamashita:P1,HM:O:yamashita,bicycle auxiliary engines,corporate_production_chronology,HM
+HM:O:shirako:P1,HM:O:shirako,industrial machinery,corporate_production_chronology,HM
+HM:O:shirako:P2,HM:O:shirako,general-purpose engines,corporate_production_chronology,HM
+HM:O:hamamatsu:P1,HM:O:hamamatsu,motorcycles,corporate_production_chronology,HM
+HM:O:hamamatsu:P2,HM:O:hamamatsu,motorcycle engines,corporate_production_chronology,HM
+HM:O:hamamatsu:P3,HM:O:hamamatsu,S500,corporate_production_chronology,HM
+HM:O:suzuka:P1,HM:O:suzuka,Super Cub,corporate_production_chronology,HM
+HM:O:suzuka:P2,HM:O:suzuka,TN360,corporate_production_chronology,HM
+HM:O:suzuka:P3,HM:O:suzuka,NSX,corporate_production_chronology,HM
+HM:O:suzuka:P4,HM:O:suzuka,Insight,corporate_production_chronology,HM
+HM:O:suzuka:P5,HM:O:suzuka,S2000,corporate_production_chronology,HM
+HM:O:sayama:P1,HM:O:sayama,motorcycles,corporate_production_chronology,HM
+HM:O:sayama:P2,HM:O:sayama,automobiles,corporate_production_chronology,HM
+HM:O:sayama:P3,HM:O:sayama,powertrains,corporate_production_chronology,HM
+HM:O:machinery:P1,HM:O:machinery,industrial machinery,corporate_production_chronology,HM
+HM:O:wako:P1,HM:O:wako,powertrains,corporate_production_chronology,HM
+HM:O:moka:P1,HM:O:moka,engines,corporate_production_chronology,HM
+HM:O:moka:P2,HM:O:moka,transmission parts,corporate_production_chronology,HM
+HM:O:kumamoto:P1,HM:O:kumamoto,motorcycles,corporate_production_chronology,HM
+HM:O:kumamoto:P2,HM:O:kumamoto,motorcycle engines,corporate_production_chronology,HM
+HM:O:kumamoto:P3,HM:O:kumamoto,power products,corporate_production_chronology,HM
+HM:O:takanezawa:P1,HM:O:takanezawa,NSX,corporate_production_chronology,HM
+HM:O:takanezawa:P2,HM:O:takanezawa,Insight,corporate_production_chronology,HM
+HM:O:takanezawa:P3,HM:O:takanezawa,S2000,corporate_production_chronology,HM
+HM:O:haga:P1,HM:O:haga,differential gears,corporate_production_chronology,HM
+HM:O:hosoe:P1,HM:O:hosoe,outboard engines,corporate_production_chronology,HM

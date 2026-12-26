@@ -1,0 +1,47 @@
+event_id,operation_id,site_id,event_type,event_date,date_precision,date_basis,previous_value,new_value,evidence_id,related_site_id
+HM:E001,HM:O:yamashita,HM:L:yamashita,operations_started,1946,year,company_retrospective,,predecessor research and engine workshops,HM:P8,
+HM:E002,HM:O:yamashita,HM:L:yamashita,production_started,1947,year,company_retrospective,,A-type auxiliary bicycle engines,HM:P8,
+HM:E003,HM:O:noguchi,HM:L:noguchi,operations_started,1948,year,company_retrospective,,plant,HM:P8,
+HM:E004,HM:O:tokyo,HM:L:tokyo,repurposed,1950,year,company_retrospective,,sewing machinery factory acquired for Honda operations,HM:P8,
+HM:E005,HM:O:shirako,HM:L:shirako,operations_started,1952,year,company_retrospective,,acquired factory,HM:P8,
+HM:E006,HM:O:shirako,HM:L:shirako,production_started,1952,year,company_retrospective,,H-type general-purpose engines,HM:P2,
+HM:E007,HM:O:sumiyoshi,HM:L:sumiyoshi,plant_established,1953,year,company_retrospective,,plant,HM:P8,
+HM:E008,HM:O:aoi,HM:L:aoi,construction_completed,1954,year,company_retrospective,,plant,HM:P8,
+HM:E009,HM:O:tokyo,HM:L:tokyo,closed,1952,year,company_retrospective,,plant,HM:P8,
+HM:E010,HM:O:tokyo,HM:L:tokyo,relocated,1952,year,company_retrospective,,plant operations,HM:P8,HM:L:shirako
+HM:E011,HM:O:noguchi,HM:L:noguchi,closed,1954,year,company_retrospective,,plant,HM:P8,
+HM:E012,HM:O:noguchi,HM:L:noguchi,relocated,1954,year,company_retrospective,,production,HM:P8,HM:L:aoi
+HM:E013,HM:O:yamashita,HM:L:yamashita,closed,1954,year,company_retrospective,,plant,HM:P8,
+HM:E014,HM:O:yamashita,HM:L:yamashita,relocated,1954,year,company_retrospective,,production,HM:P8,HM:L:aoi
+HM:E015,HM:O:sumiyoshi,HM:L:sumiyoshi,closed,1956,year,company_retrospective,,plant,HM:P8,
+HM:E016,HM:O:sumiyoshi,HM:L:sumiyoshi,relocated,1956,year,company_retrospective,,production,HM:P8,HM:L:aoi
+HM:E017,HM:O:suzuka,HM:L:suzuka,production_started,1960,year,company_retrospective,,Super Cub motorcycles,HM:P8,
+HM:E018,HM:O:hamamatsu,HM:L:hamamatsu,production_started,1963,year,company_retrospective,,S500,HM:P8,
+HM:E019,HM:O:sayama,HM:L:sayama,operations_started,1964,year,company_retrospective,,automobile and tooling production,HM:P8,
+HM:E020,HM:O:shirako,HM:L:shirako,relocated,1964,year,company_retrospective,,industrial machinery plant,HM:P2,HM:L:machinery
+HM:E021,HM:O:machinery,HM:L:machinery,operations_started,1964-11,month,company_retrospective,,industrial machinery,HM:P2,
+HM:E022,HM:O:suzuka,HM:L:suzuka,production_started,1967,year,company_retrospective,,TN360,HM:P8,
+HM:E023,HM:O:moka,HM:L:moka,operations_started,1970,year,company_retrospective,,plant,HM:P8,
+HM:E024,HM:O:kumamoto,HM:L:kumamoto,operations_started,1976,year,company_retrospective,,plant,HM:P8,
+HM:E025,HM:O:moka,HM:L:moka,production_started,1982,year,company_retrospective,,engine assembly,HM:P8,
+HM:E026,HM:O:hamamatsu,HM:L:hamamatsu,construction_completed,1983,year,company_retrospective,,power products facility,HM:P8,
+HM:E027,HM:O:sayama,HM:L:sayama,relocated,1984,year,company_retrospective,,motorcycles,HM:P8,HM:L:hamamatsu
+HM:E028,HM:O:moka,HM:L:moka,facility_renamed,1986,year,company_retrospective,,Moka Parts Factory,HM:P8,
+HM:E029,HM:O:takanezawa,HM:L:takanezawa,production_started,1990,year,company_retrospective,,NSX,HM:P8,
+HM:E030,HM:O:suzuka,HM:L:suzuka,relocated,1991,year,company_retrospective,,motorcycles,HM:P8,HM:L:kumamoto
+HM:E031,HM:O:suzuka,HM:L:suzuka,relocated,1991,year,company_retrospective,,motorcycles,HM:P8,HM:L:hamamatsu
+HM:E032,HM:O:moka,HM:L:moka,facility_renamed,1992,year,company_retrospective,,"Tochigi Factory, Moka Plant",HM:P8,
+HM:E033,HM:O:takanezawa,HM:L:takanezawa,facility_renamed,1992,year,company_retrospective,,"Tochigi Factory, Takanezawa Plant",HM:P8,
+HM:E034,HM:O:haga,HM:L:haga,plant_established,1993,year,company_retrospective,,automotive differential gears,HM:P8,
+HM:E035,HM:O:hosoe,HM:L:hosoe,production_started,2001,year,company_retrospective,,BF outboard engines,HM:P8,
+HM:E036,HM:O:wako,HM:L:wako,closed,2002,year,company_retrospective,,plant,HM:P8,
+HM:E037,HM:O:wako,HM:L:wako,relocated,2002,year,company_retrospective,,powertrains,HM:P8,HM:L:sayama
+HM:E038,HM:O:takanezawa,HM:L:takanezawa,closed,2004,year,company_retrospective,,plant,HM:P8,
+HM:E039,HM:O:takanezawa,HM:L:takanezawa,relocated,2004,year,company_retrospective,,"NSX, Insight and S2000",HM:P8,HM:L:suzuka
+HM:E040,HM:O:kumamoto,HM:L:kumamoto,production_started,2005,year,company_retrospective,,power products,HM:P8,
+HM:E041,HM:O:hamamatsu,HM:L:hamamatsu,relocated,2008,year,company_retrospective,,completed motorcycles,HM:P8,HM:L:kumamoto
+HM:E042,HM:O:hamamatsu,HM:L:hamamatsu,relocated,2009,year,company_retrospective,,motorcycle engines,HM:P8,HM:L:kumamoto
+HM:E043,HM:O:ogawa,HM:L:ogawa,operations_started,2009,year,company_retrospective,,plant,HM:P8,
+HM:E044,HM:O:yorii,HM:L:yorii,operations_started,2013,year,company_retrospective,,plant,HM:P8,
+HM:E045,HM:O:moka,HM:L:moka,planned_production_end_announced,2021,year,company_retrospective,,powertrain manufacturing department,HM:P8,
+HM:E046,HM:O:sayama,HM:L:sayama,production_ended,2021,year,company_retrospective,,complete automobiles,HM:P8,

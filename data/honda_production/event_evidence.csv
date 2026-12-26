@@ -1,0 +1,47 @@
+event_id,document_id,activity_scope,stated_year,secondary_document_id
+HM:E001,HM:P8,predecessor research and engine workshops,1946,HM:P2
+HM:E002,HM:P8,A-type auxiliary bicycle engines,1947,HM:P2
+HM:E003,HM:P8,plant,1948,HM:P2
+HM:E004,HM:P8,sewing machinery factory acquired for Honda operations,1950,HM:P2
+HM:E005,HM:P8,acquired factory,1952,HM:P2
+HM:E006,HM:P2,H-type general-purpose engines,1952,
+HM:E007,HM:P8,plant,1953,HM:P2
+HM:E008,HM:P8,plant,1954,HM:P2
+HM:E009,HM:P8,plant,1952,HM:P2
+HM:E010,HM:P8,plant operations,1952,HM:P2
+HM:E011,HM:P8,plant,1954,HM:P2
+HM:E012,HM:P8,production,1954,HM:P2
+HM:E013,HM:P8,plant,1954,HM:P2
+HM:E014,HM:P8,production,1954,HM:P2
+HM:E015,HM:P8,plant,1956,HM:P2
+HM:E016,HM:P8,production,1956,HM:P2
+HM:E017,HM:P8,Super Cub motorcycles,1960,HM:P2
+HM:E018,HM:P8,S500,1963,HM:P2
+HM:E019,HM:P8,automobile and tooling production,1964,HM:P2
+HM:E020,HM:P2,industrial machinery plant,1964,
+HM:E021,HM:P2,industrial machinery,1964,
+HM:E022,HM:P8,TN360,1967,HM:P2
+HM:E023,HM:P8,plant,1970,
+HM:E024,HM:P8,plant,1976,
+HM:E025,HM:P8,engine assembly,1982,
+HM:E026,HM:P8,power products facility,1983,
+HM:E027,HM:P8,motorcycles,1984,HM:P2
+HM:E028,HM:P8,Moka Parts Factory,1986,
+HM:E029,HM:P8,NSX,1990,HM:P3
+HM:E030,HM:P8,motorcycles,1991,HM:P3
+HM:E031,HM:P8,motorcycles,1991,HM:P3
+HM:E032,HM:P8,"Tochigi Factory, Moka Plant",1992,HM:P3
+HM:E033,HM:P8,"Tochigi Factory, Takanezawa Plant",1992,HM:P3
+HM:E034,HM:P8,automotive differential gears,1993,HM:P3
+HM:E035,HM:P8,BF outboard engines,2001,HM:P3
+HM:E036,HM:P8,plant,2002,HM:P3
+HM:E037,HM:P8,powertrains,2002,HM:P3
+HM:E038,HM:P8,plant,2004,HM:P3
+HM:E039,HM:P8,"NSX, Insight and S2000",2004,HM:P3
+HM:E040,HM:P8,power products,2005,HM:P3
+HM:E041,HM:P8,completed motorcycles,2008,
+HM:E042,HM:P8,motorcycle engines,2009,
+HM:E043,HM:P8,plant,2009,
+HM:E044,HM:P8,plant,2013,
+HM:E045,HM:P8,powertrain manufacturing department,2021,
+HM:E046,HM:P8,complete automobiles,2021,HM:P3

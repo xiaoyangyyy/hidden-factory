@@ -1,0 +1,19 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+HM:O:yamashita,HM:L:yamashita,HM,yamashita,HM:group,Yamashita Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:noguchi,HM:L:noguchi,HM,noguchi,HM:group,Noguchi Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:tokyo,HM:L:tokyo,HM,tokyo,HM:group,Tokyo Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:shirako,HM:L:shirako,HM,shirako,HM:group,Shirako Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:sumiyoshi,HM:L:sumiyoshi,HM,sumiyoshi,HM:group,Sumiyoshi Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:hamamatsu,HM:L:hamamatsu,HM,hamamatsu,HM:group,Hamamatsu Factory,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:aoi,HM:L:aoi,HM,aoi,HM:group,"Hamamatsu Factory, Aoi Plant",103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:suzuka,HM:L:suzuka,HM,suzuka,HM:group,Suzuka Factory,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:sayama,HM:L:sayama,HM,sayama,HM:group,Sayama Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:machinery,HM:L:machinery,HM,machinery,HM:group,"Sayama Factory, Industrial Machinery Plant",113,industrial machinery,,,historical_facility
+HM:O:wako,HM:L:wako,HM,wako,HM:group,Wako Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:moka,HM:L:moka,HM,moka,HM:group,Moka Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:kumamoto,HM:L:kumamoto,HM,kumamoto,HM:group,Kumamoto Factory,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:takanezawa,HM:L:takanezawa,HM,takanezawa,HM:group,Takanezawa Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:haga,HM:L:haga,HM,haga,HM:group,Haga Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:hosoe,HM:L:hosoe,HM,hosoe,HM:group,Hosoe Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:ogawa,HM:L:ogawa,HM,ogawa,HM:group,Ogawa Plant,103,"automotive, motorcycles and engines",,,historical_facility
+HM:O:yorii,HM:L:yorii,HM,yorii,HM:group,Yorii Plant,103,"automotive, motorcycles and engines",,,historical_facility

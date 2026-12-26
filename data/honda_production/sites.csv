@@ -1,0 +1,19 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+HM:L:yamashita,HM,JP,Shizuoka,Hamamatsu,,30 Yamashita-cho,,,,,named_plant_or_complex,1bef6e5d7511243601616a74
+HM:L:noguchi,HM,JP,Shizuoka,Hamamatsu,,584 Noguchi-cho,,,,,named_plant_or_complex,7b359b131da0e8f0a29bd428
+HM:L:tokyo,HM,JP,Tokyo,Kita-ku,,5-35 Kamijujo,,,,,named_plant_or_complex,63422a9451d78058bdaa4775
+HM:L:shirako,HM,JP,Saitama,Yamato-cho,,Shirako,,,,,named_plant_or_complex,
+HM:L:sumiyoshi,HM,JP,Shizuoka,Hamamatsu,,Sumiyoshi-cho,,,,,named_plant_or_complex,
+HM:L:hamamatsu,HM,JP,Shizuoka,Hamamatsu,,,,,,,named_plant_or_complex,
+HM:L:aoi,HM,JP,Shizuoka,Hamamatsu,,,,,,,named_plant_or_complex,
+HM:L:suzuka,HM,JP,Mie,Suzuka,,,,,,,named_plant_or_complex,
+HM:L:sayama,HM,JP,Saitama,Sayama,,,,,,,named_plant_or_complex,
+HM:L:machinery,HM,JP,Saitama,Sayama,,Sayama Industrial Park,,,,,named_plant_or_complex,
+HM:L:wako,HM,JP,Saitama,Wako,,,,,,,named_plant_or_complex,
+HM:L:moka,HM,JP,Tochigi,Moka,,,,,,,named_plant_or_complex,
+HM:L:kumamoto,HM,JP,Kumamoto,,,,,,,,named_plant_or_complex,
+HM:L:takanezawa,HM,JP,Tochigi,Takanezawa,,,,,,,named_plant_or_complex,
+HM:L:haga,HM,JP,Tochigi,Haga,,,,,,,named_plant_or_complex,
+HM:L:hosoe,HM,JP,Shizuoka,Hosoe,,,,,,,named_plant_or_complex,
+HM:L:ogawa,HM,JP,Saitama,Ogawa,,,,,,,named_plant_or_complex,
+HM:L:yorii,HM,JP,Saitama,Yorii,,,,,,,named_plant_or_complex,
