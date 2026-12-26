@@ -1,0 +1,17 @@
+﻿code,label_en,label_zh,scope
+100,manufacturing_unspecified,制造业未细分,unresolved
+101,iron_and_steel,钢铁,target
+102,cement,水泥,target
+103,automotive,汽车,target
+104,electronics,电子,target
+105,semiconductors,半导体,target
+106,textiles,纺织,target
+107,apparel_and_footwear,服装及制鞋,target
+108,food_and_beverage,食品及饮料,target
+109,chemicals,化工,target
+110,refinery_and_batteries,炼油及电池,target
+111,appliances,家电,target
+112,pharmaceuticals,医药,target
+113,machinery,机械,target
+114,shipbuilding,造船,target
+115,renewable_equipment,新能源设备,target
