@@ -1,0 +1,508 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+SHHL:123,SHHL,CN,Shanghai,Shanghai,,38 Montauban,Annexe Hotel des Colonies,,,,directory_listing_address,4140b5f59c4193bb537e552c
+SHHL:124,SHHL,CN,Shanghai,Shanghai,,"22, 161 Museum",,,,,directory_listing_address,e7f8465d915f4c1d86137b84
+SHHL:125,SHHL,CN,Shanghai,Shanghai,,175 Soochow,,,,,directory_listing_address,15f818356504a75418ab0f00
+SHHL:220,SHHL,CN,Shanghai,Shanghai,,24 Bund,Yokohama Specie Bank Building,,,,directory_listing_address,a998cc99371101c75e54b3c0
+SHHL:221,SHHL,CN,Shanghai,Shanghai,,1 Bund,,,,,directory_listing_address,48122b9da6e29b80a5a2d186
+SHHL:222,SHHL,CN,Shanghai,Shanghai,,"72, 299 Szechuen",,,,,directory_listing_address,7e1cddc8e271d05383120904
+SHHL:353,SHHL,CN,Shanghai,Shanghai,,1A Jinkee,,,,,directory_listing_address,15d8ddb845f45bae4a74526b
+SHHL:364,SHHL,CN,Shanghai,Shanghai,,1 Bund,,,,,directory_listing_address,48122b9da6e29b80a5a2d186
+SHHL:368,SHHL,CN,Shanghai,Shanghai,,1001 Ward,,,,,directory_listing_address,4a7eacb9c963a89eceee32f0
+SHHL:369,SHHL,CN,Shanghai,Shanghai,,15A Robinson,,,,,directory_listing_address,900d0af62a2a7de34378e6ef
+SHHL:377,SHHL,CN,Shanghai,Shanghai,,20 Seymour,,,,,directory_listing_address,66190b0528b3cd93d3c3b3d9
+SHHL:466,SHHL,CN,Shanghai,Shanghai,,239 Yulin,,,,,directory_listing_address,5df58f404ec2d02b68ed7d51
+SHHL:530,SHHL,CN,Shanghai,Shanghai,,Yangtszepoo,,,,,directory_listing_address,
+SHHL:531,SHHL,CN,Shanghai,Shanghai,,300 Tientsin,,,,,directory_listing_address,19879148429fb6f3575e968c
+SHHL:693,SHHL,CN,Shanghai,Shanghai,,363 Chung Hsing,,,,,directory_listing_address,fefca44cb226277f3b41584a
+SHHL:694,SHHL,CN,Shanghai,Shanghai,,"1A, 10, 144 Kiangse",,,,,directory_listing_address,cc754b633a19eeadaf1fb0c0
+SHHL:695,SHHL,CN,Shanghai,Shanghai,,Chung Hsing,,,,,directory_listing_address,
+SHHL:702,SHHL,CN,Shanghai,Shanghai,,133 Yuen Ming Yuen,,,,,directory_listing_address,3fe48659d5246925fd7aa747
+SHHL:739,SHHL,CN,Shanghai,Shanghai,,18 Peking,,,,,directory_listing_address,a86f3a48c247acd35a5b1560
+SHHL:742,SHHL,CN,Shanghai,Shanghai,,22 Siking,,,,,directory_listing_address,cfb5e445864950b63bd689a9
+SHHL:771,SHHL,CN,Shanghai,Shanghai,,218 Ward,,,,,directory_listing_address,31e087f4615fdc16f353da8f
+SHHL:772,SHHL,CN,Shanghai,Shanghai,,"407, 411 Bubbling Well",,,,,directory_listing_address,eb91fab03749a8dadfb955d5
+SHHL:814,SHHL,CN,Shanghai,Shanghai,,1447 (NORTH?),,,,,directory_listing_address,4232f260d2cb14768a29daa8
+SHHL:850,SHHL,CN,Shanghai,Shanghai,,353 Nanking,Continental Emporium Building,,,,directory_listing_address,39cb50a260fbefe3d42d35a2
+SHHL:851,SHHL,CN,Shanghai,Shanghai,,353 Nanking,Tse Shu Building,,,,directory_listing_address,bbb7a4fa48d3ceb85f6d7ba7
+SHHL:928,SHHL,CN,Shanghai,Shanghai,,6 Peking,Local Office for China,,,,directory_listing_address,9214ce6793e1302ab5ec37fc
+SHHL:987,SHHL,CN,Shanghai,Shanghai,,"174RA, 768 Point",,,,,directory_listing_address,e69401578e0a6edb41908e34
+SHHL:1484,SHHL,CN,Shanghai,Shanghai,,8B Kiangse,,,,,directory_listing_address,937525439fe9daffbcca050a
+SHHL:1485,SHHL,CN,Shanghai,Shanghai,,Zikawei,,,,,directory_listing_address,
+SHHL:1530,SHHL,CN,Shanghai,Shanghai,,220 Kiukiang,,,,,directory_listing_address,849b42106dc699e3c3772535
+SHHL:1591,SHHL,CN,Shanghai,Shanghai,,8 Szechuen,,,,,directory_listing_address,b561095001da78443b162383
+SHHL:1677,SHHL,CN,Shanghai,Shanghai,,34-35 Nanking,,,,,directory_listing_address,bd6d805005142608e757a460
+SHHL:1678,SHHL,CN,Shanghai,Shanghai,,4B Markham,,,,,directory_listing_address,7fbe1b7a0a17718c576cbc5c
+SHHL:2088,SHHL,CN,Shanghai,Shanghai,,589(6) Du Roi Albert,,,,,directory_listing_address,7ce06ba3ede8ddddbfd90de4
+SHHL:2213,SHHL,CN,Shanghai,Shanghai,,18 Ferguson,,,,,directory_listing_address,ea07f42f1cc294cc5c2a21e8
+SHHL:2264,SHHL,CN,Shanghai,Shanghai,,12 Foch,Foch-Terr.,,,,directory_listing_address,c236d0056c126088cd26086f
+SHHL:2265,SHHL,CN,Shanghai,Shanghai,,7 Bund,,,,,directory_listing_address,429ce46ab97abc82be2cb39e
+SHHL:2266,SHHL,CN,Shanghai,Shanghai,,90 Kwenming,,,,,directory_listing_address,46478b5c4aed769603c61a9e
+SHHL:2318,SHHL,CN,Shanghai,Shanghai,,66 Szechuen,,,,,directory_listing_address,8a8348adaa9f67fb2ca27972
+SHHL:2319,SHHL,CN,Shanghai,Shanghai,,115 Hankow,,,,,directory_listing_address,6bf00a033f63f6eaa8487d44
+SHHL:2355,SHHL,CN,Shanghai,Shanghai,,810 Thorburn,,,,,directory_listing_address,dbae21fd8f7925a49f98d46c
+SHHL:2356,SHHL,CN,Shanghai,Shanghai,,"753, 770 Haig",,,,,directory_listing_address,18efcf9f7d84d7df62e7b2f7
+SHHL:2358,SHHL,CN,Shanghai,Shanghai,,770 Haig,,,,,directory_listing_address,2d3028253c1fbd9df3f5e5f9
+SHHL:2443,SHHL,CN,Shanghai,Shanghai,,798 Yalu,,,,,directory_listing_address,c5366fbec869451d82767fa3
+SHHL:2450,SHHL,CN,Shanghai,Shanghai,,946A Avenue,,,,,directory_listing_address,07e783beaa31a20986960150
+SHHL:2455,SHHL,CN,Shanghai,Shanghai,,43A Kiangse,,,,,directory_listing_address,250a4302ada8aa3293134e80
+SHHL:2461,SHHL,CN,Shanghai,Shanghai,,29 Yangtszepoo,,,,,directory_listing_address,5b4c9a1c2181395cb43aae4a
+SHHL:2509,SHHL,CN,Shanghai,Shanghai,,539 Peking,,,,,directory_listing_address,c2400c46244be1708f3db7f1
+SHHL:2569,SHHL,CN,Shanghai,Shanghai,,20 Museum,,,,,directory_listing_address,9b7a3ca982a834d98289954b
+SHHL:2584,SHHL,CN,Shanghai,Shanghai,,1119A Broadway,,,,,directory_listing_address,143023fceb88301c4ad9c307
+SHHL:2585,SHHL,CN,Shanghai,Shanghai,,478 North Soochow,,,,,directory_listing_address,3b2817f9f92b6734d7666279
+SHHL:2586,SHHL,CN,Shanghai,Shanghai,,"65, 191 Peking",,,,,directory_listing_address,085718557b76307fd44c22b7
+SHHL:2587,SHHL,CN,Shanghai,Shanghai,,316 Peking,Lane 8,,,,directory_listing_address,14dc030f6ea40b86a14f1b55
+SHHL:2622,SHHL,CN,Shanghai,Shanghai,,2 Canton,,,,,directory_listing_address,c1c545c9b777ca8201453e4a
+SHHL:2638,SHHL,CN,Shanghai,Shanghai,,87-88 Yangtszepoo,,,,,directory_listing_address,56266496a0a8cc7c30976b71
+SHHL:2686,SHHL,CN,Shanghai,Shanghai,,699S Markham,,,,,directory_listing_address,d833062e48b8b1624ed29cc2
+SHHL:2687,SHHL,CN,Shanghai,Shanghai,,496P Nanking,,,,,directory_listing_address,4ad5acece266d528ba0bd05e
+SHHL:2688,SHHL,CN,Shanghai,Shanghai,,"472, 562 Nanking",,,,,directory_listing_address,88f65b71b7cc52b90783f4ac
+SHHL:2763,SHHL,CN,Shanghai,Shanghai,,180 Dalny,,,,,directory_listing_address,c478d52e95c0cc85097ae5af
+SHHL:2770,SHHL,CN,Shanghai,Shanghai,,128 Museum,,,,,directory_listing_address,a916839314b086057b10507b
+SHHL:2773,SHHL,CN,Shanghai,Shanghai,,1299A Broadway,,,,,directory_listing_address,55846de4654dfc8920d44caa
+SHHL:2774,SHHL,CN,Shanghai,Shanghai,,484 Kiangse,,,,,directory_listing_address,dfbb874c20cea33aea73f80c
+SHHL:2787,SHHL,CN,Shanghai,Shanghai,,"4, 21 Yuen Ming Yuen",,,,,directory_listing_address,b9de9e680731dc22441f8bef
+SHHL:2794,SHHL,CN,Shanghai,Shanghai,,44C Honan,,,,,directory_listing_address,46ade3a1a9a343712ebe9069
+SHHL:2795,SHHL,CN,Shanghai,Shanghai,,"444, 257 Honan",,,,,directory_listing_address,dd761be0cbba8f5af06ae81b
+SHHL:2796,SHHL,CN,Shanghai,Shanghai,,253-257 Honan,,,,,directory_listing_address,40c76d325adb1d7fd11c675b
+SHHL:2849,SHHL,CN,Shanghai,Shanghai,,53 Szechuen,,,,,directory_listing_address,9409cb53ffb40a3aeaef798b
+SHHL:2850,SHHL,CN,Shanghai,Shanghai,,Chung Wha Sin,,,,,directory_listing_address,
+SHHL:2893,SHHL,CN,Shanghai,Shanghai,,494Q Tientsin,,,,,directory_listing_address,3756af73ad548dd088726480
+SHHL:2894,SHHL,CN,Shanghai,Shanghai,,349 Ningpo,,,,,directory_listing_address,6654240e6ae24fb2d601faed
+SHHL:2964,SHHL,CN,Shanghai,Shanghai,,95 Yangtszepoo,,,,,directory_listing_address,c8c87223e3a349e8d8dae4ac
+SHHL:2965,SHHL,CN,Shanghai,Shanghai,,33 Nanking,,,,,directory_listing_address,7a1814c4b3536f43df7c6e9f
+SHHL:2966,SHHL,CN,Shanghai,Shanghai,,49 Szechuen,,,,,directory_listing_address,c4afb61c64e377e93876720a
+SHHL:2967,SHHL,CN,Shanghai,Shanghai,,154 Vallon,,,,,directory_listing_address,b9ec2ff691b0d3372898f749
+SHHL:2998,SHHL,CN,Shanghai,Shanghai,,97 Myburgh,Lane 19,,,,directory_listing_address,63ae6832ee93a35e50116c44
+SHHL:2999,SHHL,CN,Shanghai,Shanghai,,635 Szechuen,,,,,directory_listing_address,86c6bf40dd59419024cff08f
+SHHL:3004,SHHL,CN,Shanghai,Shanghai,,2 Honan,,,,,directory_listing_address,5b988039a28c6f3fddd4745d
+SHHL:3005,SHHL,CN,Shanghai,Shanghai,,19 Museum,,,,,directory_listing_address,c46e5b019fba122cc941ca4b
+SHHL:3006,SHHL,CN,Shanghai,Shanghai,,149 Yuen Ming Yuen,,,,,directory_listing_address,af88c2c2383db396b1ef36a5
+SHHL:3057,SHHL,CN,Shanghai,Shanghai,,"37A, 159-161 Canton",,,,,directory_listing_address,2c5224915a50b19c0f3aa778
+SHHL:3083,SHHL,CN,Shanghai,Shanghai,,119 Jinkee,,,,,directory_listing_address,51d7a58d72a16c3c9060e562
+SHHL:3099,SHHL,CN,Shanghai,Shanghai,,,Pootung Point,,,,directory_listing_address,
+SHHL:3136,SHHL,CN,Shanghai,Shanghai,,252 Nanking,,,,,directory_listing_address,03201d7e950a952a371f3f08
+SHHL:3137,SHHL,CN,Shanghai,Shanghai,,1234-1242 Foch,,,,,directory_listing_address,fc74d47fd9df7de0426e5f74
+SHHL:3178,SHHL,CN,Shanghai,Shanghai,,11 Foochow,,,,,directory_listing_address,47ac1a45debd3edf4eb3533b
+SHHL:3179,SHHL,CN,Shanghai,Shanghai,,14 Szechuen,,,,,directory_listing_address,768914b77e03e35367dfadc5
+SHHL:3180,SHHL,CN,Shanghai,Shanghai,,L11 Yangtszepoo,,,,,directory_listing_address,fa39c57d04cc999fa0177732
+SHHL:3181,SHHL,CN,Shanghai,Shanghai,,169 Honan,,,,,directory_listing_address,d54d3a00356b4bbd0426191b
+SHHL:3182,SHHL,CN,Shanghai,Shanghai,,"381, 384 Hankow",,,,,directory_listing_address,4a13a48998a12f8627e18eba
+SHHL:3183,SHHL,CN,Shanghai,Shanghai,,32 Yangtszepoo,,,,,directory_listing_address,0a1768ce4cdf9494d746fb6f
+SHHL:3199,SHHL,CN,Shanghai,Shanghai,,6 Tai Wo Lee Montauban,,,,,directory_listing_address,2f25d28f1b9ed6a256807515
+SHHL:3258,SHHL,CN,Shanghai,Shanghai,,"2, 3 French Bund",,,,,directory_listing_address,da393c173e79a1d86eb44a77
+SHHL:3285,SHHL,CN,Shanghai,Shanghai,,315 Nanking,,,,,directory_listing_address,33539c71c47b4f11dc645e19
+SHHL:3289,SHHL,CN,Shanghai,Shanghai,,20 Brenan,,,,,directory_listing_address,a7edd87e1f4d33e5a4150e02
+SHHL:3290,SHHL,CN,Shanghai,Shanghai,,145 Tientsin,Lane 7,,,,directory_listing_address,ccfd613b81ec0fb764fee1e9
+SHHL:3345,SHHL,CN,Shanghai,Shanghai,,"26, 100, 255 Peking",,,,,directory_listing_address,ebca2db05fd48a895d9424e2
+SHHL:3346,SHHL,CN,Shanghai,Shanghai,,40 Ningpo,,,,,directory_listing_address,10505f0b79d820686af3a1e6
+SHHL:3438,SHHL,CN,Shanghai,Shanghai,,"6, 33 Szechuen",,,,,directory_listing_address,9a7316969a8f8dc5679dd36b
+SHHL:3476,SHHL,CN,Shanghai,Shanghai,,163 Broadway,,,,,directory_listing_address,755638f6a4fd188391634b3c
+SHHL:3599,SHHL,CN,Shanghai,Shanghai,,7 Kiangse,,,,,directory_listing_address,aa52f043057f173ee06d18cf
+SHHL:3600,SHHL,CN,Shanghai,Shanghai,,6 Canton,,,,,directory_listing_address,0bcef61b141a0d7cef8743c7
+SHHL:3612,SHHL,CN,Shanghai,Shanghai,,21 Nanking,,,,,directory_listing_address,e3b7d9407f6b03d78daf99e1
+SHHL:3836,SHHL,CN,Shanghai,Shanghai,,10 Rangoon,,,,,directory_listing_address,22708a9dbff0e0c91835c01b
+SHHL:3838,SHHL,CN,Shanghai,Shanghai,,396 Kiangse,,,,,directory_listing_address,30e81c5644d735c28bf5e9d2
+SHHL:3880,SHHL,CN,Shanghai,Shanghai,,24 Pingliang,,,,,directory_listing_address,dcbf903b5fbfe3469518280b
+SHHL:3893,SHHL,CN,Shanghai,Shanghai,,151 Szechuen,,,,,directory_listing_address,4d89d794706f3178bcc580c1
+SHHL:4068,SHHL,CN,Shanghai,Shanghai,,"62, 452 Kiangse",,,,,directory_listing_address,1a8d1e9f6966929ed0db3f5a
+SHHL:4084,SHHL,CN,Shanghai,Shanghai,,41U Peking,,,,,directory_listing_address,56518512c073011711f8520c
+SHHL:4176,SHHL,CN,Shanghai,Shanghai,,320 Du Roi Albert,,,,,directory_listing_address,cbd3a737490a037df61d8910
+SHHL:4286,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:4361,SHHL,CN,Shanghai,Shanghai,,Nanking,Sassoon House,,,,directory_listing_address,
+SHHL:4362,SHHL,CN,Shanghai,Shanghai,,13 Nanking,,,,,directory_listing_address,c63fe0a20d30e54188e3202a
+SHHL:4363,SHHL,CN,Shanghai,Shanghai,,2A Kiukiang,,,,,directory_listing_address,d64c4b06a396426036d8495c
+SHHL:4364,SHHL,CN,Shanghai,Shanghai,,74 Szechuen,,,,,directory_listing_address,7c36c715263e125ab6596b58
+SHHL:4473,SHHL,CN,Shanghai,Shanghai,,220 Cassini,,,,,directory_listing_address,85ae0553e6eef7f724f9d6f1
+SHHL:4477,SHHL,CN,Shanghai,Shanghai,,4A Kiangse,,,,,directory_listing_address,71526a5f4beb7959102a0e7a
+SHHL:4498,SHHL,CN,Shanghai,Shanghai,,1285 Point,,,,,directory_listing_address,27b44ea1c9dc68f12c4debdb
+SHHL:4508,SHHL,CN,Shanghai,Shanghai,,62 Kiangse,,,,,directory_listing_address,d3e48aaa2cea028062633460
+SHHL:4509,SHHL,CN,Shanghai,Shanghai,,349 Ningpo,,,,,directory_listing_address,6654240e6ae24fb2d601faed
+SHHL:4533,SHHL,CN,Shanghai,Shanghai,,49 Szechuen,,,,,directory_listing_address,c4afb61c64e377e93876720a
+SHHL:4534,SHHL,CN,Shanghai,Shanghai,,"5, 27 Minghong",,,,,directory_listing_address,f4e6c385698a74f229c9bba2
+SHHL:4535,SHHL,CN,Shanghai,Shanghai,,"14, 323 Woosung",,,,,directory_listing_address,a2e7c745d3c08ea133ec29b1
+SHHL:4536,SHHL,CN,Shanghai,Shanghai,,185 Szechuen,,,,,directory_listing_address,b352f31fbb369d7aeb179683
+SHHL:4581,SHHL,CN,Shanghai,Shanghai,,349 Ningpo,,,,,directory_listing_address,6654240e6ae24fb2d601faed
+SHHL:4770,SHHL,CN,Shanghai,Shanghai,,20 Canton,,,,,directory_listing_address,c949fa1f603c7f5cf29b8414
+SHHL:4884,SHHL,CN,Shanghai,Shanghai,,153 Nanking,,,,,directory_listing_address,d3cb4eb861baf1bb5047e7e3
+SHHL:4990,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:5015,SHHL,CN,Shanghai,Shanghai,,201 Seymour,,,,,directory_listing_address,45eb0f57994e382638e314fc
+SHHL:5060,SHHL,CN,Shanghai,Shanghai,,4A Szechuen,,,,,directory_listing_address,f18b10ff5469a8b9e137c994
+SHHL:5141,SHHL,CN,Shanghai,Shanghai,,9A Hankow,,,,,directory_listing_address,c22c685e6bc686f89c052db6
+SHHL:5142,SHHL,CN,Shanghai,Shanghai,,3 Ezra,,,,,directory_listing_address,2f5e9db77114735524261476
+SHHL:5143,SHHL,CN,Shanghai,Shanghai,,66 Yangtszepoo,,,,,directory_listing_address,b63a6683f5e5fb7b8fa222c8
+SHHL:5144,SHHL,CN,Shanghai,Shanghai,,25B Edward VII,,,,,directory_listing_address,e7b8c6b812240c5f5b82ec85
+SHHL:5145,SHHL,CN,Shanghai,Shanghai,,12 Szechuen,,,,,directory_listing_address,098b6c551a1fba030bf4cc11
+SHHL:5146,SHHL,CN,Shanghai,Shanghai,,"21-22, 149 Yuen Ming Yuen",,,,,directory_listing_address,60e8bba4bd93a5de8082c347
+SHHL:5160,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:5222,SHHL,CN,Shanghai,Shanghai,,1 Kiangse,,,,,directory_listing_address,6ad77c144c0ad72827ddfa37
+SHHL:5226,SHHL,CN,Shanghai,Shanghai,,74-76 Broadway,,,,,directory_listing_address,aae1aef4a1696a9a499b4760
+SHHL:5227,SHHL,CN,Shanghai,Shanghai,,413(50) Ningkuo,,,,,directory_listing_address,a6a34f0813179bfb3c633d82
+SHHL:5254,SHHL,CN,Shanghai,Shanghai,,47 Szechuen,,,,,directory_listing_address,cc74623db032b01bb03e2912
+SHHL:5327,SHHL,CN,Shanghai,Shanghai,,17 Canton,,,,,directory_listing_address,eb64aa65f8066dae7a23bbe2
+SHHL:5399,SHHL,CN,Shanghai,Shanghai,,5 Minghong,,,,,directory_listing_address,8604fbc00bdd963562dcb809
+SHHL:5400,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:5401,SHHL,CN,Shanghai,Shanghai,,19 Yangtszepoo,,,,,directory_listing_address,cfc319ba7e779af5d56b8ac2
+SHHL:5566,SHHL,CN,Shanghai,Shanghai,,2 Peking,Glen Line Building,,,,directory_listing_address,37e4c296964957d78d3ab424
+SHHL:5567,SHHL,CN,Shanghai,Shanghai,,3 Canton,Robert Dollar Building,,,,directory_listing_address,199028cc197bdecd5d8d891b
+SHHL:5568,SHHL,CN,Shanghai,Shanghai,,24 Bund,Yokohama Specie Bank Building,,,,directory_listing_address,a998cc99371101c75e54b3c0
+SHHL:5569,SHHL,CN,Shanghai,Shanghai,,89 Foochow,,,,,directory_listing_address,7cf59d315f68ea5c66a8736f
+SHHL:5572,SHHL,CN,Shanghai,Shanghai,,27 Bund,,,,,directory_listing_address,a0d990a10f652bf59ec49733
+SHHL:5595,SHHL,CN,Shanghai,Shanghai,,111 Great Western,,,,,directory_listing_address,331386d6eea0ca2ebc2a5b89
+SHHL:5623,SHHL,CN,Shanghai,Shanghai,,684-686 Broadway E.,,,,,directory_listing_address,4afd1a10818339bc366a1f19
+SHHL:5624,SHHL,CN,Shanghai,Shanghai,,166 JL Yochow,,,,,directory_listing_address,ef2b0d95a5a377ccc15a59d3
+SHHL:5650,SHHL,CN,Shanghai,Shanghai,,24 Yuen Ming Yuen,,,,,directory_listing_address,3719194ec4e530b0df469bc6
+SHHL:5651,SHHL,CN,Shanghai,Shanghai,,1192 Hochien,,,,,directory_listing_address,3155d4618e20257a1a3dbf2c
+SHHL:5667,SHHL,CN,Shanghai,Shanghai,,Yu The,You-se-we Zikawei,,,,directory_listing_address,
+SHHL:5668,SHHL,CN,Shanghai,Shanghai,,175 Canton,,,,,directory_listing_address,6cd05ef47bc667d4c8feccc6
+SHHL:5678,SHHL,CN,Shanghai,Shanghai,,43-45 Tungchow,,,,,directory_listing_address,154c477f9718a7be36734b64
+SHHL:5689,SHHL,CN,Shanghai,Shanghai,,316 Frelupt,,,,,directory_listing_address,363195e895749fb13aef1c12
+SHHL:5730,SHHL,CN,Shanghai,Shanghai,,43-45 Tungchow,,,,,directory_listing_address,154c477f9718a7be36734b64
+SHHL:5731,SHHL,CN,Shanghai,Shanghai,,539 Point,Lane 20,,,,directory_listing_address,50b020deff4da1b06fbd5af3
+SHHL:5835,SHHL,CN,Shanghai,Shanghai,,12 Robison,,,,,directory_listing_address,f2c722cb9ed3f6bf91b9bfdd
+SHHL:5892,SHHL,CN,Shanghai,Shanghai,,9 Foochow,,,,,directory_listing_address,a7f4aa73fe2de52d19e32c84
+SHHL:5910,SHHL,CN,Shanghai,Shanghai,,5 Szechuen,,,,,directory_listing_address,caca6c96e2d8c3cf67002c88
+SHHL:5932,SHHL,CN,Shanghai,Shanghai,,127F Bubbling Well,,,,,directory_listing_address,c99efb988ab05a881cff60ed
+SHHL:5972,SHHL,CN,Shanghai,Shanghai,,2612-2632 E. Yuhang,,,,,directory_listing_address,0ff184f94b271bb4f9fc38ad
+SHHL:5973,SHHL,CN,Shanghai,Shanghai,,30 E. Yuhang,Lane 506,,,,directory_listing_address,267ad6776cd8b973271669c4
+SHHL:5974,SHHL,CN,Shanghai,Shanghai,,419 Szechuen,,,,,directory_listing_address,78f3aa818d5e1f325f032dce
+SHHL:5975,SHHL,CN,Shanghai,Shanghai,,54 E. Yuhang,,,,,directory_listing_address,1d5713ab09050181777ea73b
+SHHL:6004,SHHL,CN,Shanghai,Shanghai,,"15, 54, 57 Peking",,,,,directory_listing_address,49e63f4cc93c08f3c318c704
+SHHL:6005,SHHL,CN,Shanghai,Shanghai,,25 Jinkee,,,,,directory_listing_address,4cb1ec5034ecd048239ec401
+SHHL:6006,SHHL,CN,Shanghai,Shanghai,,1 W. Soochow Creek,,,,,directory_listing_address,e132cd2f7f567e6afc0c306a
+SHHL:6007,SHHL,CN,Shanghai,Shanghai,,"25, 126 Mokanshan",,,,,directory_listing_address,5e066cfd41ef931d599676ec
+SHHL:6042,SHHL,CN,Shanghai,Shanghai,,49 Szechuen,Magnet House,,,,directory_listing_address,bbbc1fab0e4b20147b0cb774
+SHHL:6043,SHHL,CN,Shanghai,Shanghai,,"1, 2, 23-25 Ningpo",,,,,directory_listing_address,8e81a0c2dc83a0cfc4ef5107
+SHHL:6290,SHHL,CN,Shanghai,Shanghai,,964A Great Western,,,,,directory_listing_address,46914beffdeda7bff1da98a1
+SHHL:6312,SHHL,CN,Shanghai,Shanghai,,141 Tiendong,,,,,directory_listing_address,af0c76bfbeb5d1892c9b5ec4
+SHHL:6333,SHHL,CN,Shanghai,Shanghai,,"73, 155 Range",,,,,directory_listing_address,6fa1d9dc5a8cdccb9ea9bb1b
+SHHL:6352,SHHL,CN,Shanghai,Shanghai,,153J Des Soeurs,,,,,directory_listing_address,961ac7a4c0035663c3d557a1
+SHHL:6353,SHHL,CN,Shanghai,Shanghai,,20 Museum,,,,,directory_listing_address,9b7a3ca982a834d98289954b
+SHHL:6595,SHHL,CN,Shanghai,Shanghai,,"30, 177 Mudhurst",,,,,directory_listing_address,ddd5417eddac738a5d3787cf
+SHHL:6654,SHHL,CN,Shanghai,Shanghai,,78 Kiukiang,,,,,directory_listing_address,aa17e0359dc03612b13d38a5
+SHHL:6685,SHHL,CN,Shanghai,Shanghai,,110 Jinkee,,,,,directory_listing_address,6eab101258925d59d9691b11
+SHHL:6809,SHHL,CN,Shanghai,Shanghai,,35 Hsiang San,,,,,directory_listing_address,8b3b7b02e518888e3fdc076e
+SHHL:6810,SHHL,CN,Shanghai,Shanghai,,434-435 Nanking,,,,,directory_listing_address,70f84c775c472174669eff28
+SHHL:6892,SHHL,CN,Shanghai,Shanghai,,14 Haskell,,,,,directory_listing_address,4afd40be81ca96ac71ffc7ee
+SHHL:6989,SHHL,CN,Shanghai,Shanghai,,6 Bund,,,,,directory_listing_address,ba40137807313bdd0dd972b7
+SHHL:7063,SHHL,CN,Shanghai,Shanghai,,320 Szechuen,Arnhold Building,,,,directory_listing_address,a1f6a47ec6d8bd9a9cab827f
+SHHL:7223,SHHL,CN,Shanghai,Shanghai,,"1, 2 Yangtszepoo",,,,,directory_listing_address,08049fa72ff34c3b112a3e33
+SHHL:7224,SHHL,CN,Shanghai,Shanghai,,B114 Kiangse,,,,,directory_listing_address,bcc42b06b3b5fbc3a773627a
+SHHL:7233,SHHL,CN,Shanghai,Shanghai,,1 Ching Yuen Li Peking,,,,,directory_listing_address,2646ec3fe6d88aa6a4e7c0ab
+SHHL:7463,SHHL,CN,Shanghai,Shanghai,,13 Museum,,,,,directory_listing_address,fb191b579afa802777aaeaed
+SHHL:7464,SHHL,CN,Shanghai,Shanghai,,60 Kiangse,,,,,directory_listing_address,89b069e77c56a5326003a4a1
+SHHL:7465,SHHL,CN,Shanghai,Shanghai,,55 Markham,,,,,directory_listing_address,01431e1d36f7e04a997d874d
+SHHL:7466,SHHL,CN,Shanghai,Shanghai,,80 Edward VII,,,,,directory_listing_address,0571c75597458ee3383e1918
+SHHL:7473,SHHL,CN,Shanghai,Shanghai,,116 Fearon,,,,,directory_listing_address,e916f1f7b74431fd1f7e277d
+SHHL:7474,SHHL,CN,Shanghai,Shanghai,,1 Yuen Fong,,,,,directory_listing_address,790a525c9e75e8e942b6401a
+SHHL:7476,SHHL,CN,Shanghai,Shanghai,,"113, 114, 1054 Broadway",,,,,directory_listing_address,e5ebac079fc9b8ba199f79e7
+SHHL:7662,SHHL,CN,Shanghai,Shanghai,,,Olivier Wharf Pootung,,,,directory_listing_address,
+SHHL:7709,SHHL,CN,Shanghai,Shanghai,,De Bezaure,,,,,directory_listing_address,
+SHHL:7785,SHHL,CN,Shanghai,Shanghai,,"Q31-32, 98-100 Yuenfong",Honghew,,,,directory_listing_address,97a9f921ee8d2809c2aadb35
+SHHL:7786,SHHL,CN,Shanghai,Shanghai,,221 Ningpo,,,,,directory_listing_address,e555a5119bf95e95fe475903
+SHHL:7787,SHHL,CN,Shanghai,Shanghai,,36 Szechuen,,,,,directory_listing_address,48cd9b709b6751daa57c0c20
+SHHL:7788,SHHL,CN,Shanghai,Shanghai,,15B Peking,,,,,directory_listing_address,996d00d2f612ed64a9d696b2
+SHHL:7833,SHHL,CN,Shanghai,Shanghai,,64 Peking,,,,,directory_listing_address,b3fabd71227457a12b8b167b
+SHHL:7834,SHHL,CN,Shanghai,Shanghai,,243 Juiking,,,,,directory_listing_address,2b56f9fb7da0642d6a56dbc8
+SHHL:7836,SHHL,CN,Shanghai,Shanghai,,35 Tamsui,,,,,directory_listing_address,a2d04a887fc68c89b723d3be
+SHHL:7845,SHHL,CN,Shanghai,Shanghai,,"35, 119 Jinkee",,,,,directory_listing_address,8b72f595098802642e6fba82
+SHHL:7855,SHHL,CN,Shanghai,Shanghai,,2 Peking,,,,,directory_listing_address,98ce54c949e565dd346cb519
+SHHL:7908,SHHL,CN,Shanghai,Shanghai,,9 Newchwang,,,,,directory_listing_address,1cd3be4399018b8ec535dec2
+SHHL:8023,SHHL,CN,Shanghai,Shanghai,,15 Szechuen,,,,,directory_listing_address,1bbe3fd7aca9a62e41dd9563
+SHHL:8024,SHHL,CN,Shanghai,Shanghai,,4 Kiukiang,,,,,directory_listing_address,c50b695209a2f55c58781dd2
+SHHL:8179,SHHL,CN,Shanghai,Shanghai,,24 Bund,Yokohama Specie Bank Building,,,,directory_listing_address,a998cc99371101c75e54b3c0
+SHHL:8180,SHHL,CN,Shanghai,Shanghai,,1014(7) Joffre,,,,,directory_listing_address,e1ae3e82e0d6b8bb3b81a61b
+SHHL:8194,SHHL,CN,Shanghai,Shanghai,,882 Lunghwa,,,,,directory_listing_address,baeb3564b52a04f5ba0196ee
+SHHL:8195,SHHL,CN,Shanghai,Shanghai,,93 Canton,,,,,directory_listing_address,85dbadcc340e79ff7d8cecb0
+SHHL:8288,SHHL,CN,Shanghai,Shanghai,,42 Chapoo,Hongkew,,,,directory_listing_address,314b33562ae3a2c44d49102e
+SHHL:8289,SHHL,CN,Shanghai,Shanghai,,128 North Soochow,,,,,directory_listing_address,cd4e3316c273ff5fb45a43ce
+SHHL:8290,SHHL,CN,Shanghai,Shanghai,,1 Woosung,,,,,directory_listing_address,fe9b2806574a72da0db880bb
+SHHL:8298,SHHL,CN,Shanghai,Shanghai,,"17, 94 Peking",,,,,directory_listing_address,9afa9c09bbfeb1b18dadb054
+SHHL:8299,SHHL,CN,Shanghai,Shanghai,,18A Kiangse,,,,,directory_listing_address,965566e6a063f2444d108e17
+SHHL:8354,SHHL,CN,Shanghai,Shanghai,,16 Yangtszepoo,,,,,directory_listing_address,35538e962a8d0d21e0207c3d
+SHHL:8384,SHHL,CN,Shanghai,Shanghai,,32 Tungchow,,,,,directory_listing_address,899587c0ff9a034c84b921b9
+SHHL:8387,SHHL,CN,Shanghai,Shanghai,,N. Honan Extension,,,,,directory_listing_address,
+SHHL:8407,SHHL,CN,Shanghai,Shanghai,,451 Kiangse,,,,,directory_listing_address,b6417f1b8f47bb7aed680f55
+SHHL:8408,SHHL,CN,Shanghai,Shanghai,,Linching,,,,,directory_listing_address,
+SHHL:8683,SHHL,CN,Shanghai,Shanghai,,367 Kiangse,,,,,directory_listing_address,9cc8f55171b1118b1e4b08af
+SHHL:8684,SHHL,CN,Shanghai,Shanghai,,522-524 E. Yuhang,,,,,directory_listing_address,9f24fbafd7d353e9d92b49a5
+SHHL:8685,SHHL,CN,Shanghai,Shanghai,,258-260 Tatung,,,,,directory_listing_address,164ebea55e921ac48270443d
+SHHL:8769,SHHL,CN,Shanghai,Shanghai,,Arsenal,,,,,directory_listing_address,
+SHHL:8775,SHHL,CN,Shanghai,Shanghai,,,Soochow Creek Near Ferry Nd.,,,,directory_listing_address,
+SHHL:8776,SHHL,CN,Shanghai,Shanghai,,,Soochow Creek Near Stone Bridge,,,,directory_listing_address,
+SHHL:8777,SHHL,CN,Shanghai,Shanghai,,1501 Ferry,"Lane 95, 181",,,,directory_listing_address,897feaa9ef5c18947d1c332f
+SHHL:8778,SHHL,CN,Shanghai,Shanghai,,569-571 Dixwell,,,,,directory_listing_address,916314a197e1fcdaf117a336
+SHHL:8781,SHHL,CN,Shanghai,Shanghai,,613 Liangchow,,,,,directory_listing_address,5cc2d5e46fb5f5fdc507d1f7
+SHHL:8782,SHHL,CN,Shanghai,Shanghai,,224 Porte de l'Ouest,,,,,directory_listing_address,fb2894a2616b9737c9ddc7be
+SHHL:8796,SHHL,CN,Shanghai,Shanghai,,142 Tsepoo,,,,,directory_listing_address,ee7b2ea00397cfcac52668b5
+SHHL:8797,SHHL,CN,Shanghai,Shanghai,,5 N. Honan,,,,,directory_listing_address,d296a557010582be69052ac1
+SHHL:8833,SHHL,CN,Shanghai,Shanghai,,"2, 20 Canton",,,,,directory_listing_address,b17d447e38d70e5f0f3cd25b
+SHHL:8834,SHHL,CN,Shanghai,Shanghai,,1086 N. Chengtu,Lane 10Q,,,,directory_listing_address,ef177d3ba2f1de0d8848ad2b
+SHHL:8848,SHHL,CN,Shanghai,Shanghai,,3123J Seward,,,,,directory_listing_address,ed4ea2b577c6291192910a1f
+SHHL:8868,SHHL,CN,Shanghai,Shanghai,,137 Peking,,,,,directory_listing_address,1dadb30f540200926fde706f
+SHHL:8869,SHHL,CN,Shanghai,Shanghai,,1095 Chengtu,Lane 25,,,,directory_listing_address,6b73a9bcab7762ba376fb530
+SHHL:8941,SHHL,CN,Shanghai,Shanghai,,"64, 675 Pingliang",,,,,directory_listing_address,7b496040ce6eb3cb00999d88
+SHHL:9019,SHHL,CN,Shanghai,Shanghai,,1206JA Sing Kei Pang,,,,,directory_listing_address,d4a3204d7a0c86cc73f08170
+SHHL:9111,SHHL,CN,Shanghai,Shanghai,,121 Kiangse,,,,,directory_listing_address,858bf86bd7db21d432a76b66
+SHHL:9112,SHHL,CN,Shanghai,Shanghai,,149 Szechuen,,,,,directory_listing_address,e05ec0bbf37f164882bb471b
+SHHL:9113,SHHL,CN,Shanghai,Shanghai,,485(7) Herve de Sieyes,,,,,directory_listing_address,887a9db047946135d990cf91
+SHHL:9114,SHHL,CN,Shanghai,Shanghai,,47 N. Shanse,Lane 23,,,,directory_listing_address,bc04760af8b555045fabc0e0
+SHHL:9134,SHHL,CN,Shanghai,Shanghai,,35 Szechuen,,,,,directory_listing_address,2069c57c7740bd51bc60a06a
+SHHL:9139,SHHL,CN,Shanghai,Shanghai,,,Hardoon Building,,,,directory_listing_address,
+SHHL:9140,SHHL,CN,Shanghai,Shanghai,,"53, 66 Linching",,,,,directory_listing_address,9e49f37d1612cd9e69377601
+SHHL:9160,SHHL,CN,Shanghai,Shanghai,,247 Nanking,,,,,directory_listing_address,320a54aaa7904791506c537c
+SHHL:9161,SHHL,CN,Shanghai,Shanghai,,"539, 545, 1187 Peking",,,,,directory_listing_address,202ecbfde0931daf48a380ed
+SHHL:9162,SHHL,CN,Shanghai,Shanghai,,181 Ziatu,,,,,directory_listing_address,07b3084d92b3ce298377b590
+SHHL:9199,SHHL,CN,Shanghai,Shanghai,,25 Jinkee,,,,,directory_listing_address,4cb1ec5034ecd048239ec401
+SHHL:9249,SHHL,CN,Shanghai,Shanghai,,1 Bund,,,,,directory_listing_address,48122b9da6e29b80a5a2d186
+SHHL:9254,SHHL,CN,Shanghai,Shanghai,,2 Peking,,,,,directory_listing_address,98ce54c949e565dd346cb519
+SHHL:9255,SHHL,CN,Shanghai,Shanghai,,45 Kiukiang,,,,,directory_listing_address,1be20088c1b35cbc1921c76a
+SHHL:9275,SHHL,CN,Shanghai,Shanghai,,818 Tongshan,Lane 74,,,,directory_listing_address,9fff3524751c88a6a0b01ae6
+SHHL:9407,SHHL,CN,Shanghai,Shanghai,,2035 E. Yuhang,,,,,directory_listing_address,059e24cd0a22a3a93018cb04
+SHHL:9408,SHHL,CN,Shanghai,Shanghai,,175 Ford-lane,,,,,directory_listing_address,753ed371dd038c6d5a8c85cf
+SHHL:9409,SHHL,CN,Shanghai,Shanghai,,737 Du Roi Albert,,,,,directory_listing_address,075ecfaf0ef684d36dc41f59
+SHHL:9431,SHHL,CN,Shanghai,Shanghai,,"64, 190 Peking",,,,,directory_listing_address,9a1fd6d0996eee0e75094e05
+SHHL:9457,SHHL,CN,Shanghai,Shanghai,,Jessefield,,,,,directory_listing_address,
+SHHL:9921,SHHL,CN,Shanghai,Shanghai,,2--3 French Bund,,,,,directory_listing_address,da393c173e79a1d86eb44a77
+SHHL:10159,SHHL,CN,Shanghai,Shanghai,,3 Canton,,,,,directory_listing_address,fe566cf5af84e23063442153
+SHHL:10180,SHHL,CN,Shanghai,Shanghai,,7 Chaoufoong,,,,,directory_listing_address,a65c53266a3463dd39b86cb2
+SHHL:10243,SHHL,CN,Shanghai,Shanghai,,100 Great Western,,,,,directory_listing_address,0b69668a3064c52e6f509b80
+SHHL:10370,SHHL,CN,Shanghai,Shanghai,,"281, 323 Dufour",,,,,directory_listing_address,8ce1187398c178cbaca4056b
+SHHL:10385,SHHL,CN,Shanghai,Shanghai,,820 Chekiang,,,,,directory_listing_address,dbea307053f3be237c575d7c
+SHHL:10386,SHHL,CN,Shanghai,Shanghai,,89 Siccawei,,,,,directory_listing_address,469ca3f33f6f87eea35b855f
+SHHL:10387,SHHL,CN,Shanghai,Shanghai,,830 B. De Montmorand,,,,,directory_listing_address,1849cedf6672e81b71b2c291
+SHHL:10388,SHHL,CN,Shanghai,Shanghai,,"142, 207, 256 Tientsin",,,,,directory_listing_address,a9559cab65f612e0732f85a6
+SHHL:10422,SHHL,CN,Shanghai,Shanghai,,"39, 42B Kiangse",,,,,directory_listing_address,74adc958e1b9fede0d8a4090
+SHHL:10423,SHHL,CN,Shanghai,Shanghai,,"67, 235 Ward",,,,,directory_listing_address,d3da44b9496fcdfe920d1ec7
+SHHL:10424,SHHL,CN,Shanghai,Shanghai,,20 Nanyang,Lane 19,,,,directory_listing_address,57cfc94ed133c0e768b87fbd
+SHHL:10425,SHHL,CN,Shanghai,Shanghai,,235 Ward,,,,,directory_listing_address,cf4d96cdb7ed1157df73ef20
+SHHL:10588,SHHL,CN,Shanghai,Shanghai,,658F Bubbling Well,,,,,directory_listing_address,de50003d3e9a20241a82f81c
+SHHL:10709,SHHL,CN,Shanghai,Shanghai,,133 Yuen Ming Yuen,,,,,directory_listing_address,3fe48659d5246925fd7aa747
+SHHL:10751,SHHL,CN,Shanghai,Shanghai,,48 Hoopeh,,,,,directory_listing_address,08a17460696650c1010f89fa
+SHHL:10752,SHHL,CN,Shanghai,Shanghai,,174 Edward VII,,,,,directory_listing_address,28e6ec44b20762ca4695b554
+SHHL:10770,SHHL,CN,Shanghai,Shanghai,,"984, 992 Sinza",,,,,directory_listing_address,e6dd740229efce380e8a5dce
+SHHL:11152,SHHL,CN,Shanghai,Shanghai,,450 Kaifeng,,,,,directory_listing_address,9a1e638198ce4a5b081ebb44
+SHHL:11218,SHHL,CN,Shanghai,Shanghai,,30 Jessfield,,,,,directory_listing_address,50a80e217b591455ab7a752c
+SHHL:11252,SHHL,CN,Shanghai,Shanghai,,120 Great Western,,,,,directory_listing_address,189c95459a666ebf0b9d2605
+SHHL:11254,SHHL,CN,Shanghai,Shanghai,,64 Peking,,,,,directory_listing_address,b3fabd71227457a12b8b167b
+SHHL:11255,SHHL,CN,Shanghai,Shanghai,,530-534 Tiendong,,,,,directory_listing_address,6e9ea51ee45ea82ae6f0d44f
+SHHL:11256,SHHL,CN,Shanghai,Shanghai,,20 Museum,,,,,directory_listing_address,9b7a3ca982a834d98289954b
+SHHL:11267,SHHL,CN,Shanghai,Shanghai,,327 Frelupt,,,,,directory_listing_address,91a5edec518b3c8fb8a00c3b
+SHHL:11268,SHHL,CN,Shanghai,Shanghai,,26 Singapore,,,,,directory_listing_address,ebeecf10f310236a6747175a
+SHHL:11296,SHHL,CN,Shanghai,Shanghai,,170 Kiangse,Hamilton House,,,,directory_listing_address,39ba7f1021947b9ba5aa7830
+SHHL:11341,SHHL,CN,Shanghai,Shanghai,,60 Kiangse,,,,,directory_listing_address,89b069e77c56a5326003a4a1
+SHHL:11412,SHHL,CN,Shanghai,Shanghai,,148 Gaston Kahn,,,,,directory_listing_address,6c3dee1ca18500da50777fea
+SHHL:11471,SHHL,CN,Shanghai,Shanghai,,1095 Sinza,,,,,directory_listing_address,0d5e84eb2da234d98dc54611
+SHHL:11491,SHHL,CN,Shanghai,Shanghai,,37 Hongkew,,,,,directory_listing_address,0207c085387606d6063af299
+SHHL:11492,SHHL,CN,Shanghai,Shanghai,,"37, 45, 640 Yangtszepoo",,,,,directory_listing_address,01ba0106494491db964b78e2
+SHHL:11508,SHHL,CN,Shanghai,Shanghai,,6A Kiangse,,,,,directory_listing_address,e5a4bacc421b91fb389c62ba
+SHHL:11509,SHHL,CN,Shanghai,Shanghai,,3 Canton,,,,,directory_listing_address,fe566cf5af84e23063442153
+SHHL:11571,SHHL,CN,Shanghai,Shanghai,,De Bezaure,,,,,directory_listing_address,
+SHHL:11654,SHHL,CN,Shanghai,Shanghai,,9A Hankow,,,,,directory_listing_address,c22c685e6bc686f89c052db6
+SHHL:11695,SHHL,CN,Shanghai,Shanghai,,86 Canton,,,,,directory_listing_address,c9c180792d11944f5a0155ad
+SHHL:11894,SHHL,CN,Shanghai,Shanghai,,"14, 123 Canton",,,,,directory_listing_address,324f2ef747dd42126bd15d67
+SHHL:11921,SHHL,CN,Shanghai,Shanghai,,Broadway,,,,,directory_listing_address,
+SHHL:11967,SHHL,CN,Shanghai,Shanghai,,26 Kiangse,,,,,directory_listing_address,a29a02cdc21889598d2e36d7
+SHHL:11968,SHHL,CN,Shanghai,Shanghai,,342C Honan,,,,,directory_listing_address,31289fa5e340e3263393f40e
+SHHL:11969,SHHL,CN,Shanghai,Shanghai,,B193 Kiangse,,,,,directory_listing_address,c8da8b545fd8aa90c382ecc1
+SHHL:11977,SHHL,CN,Shanghai,Shanghai,,48 N. Honan,,,,,directory_listing_address,cba76f45e5bc791e717e7b6a
+SHHL:11983,SHHL,CN,Shanghai,Shanghai,,492 Peking,,,,,directory_listing_address,a30a031baf13a5616536bb7f
+SHHL:12016,SHHL,CN,Shanghai,Shanghai,,21 Museum,,,,,directory_listing_address,5cf4527f50037e3116ce1df2
+SHHL:12017,SHHL,CN,Shanghai,Shanghai,,64 Peking,,,,,directory_listing_address,b3fabd71227457a12b8b167b
+SHHL:12035,SHHL,CN,Shanghai,Shanghai,,"1, 125, 128,129, 221 Szechuen",,,,,directory_listing_address,bc4dc7a6844c3254acd10eba
+SHHL:12036,SHHL,CN,Shanghai,Shanghai,,36-38 Consulat,,,,,directory_listing_address,f7f60b8be66ced2145e2dccd
+SHHL:12055,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:12056,SHHL,CN,Shanghai,Shanghai,,1 Pingliang,,,,,directory_listing_address,a3a6ac3bc201fc92fe88c4a7
+SHHL:12057,SHHL,CN,Shanghai,Shanghai,,100 Peking,,,,,directory_listing_address,4e61bd38ea45ff79bfb83265
+SHHL:12058,SHHL,CN,Shanghai,Shanghai,,"2, 56, 451 Kiangse",,,,,directory_listing_address,bb504712d548e5cd67599281
+SHHL:12088,SHHL,CN,Shanghai,Shanghai,,72 Broadway,,,,,directory_listing_address,ee00848353d8377f2d1f6ab0
+SHHL:12089,SHHL,CN,Shanghai,Shanghai,,1145 Kungping,,,,,directory_listing_address,f5e7192a210249617e77c5de
+SHHL:12090,SHHL,CN,Shanghai,Shanghai,,71 Broadway,,,,,directory_listing_address,6d598b798e1d936195660f8e
+SHHL:12128,SHHL,CN,Shanghai,Shanghai,,46A Peking,,,,,directory_listing_address,bf1e28d932dfba8656a3d60b
+SHHL:12129,SHHL,CN,Shanghai,Shanghai,,85 Baikal,,,,,directory_listing_address,5e0aa7be7d046ed67d2578ca
+SHHL:12243,SHHL,CN,Shanghai,Shanghai,,320 Szechuen,,,,,directory_listing_address,1646c1aa75add31c14f06b11
+SHHL:12244,SHHL,CN,Shanghai,Shanghai,,1140 Yangtszepoo,,,,,directory_listing_address,d97adbc8b493285ff450430a
+SHHL:12351,SHHL,CN,Shanghai,Shanghai,,238 Yulin,,,,,directory_listing_address,69857f96a42b89001b50cfbb
+SHHL:12353,SHHL,CN,Shanghai,Shanghai,,242-244 North Soochow,,,,,directory_listing_address,e40c81d7b4da4841c5ec08f7
+SHHL:12499,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:12500,SHHL,CN,Shanghai,Shanghai,,100 Peking,,,,,directory_listing_address,4e61bd38ea45ff79bfb83265
+SHHL:12514,SHHL,CN,Shanghai,Shanghai,,"226A-7, 1248-1249, 45-47 Yates",,,,,directory_listing_address,9b79b5dd3382eccb4df70178
+SHHL:12563,SHHL,CN,Shanghai,Shanghai,,18 Kuling,,,,,directory_listing_address,0edbef1a2890d7cd2675fcf9
+SHHL:12743,SHHL,CN,Shanghai,Shanghai,,LF 1050 Rangoon,,,,,directory_listing_address,ea2bc1444a51264d5c570eac
+SHHL:12744,SHHL,CN,Shanghai,Shanghai,,61A Szechuen,,,,,directory_listing_address,8c07210d3752a953a4166e65
+SHHL:12745,SHHL,CN,Shanghai,Shanghai,,61A Szechuen,,,,,directory_listing_address,8c07210d3752a953a4166e65
+SHHL:12746,SHHL,CN,Shanghai,Shanghai,,377 Rangoon,,,,,directory_listing_address,76db0500da094d0c825c9a4a
+SHHL:12747,SHHL,CN,Shanghai,Shanghai,,468 Szechuen,Lane A15,,,,directory_listing_address,437df9ee8ae2e8ab183334ad
+SHHL:12783,SHHL,CN,Shanghai,Shanghai,,,N.-China Building,,,,directory_listing_address,
+SHHL:12784,SHHL,CN,Shanghai,Shanghai,,287A Broadway,,,,,directory_listing_address,823f43d2179e299ab8347a26
+SHHL:12785,SHHL,CN,Shanghai,Shanghai,,28 Bund,,,,,directory_listing_address,f86af75acc34654adcae2ef1
+SHHL:12786,SHHL,CN,Shanghai,Shanghai,,"22, 2A Kiangse",,,,,directory_listing_address,b3bce553b73b1701c2103e98
+SHHL:12787,SHHL,CN,Shanghai,Shanghai,,17 Bund,,,,,directory_listing_address,0aeee1b12bf1af1fcc5ae188
+SHHL:12788,SHHL,CN,Shanghai,Shanghai,,"60, 451 Kiangse",,,,,directory_listing_address,b43e96d6038a7981bddfd370
+SHHL:12826,SHHL,CN,Shanghai,Shanghai,,700-706 Lafayette,,,,,directory_listing_address,c82be35513011160dca99097
+SHHL:12831,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:12833,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:12837,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:12957,SHHL,CN,Shanghai,Shanghai,,53 Foochow,,,,,directory_listing_address,7362dee0d583cd178f22a63d
+SHHL:13091,SHHL,CN,Shanghai,Shanghai,,37B Kiangse,,,,,directory_listing_address,9d5c5013435dfd97017a69f4
+SHHL:13429,SHHL,CN,Shanghai,Shanghai,,"29, 110 Szechuen",,,,,directory_listing_address,ff195e1dc11c3d4d74020d40
+SHHL:13540,SHHL,CN,Shanghai,Shanghai,,941 Petain,,,,,directory_listing_address,605ed04dda00e5b013d36ee1
+SHHL:13674,SHHL,CN,Shanghai,Shanghai,,150 Kiukiang,,,,,directory_listing_address,271aed75e5a45ca9735c6722
+SHHL:13708,SHHL,CN,Shanghai,Shanghai,,40 Kongwoo Lane Quinsan,,,,,directory_listing_address,b9f0ee2ec600d1958a09d096
+SHHL:13709,SHHL,CN,Shanghai,Shanghai,,400A Quinsan,Lane 172,,,,directory_listing_address,3d1481a773c36d32e54d20b7
+SHHL:13718,SHHL,CN,Shanghai,Shanghai,,12 Bund,,,,,directory_listing_address,ca7e6bd75d482c2c76efcf31
+SHHL:13761,SHHL,CN,Shanghai,Shanghai,,24 Central,,,,,directory_listing_address,96ccfaff53a70f488bf685f3
+SHHL:13804,SHHL,CN,Shanghai,Shanghai,,"300M, 239 Yulin",,,,,directory_listing_address,f887047e175ced11494badcb
+SHHL:13868,SHHL,CN,Shanghai,Shanghai,,90-91 Broadway,,,,,directory_listing_address,12eb0af3c70687a72cfa1e86
+SHHL:13991,SHHL,CN,Shanghai,Shanghai,,138 Kiangse,,,,,directory_listing_address,d65fdb9ba81399c8ab3459a0
+SHHL:14116,SHHL,CN,Shanghai,Shanghai,,50 S. Kung Yi Li Yu Ya Ching,,,,,directory_listing_address,cb64ef5b3eac0c193ddfeabc
+SHHL:14128,SHHL,CN,Shanghai,Shanghai,,551 Honan,,,,,directory_listing_address,241d96b0baa3d0ade6b722f7
+SHHL:14206,SHHL,CN,Shanghai,Shanghai,,782S-783 Ningpo,,,,,directory_listing_address,f242e20bc1daa73dfbcb35cd
+SHHL:14242,SHHL,CN,Shanghai,Shanghai,,5 Minghong,,,,,directory_listing_address,8604fbc00bdd963562dcb809
+SHHL:14243,SHHL,CN,Shanghai,Shanghai,,Markham,,,,,directory_listing_address,
+SHHL:14244,SHHL,CN,Shanghai,Shanghai,,184 Markham,,,,,directory_listing_address,0ca4b8e6b13151caa6632055
+SHHL:14322,SHHL,CN,Shanghai,Shanghai,,3 Foochow,,,,,directory_listing_address,ac731b653fc35006c738fa0d
+SHHL:14323,SHHL,CN,Shanghai,Shanghai,,36 Kiangse,,,,,directory_listing_address,09777ba834f760d72a0e8143
+SHHL:14324,SHHL,CN,Shanghai,Shanghai,,4 Hankow,,,,,directory_listing_address,34856aadb996790e090be51e
+SHHL:14325,SHHL,CN,Shanghai,Shanghai,,5 Foochow,,,,,directory_listing_address,2bf78f7690c5584e8f30b697
+SHHL:14344,SHHL,CN,Shanghai,Shanghai,,295 North Szechuen,Green Terr.,,,,directory_listing_address,b0d7437576e8bef191ba5f29
+SHHL:14345,SHHL,CN,Shanghai,Shanghai,,"85, 39S, 120 Ningpo",,,,,directory_listing_address,7a9275c067d2a99a6b160728
+SHHL:14353,SHHL,CN,Shanghai,Shanghai,,372P Nanking,,,,,directory_listing_address,69f1d902a1dedff5e192846f
+SHHL:14397,SHHL,CN,Shanghai,Shanghai,,10 Yangtszepoo,Birt's Wharf,,,,directory_listing_address,bf0a34aa667900807cd27361
+SHHL:14433,SHHL,CN,Shanghai,Shanghai,,20 Tientsin,,,,,directory_listing_address,c654446fe2bb0bf7182b05fd
+SHHL:14434,SHHL,CN,Shanghai,Shanghai,,329 Kiangse,,,,,directory_listing_address,0b1aaa35ade0acdb2316c8cd
+SHHL:14435,SHHL,CN,Shanghai,Shanghai,,47 Ningpo,,,,,directory_listing_address,b863db11ad57e0c8cc9b56cd
+SHHL:14440,SHHL,CN,Shanghai,Shanghai,,1196 Connaught,,,,,directory_listing_address,d99aff2a5c8732d68a9b50aa
+SHHL:14443,SHHL,CN,Shanghai,Shanghai,,88 Avenue,,,,,directory_listing_address,3a7d733589fddbd519f6a2b9
+SHHL:14444,SHHL,CN,Shanghai,Shanghai,,25 Gordon,,,,,directory_listing_address,61ba4e668270449deacbb21f
+SHHL:14458,SHHL,CN,Shanghai,Shanghai,,170 Kiangse,Hamilton House,,,,directory_listing_address,39ba7f1021947b9ba5aa7830
+SHHL:14557,SHHL,CN,Shanghai,Shanghai,,131 Museum,,,,,directory_listing_address,87885846681b2d5676bd0bda
+SHHL:14638,SHHL,CN,Shanghai,Shanghai,,"L1, L11 Yangtszepoo",,,,,directory_listing_address,615ab9562c80ed6db95d6f54
+SHHL:14650,SHHL,CN,Shanghai,Shanghai,,3 Szechuen,,,,,directory_listing_address,efb9376d32934fecaea4d8e1
+SHHL:14651,SHHL,CN,Shanghai,Shanghai,,38 Edward VII,,,,,directory_listing_address,a9b3baf99d94377fdba40720
+SHHL:14652,SHHL,CN,Shanghai,Shanghai,,"6, 33 Szechuen",,,,,directory_listing_address,9a7316969a8f8dc5679dd36b
+SHHL:14658,SHHL,CN,Shanghai,Shanghai,,134 Nanking,Lane 5,,,,directory_listing_address,56ea7c85be2a5784275aefc5
+SHHL:14674,SHHL,CN,Shanghai,Shanghai,,4 Yang King Pang,,,,,directory_listing_address,8b894fad18afeb54e789b27a
+SHHL:14675,SHHL,CN,Shanghai,Shanghai,,5 Yuen Ming Yuen,,,,,directory_listing_address,7ea8cb4d10568c29d3995f78
+SHHL:14690,SHHL,CN,Shanghai,Shanghai,,277 Shantung,,,,,directory_listing_address,b88104e077de6d4302c6c8e0
+SHHL:14691,SHHL,CN,Shanghai,Shanghai,,90 Kiukiang,,,,,directory_listing_address,4e9398b3e3696b33df6c4907
+SHHL:14692,SHHL,CN,Shanghai,Shanghai,,13M Foochow,,,,,directory_listing_address,715e0022512632616e02d468
+SHHL:14718,SHHL,CN,Shanghai,Shanghai,,"3, 21, 19 Boone",,,,,directory_listing_address,d0f9afc2ca91174ba5c389cc
+SHHL:14719,SHHL,CN,Shanghai,Shanghai,,972 Foch,,,,,directory_listing_address,463f1d9e16d601360097e0cc
+SHHL:14728,SHHL,CN,Shanghai,Shanghai,,40 Yangtszepoo,,,,,directory_listing_address,4b5ebaa8419044f48c9cc302
+SHHL:14729,SHHL,CN,Shanghai,Shanghai,,200 Pingliang,,,,,directory_listing_address,f5812a9b89017764c54815fe
+SHHL:14730,SHHL,CN,Shanghai,Shanghai,,138 Jessfield,,,,,directory_listing_address,4412d7494402a81e6c90964c
+SHHL:14741,SHHL,CN,Shanghai,Shanghai,,124-126 Consulat,,,,,directory_listing_address,96bcaaf9bef6f35164246d83
+SHHL:14743,SHHL,CN,Shanghai,Shanghai,,9 Foochow,,,,,directory_listing_address,a7f4aa73fe2de52d19e32c84
+SHHL:14929,SHHL,CN,Shanghai,Shanghai,,912 North Szechuen,,,,,directory_listing_address,daea39bfc89e674ca0cc2289
+SHHL:14971,SHHL,CN,Shanghai,Shanghai,,1212 Edward VII,,,,,directory_listing_address,b20bb30c05a8ed5632669a8e
+SHHL:14976,SHHL,CN,Shanghai,Shanghai,,1243 Point,,,,,directory_listing_address,68c54608513e70d83fc7cd9d
+SHHL:15061,SHHL,CN,Shanghai,Shanghai,,471 Sinza,Lane 20,,,,directory_listing_address,74b1d4d2352102fec033d0eb
+SHHL:15062,SHHL,CN,Shanghai,Shanghai,,1099 Point,,,,,directory_listing_address,0a05bf8efcf67be116c62a89
+SHHL:15069,SHHL,CN,Shanghai,Shanghai,,,"Opp. The S'hai and Hangchow Railway Station, Nantao",,,,directory_listing_address,
+SHHL:15074,SHHL,CN,Shanghai,Shanghai,,456 Muirhead,,,,,directory_listing_address,455640e8d1255edf7342385e
+SHHL:15083,SHHL,CN,Shanghai,Shanghai,,1097-1099 Point,,,,,directory_listing_address,3e18f2c066e9b4569f8d1da6
+SHHL:15098,SHHL,CN,Shanghai,Shanghai,,End of Point,,,,,directory_listing_address,
+SHHL:15099,SHHL,CN,Shanghai,Shanghai,,,,,,,directory_listing_address,
+SHHL:15100,SHHL,CN,Shanghai,Shanghai,,803 Point,,,,,directory_listing_address,38e679b216ff0d3777a87b6f
+SHHL:15131,SHHL,CN,Shanghai,Shanghai,,652 Edward VII,,,,,directory_listing_address,ec1b1e3a0bf91fa6870a7559
+SHHL:15213,SHHL,CN,Shanghai,Shanghai,,14 Museum,,,,,directory_listing_address,f6f4864754f042c022fc053d
+SHHL:15273,SHHL,CN,Shanghai,Shanghai,,"17, 107 Museum",,,,,directory_listing_address,30a2decba78370cf08556fd8
+SHHL:15274,SHHL,CN,Shanghai,Shanghai,,50 Yuen Ming Yuen,,,,,directory_listing_address,ae2943ee18003547fa917265
+SHHL:15477,SHHL,CN,Shanghai,Shanghai,,216 Szechuen,,,,,directory_listing_address,c995d236f2ec78b29f27f61f
+SHHL:15478,SHHL,CN,Shanghai,Shanghai,,"19, 128 Museum",,,,,directory_listing_address,551403d4fc4e845daee718d1
+SHHL:15522,SHHL,CN,Shanghai,Shanghai,,"2, 58 Kiangse",,,,,directory_listing_address,d4722dec8954e078ccc29afe
+SHHL:15523,SHHL,CN,Shanghai,Shanghai,,451 Kiangse,,,,,directory_listing_address,b6417f1b8f47bb7aed680f55
+SHHL:15576,SHHL,CN,Shanghai,Shanghai,,76 North Szechuen,,,,,directory_listing_address,0273cc62b78126c6f7af8cf4
+SHHL:15634,SHHL,CN,Shanghai,Shanghai,,461O Chapoo,,,,,directory_listing_address,d9ddf62bd3a0984871372a6f
+SHHL:15680,SHHL,CN,Shanghai,Shanghai,,41 Park,Lane 2,,,,directory_listing_address,493e270f41ff6a3ac3e8a381
+SHHL:15706,SHHL,CN,Shanghai,Shanghai,,545 Hart,Lane 238,,,,directory_listing_address,bc7c949aee749d8f9a890249
+SHHL:15780,SHHL,CN,Shanghai,Shanghai,,154 Vallon,,,,,directory_listing_address,b9ec2ff691b0d3372898f749
+SHHL:15812,SHHL,CN,Shanghai,Shanghai,,92 Edinburgh,,,,,directory_listing_address,4cecf95873227c0177b16ca1
+SHHL:15872,SHHL,CN,Shanghai,Shanghai,,24 Bund,,,,,directory_listing_address,e6adedc0b85e693d7a9e7914
+SHHL:15893,SHHL,CN,Shanghai,Shanghai,,1726J-7 E. Seward,,,,,directory_listing_address,304a145efe22efd2e597ed7d
+SHHL:15894,SHHL,CN,Shanghai,Shanghai,,1006JE Tongshan,,,,,directory_listing_address,8a8bee016086ca7f8cb5717a
+SHHL:15896,SHHL,CN,Shanghai,Shanghai,,,Soochow Creek near Stone Bridge,,,,directory_listing_address,
+SHHL:16081,SHHL,CN,Shanghai,Shanghai,,100 Great Western,,,,,directory_listing_address,0b69668a3064c52e6f509b80
+SHHL:16104,SHHL,CN,Shanghai,Shanghai,,"201, 301 Massenet",,,,,directory_listing_address,5905baa61b0fb074cce79d3f
+SHHL:16105,SHHL,CN,Shanghai,Shanghai,,424 Pere Robert,,,,,directory_listing_address,666845b78eca9e6c54710fe9
+SHHL:16166,SHHL,CN,Shanghai,Shanghai,,411 Taku,Lane 37,,,,directory_listing_address,33851565e371ebbcbcea0f26
+SHHL:16264,SHHL,CN,Shanghai,Shanghai,,569B-71 E. Dixwell,,,,,directory_listing_address,00068d492e6889e70a38eeac
+SHHL:16390,SHHL,CN,Shanghai,Shanghai,,312 Nanking,"Lane 9, 11",,,,directory_listing_address,d86d7d2a202b4c7531b78c0f
+SHHL:16511,SHHL,CN,Shanghai,Shanghai,,1 N. Kiangse,,,,,directory_listing_address,935b9aa0b109a6b7576bf193
+SHHL:16512,SHHL,CN,Shanghai,Shanghai,,Loh Ka Chow,,,,,directory_listing_address,
+SHHL:16513,SHHL,CN,Shanghai,Shanghai,,32 Yangtszepoo,,,,,directory_listing_address,0a1768ce4cdf9494d746fb6f
+SHHL:16523,SHHL,CN,Shanghai,Shanghai,,140 Kwenming,,,,,directory_listing_address,7868001ca5397445a75b2bdd
+SHHL:16525,SHHL,CN,Shanghai,Shanghai,,"96, 266 Peking",,,,,directory_listing_address,42080cc77fd4ddf0e3c1bf37
+SHHL:16573,SHHL,CN,Shanghai,Shanghai,,163 Canton,,,,,directory_listing_address,2ef0c7ad813c6b78e1b0d2f6
+SHHL:16587,SHHL,CN,Shanghai,Shanghai,,353 Nanking,,,,,directory_listing_address,8af1cd5d26e8a247a8f7fe19
+SHHL:16588,SHHL,CN,Shanghai,Shanghai,,148 Gaston Kahn,,,,,directory_listing_address,6c3dee1ca18500da50777fea
+SHHL:16590,SHHL,CN,Shanghai,Shanghai,,11-12H Haskell,,,,,directory_listing_address,1609c59e283de7e4b8840fee
+SHHL:16666,SHHL,CN,Shanghai,Shanghai,,121 Kiangse,,,,,directory_listing_address,858bf86bd7db21d432a76b66
+SHHL:16694,SHHL,CN,Shanghai,Shanghai,,"633, 207 Singkeipang",,,,,directory_listing_address,0540c1e3ce1a3aea6adcef30
+SHHL:16701,SHHL,CN,Shanghai,Shanghai,,28 Weihaiwei,,,,,directory_listing_address,19d1b559e8b9def062f0be72
+SHHL:16741,SHHL,CN,Shanghai,Shanghai,,215 Cassini,,,,,directory_listing_address,8f1d36940f6ae497d43f0f0e
+SHHL:16752,SHHL,CN,Shanghai,Shanghai,,1 Thorne,,,,,directory_listing_address,62eaff1cdd069b310412b696
+SHHL:16753,SHHL,CN,Shanghai,Shanghai,,552 Range,,,,,directory_listing_address,dca9ccc3a5a535fc50cb4fa5
+SHHL:16858,SHHL,CN,Shanghai,Shanghai,,138 Chaoutung,,,,,directory_listing_address,0d890ea5e5ebba059000425a
+SHHL:16880,SHHL,CN,Shanghai,Shanghai,,10,Woong Ka Shaw Gdns.,,,,directory_listing_address,
+SHHL:16881,SHHL,CN,Shanghai,Shanghai,,10C N. Haining,,,,,directory_listing_address,ef6d9cbab69b33f4768daa11
+SHHL:16882,SHHL,CN,Shanghai,Shanghai,,43 N. Haining,,,,,directory_listing_address,f6d77f8ca218005c2274eff9
+SHHL:16884,SHHL,CN,Shanghai,Shanghai,,"295, 733, 734, 762 Point",,,,,directory_listing_address,dcdcbedb7fb0abf25883a802
+SHHL:17025,SHHL,CN,Shanghai,Shanghai,,56 Szechuen,Wayfoong House,,,,directory_listing_address,e4d0eeeaad02fb746a6cffff
+SHHL:17026,SHHL,CN,Shanghai,Shanghai,,"160, 1420 Gordon",,,,,directory_listing_address,a30c42e91654357eaf03ba5f
+SHHL:17027,SHHL,CN,Shanghai,Shanghai,,30 Ichang,,,,,directory_listing_address,3a4889bbf8214566b8ddfe2a
+SHHL:17077,SHHL,CN,Shanghai,Shanghai,,10 Siking,,,,,directory_listing_address,c44506304f91bf97d7999250
+SHHL:17131,SHHL,CN,Shanghai,Shanghai,,683 Jessfield,Lane 51,,,,directory_listing_address,acd08a4ed384f58c416cb69d
+SHHL:17132,SHHL,CN,Shanghai,Shanghai,,274 Edward VII,,,,,directory_listing_address,2b5df39eda31ad8efb542adb
+SHHL:17234,SHHL,CN,Shanghai,Shanghai,,"20, 47 Ningpo",,,,,directory_listing_address,b803d6065af1bd1ce535b8fd
+SHHL:17243,SHHL,CN,Shanghai,Shanghai,,183 Honan,,,,,directory_listing_address,50d27df83adff7a059a8e0cd
+SHHL:17258,SHHL,CN,Shanghai,Shanghai,,170 Kiangse,Hamilton House,,,,directory_listing_address,39ba7f1021947b9ba5aa7830
+SHHL:17437,SHHL,CN,Shanghai,Shanghai,,274 Edward VII,,,,,directory_listing_address,2b5df39eda31ad8efb542adb
+SHHL:17480,SHHL,CN,Shanghai,Shanghai,,475-491 Jansen,,,,,directory_listing_address,315aa8641a8bef2329ca33d7
+SHHL:17511,SHHL,CN,Shanghai,Shanghai,,29 Szechuen,,,,,directory_listing_address,cc81701d19cca6ca0bc12593
+SHHL:17512,SHHL,CN,Shanghai,Shanghai,,2 Peking,,,,,directory_listing_address,98ce54c949e565dd346cb519
+SHHL:17552,SHHL,CN,Shanghai,Shanghai,,45 Yangtszepoo,Head Office and Wks,,,,directory_listing_address,05c7c6667caf19ff22a2835c
+SHHL:17553,SHHL,CN,Shanghai,Shanghai,,39 Kiangse,,,,,directory_listing_address,03b97ec5797d3b6967673651
+SHHL:17599,SHHL,CN,Shanghai,Shanghai,,216J Yochow,,,,,directory_listing_address,4a1c7dd86a8f89e9bf500b09
+SHHL:17600,SHHL,CN,Shanghai,Shanghai,,22 Alabaster,,,,,directory_listing_address,a983d1157bb1d29548a09d36
+SHHL:17632,SHHL,CN,Shanghai,Shanghai,,1082A Broadway,,,,,directory_listing_address,fe4d06f053d36d8c00d91da0
+SHHL:17633,SHHL,CN,Shanghai,Shanghai,,309A Point,,,,,directory_listing_address,6a9d9f3cca91afb7ad79bf2f
+SHHL:17634,SHHL,CN,Shanghai,Shanghai,,2865 Point,,,,,directory_listing_address,8d6d5b5a6da71d168f773c1a
+SHHL:17635,SHHL,CN,Shanghai,Shanghai,,484 Nanking,,,,,directory_listing_address,44e3b6150b51f350610344b3
+SHHL:17636,SHHL,CN,Shanghai,Shanghai,,"513, 431 Fokien",,,,,directory_listing_address,82ccc01bd819c61ea46354e7
+SHHL:17761,SHHL,CN,Shanghai,Shanghai,,132 Wayside,,,,,directory_listing_address,0031dc2400e75e8e58b01eb4
+SHHL:17763,SHHL,CN,Shanghai,Shanghai,,624 Pingliang,,,,,directory_listing_address,ac6c82363e52e87df4e574e4
+SHHL:17841,SHHL,CN,Shanghai,Shanghai,,160-123 Edward VII,,,,,directory_listing_address,d2e8c3facfef7a7073638bf8
+SHHL:17888,SHHL,CN,Shanghai,Shanghai,,33 Szechuen,,,,,directory_listing_address,e4b7de8ac39a3cfbd3d66649
+SHHL:17898,SHHL,CN,Shanghai,Shanghai,,40 Ningpo,,,,,directory_listing_address,10505f0b79d820686af3a1e6
+SHHL:17899,SHHL,CN,Shanghai,Shanghai,,209 Yuen Ming Yuen,,,,,directory_listing_address,eab7a5c426f923fcb3b049ab
+SHHL:17937,SHHL,CN,Shanghai,Shanghai,,22 Kiukiang,,,,,directory_listing_address,c92b7d8a23fb5fa74352bf14
+SHHL:17938,SHHL,CN,Shanghai,Shanghai,,51 Kiangse,,,,,directory_listing_address,8675b491eea14a27ca610ec8
+SHHL:18046,SHHL,CN,Shanghai,Shanghai,,"551, 635, 627 Nanking",Wing On New Building,,,,directory_listing_address,ebcd1042e3ab3e386e1a39a4
+SHHL:18136,SHHL,CN,Shanghai,Shanghai,,537 Point,,,,,directory_listing_address,ed8ed52346923a7805bedb8d
+SHHL:18217,SHHL,CN,Shanghai,Shanghai,,95-97 Montauban,,,,,directory_listing_address,9e718c828766ede720af5ada
+SHHL:18279,SHHL,CN,Shanghai,Shanghai,,100 Peking,,,,,directory_listing_address,4e61bd38ea45ff79bfb83265
+SHHL:18294,SHHL,CN,Shanghai,Shanghai,,225 Nanking,Continental Emporium Building,,,,directory_listing_address,1baa5af5dfe8be35f2028e1b
+SHHL:18309,SHHL,CN,Shanghai,Shanghai,,126 Szechuen,Lane 21,,,,directory_listing_address,952952ca86087bdca2eee59c
+SHHL:18328,SHHL,CN,Shanghai,Shanghai,,Wetmore,,,,,directory_listing_address,
+SHHL:18329,SHHL,CN,Shanghai,Shanghai,,3302 Yangtszepoo,,,,,directory_listing_address,e1c2452360f0ec58a237cfc2
+SHHL:18443,SHHL,CN,Shanghai,Shanghai,,260V-264 Amoy,,,,,directory_listing_address,e81e4e854fd23f6126374066
+SHHL:18459,SHHL,CN,Shanghai,Shanghai,,322 Boone,,,,,directory_listing_address,217a70a23b177fa36a4340cb
+SHHL:18529,SHHL,CN,Shanghai,Shanghai,,110A Bubbling Well,,,,,directory_listing_address,5ee34fbc763dd647b8bddc1b
+SHHL:18530,SHHL,CN,Shanghai,Shanghai,,87 Yangtszepoo,,,,,directory_listing_address,040701d43754453ea3116f35
+SHHL:18648,SHHL,CN,Shanghai,Shanghai,,7 Bund,,,,,directory_listing_address,429ce46ab97abc82be2cb39e
+SHHL:18658,SHHL,CN,Shanghai,Shanghai,,267 Nee Pin Lee Jukiang,,,,,directory_listing_address,7d98fbc9e421beeca771294f
+SHHL:18669,SHHL,CN,Shanghai,Shanghai,,"VV17, VV245-249 Amoy",,,,,directory_listing_address,7fcacbcbef4717965f315db4
+SHHL:18670,SHHL,CN,Shanghai,Shanghai,,J3123 Seward,,,,,directory_listing_address,15873f9fe0647fe5a235e771
+SHHL:18680,SHHL,CN,Shanghai,Shanghai,,522-524 Yuhang,,,,,directory_listing_address,6a75390c515f87c1273db697
+SHHL:18697,SHHL,CN,Shanghai,Shanghai,,"1702, 1071 An Chi Lee",,,,,directory_listing_address,655840f98827ffb100945482
+SHHL:18698,SHHL,CN,Shanghai,Shanghai,,"62, 452 Kiangse",,,,,directory_listing_address,1a8d1e9f6966929ed0db3f5a
+SHHL:18702,SHHL,CN,Shanghai,Shanghai,,245-248 Amoy,,,,,directory_listing_address,a29f9e6906ab388b99b520a3
+SHHL:18703,SHHL,CN,Shanghai,Shanghai,,1A Sinza,,,,,directory_listing_address,8e7c6993de709aeb1a518558
+SHHL:18737,SHHL,CN,Shanghai,Shanghai,,6 Kiukiang,Arnhold Building,,,,directory_listing_address,2a662fb73a8bf1b9830924c9
+SHHL:18738,SHHL,CN,Shanghai,Shanghai,,"29, 36 Szechuen",,,,,directory_listing_address,6cee368996190149eed9eb5b
+SHHL:18784,SHHL,CN,Shanghai,Shanghai,,741 Chengtu,Lane 157,,,,directory_listing_address,a1581e606c56329b58b3f480
+SHHL:18846,SHHL,CN,Shanghai,Shanghai,,Pang Poo Dan Kai Doo,,,,,directory_listing_address,
+SHHL:18847,SHHL,CN,Shanghai,Shanghai,,8 Consulat,,,,,directory_listing_address,f2a1570b5ea481f503fc9a14
+SHHL:18848,SHHL,CN,Shanghai,Shanghai,,20 Ningpo,,,,,directory_listing_address,c957833ff9a608eb4afa8d78

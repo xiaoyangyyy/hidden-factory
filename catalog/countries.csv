@@ -1,4 +1,103 @@
 ﻿collection,country_code,country_name,sites
+chemicals,AE,United Arab Emirates,9
+chemicals,AF,Afghanistan,1
+chemicals,AO,Angola,1
+chemicals,AR,Argentina,9
+chemicals,AT,Austria,3
+chemicals,AU,Australia,15
+chemicals,AZ,Azerbaijan,3
+chemicals,BD,Bangladesh,7
+chemicals,BE,Belgium,5
+chemicals,BG,Bulgaria,3
+chemicals,BH,Bahrain,2
+chemicals,BN,Brunei,3
+chemicals,BO,Bolivia,1
+chemicals,BR,Brazil,5
+chemicals,BT,Bhutan,1
+chemicals,BY,Belarus,1
+chemicals,CA,Canada,17
+chemicals,CH,Switzerland,2
+chemicals,CL,Chile,2
+chemicals,CM,Cameroon,1
+chemicals,CN,China,509
+chemicals,CO,Colombia,2
+chemicals,CZ,Czechia,2
+chemicals,DE,Germany,23
+chemicals,DK,Denmark,3
+chemicals,DZ,Algeria,14
+chemicals,EE,Estonia,3
+chemicals,EG,Egypt,44
+chemicals,EH,Western Sahara,1
+chemicals,ES,Spain,12
+chemicals,ET,Ethiopia,1
+chemicals,FI,Finland,1
+chemicals,FR,France,9
+chemicals,GB,UK,8
+chemicals,GE,Georgia,1
+chemicals,GQ,Equatorial Guinea,1
+chemicals,GR,Greece,1
+chemicals,HK,Hong Kong,1
+chemicals,HR,Croatia,1
+chemicals,HU,Hungary,4
+chemicals,ID,Indonesia,27
+chemicals,IL,Israel,4
+chemicals,IN,India,131
+chemicals,IQ,Iraq,3
+chemicals,IR,Iran,120
+chemicals,IS,Iceland,4
+chemicals,IT,Italy,5
+chemicals,JO,Jordan,1
+chemicals,JP,Japan,27
+chemicals,KE,Kenya,4
+chemicals,KP,North Korea,6
+chemicals,KR,South Korea,20
+chemicals,KW,Kuwait,6
+chemicals,KZ,Kazakhstan,4
+chemicals,LA,Laos,2
+chemicals,LT,Lithuania,1
+chemicals,LV,Latvia,1
+chemicals,LY,Libya,6
+chemicals,MA,Morocco,10
+chemicals,MM,Myanmar,4
+chemicals,MN,Mongolia,2
+chemicals,MR,Mauritania,3
+chemicals,MX,Mexico,7
+chemicals,MY,Malaysia,14
+chemicals,NA,Namibia,3
+chemicals,NG,Nigeria,8
+chemicals,NL,Netherlands,7
+chemicals,NO,Norway,2
+chemicals,NP,Nepal,1
+chemicals,NZ,New Zealand,2
+chemicals,OM,Oman,18
+chemicals,PE,Peru,1
+chemicals,PH,Philippines,2
+chemicals,PK,Pakistan,8
+chemicals,PL,Poland,6
+chemicals,PT,Portugal,1
+chemicals,QA,Qatar,8
+chemicals,RO,Romania,2
+chemicals,RS,Serbia,3
+chemicals,RU,Russia,57
+chemicals,SA,Saudi Arabia,46
+chemicals,SE,Sweden,1
+chemicals,SG,Singapore,6
+chemicals,SK,Slovakia,2
+chemicals,SY,Syria,1
+chemicals,TH,Thailand,10
+chemicals,TJ,Tajikistan,1
+chemicals,TM,Turkmenistan,6
+chemicals,TN,Tunisia,2
+chemicals,TR,Türkiye,13
+chemicals,TT,Trinidad & Tobago,13
+chemicals,TW,Taiwan,9
+chemicals,UA,Ukraine,4
+chemicals,US,US,90
+chemicals,UZ,Uzbekistan,5
+chemicals,VE,Venezuela,4
+chemicals,VN,Vietnam,13
+chemicals,ZA,South Africa,5
+chemicals,ZM,Zambia,2
 china_industrial_gazetteer,CN,China,4319
 china_industrial_gazetteer,HK,Hong Kong,12
 climate_trace,,,1
@@ -696,125 +795,153 @@ open_supply_hub_2022,VN,Vietnam,3134
 open_supply_hub_2022,WS,Samoa,8
 open_supply_hub_2022,YT,Mayotte,1
 open_supply_hub_2022,ZA,South Africa,82
-osm_history,,,76
+osm_history,,,160
 osm_history,AE,United Arab Emirates,1
+osm_history,AF,Afghanistan,1
 osm_history,AL,Albania,1
-osm_history,AR,Argentina,10
-osm_history,AT,Austria,92
-osm_history,AU,Australia,26
-osm_history,AZ,Azerbaijan,2
-osm_history,BA,Bosnia,4
-osm_history,BE,Belgium,24
-osm_history,BF,Burkina Faso,3
-osm_history,BG,Bulgaria,8
-osm_history,BH,Bahrain,1
-osm_history,BI,Burundi,1
-osm_history,BO,Bolivia,1
-osm_history,BR,Brazil,80
-osm_history,BW,Botswana,1
-osm_history,BY,Belarus,29
-osm_history,CA,Canada,332
-osm_history,CH,Switzerland,68
-osm_history,CL,Chile,33
-osm_history,CM,Cameroon,1
-osm_history,CN,China,26
-osm_history,CO,Colombia,199
-osm_history,CR,Costa Rica,33
-osm_history,CU,Cuba,5
+osm_history,AM,Armenia,4
+osm_history,AO,Angola,2
+osm_history,AR,Argentina,66
+osm_history,AT,Austria,163
+osm_history,AU,Australia,47
+osm_history,AZ,Azerbaijan,11
+osm_history,BA,Bosnia,7
+osm_history,BD,Bangladesh,8
+osm_history,BE,Belgium,69
+osm_history,BF,Burkina Faso,8
+osm_history,BG,Bulgaria,23
+osm_history,BH,Bahrain,5
+osm_history,BI,Burundi,2
+osm_history,BJ,Benin,3
+osm_history,BO,Bolivia,4
+osm_history,BR,Brazil,197
+osm_history,BW,Botswana,3
+osm_history,BY,Belarus,47
+osm_history,BZ,Belize,1
+osm_history,CA,Canada,347
+osm_history,CD,Congo - Kinshasa,3
+osm_history,CH,Switzerland,116
+osm_history,CI,Côte d’Ivoire,6
+osm_history,CK,Cook Islands,1
+osm_history,CL,Chile,38
+osm_history,CM,Cameroon,3
+osm_history,CN,China,95
+osm_history,CO,Colombia,239
+osm_history,CR,Costa Rica,52
+osm_history,CU,Cuba,20
 osm_history,CW,Curaçao,8
-osm_history,CY,Cyprus,2
-osm_history,CZ,Czechia,70
-osm_history,DE,Germany,2182
-osm_history,DK,Denmark,31
-osm_history,DZ,Algeria,2
-osm_history,EC,Ecuador,10
+osm_history,CY,Cyprus,3
+osm_history,CZ,Czechia,187
+osm_history,DE,Germany,3273
+osm_history,DK,Denmark,43
+osm_history,DM,Dominica,1
+osm_history,DO,Dominican Republic,4
+osm_history,DZ,Algeria,37
+osm_history,EC,Ecuador,18
 osm_history,EE,Estonia,17
-osm_history,EG,Egypt,2
-osm_history,ES,Spain,123
-osm_history,ET,Ethiopia,1
-osm_history,FI,Finland,72
-osm_history,FJ,Fiji,2
+osm_history,EG,Egypt,3
+osm_history,ES,Spain,289
+osm_history,ET,Ethiopia,12
+osm_history,FI,Finland,85
+osm_history,FJ,Fiji,3
 osm_history,FK,Falkland Islands,2
 osm_history,FO,Faroe Islands,21
-osm_history,FR,France,197
-osm_history,GB,UK,291
-osm_history,GE,Georgia,3
-osm_history,GH,Ghana,1
-osm_history,GR,Greece,6
-osm_history,GT,Guatemala,2
-osm_history,GY,Guyana,10
-osm_history,HR,Croatia,17
-osm_history,HT,Haiti,22
-osm_history,HU,Hungary,20
-osm_history,ID,Indonesia,15
-osm_history,IE,Ireland,36
-osm_history,IL,Israel,6
+osm_history,FR,France,466
+osm_history,GA,Gabon,1
+osm_history,GB,UK,334
+osm_history,GE,Georgia,6
+osm_history,GH,Ghana,7
+osm_history,GR,Greece,11
+osm_history,GT,Guatemala,11
+osm_history,GY,Guyana,11
+osm_history,HR,Croatia,24
+osm_history,HT,Haiti,119
+osm_history,HU,Hungary,47
+osm_history,ID,Indonesia,181
+osm_history,IE,Ireland,43
+osm_history,IL,Israel,11
 osm_history,IM,Isle of Man,3
-osm_history,IN,India,126
-osm_history,IR,Iran,6
-osm_history,IS,Iceland,2
-osm_history,IT,Italy,133
+osm_history,IN,India,172
+osm_history,IQ,Iraq,35
+osm_history,IR,Iran,28
+osm_history,IS,Iceland,5
+osm_history,IT,Italy,463
 osm_history,JO,Jordan,2
-osm_history,JP,Japan,189
-osm_history,KE,Kenya,11
-osm_history,KH,Cambodia,2
-osm_history,KR,South Korea,7
-osm_history,KZ,Kazakhstan,24
-osm_history,LK,Sri Lanka,4
-osm_history,LT,Lithuania,2
-osm_history,LU,Luxembourg,1
-osm_history,LV,Latvia,15
-osm_history,MA,Morocco,5
-osm_history,MD,Moldova,1
-osm_history,MG,Madagascar,5
-osm_history,MK,North Macedonia,11
-osm_history,MM,Myanmar,1
-osm_history,MU,Mauritius,1
-osm_history,MW,Malawi,1
-osm_history,MX,Mexico,4
+osm_history,JP,Japan,315
+osm_history,KE,Kenya,264
+osm_history,KH,Cambodia,39
+osm_history,KR,South Korea,13
+osm_history,KZ,Kazakhstan,83
+osm_history,LA,Laos,2
+osm_history,LK,Sri Lanka,21
+osm_history,LT,Lithuania,5
+osm_history,LU,Luxembourg,5
+osm_history,LV,Latvia,20
+osm_history,MA,Morocco,9
+osm_history,MD,Moldova,2
+osm_history,MG,Madagascar,7
+osm_history,MK,North Macedonia,15
+osm_history,ML,Mali,1
+osm_history,MM,Myanmar,2
+osm_history,MN,Mongolia,7
+osm_history,MR,Mauritania,2
+osm_history,MU,Mauritius,2
+osm_history,MW,Malawi,4
+osm_history,MX,Mexico,12
+osm_history,MY,Malaysia,38
 osm_history,NA,Namibia,1
-osm_history,NG,Nigeria,11
-osm_history,NI,Nicaragua,1
-osm_history,NL,Netherlands,21
-osm_history,NO,Norway,25
-osm_history,NP,Nepal,3
-osm_history,NZ,New Zealand,11
+osm_history,NG,Nigeria,22
+osm_history,NI,Nicaragua,5
+osm_history,NL,Netherlands,681
+osm_history,NO,Norway,38
+osm_history,NP,Nepal,10
+osm_history,NZ,New Zealand,19
 osm_history,OM,Oman,2
-osm_history,PE,Peru,2
+osm_history,PA,Panama,1
+osm_history,PE,Peru,247
 osm_history,PF,French Polynesia,1
-osm_history,PH,Philippines,129
-osm_history,PK,Pakistan,3
-osm_history,PL,Poland,76
-osm_history,PS,Palestine,148
-osm_history,PT,Portugal,22
-osm_history,RO,Romania,25
-osm_history,RS,Serbia,8
-osm_history,RU,Russia,664
-osm_history,RW,Rwanda,10
+osm_history,PG,Papua New Guinea,7
+osm_history,PH,Philippines,167
+osm_history,PK,Pakistan,7
+osm_history,PL,Poland,339
+osm_history,PS,Palestine,154
+osm_history,PT,Portugal,175
+osm_history,PY,Paraguay,2
+osm_history,RO,Romania,37
+osm_history,RS,Serbia,14
+osm_history,RU,Russia,1011
+osm_history,RW,Rwanda,22
 osm_history,SA,Saudi Arabia,18
-osm_history,SE,Sweden,41
-osm_history,SI,Slovenia,8
-osm_history,SK,Slovakia,22
+osm_history,SE,Sweden,60
+osm_history,SI,Slovenia,47
+osm_history,SK,Slovakia,58
+osm_history,SN,Senegal,11
+osm_history,SR,Suriname,1
+osm_history,SV,El Salvador,15
 osm_history,SZ,Eswatini,1
-osm_history,TH,Thailand,4
-osm_history,TN,Tunisia,10
-osm_history,TR,Türkiye,20
-osm_history,TT,Trinidad & Tobago,2
-osm_history,TW,Taiwan,2
-osm_history,TZ,Tanzania,14
-osm_history,UA,Ukraine,250
-osm_history,UG,Uganda,6
-osm_history,US,US,391
-osm_history,UY,Uruguay,1
-osm_history,UZ,Uzbekistan,9
-osm_history,VE,Venezuela,6
-osm_history,VN,Vietnam,5
+osm_history,TG,Togo,6
+osm_history,TH,Thailand,36
+osm_history,TN,Tunisia,21
+osm_history,TR,Türkiye,26
+osm_history,TT,Trinidad & Tobago,31
+osm_history,TW,Taiwan,7
+osm_history,TZ,Tanzania,16
+osm_history,UA,Ukraine,341
+osm_history,UG,Uganda,23
+osm_history,US,US,499
+osm_history,UY,Uruguay,12
+osm_history,UZ,Uzbekistan,24
+osm_history,VE,Venezuela,18
+osm_history,VN,Vietnam,30
 osm_history,XK,Kosovo,1
 osm_history,YE,Yemen,3
-osm_history,ZA,South Africa,8
+osm_history,ZA,South Africa,16
 osm_history,ZM,Zambia,1
+osm_history,ZW,Zimbabwe,1
 san_francisco_manufacturing,US,US,1164
 seoul_permits,KR,South Korea,10553
+shanghai_hong_list,CN,China,507
+shanghai_manufacturing_1947,CN,China,8519
 supplier_disclosures,AR,Argentina,4
 supplier_disclosures,BD,Bangladesh,228
 supplier_disclosures,BG,Bulgaria,2

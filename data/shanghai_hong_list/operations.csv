@@ -1,0 +1,508 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+SHHL:123,SHHL:123,SHHL,123,,Acme Engineering Works,113,engineering works,1936,1941,directory_row
+SHHL:124,SHHL:124,SHHL,124,,Acme Foundry,100,foundry,1927,1938,directory_row
+SHHL:125,SHHL:125,SHHL,125,,Acme Foundry,100,foundry,1939,1939,directory_row
+SHHL:220,SHHL:220,SHHL,220,,Alhambra Cigar and Cigarette Manufacturing Company,100,manufacturing company,1931,1932,directory_row
+SHHL:221,SHHL:221,SHHL,221,,Alhambra Cigar and Cigarette Manufacturing Company,100,manufacturing company,1923,1930,directory_row
+SHHL:222,SHHL:222,SHHL,222,,Alhambra Cigar and Cigarette Manufacturing Company,100,manufacturing company,1933,1934,directory_row
+SHHL:353,SHHL:353,SHHL,353,,American Food Manufacturing Company,108,food manufacturing,1918,1919,directory_row
+SHHL:364,SHHL:364,SHHL,364,,American Machine and Foundry Company,100,foundry,1927,1941,directory_row
+SHHL:368,SHHL:368,SHHL,368,,"American Manufacturing Company of China,",100,manufacturing company,1922,1922,directory_row
+SHHL:369,SHHL:369,SHHL,369,,"American Manufacturing Company of China,",100,manufacturing company,1923,1923,directory_row
+SHHL:377,SHHL:377,SHHL,377,,American Millinery Manufacturing Company,100,manufacturing company,1937,1941,directory_row
+SHHL:466,SHHL:466,SHHL,466,,An Tung Engineering and Ship Building Works,114,ship building,1937,1937,directory_row
+SHHL:530,SHHL:530,SHHL,530,,Anglo-Chinese Cotton Manufacturing Company,100,manufacturing company,1906,1909,directory_row
+SHHL:531,SHHL:531,SHHL,531,,Anglo-Chinese Cotton Manufacturing Company,100,manufacturing company,1908,1908,directory_row
+SHHL:693,SHHL:693,SHHL,693,,Asia Disinfectant Factory,109,disinfectant factory,1925,1927,directory_row
+SHHL:694,SHHL:694,SHHL,694,,Asia Disinfectant Factory,109,disinfectant factory,1927,1932,directory_row
+SHHL:695,SHHL:695,SHHL,695,,Asia Disinfectant Factory,109,disinfectant factory,1929,1929,directory_row
+SHHL:702,SHHL:702,SHHL,702,,Asia Engineering and Iron Works,101,iron works,1939,1941,directory_row
+SHHL:739,SHHL:739,SHHL,739,,Asia Soap Works,109,soap works,1921,1921,directory_row
+SHHL:742,SHHL:742,SHHL,742,,Asia Steel Works,101,steel works,1937,1941,directory_row
+SHHL:771,SHHL:771,SHHL,771,,Asiatic Knitting Factory,106,knitting factory,1930,1930,directory_row
+SHHL:772,SHHL:772,SHHL,772,,Asiatic Manufacturing Company,100,manufacturing company,1934,1941,directory_row
+SHHL:814,SHHL:814,SHHL,814,,Associated Seal Brand Shippers and Distillery Company,108,distillery,1921,1924,directory_row
+SHHL:850,SHHL:850,SHHL,850,,"Atlas, Engineering Works",113,engineering works,1937,1939,directory_row
+SHHL:851,SHHL:851,SHHL,851,,"Atlas, Engineering Works",113,engineering works,1940,1941,directory_row
+SHHL:928,SHHL:928,SHHL,928,,Automatic Telephone Manufacturing Company,100,manufacturing company,1913,1914,directory_row
+SHHL:987,SHHL:987,SHHL,987,,Baisun Engineering Works,113,engineering works,1930,1937,directory_row
+SHHL:1484,SHHL:1484,SHHL,1484,,"Boehm, Gustav, Soap Works",109,soap works,1914,1916,directory_row
+SHHL:1485,SHHL:1485,SHHL,1485,,"Boehm, Gustav, Soap Works",109,soap works,1918,1918,directory_row
+SHHL:1530,SHHL:1530,SHHL,1530,,Borsol Fur Trading and Manufacturing Company,100,manufacturing company,1941,1941,directory_row
+SHHL:1591,SHHL:1591,SHHL,1591,,"Boyd's Enginge Works, Foundry and Ship Yard",100,foundry,1902,1903,directory_row
+SHHL:1677,SHHL:1677,SHHL,1677,,"Brewery Company, Shanghai",108,brewery,1902,1903,directory_row
+SHHL:1678,SHHL:1678,SHHL,1678,,"Brewery Company, Shanghai",108,brewery,1902,1906,directory_row
+SHHL:2088,SHHL:2088,SHHL,2088,,Canadian Macaroni Factories,108,macaroni factories,1941,1941,directory_row
+SHHL:2213,SHHL:2213,SHHL,2213,,Cathay Biological and Chemical Works,109,chemical works,1940,1941,directory_row
+SHHL:2264,SHHL:2264,SHHL,2264,,Cathay Steel Manufacturing Company,100,manufacturing company,1932,1934,directory_row
+SHHL:2265,SHHL:2265,SHHL,2265,,Cathay Steel Sash Factory,100,factory,1935,1935,directory_row
+SHHL:2266,SHHL:2266,SHHL,2266,,Cathay Steel Sash Factory,100,factory,1935,1937,directory_row
+SHHL:2318,SHHL:2318,SHHL,2318,,Central China Glass Works,100,glass works,1933,1934,directory_row
+SHHL:2319,SHHL:2319,SHHL,2319,,Central China Glass Works,100,glass works,1935,1937,directory_row
+SHHL:2355,SHHL:2355,SHHL,2355,,Central Iron Works,101,iron works,1934,1937,directory_row
+SHHL:2356,SHHL:2356,SHHL,2356,,Central Iron Works,101,iron works,1938,1941,directory_row
+SHHL:2358,SHHL:2358,SHHL,2358,,Central Nail Factory,100,factory,1940,1941,directory_row
+SHHL:2443,SHHL:2443,SHHL,2443,,Chang and Law Engineering Works,113,engineering works,1922,1926,directory_row
+SHHL:2450,SHHL:2450,SHHL,2450,,Chang Engineering and Manufacturing Company,100,manufacturing company,1933,1933,directory_row
+SHHL:2455,SHHL:2455,SHHL,2455,,Chang Foong Flour Mill Company,108,flour mill,1922,1924,directory_row
+SHHL:2461,SHHL:2461,SHHL,2461,,Chang Kee Cotton Mill,106,cotton mill,1897,1897,directory_row
+SHHL:2509,SHHL:2509,SHHL,2509,,Charles Chang Steel Furniture Factory,100,factory,1940,1941,directory_row
+SHHL:2569,SHHL:2569,SHHL,2569,,Chemical Works Gedeon Richter,109,chemical works,1927,1932,directory_row
+SHHL:2584,SHHL:2584,SHHL,2584,,Chen Hua Paint Manufacturing Company,109,paint manufacturing,1919,1919,directory_row
+SHHL:2585,SHHL:2585,SHHL,2585,,Chen Hua Paint Manufacturing Company,109,paint manufacturing,1921,1924,directory_row
+SHHL:2586,SHHL:2586,SHHL,2586,,Chen Hwa Lee Kee Cotton Manufacturing Company,100,manufacturing company,1930,1934,directory_row
+SHHL:2587,SHHL:2587,SHHL,2587,,Chen Hwa Lee Kee Cotton Manufacturing Company,100,manufacturing company,1935,1938,directory_row
+SHHL:2622,SHHL:2622,SHHL,2622,,"Chesebrough Manufacturing Company, Consolidated",100,manufacturing company,1925,1926,directory_row
+SHHL:2638,SHHL:2638,SHHL,2638,,Chi Chen Cotton Cloth and Yarn Company.Yu Sing Cotton Spinning and Manufacturing Company,100,manufacturing company,1908,1909,directory_row
+SHHL:2686,SHHL:2686,SHHL,2686,,China A.B.C. Underwear Mill,107,underwear mill,1923,1925,directory_row
+SHHL:2687,SHHL:2687,SHHL,2687,,China A.B.C. Underwear Mill,107,underwear mill,1926,1926,directory_row
+SHHL:2688,SHHL:2688,SHHL,2688,,China ABC Underwear Weaving and Dyeing Mill,106,weaving and dyeing mill,1933,1941,directory_row
+SHHL:2763,SHHL:2763,SHHL,2763,,China Barium Chemical Works,109,chemical works,1940,1941,directory_row
+SHHL:2770,SHHL:2770,SHHL,2770,,China Box Manufacturing Company,100,manufacturing company,1938,1938,directory_row
+SHHL:2773,SHHL:2773,SHHL,2773,,China Brass and Iron Works,101,iron works,1923,1924,directory_row
+SHHL:2774,SHHL:2774,SHHL,2774,,China Brass and Iron Works,101,iron works,1931,1939,directory_row
+SHHL:2787,SHHL:2787,SHHL,2787,,China Car and Foundry Company,100,foundry,1932,1941,directory_row
+SHHL:2794,SHHL:2794,SHHL,2794,,China Chemical Works,109,chemical works,1921,1924,directory_row
+SHHL:2795,SHHL:2795,SHHL,2795,,China Chemical Works,109,chemical works,1927,1934,directory_row
+SHHL:2796,SHHL:2796,SHHL,2796,,China Chemical Works,109,chemical works,1935,1941,directory_row
+SHHL:2849,SHHL:2849,SHHL,2849,,China Cork Factory,100,factory,1909,1915,directory_row
+SHHL:2850,SHHL:2850,SHHL,2850,,China Cotton and Silk Works,106,cotton and silk works,1922,1924,directory_row
+SHHL:2893,SHHL:2893,SHHL,2893,,China Dyeing Works,106,dyeing works,1919,1931,directory_row
+SHHL:2894,SHHL:2894,SHHL,2894,,China Dyeing Works,106,dyeing works,1932,1937,directory_row
+SHHL:2964,SHHL:2964,SHHL,2964,,China Flour Mill Company,108,flour mill,1903,1903,directory_row
+SHHL:2965,SHHL:2965,SHHL,2965,,China Flour Mill Company,108,flour mill,1904,1911,directory_row
+SHHL:2966,SHHL:2966,SHHL,2966,,China Flour Mill Company,108,flour mill,1912,1916,directory_row
+SHHL:2967,SHHL:2967,SHHL,2967,,China Food Factory,100,factory,1940,1941,directory_row
+SHHL:2998,SHHL:2998,SHHL,2998,,China Handicraft Factory,100,factory,1940,1941,directory_row
+SHHL:2999,SHHL:2999,SHHL,2999,,China Handicraft Factory,100,factory,1940,1941,directory_row
+SHHL:3004,SHHL:3004,SHHL,3004,,China Hat and Cap Manufacturing Company,100,manufacturing company,1912,1913,directory_row
+SHHL:3005,SHHL:3005,SHHL,3005,,China Hat Manufacturing Company,100,manufacturing company,1934,1934,directory_row
+SHHL:3006,SHHL:3006,SHHL,3006,,China Hat Manufacturing Company,100,manufacturing company,1935,1941,directory_row
+SHHL:3057,SHHL:3057,SHHL,3057,,China Lace Factory,100,factory,1932,1941,directory_row
+SHHL:3083,SHHL:3083,SHHL,3083,,China Manufacturing Company,100,manufacturing company,1940,1940,directory_row
+SHHL:3099,SHHL:3099,SHHL,3099,,China Merchants' Engineering Works,113,engineering works,1919,1927,directory_row
+SHHL:3136,SHHL:3136,SHHL,3136,,China Modern Musical Instruments Manufacturing Company,100,manufacturing company,1941,1941,directory_row
+SHHL:3137,SHHL:3137,SHHL,3137,,China Modern Musical Instruments Manufacturing Company,100,manufacturing company,1941,1941,directory_row
+SHHL:3178,SHHL:3178,SHHL,3178,,China Paper Mill Company,100,paper mill,1883,1883,directory_row
+SHHL:3179,SHHL:3179,SHHL,3179,,China Paper Mill Company,100,paper mill,1884,1884,directory_row
+SHHL:3180,SHHL:3180,SHHL,3180,,China Paper Mill,100,paper mill,1893,1894,directory_row
+SHHL:3181,SHHL:3181,SHHL,3181,,China Paper Mill,100,paper mill,1897,1897,directory_row
+SHHL:3182,SHHL:3182,SHHL,3182,,China Paper Mill,100,paper mill,1899,1905,directory_row
+SHHL:3183,SHHL:3183,SHHL,3183,,China Paper Mill,100,paper mill,1906,1913,directory_row
+SHHL:3199,SHHL:3199,SHHL,3199,,China Pongee and Wilk Manufacturing Company,100,manufacturing company,1928,1929,directory_row
+SHHL:3258,SHHL:3258,SHHL,3258,,China Rolling and Steel Works,101,steel works,1938,1941,directory_row
+SHHL:3285,SHHL:3285,SHHL,3285,,"China Silk and Embroidery Factory, Wei Lee",106,silk and embroidery factory,1904,1904,directory_row
+SHHL:3289,SHHL:3289,SHHL,3289,,China Silk Mills,106,silk mills,1938,1939,directory_row
+SHHL:3290,SHHL:3290,SHHL,3290,,China Silk Mills,106,silk mills,1940,1941,directory_row
+SHHL:3345,SHHL:3345,SHHL,3345,,China Tobacco Manufacturing Company,100,manufacturing company,1930,1938,directory_row
+SHHL:3346,SHHL:3346,SHHL,3346,,China Tobacco Manufacturing Company,100,manufacturing company,1939,1941,directory_row
+SHHL:3438,SHHL:3438,SHHL,3438,,China Wool Manufacturing Company,100,manufacturing company,1932,1941,directory_row
+SHHL:3476,SHHL:3476,SHHL,3476,,Chinese Carpet and Rug Factory,100,factory,1922,1925,directory_row
+SHHL:3599,SHHL:3599,SHHL,3599,,Chinese Type Foundry and Printer,100,foundry,1886,1886,directory_row
+SHHL:3600,SHHL:3600,SHHL,3600,,Chinese Type Foundry and Printer,100,foundry,1887,1887,directory_row
+SHHL:3612,SHHL:3612,SHHL,3612,,"Chinese-American Export and Manufacturing Company,",100,manufacturing company,1922,1923,directory_row
+SHHL:3836,SHHL:3836,SHHL,3836,,Chung Hwa First Knitting Factory,106,knitting factory,1929,1929,directory_row
+SHHL:3838,SHHL:3838,SHHL,3838,,Chung Hwa Machine Works,113,machine works,1934,1941,directory_row
+SHHL:3880,SHHL:3880,SHHL,3880,,Chu's Iron Works,101,iron works,1931,1931,directory_row
+SHHL:3893,SHHL:3893,SHHL,3893,,City ight Dry Cleaning and Dyeing Works,106,dyeing works,1933,1933,directory_row
+SHHL:4068,SHHL:4068,SHHL,4068,,Commercial Exchange and Paper Manufacturing Company,100,manufacturing company,1926,1932,directory_row
+SHHL:4084,SHHL:4084,SHHL,4084,,"Commercial Press, Type Foundry and Book Depot",100,foundry,1899,1902,directory_row
+SHHL:4176,SHHL:4176,SHHL,4176,,Concordia Mineral Water Factory,100,factory,1939,1939,directory_row
+SHHL:4286,SHHL:4286,SHHL,4286,,"Cosmopolitan Dock, Ship Building Yard and Boiler Shop",114,ship building,1928,1928,directory_row
+SHHL:4361,SHHL:4361,SHHL,4361,,Crittall Manufacturing Company (China),100,manufacturing company,1933,1934,directory_row
+SHHL:4362,SHHL:4362,SHHL,4362,,Crittall Manufacturing Company (China),100,manufacturing company,1922,1923,directory_row
+SHHL:4363,SHHL:4363,SHHL,4363,,Crittall Manufacturing Company (China),100,manufacturing company,1924,1927,directory_row
+SHHL:4364,SHHL:4364,SHHL,4364,,Crittall Manufacturing Company (China),100,manufacturing company,1928,1931,directory_row
+SHHL:4473,SHHL:4473,SHHL,4473,,"Dah Chung, Manufacturing Company",100,manufacturing company,1940,1941,directory_row
+SHHL:4477,SHHL:4477,SHHL,4477,,Dah Foong Cotton Manufacturing Company,100,manufacturing company,1922,1923,directory_row
+SHHL:4498,SHHL:4498,SHHL,4498,,Dah Sing Engineering Works,113,engineering works,1937,1941,directory_row
+SHHL:4508,SHHL:4508,SHHL,4508,,Dah Tung Cotton Manufacturing Company,100,manufacturing company,1923,1923,directory_row
+SHHL:4509,SHHL:4509,SHHL,4509,,Dah Wei Weaving Works,106,weaving works,1934,1935,directory_row
+SHHL:4533,SHHL:4533,SHHL,4533,,Dai Nippon Brewery Company,108,brewery,1908,1932,directory_row
+SHHL:4534,SHHL:4534,SHHL,4534,,Dai Nippon Brewery Company,108,brewery,1911,1931,directory_row
+SHHL:4535,SHHL:4535,SHHL,4535,,Dai Nippon Brewery Company,108,brewery,1933,1936,directory_row
+SHHL:4536,SHHL:4536,SHHL,4536,,Dai Nippon Brewery Company,108,brewery,1937,1941,directory_row
+SHHL:4581,SHHL:4581,SHHL,4581,,Dal-Wai Textile Manufacturing Works,106,textile manufacturing works,1935,1937,directory_row
+SHHL:4770,SHHL:4770,SHHL,4770,,Deutsche Foo An Cotton Mill,106,cotton mill,1939,1941,directory_row
+SHHL:4884,SHHL:4884,SHHL,4884,,Dominion Distilleries,108,distilleries,1937,1938,directory_row
+SHHL:4990,SHHL:4990,SHHL,4990,,Dry Cleaning and Dyeing Works Company,106,dyeing works,1908,1908,directory_row
+SHHL:5015,SHHL:5015,SHHL,5015,,Dun Poo Kee Straw Goods Manufacturing Company,100,manufacturing company,1938,1941,directory_row
+SHHL:5060,SHHL:5060,SHHL,5060,,Dutch Engineering Works,113,engineering works,1905,1906,directory_row
+SHHL:5141,SHHL:5141,SHHL,5141,,Eastern Engineering and Shipbuilding Company,114,shipbuilding,1919,1919,directory_row
+SHHL:5142,SHHL:5142,SHHL,5142,,Eastern Engineering and Shipbuilding Company,114,shipbuilding,1920,1920,directory_row
+SHHL:5143,SHHL:5143,SHHL,5143,,Eastern Engineering and Shipbuilding Company,114,shipbuilding,1921,1927,directory_row
+SHHL:5144,SHHL:5144,SHHL,5144,,Eastern Engineering Works,113,engineering works,1924,1928,directory_row
+SHHL:5145,SHHL:5145,SHHL,5145,,Eastern Engineering Works,113,engineering works,1929,1932,directory_row
+SHHL:5146,SHHL:5146,SHHL,5146,,Eastern Engineering Works,113,engineering works,1933,1935,directory_row
+SHHL:5160,SHHL:5160,SHHL,5160,,Eastern Iron Works,101,iron works,1905,1916,directory_row
+SHHL:5222,SHHL:5222,SHHL,5222,,Economy Companyoking Stove Factory,100,factory,1938,1938,directory_row
+SHHL:5226,SHHL:5226,SHHL,5226,,Eddie Aerated Water Company and Eddie Glass Factory.Eddie Aerated Water Company,100,factory,1927,1935,directory_row
+SHHL:5227,SHHL:5227,SHHL,5227,,Eddie Aerated Water Company and Eddie Glass Factory.Eddie Aerated Water Company,100,factory,1937,1941,directory_row
+SHHL:5254,SHHL:5254,SHHL,5254,,Egyptian Cigarette Manufacturing Company,100,manufacturing company,1901,1906,directory_row
+SHHL:5327,SHHL:5327,SHHL,5327,,Electro-Siathermy Manufacturing Company,100,manufacturing company,1938,1938,directory_row
+SHHL:5399,SHHL:5399,SHHL,5399,,Empire Steam Brewery,108,brewery,1886,1886,directory_row
+SHHL:5400,SHHL:5400,SHHL,5400,,Empire Steam Brewery,108,brewery,1887,1890,directory_row
+SHHL:5401,SHHL:5401,SHHL,5401,,Empire Steam Brewery,108,brewery,1891,1894,directory_row
+SHHL:5566,SHHL:5566,SHHL,5566,,"Everseal Manufacturing Company,",100,manufacturing company,1932,1932,directory_row
+SHHL:5567,SHHL:5567,SHHL,5567,,"Everseal Manufacturing Company,",100,manufacturing company,1929,1930,directory_row
+SHHL:5568,SHHL:5568,SHHL,5568,,"Everseal Manufacturing Company,",100,manufacturing company,1931,1931,directory_row
+SHHL:5569,SHHL:5569,SHHL,5569,,Evershine Manufacturing Company,100,manufacturing company,1936,1941,directory_row
+SHHL:5572,SHHL:5572,SHHL,5572,,Ewo Cotton Mills,106,cotton mills,1937,1941,directory_row
+SHHL:5595,SHHL:5595,SHHL,5595,,Express Slide Fastenes Manufacturing Company,100,manufacturing company,1940,1941,directory_row
+SHHL:5623,SHHL:5623,SHHL,5623,,Fah Shing Iron Works,101,iron works,1920,1926,directory_row
+SHHL:5624,SHHL:5624,SHHL,5624,,Fah Shing Iron Works,101,iron works,1927,1928,directory_row
+SHHL:5650,SHHL:5650,SHHL,5650,,Far East Ring Traveller Manufacturing Company,100,manufacturing company,1940,1941,directory_row
+SHHL:5651,SHHL:5651,SHHL,5651,,Far East Ring Traveller Manufacturing Company,100,manufacturing company,1941,1941,directory_row
+SHHL:5667,SHHL:5667,SHHL,5667,,Far Eastern Chemical Works,109,chemical works,1940,1941,directory_row
+SHHL:5668,SHHL:5668,SHHL,5668,,Far Eastern Chemical Works,109,chemical works,1940,1941,directory_row
+SHHL:5678,SHHL:5678,SHHL,5678,,Far Eastern Engineering Works,113,engineering works,1932,1932,directory_row
+SHHL:5689,SHHL:5689,SHHL,5689,,Far Eastern Halva Manufacturing Company,100,manufacturing company,1933,1934,directory_row
+SHHL:5730,SHHL:5730,SHHL,5730,,Far Eastern Yates Iron Works,101,iron works,1933,1936,directory_row
+SHHL:5731,SHHL:5731,SHHL,5731,,Far Eastern Yates Iron Works,101,iron works,1937,1937,directory_row
+SHHL:5835,SHHL:5835,SHHL,5835,,First China Chemical Works,109,chemical works,1912,1912,directory_row
+SHHL:5892,SHHL:5892,SHHL,5892,,"Flour Mill, Shanghai Steam",108,flour mill,1884,1884,directory_row
+SHHL:5910,SHHL:5910,SHHL,5910,,Foh Shing Manufacturing Company,100,manufacturing company,1918,1919,directory_row
+SHHL:5932,SHHL:5932,SHHL,5932,,Fong Inn Rug Factory,100,factory,1923,1924,directory_row
+SHHL:5972,SHHL:5972,SHHL,5972,,Foot Ease Hosiery Mill.Foot Ease Hosiery Manufacturing Company,100,manufacturing company,1926,1932,directory_row
+SHHL:5973,SHHL:5973,SHHL,5973,,Foot Ease Hosiery Mill.Foot Ease Hosiery Manufacturing Company,100,manufacturing company,1933,1933,directory_row
+SHHL:5974,SHHL:5974,SHHL,5974,,Foot Ease Hosiery Mill.Foot Ease Hosiery Manufacturing Company,100,manufacturing company,1934,1934,directory_row
+SHHL:5975,SHHL:5975,SHHL,5975,,Foot Ease Hosiery Mill.Foot Ease Hosiery Manufacturing Company,100,manufacturing company,1935,1937,directory_row
+SHHL:6004,SHHL:6004,SHHL,6004,,Fou Foong Flour Mill Company,108,flour mill,1901,1922,directory_row
+SHHL:6005,SHHL:6005,SHHL,6005,,Fou Foong Flour Mill Company,108,flour mill,1923,1923,directory_row
+SHHL:6006,SHHL:6006,SHHL,6006,,Fou Foong Flour Mill Company,108,flour mill,1924,1932,directory_row
+SHHL:6007,SHHL:6007,SHHL,6007,,Fou Foong Flour Mill Company,108,flour mill,1933,1941,directory_row
+SHHL:6042,SHHL:6042,SHHL,6042,,Fraser and Chalmers Engineering Works,113,engineering works,1939,1941,directory_row
+SHHL:6043,SHHL:6043,SHHL,6043,,Fraser and Chalmers Engineering Works,113,engineering works,1922,1938,directory_row
+SHHL:6290,SHHL:6290,SHHL,6290,,General Machine Works (of Shanghai),113,machine works,1941,1941,directory_row
+SHHL:6312,SHHL:6312,SHHL,6312,,General Utility Manufacturing Company,100,manufacturing company,1932,1932,directory_row
+SHHL:6333,SHHL:6333,SHHL,6333,,Genuine Leather Companyat Manufacturing Company,100,manufacturing company,1925,1929,directory_row
+SHHL:6352,SHHL:6352,SHHL,6352,,German Factory,100,factory,1939,1939,directory_row
+SHHL:6353,SHHL:6353,SHHL,6353,,German Far East Card Manufacturing Company,100,manufacturing company,1934,1934,directory_row
+SHHL:6595,SHHL:6595,SHHL,6595,,Grand Ladies Hat Manufacturing Company,100,manufacturing company,1923,1941,directory_row
+SHHL:6654,SHHL:6654,SHHL,6654,,Great China Printing Works,100,printing works,1927,1927,directory_row
+SHHL:6685,SHHL:6685,SHHL,6685,,Great Shanghai Leather Factory,100,factory,1940,1941,directory_row
+SHHL:6809,SHHL:6809,SHHL,6809,,H.A. Manufacturing Company,100,manufacturing company,1922,1924,directory_row
+SHHL:6810,SHHL:6810,SHHL,6810,,H.A. Manufacturing Company,100,manufacturing company,1922,1925,directory_row
+SHHL:6892,SHHL:6892,SHHL,6892,,Hamburg Pharmaceutical Manufacturing (China) Company,112,pharmaceutical manufacturing,1929,1929,directory_row
+SHHL:6989,SHHL:6989,SHHL,6989,,Hanyang Iron and Steel Works,101,iron and steel works,1908,1909,directory_row
+SHHL:7063,SHHL:7063,SHHL,7063,,Harvey's Shipbuilding. Works,114,shipbuilding,1939,1941,directory_row
+SHHL:7223,SHHL:7223,SHHL,7223,,Heng Foong Cotton Manufacturing Company,100,manufacturing company,1909,1916,directory_row
+SHHL:7224,SHHL:7224,SHHL,7224,,Heng Foong Cotton Manufacturing Company,100,manufacturing company,1916,1916,directory_row
+SHHL:7233,SHHL:7233,SHHL,7233,,Heng Ta Cotton Mill,106,cotton mill,1923,1924,directory_row
+SHHL:7463,SHHL:7463,SHHL,7463,,Hong Yue Cotton S. and W. Mill Company,106,cotton s. and w. mill,1918,1924,directory_row
+SHHL:7464,SHHL:7464,SHHL,7464,,Hong Yue Cotton S. and W. Mill Company,106,cotton s. and w. mill,1925,1929,directory_row
+SHHL:7465,SHHL:7465,SHHL,7465,,Hong Yue Cotton S. and W. Mill Company,106,cotton s. and w. mill,1918,1926,directory_row
+SHHL:7466,SHHL:7466,SHHL,7466,,Hong Yue Cotton S. and W. Mill Company,106,cotton s. and w. mill,1930,1930,directory_row
+SHHL:7473,SHHL:7473,SHHL,7473,,Hongkew Engine Works,113,engine works,1902,1906,directory_row
+SHHL:7474,SHHL:7474,SHHL,7474,,Hongkew Engine Works,113,engine works,1908,1911,directory_row
+SHHL:7476,SHHL:7476,SHHL,7476,,Hongkew Iron Works,101,iron works,1883,1908,directory_row
+SHHL:7662,SHHL:7662,SHHL,7662,,Hua Shing Cotton Waste Factory,106,cotton waste factory,1930,1934,directory_row
+SHHL:7709,SHHL:7709,SHHL,7709,,Huh Hsing Engineering and Ship Building Works,114,ship building,1921,1938,directory_row
+SHHL:7785,SHHL:7785,SHHL,7785,,Hup Lee Iron Works,101,iron works,1931,1935,directory_row
+SHHL:7786,SHHL:7786,SHHL,7786,,Hupeh Cement Works,102,cement works,1911,1911,directory_row
+SHHL:7787,SHHL:7787,SHHL,7787,,Hupeh Cement Works,102,cement works,1912,1912,directory_row
+SHHL:7788,SHHL:7788,SHHL,7788,,Hupeh Cement Works,102,cement works,1913,1913,directory_row
+SHHL:7833,SHHL:7833,SHHL,7833,,Hwa Mei Rug Manufacturing Company,100,manufacturing company,1926,1926,directory_row
+SHHL:7834,SHHL:7834,SHHL,7834,,Hwa Mei Rug Manufacturing Company,100,manufacturing company,1926,1926,directory_row
+SHHL:7836,SHHL:7836,SHHL,7836,,Hwa Sun Chemical Works,109,chemical works,1941,1941,directory_row
+SHHL:7845,SHHL:7845,SHHL,7845,,Hwafu Straw Hat Manufacturing Company,100,manufacturing company,1931,1937,directory_row
+SHHL:7855,SHHL:7855,SHHL,7855,,Hygiene Manufacturing Company,100,manufacturing company,1940,1940,directory_row
+SHHL:7908,SHHL:7908,SHHL,7908,,Imperial Chinese Paper Mill Company,100,paper mill,1905,1906,directory_row
+SHHL:8023,SHHL:8023,SHHL,8023,,International Cotton Manufacturing Company,100,manufacturing company,1908,1912,directory_row
+SHHL:8024,SHHL:8024,SHHL,8024,,International Cotton Manufacturing Company,100,manufacturing company,1902,1918,directory_row
+SHHL:8179,SHHL:8179,SHHL,8179,,Italchina Engineering and Shipbuilding Company,114,shipbuilding,1930,1931,directory_row
+SHHL:8180,SHHL:8180,SHHL,8180,,Italchina Engineering and Shipbuilding Company,114,shipbuilding,1932,1932,directory_row
+SHHL:8194,SHHL:8194,SHHL,8194,,Italian-Chinese Engineering Works Company,113,engineering works,1939,1941,directory_row
+SHHL:8195,SHHL:8195,SHHL,8195,,Italian-Chinese Engineering Works Company,113,engineering works,1939,1941,directory_row
+SHHL:8288,SHHL:8288,SHHL,8288,,Japan Dental Manufacturing Company,100,manufacturing company,1913,1913,directory_row
+SHHL:8289,SHHL:8289,SHHL,8289,,Japan Dental Manufacturing Company,100,manufacturing company,1927,1928,directory_row
+SHHL:8290,SHHL:8290,SHHL,8290,,Japan Dental Manufacturing Company,100,manufacturing company,1929,1939,directory_row
+SHHL:8298,SHHL:8298,SHHL,8298,,Japan Trading and Manufacturing Company,100,manufacturing company,1924,1924,directory_row
+SHHL:8299,SHHL:8299,SHHL,8299,,Japan Trading and Manufacturing Company,100,manufacturing company,1925,1930,directory_row
+SHHL:8354,SHHL:8354,SHHL,8354,,"Jardine, Matheson and Company's Waste Silk Mill",106,silk mill,1893,1894,directory_row
+SHHL:8384,SHHL:8384,SHHL,8384,,Je-ko Knitting Factory,106,knitting factory,1941,1941,directory_row
+SHHL:8387,SHHL:8387,SHHL,8387,,Jen Woo Cigar Factory,100,factory,1918,1924,directory_row
+SHHL:8407,SHHL:8407,SHHL,8407,,Jen-The Cotton Spinning and Weaving Mill,106,cotton spinning and weaving mill,1938,1938,directory_row
+SHHL:8408,SHHL:8408,SHHL,8408,,Jen-The Cotton Spinning and Weaving Mill,106,cotton spinning and weaving mill,1938,1938,directory_row
+SHHL:8683,SHHL:8683,SHHL,8683,,Keen Chong Engineering Works,113,engineering works,1933,1934,directory_row
+SHHL:8684,SHHL:8684,SHHL,8684,,Keen Chong Engineering Works,113,engineering works,1936,1940,directory_row
+SHHL:8685,SHHL:8685,SHHL,8685,,Keen Chong Engineering Works,113,engineering works,1941,1941,directory_row
+SHHL:8769,SHHL:8769,SHHL,8769,,Kiangnan Dock and Engineering Works,113,engineering works,1922,1938,directory_row
+SHHL:8775,SHHL:8775,SHHL,8775,,Kiangsu Chemical Works,109,chemical works,1901,1932,directory_row
+SHHL:8776,SHHL:8776,SHHL,8776,,Kiangsu Chemical Works,109,chemical works,1881,1899,directory_row
+SHHL:8777,SHHL:8777,SHHL,8777,,Kiangsu Chemical Works,109,chemical works,1934,1941,directory_row
+SHHL:8778,SHHL:8778,SHHL,8778,,Kiangsu Engineering and Iron Works,101,iron works,1940,1940,directory_row
+SHHL:8781,SHHL:8781,SHHL,8781,,Kiangsu Glass Works,100,glass works,1939,1941,directory_row
+SHHL:8782,SHHL:8782,SHHL,8782,,Kiangsu Glass Works,100,glass works,1939,1941,directory_row
+SHHL:8796,SHHL:8796,SHHL,8796,,Kien Cheong Engineering and Iron Works,101,iron works,1922,1928,directory_row
+SHHL:8797,SHHL:8797,SHHL,8797,,Kien Cheong Engineering and Iron Works,101,iron works,1931,1932,directory_row
+SHHL:8833,SHHL:8833,SHHL,8833,,King Chen Paper Mill,100,paper mill,1934,1941,directory_row
+SHHL:8834,SHHL:8834,SHHL,8834,,King Chen Paper Mill,100,paper mill,1936,1941,directory_row
+SHHL:8848,SHHL:8848,SHHL,8848,,King Lung Knitting Mill-Company,106,knitting mill,1905,1905,directory_row
+SHHL:8868,SHHL:8868,SHHL,8868,,King-Sing Paper Mill,100,paper mill,1938,1938,directory_row
+SHHL:8869,SHHL:8869,SHHL,8869,,King-Sing Paper Mill,100,paper mill,1940,1941,directory_row
+SHHL:8941,SHHL:8941,SHHL,8941,,Kobayashi Braiding Factory,100,factory,1932,1937,directory_row
+SHHL:9019,SHHL:9019,SHHL,9019,,Kong Yie Engine Works,113,engine works,1914,1921,directory_row
+SHHL:9111,SHHL:9111,SHHL,9111,,Kuang Ming Chemical and Pharmaceutical Works,109,chemical and pharmaceutical works,1940,1941,directory_row
+SHHL:9112,SHHL:9112,SHHL,9112,,Kuang Ming Chemical and Pharmaceutical Works,109,chemical and pharmaceutical works,1940,1940,directory_row
+SHHL:9113,SHHL:9113,SHHL,9113,,Kuang Ming Chemical and Pharmaceutical Works,109,chemical and pharmaceutical works,1941,1941,directory_row
+SHHL:9114,SHHL:9114,SHHL,9114,,Kuang Ming Chemical and Pharmaceutical Works,109,chemical and pharmaceutical works,1940,1941,directory_row
+SHHL:9134,SHHL:9134,SHHL,9134,,K'un Ho Hat Body Factories,100,factories,1931,1932,directory_row
+SHHL:9139,SHHL:9139,SHHL,9139,,Kung Chin Iron Works Company,101,iron works,1938,1941,directory_row
+SHHL:9140,SHHL:9140,SHHL,9140,,Kung Chin Iron Works Company,101,iron works,1924,1941,directory_row
+SHHL:9160,SHHL:9160,SHHL,9160,,Kung Ping Steel and Iron Works,101,iron works,1931,1931,directory_row
+SHHL:9161,SHHL:9161,SHHL,9161,,Kung Ping Steel and Iron Works,101,iron works,1932,1937,directory_row
+SHHL:9162,SHHL:9162,SHHL,9162,,Kung Ping Steel and Iron Works,101,iron works,1937,1937,directory_row
+SHHL:9199,SHHL:9199,SHHL,9199,,Kwang Yoa Manufacturing Company,100,manufacturing company,1924,1925,directory_row
+SHHL:9249,SHHL:9249,SHHL,9249,,La Flor de Intal Cigar Manufacturing Company,100,manufacturing company,1923,1923,directory_row
+SHHL:9254,SHHL:9254,SHHL,9254,,"La Insular Cigar and Cigarette Factory,",100,factory,1935,1935,directory_row
+SHHL:9255,SHHL:9255,SHHL,9255,,"La Insular Cigar and Cigarette Factory,",100,factory,1938,1941,directory_row
+SHHL:9275,SHHL:9275,SHHL,9275,,Lady Knitting Arts Factory,106,knitting arts factory,1940,1941,directory_row
+SHHL:9407,SHHL:9407,SHHL,9407,,Lazaridy's Vodka Distilleries,108,distilleries,1932,1932,directory_row
+SHHL:9408,SHHL:9408,SHHL,9408,,Lazaridy's Vodka Distilleries,108,distilleries,1933,1938,directory_row
+SHHL:9409,SHHL:9409,SHHL,9409,,Lazaridy's Vodka Distilleries,108,distilleries,1939,1941,directory_row
+SHHL:9431,SHHL:9431,SHHL,9431,,Leather Products Manufacturing Company,100,manufacturing company,1934,1935,directory_row
+SHHL:9457,SHHL:9457,SHHL,9457,,Lee Dah Flour Mill Company,108,flour mill,1909,1913,directory_row
+SHHL:9921,SHHL:9921,SHHL,9921,,Lunghua Dock and Engineering Works,113,engineering works,1938,1941,directory_row
+SHHL:10159,SHHL:10159,SHHL,10159,,Manley Manufacturing Company,100,manufacturing company,1927,1932,directory_row
+SHHL:10180,SHHL:10180,SHHL,10180,,"Manufacturing Company, H.A.",100,manufacturing company,1920,1921,directory_row
+SHHL:10243,SHHL:10243,SHHL,10243,,Mars Chocolate and Candy Factory,100,factory,1941,1941,directory_row
+SHHL:10370,SHHL:10370,SHHL,10370,,Maxwell Manufacturing Company,100,manufacturing company,1940,1941,directory_row
+SHHL:10385,SHHL:10385,SHHL,10385,,Maya Manufacturing Company,100,manufacturing company,1923,1924,directory_row
+SHHL:10386,SHHL:10386,SHHL,10386,,Mayar Silk Mills,106,silk mills,1926,1929,directory_row
+SHHL:10387,SHHL:10387,SHHL,10387,,Mayar Silk Mills,106,silk mills,1930,1932,directory_row
+SHHL:10388,SHHL:10388,SHHL,10388,,Mayar Silk Mills,106,silk mills,1939,1941,directory_row
+SHHL:10422,SHHL:10422,SHHL,10422,,McGregor Iron Works,101,iron works,1925,1928,directory_row
+SHHL:10423,SHHL:10423,SHHL,10423,,McGregor Iron Works,101,iron works,1929,1937,directory_row
+SHHL:10424,SHHL:10424,SHHL,10424,,McGregor Iron Works,101,iron works,1938,1939,directory_row
+SHHL:10425,SHHL:10425,SHHL,10425,,McGregor Iron Works,101,iron works,1940,1941,directory_row
+SHHL:10588,SHHL:10588,SHHL,10588,,Meteor Furniture Factory,100,factory,1926,1926,directory_row
+SHHL:10709,SHHL:10709,SHHL,10709,,Million Waterproof Manufacturing Company,100,manufacturing company,1941,1941,directory_row
+SHHL:10751,SHHL:10751,SHHL,10751,,Ming Ta Tallow and Lard Refining (Factory) Company,100,factory,1922,1924,directory_row
+SHHL:10752,SHHL:10752,SHHL,10752,,Ming Ta Tallow and Lard Refining (Factory) Company,100,factory,1925,1929,directory_row
+SHHL:10770,SHHL:10770,SHHL,10770,,Min-Yee Chemical and Pharmaceutical Works.,109,chemical and pharmaceutical works,1940,1941,directory_row
+SHHL:11152,SHHL:11152,SHHL,11152,,Naer Low Soap Manufacturing Company,109,soap manufacturing,1922,1924,directory_row
+SHHL:11218,SHHL:11218,SHHL,11218,,Nanyang Rubber Goods Manufacturing Company,100,manufacturing company,1940,1940,directory_row
+SHHL:11252,SHHL:11252,SHHL,11252,,National Brewery Company,108,brewery,1933,1941,directory_row
+SHHL:11254,SHHL:11254,SHHL,11254,,National Button Manufacturing Company,100,manufacturing company,1932,1932,directory_row
+SHHL:11255,SHHL:11255,SHHL,11255,,National Button Manufacturing Company,100,manufacturing company,1933,1933,directory_row
+SHHL:11256,SHHL:11256,SHHL,11256,,National Button Manufacturing Company,100,manufacturing company,1934,1934,directory_row
+SHHL:11267,SHHL:11267,SHHL,11267,,National Chemical Manufacturing Company,109,chemical manufacturing,1940,1941,directory_row
+SHHL:11268,SHHL:11268,SHHL,11268,,National Chemical Manufacturing Company,109,chemical manufacturing,1940,1941,directory_row
+SHHL:11296,SHHL:11296,SHHL,11296,,National Electro-Chemical Works,109,chemical works,1938,1940,directory_row
+SHHL:11341,SHHL:11341,SHHL,11341,,National Saniary Cotton Works,106,cotton works,1933,1935,directory_row
+SHHL:11412,SHHL:11412,SHHL,11412,,Nektar Mineral Water Factory and Distillery,108,distillery,1936,1937,directory_row
+SHHL:11471,SHHL:11471,SHHL,11471,,New Asiatic Chemical Works,109,chemical works,1939,1941,directory_row
+SHHL:11491,SHHL:11491,SHHL,11491,,New Dock ( and Shipyard),114,shipyard,1912,1921,directory_row
+SHHL:11492,SHHL:11492,SHHL,11492,,New Engineering and Shipbuilding,114,shipbuilding,1906,1939,directory_row
+SHHL:11508,SHHL:11508,SHHL,11508,,"New Port Chemical Works,",109,chemical works,1922,1924,directory_row
+SHHL:11509,SHHL:11509,SHHL,11509,,"New Port Chemical Works,",109,chemical works,1925,1925,directory_row
+SHHL:11571,SHHL:11571,SHHL,11571,,Nicolas Tsu Engineering ( and Shipbuilding) Works,114,shipbuilding,1913,1919,directory_row
+SHHL:11654,SHHL:11654,SHHL,11654,,Nippon Paint Manufacturing Company,109,paint manufacturing,1915,1916,directory_row
+SHHL:11695,SHHL:11695,SHHL,11695,,Nkayama Steel Works,101,steel works,1940,1941,directory_row
+SHHL:11894,SHHL:11894,SHHL,11894,,Oji Paper Manufacturing Company,100,manufacturing company,1933,1935,directory_row
+SHHL:11921,SHHL:11921,SHHL,11921,,"Old Dock, (Engine Works,) Foundry and Ship Yard",113,engine works,1884,1913,directory_row
+SHHL:11967,SHHL:11967,SHHL,11967,,"Onagigawa Cotton Manufacturing Company, Yokyo",100,manufacturing company,1894,1894,directory_row
+SHHL:11968,SHHL:11968,SHHL,11968,,"Onagigawa Cotton Manufacturing Company, Yokyo",100,manufacturing company,1897,1897,directory_row
+SHHL:11969,SHHL:11969,SHHL,11969,,"Onagigawa Cotton Manufacturing Company, Yokyo",100,manufacturing company,1899,1899,directory_row
+SHHL:11977,SHHL:11977,SHHL,11977,,Onward Drug Manufacturing Works,112,drug manufacturing works,1936,1940,directory_row
+SHHL:11983,SHHL:11983,SHHL,11983,,Oppel Electric Manufacturing Company,100,manufacturing company,1938,1941,directory_row
+SHHL:12016,SHHL:12016,SHHL,12016,,Oriental Button Manufacturing Company,100,manufacturing company,1929,1930,directory_row
+SHHL:12017,SHHL:12017,SHHL,12017,,Oriental Button Manufacturing Company,100,manufacturing company,1931,1931,directory_row
+SHHL:12035,SHHL:12035,SHHL,12035,,"Oriental Cork (Co-operative Corporation) Factory, (The)",100,factory,1911,1929,directory_row
+SHHL:12036,SHHL:12036,SHHL,12036,,"Oriental Cork (Co-operative Corporation) Factory, (The)",100,factory,1930,1941,directory_row
+SHHL:12055,SHHL:12055,SHHL,12055,,Oriental Engineering Works,113,engineering works,1908,1916,directory_row
+SHHL:12056,SHHL:12056,SHHL,12056,,Oriental Engineering Works,113,engineering works,1918,1927,directory_row
+SHHL:12057,SHHL:12057,SHHL,12057,,Oriental Engineering Works,113,engineering works,1928,1928,directory_row
+SHHL:12058,SHHL:12058,SHHL,12058,,Oriental Engineering Works,113,engineering works,1929,1938,directory_row
+SHHL:12088,SHHL:12088,SHHL,12088,,Oriental Luggage Factory,100,factory,1925,1926,directory_row
+SHHL:12089,SHHL:12089,SHHL,12089,,Oriental Luggage Factory,100,factory,1927,1928,directory_row
+SHHL:12090,SHHL:12090,SHHL,12090,,Oriental Luggage Factory,100,factory,1929,1929,directory_row
+SHHL:12128,SHHL:12128,SHHL,12128,,Oriental Trading and Manufacturing Company,100,manufacturing company,1930,1930,directory_row
+SHHL:12129,SHHL:12129,SHHL,12129,,Oriental Trading and Manufacturing Company,100,manufacturing company,1926,1931,directory_row
+SHHL:12243,SHHL:12243,SHHL,12243,,"Pacific Distilleries,",108,distilleries,1936,1936,directory_row
+SHHL:12244,SHHL:12244,SHHL,12244,,"Pacific Distilleries,",108,distilleries,1936,1936,directory_row
+SHHL:12351,SHHL:12351,SHHL,12351,,Pao Shing Iron Works,101,iron works,1936,1937,directory_row
+SHHL:12353,SHHL:12353,SHHL,12353,,Pao Yuen Paper Mills Company,100,paper mills,1924,1925,directory_row
+SHHL:12499,SHHL:12499,SHHL,12499,,Pearl Button Manufacturing Company,100,manufacturing company,1926,1927,directory_row
+SHHL:12500,SHHL:12500,SHHL,12500,,Pearl Button Manufacturing Company,100,manufacturing company,1926,1928,directory_row
+SHHL:12514,SHHL:12514,SHHL,12514,,Peh Yang (Rug Factory) Carpet Company,100,factory,1926,1941,directory_row
+SHHL:12563,SHHL:12563,SHHL,12563,,Perfumery Factory Maya,100,factory,1922,1922,directory_row
+SHHL:12743,SHHL:12743,SHHL,12743,,Pioneer Knitting Mill,106,knitting mill,1924,1924,directory_row
+SHHL:12744,SHHL:12744,SHHL,12744,,Pioneer Knitting Mill,106,knitting mill,1921,1926,directory_row
+SHHL:12745,SHHL:12745,SHHL,12745,,Pioneer Knitting Mill,106,knitting mill,1933,1933,directory_row
+SHHL:12746,SHHL:12746,SHHL,12746,,Pioneer Knitting Mill,106,knitting mill,1936,1936,directory_row
+SHHL:12747,SHHL:12747,SHHL,12747,,Pioneer Knitting Mill,106,knitting mill,1937,1941,directory_row
+SHHL:12783,SHHL:12783,SHHL,12783,,"Poldi Steel Works Company, (England), (China Branch",101,steel works,1925,1927,directory_row
+SHHL:12784,SHHL:12784,SHHL,12784,,"Poldi Steel Works Company, (England), (China Branch",101,steel works,1914,1916,directory_row
+SHHL:12785,SHHL:12785,SHHL,12785,,"Poldi Steel Works Company, (England), (China Branch",101,steel works,1918,1918,directory_row
+SHHL:12786,SHHL:12786,SHHL,12786,,"Poldi Steel Works Company, (England), (China Branch",101,steel works,1922,1923,directory_row
+SHHL:12787,SHHL:12787,SHHL,12787,,"Poldi Steel Works Company, (England), (China Branch",101,steel works,1924,1924,directory_row
+SHHL:12788,SHHL:12788,SHHL,12788,,"Poldi Steel Works Company, (England), (China Branch",101,steel works,1928,1941,directory_row
+SHHL:12826,SHHL:12826,SHHL,12826,,Poo Wei Chemical Works,109,chemical works,1928,1933,directory_row
+SHHL:12831,SHHL:12831,SHHL,12831,,Pootung (Engine.) Works And Shipyard,114,shipyard,1920,1941,directory_row
+SHHL:12833,SHHL:12833,SHHL,12833,,Pootung Dock Shipyard,114,shipyard,1880,1892,directory_row
+SHHL:12837,SHHL:12837,SHHL,12837,,Pootung Engineering Works and Ship Building Yard,114,ship building,1908,1914,directory_row
+SHHL:12957,SHHL:12957,SHHL,12957,,Pu Hai Chemical Works,109,chemical works,1936,1937,directory_row
+SHHL:13091,SHHL:13091,SHHL,13091,,Rapid Aerated Water Manufactory,100,manufactory,1901,1904,directory_row
+SHHL:13429,SHHL:13429,SHHL,13429,,Rochling Steel Works,101,steel works,1931,1934,directory_row
+SHHL:13540,SHHL:13540,SHHL,13540,,Roudgar Oil Refinery,110,oil refinery,1935,1935,directory_row
+SHHL:13674,SHHL:13674,SHHL,13674,,S.K.S Factory,100,factory,1940,1941,directory_row
+SHHL:13708,SHHL:13708,SHHL,13708,,Sakai Chemical and Industrial Works,109,chemical and industrial works,1932,1932,directory_row
+SHHL:13709,SHHL:13709,SHHL,13709,,Sakai Chemical and Industrial Works,109,chemical and industrial works,1933,1934,directory_row
+SHHL:13718,SHHL:13718,SHHL,13718,,Sales Corporation of Bohemian Sheet-Glass Factories,100,factories,1931,1939,directory_row
+SHHL:13761,SHHL:13761,SHHL,13761,,Samco Engineering Works,113,engineering works,1940,1941,directory_row
+SHHL:13804,SHHL:13804,SHHL,13804,,Sang Chi Engineering and Ship Building Works,114,ship building,1928,1936,directory_row
+SHHL:13868,SHHL:13868,SHHL,13868,,"Saturnus, Cigar Factory",100,factory,1908,1908,directory_row
+SHHL:13991,SHHL:13991,SHHL,13991,,Schoeller-Bleckmann Steel Works,101,steel works,1938,1941,directory_row
+SHHL:14116,SHHL:14116,SHHL,14116,,Sen Szu Kee Printing Machinery Factory,113,machinery factory,1937,1937,directory_row
+SHHL:14128,SHHL:14128,SHHL,14128,,Senior Engineering Works,113,engineering works,1940,1941,directory_row
+SHHL:14206,SHHL:14206,SHHL,14206,,Shanghai Aerated Water Manufactory,100,manufactory,1891,1893,directory_row
+SHHL:14242,SHHL:14242,SHHL,14242,,Shanghai Brewery,108,brewery,1894,1894,directory_row
+SHHL:14243,SHHL:14243,SHHL,14243,,Shanghai Brewery,108,brewery,1897,1899,directory_row
+SHHL:14244,SHHL:14244,SHHL,14244,,Shanghai Brewery Company,108,brewery,1901,1901,directory_row
+SHHL:14322,SHHL:14322,SHHL,14322,,Shanghai Cotton Cloth Mill Company,106,cotton cloth mill,1887,1887,directory_row
+SHHL:14323,SHHL:14323,SHHL,14323,,Shanghai Cotton Cloth Mill Company,106,cotton cloth mill,1888,1888,directory_row
+SHHL:14324,SHHL:14324,SHHL,14324,,Shanghai Cotton Cloth Mill Company,106,cotton cloth mill,1889,1890,directory_row
+SHHL:14325,SHHL:14325,SHHL,14325,,Shanghai Cotton Cloth Mill Company,106,cotton cloth mill,1891,1893,directory_row
+SHHL:14344,SHHL:14344,SHHL,14344,,Shanghai Dah Foong Ching Kee Cotton Mill,106,cotton mill,1932,1932,directory_row
+SHHL:14345,SHHL:14345,SHHL,14345,,Shanghai Dah Foong Ching Kee Cotton Mill,106,cotton mill,1926,1931,directory_row
+SHHL:14353,SHHL:14353,SHHL,14353,,Shanghai Dental Manufacturing Company,100,manufacturing company,1925,1926,directory_row
+SHHL:14397,SHHL:14397,SHHL,14397,,Shanghai Engine Works,113,engine works,1894,1897,directory_row
+SHHL:14433,SHHL:14433,SHHL,14433,,Shanghai Floor-Wax-Manufacturing Company,100,manufacturing company,1933,1934,directory_row
+SHHL:14434,SHHL:14434,SHHL,14434,,Shanghai Floor-Wax-Manufacturing Company,100,manufacturing company,1935,1935,directory_row
+SHHL:14435,SHHL:14435,SHHL,14435,,Shanghai Floor-Wax-Manufacturing Company,100,manufacturing company,1936,1941,directory_row
+SHHL:14440,SHHL:14440,SHHL,14440,,Shanghai Foundry and Engineering Works,113,engineering works,1940,1941,directory_row
+SHHL:14443,SHHL:14443,SHHL,14443,,Shanghai Furniture Factory,100,factory,1911,1914,directory_row
+SHHL:14444,SHHL:14444,SHHL,14444,,Shanghai Furniture Factory,100,factory,1915,1918,directory_row
+SHHL:14458,SHHL:14458,SHHL,14458,,Shanghai Glue Factory,100,factory,1940,1941,directory_row
+SHHL:14557,SHHL:14557,SHHL,14557,,Shanghai Machine Works,113,machine works,1936,1937,directory_row
+SHHL:14638,SHHL:14638,SHHL,14638,,Shanghai Paper Mill Company,100,paper mill,1884,1894,directory_row
+SHHL:14650,SHHL:14650,SHHL,14650,,Shanghai Portland Cement Works,102,cement works,1923,1930,directory_row
+SHHL:14651,SHHL:14651,SHHL,14651,,Shanghai Portland Cement Works,102,cement works,1931,1932,directory_row
+SHHL:14652,SHHL:14652,SHHL,14652,,Shanghai Portland Cement Works,102,cement works,1933,1941,directory_row
+SHHL:14658,SHHL:14658,SHHL,14658,,Shanghai Printing Colour Factory,100,factory,1937,1937,directory_row
+SHHL:14674,SHHL:14674,SHHL,14674,,Shanghai Pulp and Paper Mill Company,100,paper mill,1906,1912,directory_row
+SHHL:14675,SHHL:14675,SHHL,14675,,Shanghai Pulp and Paper Mill Company,100,paper mill,1913,1915,directory_row
+SHHL:14690,SHHL:14690,SHHL,14690,,Shanghai Roller Flour Mill Company,108,flour mill,1905,1906,directory_row
+SHHL:14691,SHHL:14691,SHHL,14691,,Shanghai Roller Flour Mill Company,108,flour mill,1908,1912,directory_row
+SHHL:14692,SHHL:14692,SHHL,14692,,Shanghai Roller Flour Mill Company,108,flour mill,1913,1913,directory_row
+SHHL:14718,SHHL:14718,SHHL,14718,,Shanghai Shoe Manufacturing Company,100,manufacturing company,1934,1938,directory_row
+SHHL:14719,SHHL:14719,SHHL,14719,,Shanghai Shoe Manufacturing Company,100,manufacturing company,1939,1941,directory_row
+SHHL:14728,SHHL:14728,SHHL,14728,,Shanghai Silk Spinning Company's Kung Dah no. 2 Cotton Mill,106,silk spinning company's kung dah no. 2 cotton mill,1930,1930,directory_row
+SHHL:14729,SHHL:14729,SHHL,14729,,Shanghai Silk Spinning Company's No. 1 Cotton Mill,106,silk spinning company's no. 1 cotton mill,1923,1931,directory_row
+SHHL:14730,SHHL:14730,SHHL,14730,,Shanghai Silk Spinning Company's Silk Mill,106,silk spinning company's silk mill,1932,1932,directory_row
+SHHL:14741,SHHL:14741,SHHL,14741,,Shanghai Spindles and Engineering Works,113,engineering works,1923,1923,directory_row
+SHHL:14743,SHHL:14743,SHHL,14743,,Shanghai Steam Flour Mill,108,flour mill,1882,1882,directory_row
+SHHL:14929,SHHL:14929,SHHL,14929,,Shen Furniture Works,100,furniture works,1934,1934,directory_row
+SHHL:14971,SHHL:14971,SHHL,14971,,Shin Chong Engineering Works,113,engineering works,1939,1941,directory_row
+SHHL:14976,SHHL:14976,SHHL,14976,,Shin Woo Engineering Works,113,engineering works,1937,1937,directory_row
+SHHL:15061,SHHL:15061,SHHL,15061,,Shun Chang Engineering Works,113,engineering works,1941,1941,directory_row
+SHHL:15062,SHHL:15062,SHHL,15062,,Shun Cheng Engineering Works,113,engineering works,1937,1937,directory_row
+SHHL:15069,SHHL:15069,SHHL,15069,,Shun Chong Engineering and Shipbuilding. Works,114,shipbuilding,1921,1937,directory_row
+SHHL:15074,SHHL:15074,SHHL,15074,,Shun Fah Engineering Works,113,engineering works,1936,1936,directory_row
+SHHL:15083,SHHL:15083,SHHL,15083,,Shun Mow Engineering Works,113,engineering works,1937,1937,directory_row
+SHHL:15098,SHHL:15098,SHHL,15098,,Shun Woo Engineering Works,113,engineering works,1925,1930,directory_row
+SHHL:15099,SHHL:15099,SHHL,15099,,Shun Woo Engineering Works,113,engineering works,1931,1936,directory_row
+SHHL:15100,SHHL:15100,SHHL,15100,,Shun Woo Engineering Works,113,engineering works,1937,1937,directory_row
+SHHL:15131,SHHL:15131,SHHL,15131,,Siemens Bedstead Factory,100,factory,1940,1941,directory_row
+SHHL:15213,SHHL:15213,SHHL,15213,,Sin Woo Shing Iron and Steel Works Company,101,iron and steel works,1937,1938,directory_row
+SHHL:15273,SHHL:15273,SHHL,15273,,Singapore Rubber Works,100,rubber works,1931,1938,directory_row
+SHHL:15274,SHHL:15274,SHHL,15274,,Singapore Rubber Works,100,rubber works,1939,1941,directory_row
+SHHL:15477,SHHL:15477,SHHL,15477,,Solar Electrical and Manufacturing Company,100,manufacturing company,1929,1932,directory_row
+SHHL:15478,SHHL:15478,SHHL,15478,,Solar Electrical and Manufacturing Company,100,manufacturing company,1933,1936,directory_row
+SHHL:15522,SHHL:15522,SHHL,15522,,Soo-Lung Cotton Mill,106,cotton mill,1929,1932,directory_row
+SHHL:15523,SHHL:15523,SHHL,15523,,Soo-Lung Cotton Spinning and Weaving Mill,106,cotton spinning and weaving mill,1938,1938,directory_row
+SHHL:15576,SHHL:15576,SHHL,15576,,Sparklis Aerated Water Factory,100,factory,1918,1919,directory_row
+SHHL:15634,SHHL:15634,SHHL,15634,,St. George's Ricsha Factory,100,factory,1905,1906,directory_row
+SHHL:15680,SHHL:15680,SHHL,15680,,Standard Food Essence Manufacturing Company,100,manufacturing company,1940,1941,directory_row
+SHHL:15706,SHHL:15706,SHHL,15706,,Standard Steel Sash Factory,100,factory,1940,1941,directory_row
+SHHL:15780,SHHL:15780,SHHL,15780,,Stephen's Drug Factory,112,drug factory,1940,1941,directory_row
+SHHL:15812,SHHL:15812,SHHL,15812,,"Steys Dairy Farm and Ice Factory Company, Stey and Company, Al.",108,ice factory,1925,1941,directory_row
+SHHL:15872,SHHL:15872,SHHL,15872,,Styria Steel Works,101,steel works,1934,1935,directory_row
+SHHL:15893,SHHL:15893,SHHL,15893,,"Sui Chong Chang and Company, Engine Works",113,engine works,1914,1919,directory_row
+SHHL:15894,SHHL:15894,SHHL,15894,,"Sui Chong Chang and Company, Engine Works",113,engine works,1920,1924,directory_row
+SHHL:15896,SHHL:15896,SHHL,15896,,Sui-Chang Match Factory,100,factory,1881,1894,directory_row
+SHHL:16081,SHHL:16081,SHHL,16081,,Sweetfood Manufacturing Company,100,manufacturing company,1933,1933,directory_row
+SHHL:16104,SHHL:16104,SHHL,16104,,Swiss-China Trading and Manufacturing Company,100,manufacturing company,1932,1937,directory_row
+SHHL:16105,SHHL:16105,SHHL,16105,,Swiss-China Trading and Manufacturing Company,100,manufacturing company,1938,1941,directory_row
+SHHL:16166,SHHL:16166,SHHL,16166,,Tah Yiu Rug Shop.Tah Yiu Rug Factory,100,factory,1933,1933,directory_row
+SHHL:16264,SHHL:16264,SHHL,16264,,Tanaka Yoko Engineering and Iron Works,101,iron works,1940,1941,directory_row
+SHHL:16390,SHHL:16390,SHHL,16390,,Teodoro Cigar Manufacturing Company,100,manufacturing company,1935,1936,directory_row
+SHHL:16511,SHHL:16511,SHHL,16511,,Tien Chang Paper Mill Company,100,paper mill,1926,1926,directory_row
+SHHL:16512,SHHL:16512,SHHL,16512,,Tien Chang Paper Mill Company,100,paper mill,1926,1926,directory_row
+SHHL:16513,SHHL:16513,SHHL,16513,,Tien Chang Paper Mill Company,100,paper mill,1926,1926,directory_row
+SHHL:16523,SHHL:16523,SHHL,16523,,Tien Ih Ve Mo Factory,100,factory,1930,1932,directory_row
+SHHL:16525,SHHL:16525,SHHL,16525,,Tien Loong Straw hat Factory,100,factory,1930,1935,directory_row
+SHHL:16573,SHHL:16573,SHHL,16573,,Ting-Sing Weaving and Dyeing Factory,106,weaving and dyeing factory,1939,1939,directory_row
+SHHL:16587,SHHL:16587,SHHL,16587,,Titan A.S Engineering Works,113,engineering works,1937,1941,directory_row
+SHHL:16588,SHHL:16588,SHHL,16588,,Titania Liquor and Mineral Water Factory,100,factory,1932,1932,directory_row
+SHHL:16590,SHHL:16590,SHHL,16590,,Tlee Lace Factory,100,factory,1921,1921,directory_row
+SHHL:16666,SHHL:16666,SHHL,16666,,Tokyo Ink Manufacturing Company,100,manufacturing company,1940,1941,directory_row
+SHHL:16694,SHHL:16694,SHHL,16694,,Tong Sung Kee Iron Works,101,iron works,1932,1937,directory_row
+SHHL:16701,SHHL:16701,SHHL,16701,,Tonquin Candle Factory,100,factory,1918,1918,directory_row
+SHHL:16741,SHHL:16741,SHHL,16741,,Town Jenson Paper Factory,100,factory,1940,1941,directory_row
+SHHL:16752,SHHL:16752,SHHL,16752,,Toyo Ink Manufacturing Company,100,manufacturing company,1935,1939,directory_row
+SHHL:16753,SHHL:16753,SHHL,16753,,Toyo Ink Manufacturing Company,100,manufacturing company,1940,1941,directory_row
+SHHL:16858,SHHL:16858,SHHL,16858,,Tsong Hsing Cigarette Manufacturing Company Tson Hsing Tobacco Manufacturing,100,manufacturing company,1918,1919,directory_row
+SHHL:16880,SHHL:16880,SHHL,16880,,Tuck Chong Weaving Factory,106,weaving factory,1939,1941,directory_row
+SHHL:16881,SHHL:16881,SHHL,16881,,Tuck Chong Weaving Factory,106,weaving factory,1922,1933,directory_row
+SHHL:16882,SHHL:16882,SHHL,16882,,Tuck Chong Weaving Factory,106,weaving factory,1934,1937,directory_row
+SHHL:16884,SHHL:16884,SHHL,16884,,Tuck Tai Iron Works,101,iron works,1924,1937,directory_row
+SHHL:17025,SHHL:17025,SHHL,17025,,Union Brewery,108,brewery,1933,1941,directory_row
+SHHL:17026,SHHL:17026,SHHL,17026,,Union Brewery,108,brewery,1932,1938,directory_row
+SHHL:17027,SHHL:17027,SHHL,17027,,Union Brewery,108,brewery,1936,1941,directory_row
+SHHL:17077,SHHL:17077,SHHL,17077,,Union Iron and Foundry Works,100,foundry,1940,1941,directory_row
+SHHL:17131,SHHL:17131,SHHL,17131,,Union Weaving and Dyeing Mill,106,weaving and dyeing mill,1940,1941,directory_row
+SHHL:17132,SHHL:17132,SHHL,17132,,Union Weaving and Dyeing Mill,106,weaving and dyeing mill,1940,1941,directory_row
+SHHL:17234,SHHL:17234,SHHL,17234,,United States Radio Manufacturing Company,100,manufacturing company,1936,1937,directory_row
+SHHL:17243,SHHL:17243,SHHL,17243,,United Straw Hat Manufacturing Company,100,manufacturing company,1930,1931,directory_row
+SHHL:17258,SHHL:17258,SHHL,17258,,United Upper Silesian Steel Works,101,steel works,1938,1938,directory_row
+SHHL:17437,SHHL:17437,SHHL,17437,,Venus Fountain Pen Manufacturing Company,100,manufacturing company,1935,1937,directory_row
+SHHL:17480,SHHL:17480,SHHL,17480,,Vienna Knitting Factory Modelia,106,knitting factory,1940,1941,directory_row
+SHHL:17511,SHHL:17511,SHHL,17511,,Vitkovice Mines Steel and Iron Works,101,iron works,1931,1932,directory_row
+SHHL:17512,SHHL:17512,SHHL,17512,,Vitkovice Mines Steel and Iron Works,101,iron works,1937,1941,directory_row
+SHHL:17552,SHHL:17552,SHHL,17552,,Vulcan Iron Works,101,iron works,1908,1911,directory_row
+SHHL:17553,SHHL:17553,SHHL,17553,,Vulcan Iron Works,101,iron works,1906,1906,directory_row
+SHHL:17599,SHHL:17599,SHHL,17599,,Wah Cheng Canvas Weaving Manufactory,100,manufactory,1925,1932,directory_row
+SHHL:17600,SHHL:17600,SHHL,17600,,Wah Chung Cotton Tread Factory,106,cotton tread factory,1940,1941,directory_row
+SHHL:17632,SHHL:17632,SHHL,17632,,Wahson and Company Wahson Electric Manufacturing Company,100,manufacturing company,1925,1925,directory_row
+SHHL:17633,SHHL:17633,SHHL,17633,,Wahson and Company Wahson Electric Manufacturing Company,100,manufacturing company,1925,1925,directory_row
+SHHL:17634,SHHL:17634,SHHL,17634,,Wahson and Company Wahson Electric Manufacturing Company,100,manufacturing company,1927,1928,directory_row
+SHHL:17635,SHHL:17635,SHHL,17635,,Wahson and Company Wahson Electric Manufacturing Company,100,manufacturing company,1932,1934,directory_row
+SHHL:17636,SHHL:17636,SHHL,17636,,Wahson and Company Wahson Electric Manufacturing Company,100,manufacturing company,1935,1941,directory_row
+SHHL:17761,SHHL:17761,SHHL,17761,,Wayside Engine and Shipbuilding Works . Wayside Iron Works,114,shipbuilding,1922,1923,directory_row
+SHHL:17763,SHHL:17763,SHHL,17763,,Wayside Engine and Shipbuilding Works . Wayside Iron Works,114,shipbuilding,1936,1937,directory_row
+SHHL:17841,SHHL:17841,SHHL,17841,,Wenchi Paper Mills,100,paper mills,1939,1941,directory_row
+SHHL:17888,SHHL:17888,SHHL,17888,,Wha Tai Iron Works,101,iron works,1939,1941,directory_row
+SHHL:17898,SHHL:17898,SHHL,17898,,Whangpoo Engineering Works,113,engineering works,1939,1939,directory_row
+SHHL:17899,SHHL:17899,SHHL,17899,,Whangpoo Engineering Works,113,engineering works,1940,1941,directory_row
+SHHL:17937,SHHL:17937,SHHL,17937,,Whitin Machine Works,113,machine works,1923,1923,directory_row
+SHHL:17938,SHHL:17938,SHHL,17938,,Whitin Machine Works,113,machine works,1924,1924,directory_row
+SHHL:18046,SHHL:18046,SHHL,18046,,Wing ON Textile Manufacturing Company,100,manufacturing company,1939,1941,directory_row
+SHHL:18136,SHHL:18136,SHHL,18136,,Wong Shun Tai Iron Works,101,iron works,1936,1937,directory_row
+SHHL:18217,SHHL:18217,SHHL,18217,,"Wusih Wei China Brewery, Company",108,brewery,1921,1921,directory_row
+SHHL:18279,SHHL:18279,SHHL,18279,,Yah Kee Cotton Mill,106,cotton mill,1927,1928,directory_row
+SHHL:18294,SHHL:18294,SHHL,18294,,Yali Chemical Works,109,chemical works,1934,1938,directory_row
+SHHL:18309,SHHL:18309,SHHL,18309,,Yamato Rubber Manufacturing Company,100,manufacturing company,1935,1941,directory_row
+SHHL:18328,SHHL:18328,SHHL,18328,,Yangtsze Cotton Mill,106,cotton mill,1913,1941,directory_row
+SHHL:18329,SHHL:18329,SHHL,18329,,Yangtsze Foundry,100,foundry,1902,1909,directory_row
+SHHL:18443,SHHL:18443,SHHL,18443,,Yih Tai Cotton Ginning Mill,106,cotton ginning mill,1913,1927,directory_row
+SHHL:18459,SHHL:18459,SHHL,18459,,Yokohama Golf Goods Factory,100,factory,1937,1938,directory_row
+SHHL:18529,SHHL:18529,SHHL,18529,,Yu Sing Cottong Spinning and Weaving Mill,106,spinning and weaving mill,1911,1911,directory_row
+SHHL:18530,SHHL:18530,SHHL,18530,,Yu Sing Cottong Spinning and Weaving Mill,106,spinning and weaving mill,1912,1913,directory_row
+SHHL:18648,SHHL:18648,SHHL,18648,,Yui Shun Shing Iron Works,101,iron works,1935,1935,directory_row
+SHHL:18658,SHHL:18658,SHHL,18658,,Yun Bros' Industrial Factory,100,factory,1931,1932,directory_row
+SHHL:18669,SHHL:18669,SHHL,18669,,Yun Lung Cotton Ginning Mill,106,cotton ginning mill,1897,1905,directory_row
+SHHL:18670,SHHL:18670,SHHL,18670,,Yun Tsong Knitting Mill CO.,106,knitting mill,1902,1905,directory_row
+SHHL:18680,SHHL:18680,SHHL,18680,,Yung Fong Engineering Works,113,engineering works,1941,1941,directory_row
+SHHL:18697,SHHL:18697,SHHL,18697,,Yung Lian Blue Print Paper Manufacturing Company,100,manufacturing company,1925,1927,directory_row
+SHHL:18698,SHHL:18698,SHHL,18698,,Yung Lian Blue Print Paper Manufacturing Company,100,manufacturing company,1929,1932,directory_row
+SHHL:18702,SHHL:18702,SHHL,18702,,Yung Lung (Yuen Kee) Cotton Ginning Mill,106,cotton ginning mill,1916,1916,directory_row
+SHHL:18703,SHHL:18703,SHHL,18703,,Yung Mow Cotton Ginning Mill,106,cotton ginning mill,1904,1905,directory_row
+SHHL:18737,SHHL:18737,SHHL,18737,,Yuyao United Hat Factories,100,factories,1930,1930,directory_row
+SHHL:18738,SHHL:18738,SHHL,18738,,Yuyao United Hat Factories,100,factories,1928,1932,directory_row
+SHHL:18784,SHHL:18784,SHHL,18784,,Zee Tsze Hao Card Factory,100,factory,1936,1936,directory_row
+SHHL:18846,SHHL:18846,SHHL,18846,,Zoong Sing Cotton Mills,106,cotton mills,1921,1924,directory_row
+SHHL:18847,SHHL:18847,SHHL,18847,,Zoong Sing Cotton Mills,106,cotton mills,1925,1935,directory_row
+SHHL:18848,SHHL:18848,SHHL,18848,,Zoong Sing Cotton Mills,106,cotton mills,1936,1941,directory_row
