@@ -198,6 +198,18 @@ europe_reported_facilities,RS,Serbia,3
 europe_reported_facilities,SE,Sweden,20
 europe_reported_facilities,SI,Slovenia,3
 europe_reported_facilities,SK,Slovakia,8
+france_sirene,BL,St. Barthélemy,60
+france_sirene,FR,France,133560
+france_sirene,GF,French Guiana,527
+france_sirene,GP,Guadeloupe,2527
+france_sirene,MF,St. Martin,100
+france_sirene,MQ,Martinique,1232
+france_sirene,NC,New Caledonia,44
+france_sirene,PF,French Polynesia,43
+france_sirene,PM,St. Pierre & Miquelon,26
+france_sirene,RE,Réunion,1902
+france_sirene,WF,Wallis & Futuna,2
+france_sirene,YT,Mayotte,232
 gb_food_manufacturers,GB,UK,8295
 global_energy_monitor,AE,United Arab Emirates,25
 global_energy_monitor,AF,Afghanistan,11
@@ -684,6 +696,123 @@ open_supply_hub_2022,VN,Vietnam,3134
 open_supply_hub_2022,WS,Samoa,8
 open_supply_hub_2022,YT,Mayotte,1
 open_supply_hub_2022,ZA,South Africa,82
+osm_history,,,76
+osm_history,AE,United Arab Emirates,1
+osm_history,AL,Albania,1
+osm_history,AR,Argentina,10
+osm_history,AT,Austria,92
+osm_history,AU,Australia,26
+osm_history,AZ,Azerbaijan,2
+osm_history,BA,Bosnia,4
+osm_history,BE,Belgium,24
+osm_history,BF,Burkina Faso,3
+osm_history,BG,Bulgaria,8
+osm_history,BH,Bahrain,1
+osm_history,BI,Burundi,1
+osm_history,BO,Bolivia,1
+osm_history,BR,Brazil,80
+osm_history,BW,Botswana,1
+osm_history,BY,Belarus,29
+osm_history,CA,Canada,332
+osm_history,CH,Switzerland,68
+osm_history,CL,Chile,33
+osm_history,CM,Cameroon,1
+osm_history,CN,China,26
+osm_history,CO,Colombia,199
+osm_history,CR,Costa Rica,33
+osm_history,CU,Cuba,5
+osm_history,CW,Curaçao,8
+osm_history,CY,Cyprus,2
+osm_history,CZ,Czechia,70
+osm_history,DE,Germany,2182
+osm_history,DK,Denmark,31
+osm_history,DZ,Algeria,2
+osm_history,EC,Ecuador,10
+osm_history,EE,Estonia,17
+osm_history,EG,Egypt,2
+osm_history,ES,Spain,123
+osm_history,ET,Ethiopia,1
+osm_history,FI,Finland,72
+osm_history,FJ,Fiji,2
+osm_history,FK,Falkland Islands,2
+osm_history,FO,Faroe Islands,21
+osm_history,FR,France,197
+osm_history,GB,UK,291
+osm_history,GE,Georgia,3
+osm_history,GH,Ghana,1
+osm_history,GR,Greece,6
+osm_history,GT,Guatemala,2
+osm_history,GY,Guyana,10
+osm_history,HR,Croatia,17
+osm_history,HT,Haiti,22
+osm_history,HU,Hungary,20
+osm_history,ID,Indonesia,15
+osm_history,IE,Ireland,36
+osm_history,IL,Israel,6
+osm_history,IM,Isle of Man,3
+osm_history,IN,India,126
+osm_history,IR,Iran,6
+osm_history,IS,Iceland,2
+osm_history,IT,Italy,133
+osm_history,JO,Jordan,2
+osm_history,JP,Japan,189
+osm_history,KE,Kenya,11
+osm_history,KH,Cambodia,2
+osm_history,KR,South Korea,7
+osm_history,KZ,Kazakhstan,24
+osm_history,LK,Sri Lanka,4
+osm_history,LT,Lithuania,2
+osm_history,LU,Luxembourg,1
+osm_history,LV,Latvia,15
+osm_history,MA,Morocco,5
+osm_history,MD,Moldova,1
+osm_history,MG,Madagascar,5
+osm_history,MK,North Macedonia,11
+osm_history,MM,Myanmar,1
+osm_history,MU,Mauritius,1
+osm_history,MW,Malawi,1
+osm_history,MX,Mexico,4
+osm_history,NA,Namibia,1
+osm_history,NG,Nigeria,11
+osm_history,NI,Nicaragua,1
+osm_history,NL,Netherlands,21
+osm_history,NO,Norway,25
+osm_history,NP,Nepal,3
+osm_history,NZ,New Zealand,11
+osm_history,OM,Oman,2
+osm_history,PE,Peru,2
+osm_history,PF,French Polynesia,1
+osm_history,PH,Philippines,129
+osm_history,PK,Pakistan,3
+osm_history,PL,Poland,76
+osm_history,PS,Palestine,148
+osm_history,PT,Portugal,22
+osm_history,RO,Romania,25
+osm_history,RS,Serbia,8
+osm_history,RU,Russia,664
+osm_history,RW,Rwanda,10
+osm_history,SA,Saudi Arabia,18
+osm_history,SE,Sweden,41
+osm_history,SI,Slovenia,8
+osm_history,SK,Slovakia,22
+osm_history,SZ,Eswatini,1
+osm_history,TH,Thailand,4
+osm_history,TN,Tunisia,10
+osm_history,TR,Türkiye,20
+osm_history,TT,Trinidad & Tobago,2
+osm_history,TW,Taiwan,2
+osm_history,TZ,Tanzania,14
+osm_history,UA,Ukraine,250
+osm_history,UG,Uganda,6
+osm_history,US,US,391
+osm_history,UY,Uruguay,1
+osm_history,UZ,Uzbekistan,9
+osm_history,VE,Venezuela,6
+osm_history,VN,Vietnam,5
+osm_history,XK,Kosovo,1
+osm_history,YE,Yemen,3
+osm_history,ZA,South Africa,8
+osm_history,ZM,Zambia,1
 san_francisco_manufacturing,US,US,1164
 seoul_permits,KR,South Korea,10553
 supplier_disclosures,AR,Argentina,4
@@ -752,6 +881,12 @@ us_epa_echo,MP,Northern Mariana Islands,1
 us_epa_echo,PR,Puerto Rico,415
 us_epa_echo,US,US,89946
 us_epa_echo,VI,U.S. Virgin Islands,11
+us_epa_tri,AS,American Samoa,3
+us_epa_tri,GU,Guam,3
+us_epa_tri,MP,Northern Mariana Islands,1
+us_epa_tri,PR,Puerto Rico,243
+us_epa_tri,US,US,28870
+us_epa_tri,VI,U.S. Virgin Islands,3
 vancouver_food_manufacturing,CA,Canada,564
 wikidata,,,117
 wikidata,AL,Albania,2
