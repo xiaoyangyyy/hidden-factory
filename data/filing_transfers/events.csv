@@ -1,0 +1,37 @@
+event_id,operation_id,site_id,event_type,event_date,date_precision,date_basis,previous_value,new_value,evidence_id,related_site_id
+FT:E001,FT:O:UCI_CA,FT:L:UCI_CA,closed,2006,year,explicit_reported_period,,manufacturing and distribution facility,FT:D:UCI,
+FT:E002,FT:O:UCI_CA,FT:L:UCI_CA,relocated,2006,year,closure_program_year,,mechanical fuel pumps,FT:D:UCI,FT:L:UCI_FA
+FT:E003,FT:O:UCI_MX,FT:L:UCI_MX,closed,2006,year,explicit_reported_period,,filter plant,FT:D:UCI,
+FT:E004,FT:O:UCI_MX,FT:L:UCI_MX,relocated,2006,year,explicit_reported_period,,filter production,FT:D:UCI,FT:L:UCI_AL
+FT:E005,FT:O:HMP_S1,FT:L:HMP_S1,closed,2002-01,month,explicit_reported_period,,plant,FT:D:HMP,
+FT:E006,FT:O:HMP_S1,FT:L:HMP_S1,relocated,2002,year,associated_closure_year,,polymer specialties,FT:D:HMP,FT:L:HMP_BE
+FT:E007,FT:O:HMP_S2,FT:L:HMP_S2,closed,2001,year,explicit_reported_period,,plant,FT:D:HMP,
+FT:E008,FT:O:HMP_S2,FT:L:HMP_S2,relocated,2001,year,associated_closure_year,,Optronics manufacturing capacity,FT:D:HMP,FT:L:HMP_PA
+FT:E009,FT:O:HMP_QU,FT:L:HMP_QU,closed,2004,year,reported_quarter,,plant,FT:D:HMP,
+FT:E010,FT:O:HMP_QU,FT:L:HMP_QU,relocated,2004,year,associated_closure_year,,Quillan formulation production,FT:D:HMP,FT:L:HMP_BS
+FT:E011,FT:O:HMP_QU,FT:L:HMP_QU,relocated,2004,year,associated_closure_year,,Quillan formulation production,FT:D:HMP,FT:L:HMP_DU
+FT:E012,FT:O:SP_JA,FT:L:SP_JA,closure_announced,2009-03-04,day,explicit_reported_period,,Jackson manufacturing operations,FT:D:SP,
+FT:E013,FT:O:SP_JA,FT:L:SP_JA,production_ended,2009-08,month,explicit_reported_period,,"production ceased, closure described as substantially complete",FT:D:SP,
+FT:E014,FT:O:SP_JA,FT:L:SP_JA,relocated,2009,year,associated_production_end_year,,Jackson product manufacturing,FT:D:SP,FT:L:SP_BR
+FT:E015,FT:O:SP_JA,FT:L:SP_JA,relocated,2009,year,associated_production_end_year,,Jackson product manufacturing,FT:D:SP,FT:L:SP_TH
+FT:E016,FT:O:SP_LO,FT:L:SP_LO,suspended,2009-05-31,day,explicit_reported_period,,"idled, orders and some assets redirected to Brooksville, no full production move established",FT:D:SP,
+FT:E017,FT:O:SA_WH,FT:L:SA_WH,ownership_changed,2002-03,month,explicit_reported_period,,acquired by Saputo,FT:D:SA,
+FT:E018,FT:O:SA_DE,FT:L:SA_DE,closed,2002-08,month,explicit_reported_period,,cheese plant,FT:D:SA,
+FT:E019,FT:O:SA_DE,FT:L:SA_DE,relocated,2002-08,month,explicit_reported_period,,cheese production,FT:D:SA,FT:L:SA_WH
+FT:E020,FT:O:TK_ON,FT:L:TK_ON,closed,2006,year,fiscal_year,,pump components site,FT:D:TK,
+FT:E021,FT:O:TK_ON,FT:L:TK_ON,relocated,2006,year,fiscal_year,,pump component manufacturing,FT:D:TK,FT:L:TK_AN
+FT:E022,FT:O:AW_HO,FT:L:AW_HO,closed,2005,year,reported_quarter,,plant,FT:D:AW,
+FT:E023,FT:O:AW_HO,FT:L:AW_HO,relocated,2005,year,associated_closure_year,,building products manufacturing,FT:D:AW,FT:L:AW_MU
+FT:E024,FT:O:AX_AU,FT:L:AX_AU,relocated,1998,year,restructuring_year,,ion implantation equipment manufacturing,FT:D:AX,FT:L:AX_BE
+FT:E025,FT:O:AX_AU,FT:L:AX_AU,production_ended,1999,year,reported_quarter,,phase-out completed,FT:D:AX,
+FT:E026,FT:O:AX_AU,FT:L:AX_AU,ownership_changed,2000-05-18,day,explicit_reported_period,,sale of the facility,FT:D:AX,
+FT:E027,FT:O:IP_RI,FT:L:IP_RI,closure_announced,2012-06-26,day,explicit_reported_period,,Kentucky plant closure,FT:D:IP,
+FT:E028,FT:O:IP_RI,FT:L:IP_RI,production_ended,2012,year,reported_quarter,,Richmond manufacturing ceased,FT:D:IP,
+FT:E029,FT:O:IP_RI,FT:L:IP_RI,relocated,2013,year,reported_quarter,,majority of Richmond products,FT:D:IP,FT:L:IP_CA
+FT:E030,FT:O:IP_TR,FT:L:IP_TR,production_changed,2013,year,reported_quarter,,"shrink film production ended, woven products retained",FT:D:IP,
+FT:E031,FT:O:IP_TR,FT:L:IP_TR,relocated,2013,year,associated_line_end_year,,shrink film,FT:D:IP,FT:L:IP_TE
+FT:E032,FT:O:NT_QU,FT:L:NT_QU,operations_started,2022,year,explicit_reported_period,,Quanjiao factory,FT:D:NT,
+FT:E033,FT:O:NT_SH,FT:L:NT_SH,workforce_reduced,2023,year,explicit_reported_period,,continued downsizing,FT:D:NT,
+FT:E034,FT:O:NT_QU,FT:L:NT_QU,capacity_expanded,2024,year,explicit_reported_period,,expansion of Quanjiao facility,FT:D:NT,
+FT:E035,FT:O:NT_SH,FT:L:NT_SH,closed,2024-10,month,explicit_reported_period,,completed shutdown of Shanghai plant,FT:D:NT,
+FT:E036,FT:O:NT_SH,FT:L:NT_SH,relocated,2024,year,reported_completion_year,,"phased consolidation of Chinese production in Quanjiao, US-market output later moved to Europe",FT:D:NT,FT:L:NT_QU

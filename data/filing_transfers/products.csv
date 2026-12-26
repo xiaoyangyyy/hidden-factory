@@ -1,0 +1,19 @@
+product_id,operation_id,product,product_basis,source_id
+FT:O:UCI_CA:p,FT:O:UCI_CA,mechanical fuel pumps,filing_description,FT:D:UCI
+FT:O:UCI_FA:p,FT:O:UCI_FA,fuel pumps,filing_description,FT:D:UCI
+FT:O:UCI_MX:p,FT:O:UCI_MX,automotive filters,filing_description,FT:D:UCI
+FT:O:UCI_AL:p,FT:O:UCI_AL,automotive filters,filing_description,FT:D:UCI
+FT:O:HMP_S1:p,FT:O:HMP_S1,polymer specialties,filing_description,FT:D:HMP
+FT:O:HMP_BE:p,FT:O:HMP_BE,resins,filing_description,FT:D:HMP
+FT:O:HMP_S2:p,FT:O:HMP_S2,Optronics materials,filing_description,FT:D:HMP
+FT:O:SP_LO:p,FT:O:SP_LO,electronic circuit boards,filing_description,FT:D:SP
+FT:O:SA_DE:p,FT:O:SA_DE,cheese,filing_description,FT:D:SA
+FT:O:SA_WH:p,FT:O:SA_WH,cheese,filing_description,FT:D:SA
+FT:O:TK_ON:p,FT:O:TK_ON,automotive pump components,filing_description,FT:D:TK
+FT:O:TK_AN:p,FT:O:TK_AN,automotive pump components,filing_description,FT:D:TK
+FT:O:AX_AU:p,FT:O:AX_AU,ion implantation equipment,filing_description,FT:D:AX
+FT:O:AX_BE:p,FT:O:AX_BE,ion implantation equipment,filing_description,FT:D:AX
+FT:O:IP_TR:p,FT:O:IP_TR,shrink film and woven products,filing_description,FT:D:IP
+FT:O:IP_TE:p,FT:O:IP_TE,shrink film,filing_description,FT:D:IP
+FT:O:NT_SH:p,FT:O:NT_SH,upholstered seating,filing_description,FT:D:NT
+FT:O:NT_QU:p,FT:O:NT_QU,upholstered seating,filing_description,FT:D:NT

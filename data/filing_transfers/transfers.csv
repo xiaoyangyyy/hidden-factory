@@ -1,0 +1,16 @@
+event_id,origin_site_id,destination_site_id,origin_operation_id,destination_operation_id,transfer_scope,transferred_item,date_min,date_max,proof_type,document_id,transfer_group_id,destinations_in_group
+FT:E002,FT:L:UCI_CA,FT:L:UCI_FA,FT:O:UCI_CA,FT:O:UCI_FA,production_and_distribution,mechanical fuel pumps,,,explicit_issuer_statement,FT:D:UCI,FT:T001,1
+FT:E004,FT:L:UCI_MX,FT:L:UCI_AL,FT:O:UCI_MX,FT:O:UCI_AL,production,filter production,2006-01-01,2006-12-31,explicit_issuer_statement,FT:D:UCI,FT:T002,1
+FT:E006,FT:L:HMP_S1,FT:L:HMP_BE,FT:O:HMP_S1,FT:O:HMP_BE,production,polymer specialties,,2004-06-14,explicit_issuer_statement,FT:D:HMP,FT:T003,1
+FT:E008,FT:L:HMP_S2,FT:L:HMP_PA,FT:O:HMP_S2,FT:O:HMP_PA,production_capacity,Optronics manufacturing capacity,,2004-06-14,explicit_issuer_statement,FT:D:HMP,FT:T004,1
+FT:E010,FT:L:HMP_QU,FT:L:HMP_BS,FT:O:HMP_QU,FT:O:HMP_BS,production,Quillan formulation production,,2004-06-14,explicit_issuer_statement,FT:D:HMP,FT:T005,2
+FT:E011,FT:L:HMP_QU,FT:L:HMP_DU,FT:O:HMP_QU,FT:O:HMP_DU,production,Quillan formulation production,,2004-06-14,explicit_issuer_statement,FT:D:HMP,FT:T005,2
+FT:E014,FT:L:SP_JA,FT:L:SP_BR,FT:O:SP_JA,FT:O:SP_BR,production,Jackson product manufacturing,,,explicit_issuer_statement,FT:D:SP,FT:T006,2
+FT:E015,FT:L:SP_JA,FT:L:SP_TH,FT:O:SP_JA,FT:O:SP_TH,production,Jackson product manufacturing,,,explicit_issuer_statement,FT:D:SP,FT:T006,2
+FT:E019,FT:L:SA_DE,FT:L:SA_WH,FT:O:SA_DE,FT:O:SA_WH,production,cheese production,2002-08-01,2002-08-31,explicit_issuer_statement,FT:D:SA,FT:T007,1
+FT:E021,FT:L:TK_ON,FT:L:TK_AN,FT:O:TK_ON,FT:O:TK_AN,production,pump component manufacturing,,2006-12-30,explicit_issuer_statement,FT:D:TK,FT:T008,1
+FT:E023,FT:L:AW_HO,FT:L:AW_MU,FT:O:AW_HO,FT:O:AW_MU,production,building products manufacturing,,,explicit_issuer_statement,FT:D:AW,FT:T009,1
+FT:E024,FT:L:AX_AU,FT:L:AX_BE,FT:O:AX_AU,FT:O:AX_BE,production,ion implantation equipment manufacturing,,,explicit_issuer_statement,FT:D:AX,FT:T010,1
+FT:E029,FT:L:IP_RI,FT:L:IP_CA,FT:O:IP_RI,FT:O:IP_CA,most_production,majority of Richmond products,2013-01-01,2013-03-31,explicit_issuer_statement,FT:D:IP,FT:T011,1
+FT:E031,FT:L:IP_TR,FT:L:IP_TE,FT:O:IP_TR,FT:O:IP_TE,production_line,shrink film,,2013-12-31,explicit_issuer_statement,FT:D:IP,FT:T012,1
+FT:E036,FT:L:NT_SH,FT:L:NT_QU,FT:O:NT_SH,FT:O:NT_QU,operating_consolidation,"phased consolidation of Chinese production in Quanjiao, US-market output later moved to Europe",,2024-12-31,explicit_issuer_statement,FT:D:NT,FT:T013,1

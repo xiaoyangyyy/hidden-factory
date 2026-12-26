@@ -1,0 +1,10 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+FT:G:UCI,FT,UCI,"UCI Holdco, Inc.",US,reporting_group_or_successor
+FT:G:HMP,FT,HMP,HMP Equity Holdings Corporation,US,reporting_group_or_successor
+FT:G:SP,FT,SP,Sparton Corporation,US,reporting_group_or_successor
+FT:G:SA,FT,SA,Saputo Inc.,CA,reporting_group_or_successor
+FT:G:TK,FT,TK,Tomkins plc,GB,reporting_group_or_successor
+FT:G:AW,FT,AW,"Armstrong World Industries, Inc.",US,reporting_group_or_successor
+FT:G:AX,FT,AX,"Axcelis Technologies, Inc.",US,reporting_group_or_successor
+FT:G:IP,FT,IP,Intertape Polymer Group Inc.,CA,reporting_group_or_successor
+FT:G:NT,FT,NT,Natuzzi S.p.A.,IT,reporting_group_or_successor

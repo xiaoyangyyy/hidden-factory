@@ -1,0 +1,30 @@
+site_id,location_precision,site_descriptor
+FT:L:UCI_CA,country,Canadian mechanical pump facility
+FT:L:UCI_FA,locality,Fairfield fuel pump operations
+FT:L:UCI_MX,country,Mexican filter manufacturing facility
+FT:L:UCI_AL,locality,Albion filter manufacturing facility
+FT:L:HMP_S1,country_and_unit,"Polymer specialties unit, Singapore"
+FT:L:HMP_BE,locality,AdMat resins and synthesis facility
+FT:L:HMP_S2,country_and_unit,"Optronics unit, Singapore"
+FT:L:HMP_PA,locality,"Panyu joint venture, AdMat formulation"
+FT:L:HMP_QU,locality,Quillan formulation plant
+FT:L:HMP_BS,locality,"AdMat, Bad Säckingen"
+FT:L:HMP_DU,locality,"AdMat, Duxford"
+FT:L:SP_JA,locality,Jackson manufacturing operations
+FT:L:SP_BR,locality,Brooksville manufacturing facility
+FT:L:SP_TH,district,Spartronics facility near Ho Chi Minh City
+FT:L:SP_LO,locality,London plant
+FT:L:SA_DE,locality,Denmark cheese plant
+FT:L:SA_WH,locality,Whitehall cheese plant
+FT:L:TK_ON,province,Stackpole pump component facility
+FT:L:TK_AN,locality,Stackpole Ancaster facility
+FT:L:AW_HO,locality,"Building Products, Hoogezand"
+FT:L:AW_MU,locality,"Building Products, Münster"
+FT:L:AX_AU,locality,Austin ion implant machinery plant
+FT:L:AX_BE,locality,Beverly manufacturing facility
+FT:L:IP_RI,locality,Richmond manufacturing plant
+FT:L:IP_CA,locality,Carbondale facility
+FT:L:IP_TR,locality,Truro manufacturing facility
+FT:L:IP_TE,locality,Tremonton manufacturing facility
+FT:L:NT_SH,locality,Natuzzi Shanghai facility
+FT:L:NT_QU,county,Natuzzi Quanjiao Limited

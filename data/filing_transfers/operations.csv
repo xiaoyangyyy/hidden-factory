@@ -1,0 +1,30 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+FT:O:UCI_CA,FT:L:UCI_CA,FT,UCI_CA,FT:G:UCI,Canadian mechanical pump facility,103,mechanical fuel pumps,,,filing_site_reference
+FT:O:UCI_FA,FT:L:UCI_FA,FT,UCI_FA,FT:G:UCI,Fairfield fuel pump operations,103,fuel pumps,,,filing_site_reference
+FT:O:UCI_MX,FT:L:UCI_MX,FT,UCI_MX,FT:G:UCI,Mexican filter manufacturing facility,103,automotive filters,,,filing_site_reference
+FT:O:UCI_AL,FT:L:UCI_AL,FT,UCI_AL,FT:G:UCI,Albion filter manufacturing facility,103,automotive filters,,,filing_site_reference
+FT:O:HMP_S1,FT:L:HMP_S1,FT,HMP_S1,FT:G:HMP,"Polymer specialties unit, Singapore",109,polymer specialties,,,filing_site_reference
+FT:O:HMP_BE,FT:L:HMP_BE,FT,HMP_BE,FT:G:HMP,AdMat resins and synthesis facility,109,resins,,,filing_site_reference
+FT:O:HMP_S2,FT:L:HMP_S2,FT,HMP_S2,FT:G:HMP,"Optronics unit, Singapore",109,Optronics materials,,,filing_site_reference
+FT:O:HMP_PA,FT:L:HMP_PA,FT,HMP_PA,FT:G:HMP,"Panyu joint venture, AdMat formulation",109,"Panyu joint venture, AdMat formulation",,,filing_site_reference
+FT:O:HMP_QU,FT:L:HMP_QU,FT,HMP_QU,FT:G:HMP,Quillan formulation plant,109,Quillan formulation plant,,,filing_site_reference
+FT:O:HMP_BS,FT:L:HMP_BS,FT,HMP_BS,FT:G:HMP,"AdMat, Bad Säckingen",109,"AdMat, Bad Säckingen",,,filing_site_reference
+FT:O:HMP_DU,FT:L:HMP_DU,FT,HMP_DU,FT:G:HMP,"AdMat, Duxford",109,"AdMat, Duxford",,,filing_site_reference
+FT:O:SP_JA,FT:L:SP_JA,FT,SP_JA,FT:G:SP,Jackson manufacturing operations,104,Jackson manufacturing operations,,,filing_site_reference
+FT:O:SP_BR,FT:L:SP_BR,FT,SP_BR,FT:G:SP,Brooksville manufacturing facility,104,Brooksville manufacturing facility,,,filing_site_reference
+FT:O:SP_TH,FT:L:SP_TH,FT,SP_TH,FT:G:SP,Spartronics facility near Ho Chi Minh City,104,Spartronics facility near Ho Chi Minh City,,,filing_site_reference
+FT:O:SP_LO,FT:L:SP_LO,FT,SP_LO,FT:G:SP,London plant,104,electronic circuit boards,,,filing_site_reference
+FT:O:SA_DE,FT:L:SA_DE,FT,SA_DE,FT:G:SA,Denmark cheese plant,108,cheese,,,filing_site_reference
+FT:O:SA_WH,FT:L:SA_WH,FT,SA_WH,FT:G:SA,Whitehall cheese plant,108,cheese,,,filing_site_reference
+FT:O:TK_ON,FT:L:TK_ON,FT,TK_ON,FT:G:TK,Stackpole pump component facility,103,automotive pump components,,,filing_site_reference
+FT:O:TK_AN,FT:L:TK_AN,FT,TK_AN,FT:G:TK,Stackpole Ancaster facility,103,automotive pump components,,,filing_site_reference
+FT:O:AW_HO,FT:L:AW_HO,FT,AW_HO,FT:G:AW,"Building Products, Hoogezand",100,"Building Products, Hoogezand",,,filing_site_reference
+FT:O:AW_MU,FT:L:AW_MU,FT,AW_MU,FT:G:AW,"Building Products, Münster",100,"Building Products, Münster",,,filing_site_reference
+FT:O:AX_AU,FT:L:AX_AU,FT,AX_AU,FT:G:AX,Austin ion implant machinery plant,113,ion implantation equipment,,,filing_site_reference
+FT:O:AX_BE,FT:L:AX_BE,FT,AX_BE,FT:G:AX,Beverly manufacturing facility,113,ion implantation equipment,,,filing_site_reference
+FT:O:IP_RI,FT:L:IP_RI,FT,IP_RI,FT:G:IP,Richmond manufacturing plant,100,Richmond manufacturing plant,,,filing_site_reference
+FT:O:IP_CA,FT:L:IP_CA,FT,IP_CA,FT:G:IP,Carbondale facility,100,Carbondale facility,,,filing_site_reference
+FT:O:IP_TR,FT:L:IP_TR,FT,IP_TR,FT:G:IP,Truro manufacturing facility,100,shrink film and woven products,,,filing_site_reference
+FT:O:IP_TE,FT:L:IP_TE,FT,IP_TE,FT:G:IP,Tremonton manufacturing facility,100,shrink film,,,filing_site_reference
+FT:O:NT_SH,FT:L:NT_SH,FT,NT_SH,FT:G:NT,Natuzzi Shanghai facility,100,upholstered seating,,,filing_site_reference
+FT:O:NT_QU,FT:L:NT_QU,FT,NT_QU,FT:G:NT,Natuzzi Quanjiao Limited,100,upholstered seating,,,filing_site_reference

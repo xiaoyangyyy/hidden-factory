@@ -1,0 +1,14 @@
+transfer_group_id,origin_site_id,origin_country,destination_count,cross_border,destination_allocation,timing_basis,date_min,date_max,dates_are_direct_transfer_bounds,document_id
+FT:T001,FT:L:UCI_CA,CA,1,1,one_reported_destination,closure_program_year,,,0,FT:D:UCI
+FT:T002,FT:L:UCI_MX,MX,1,1,one_reported_destination,explicit_reported_period,2006-01-01,2006-12-31,1,FT:D:UCI
+FT:T003,FT:L:HMP_S1,SG,1,1,one_reported_destination,associated_closure_year,,2004-06-14,0,FT:D:HMP
+FT:T004,FT:L:HMP_S2,SG,1,1,one_reported_destination,associated_closure_year,,2004-06-14,0,FT:D:HMP
+FT:T005,FT:L:HMP_QU,FR,2,1,split_unspecified,associated_closure_year,,2004-06-14,0,FT:D:HMP
+FT:T006,FT:L:SP_JA,US,2,1,split_unspecified,associated_production_end_year,,,0,FT:D:SP
+FT:T007,FT:L:SA_DE,US,1,0,one_reported_destination,explicit_reported_period,2002-08-01,2002-08-31,1,FT:D:SA
+FT:T008,FT:L:TK_ON,CA,1,0,one_reported_destination,fiscal_year,,2006-12-30,0,FT:D:TK
+FT:T009,FT:L:AW_HO,NL,1,1,one_reported_destination,associated_closure_year,,,0,FT:D:AW
+FT:T010,FT:L:AX_AU,US,1,0,one_reported_destination,restructuring_year,,,0,FT:D:AX
+FT:T011,FT:L:IP_RI,US,1,0,one_reported_destination,reported_quarter,2013-01-01,2013-03-31,1,FT:D:IP
+FT:T012,FT:L:IP_TR,CA,1,1,one_reported_destination,associated_line_end_year,,2013-12-31,0,FT:D:IP
+FT:T013,FT:L:NT_SH,CN,1,0,one_reported_destination,reported_completion_year,,2024-12-31,0,FT:D:NT
