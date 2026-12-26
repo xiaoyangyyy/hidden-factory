@@ -1,0 +1,15 @@
+﻿collection,source,archives,sites,with_coordinates,country_codes,operations,with_name,observations,first_observation_year,last_observation_year,events,first_event_year,last_event_year,pages,web_observations,monthly_estimates
+climate_trace,CT,1,31255,31255,161,31255,31255,2062830,2021,2026,0,,,0,0,2062830
+documented_events,DOC,1,8,0,4,10,10,0,,,25,2010,2024,0,0,0
+europe_reported_facilities,EPR,1,1104,1104,31,1104,1104,7486,2007,2017,0,,,0,0,0
+gb_food_manufacturers,FSA,1,8295,6950,1,8295,8295,15110,1999,2026,0,,,0,0,0
+global_energy_monitor,GCCT|GIST,1,5177,5177,172,5177,5177,5177,2026,2026,3973,1850,2026,0,0,0
+industrial_assets_2022,IND22,1,22795,22795,175,22795,21542,22795,2022,2022,0,,,0,0,0
+open_supply_hub_2022,OSH22,1,96736,96736,136,96736,96710,96736,2022,2022,0,,,0,0,0
+san_francisco_manufacturing,SFREG,1,1164,1139,1,1503,1503,1503,2026,2026,2017,1968,2026,0,0,0
+seoul_permits,SEO,1,10553,10041,1,10936,10934,10936,2026,2026,20534,1963,2026,0,0,0
+supplier_disclosures,ADS|FRG|HMG,1,3058,0,59,3071,3071,3120,2026,2026,0,,,0,0,0
+toyota_manufacturing,TOY,1,11,0,1,11,11,11,2026,2026,11,1938,1986,0,0,0
+us_epa_echo,ECHO,1,90387,80042,6,90387,90387,133682,1977,2026,0,,,0,0,0
+vancouver_food_manufacturing,VAN,1,564,469,1,1277,1277,6756,1997,2026,5183,1997,2026,0,0,0
+wikidata,WD,1,3341,3280,88,3341,3341,3341,2026,2026,4169,1850,2026,0,0,0

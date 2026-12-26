@@ -1,0 +1,841 @@
+﻿collection,country_code,country_name,sites
+climate_trace,,,1
+climate_trace,AE,United Arab Emirates,24
+climate_trace,AF,Afghanistan,4
+climate_trace,AL,Albania,12
+climate_trace,AM,Armenia,1
+climate_trace,AO,Angola,7
+climate_trace,AR,Argentina,64
+climate_trace,AT,Austria,26
+climate_trace,AU,Australia,29
+climate_trace,AZ,Azerbaijan,9
+climate_trace,BA,Bosnia,9
+climate_trace,BD,Bangladesh,2134
+climate_trace,BE,Belgium,65
+climate_trace,BG,Bulgaria,44
+climate_trace,BH,Bahrain,3
+climate_trace,BJ,Benin,2
+climate_trace,BN,Brunei,4
+climate_trace,BO,Bolivia,10
+climate_trace,BR,Brazil,1828
+climate_trace,BT,Bhutan,3
+climate_trace,BW,Botswana,1
+climate_trace,BY,Belarus,12
+climate_trace,CA,Canada,88
+climate_trace,CD,Congo - Kinshasa,5
+climate_trace,CG,Congo - Brazzaville,5
+climate_trace,CH,Switzerland,22
+climate_trace,CI,Côte d’Ivoire,2
+climate_trace,CL,Chile,12
+climate_trace,CM,Cameroon,3
+climate_trace,CN,China,4228
+climate_trace,CO,Colombia,31
+climate_trace,CR,Costa Rica,5
+climate_trace,CU,Cuba,7
+climate_trace,CW,Curaçao,1
+climate_trace,CY,Cyprus,1
+climate_trace,CZ,Czechia,40
+climate_trace,DE,Germany,159
+climate_trace,DJ,Djibouti,2
+climate_trace,DK,Denmark,20
+climate_trace,DO,Dominican Republic,7
+climate_trace,DZ,Algeria,29
+climate_trace,EC,Ecuador,8
+climate_trace,EE,Estonia,2
+climate_trace,EG,Egypt,97
+climate_trace,ER,Eritrea,2
+climate_trace,ES,Spain,175
+climate_trace,ET,Ethiopia,10
+climate_trace,FI,Finland,9
+climate_trace,FJ,Fiji,1
+climate_trace,FR,France,233
+climate_trace,GA,Gabon,2
+climate_trace,GB,UK,294
+climate_trace,GE,Georgia,9
+climate_trace,GH,Ghana,6
+climate_trace,GN,Guinea,1
+climate_trace,GQ,Equatorial Guinea,1
+climate_trace,GR,Greece,35
+climate_trace,GT,Guatemala,31
+climate_trace,GU,Guam,9
+climate_trace,HK,Hong Kong,41
+climate_trace,HN,Honduras,15
+climate_trace,HR,Croatia,13
+climate_trace,HT,Haiti,2
+climate_trace,HU,Hungary,12
+climate_trace,ID,Indonesia,208
+climate_trace,IE,Ireland,21
+climate_trace,IL,Israel,103
+climate_trace,IN,India,1041
+climate_trace,IQ,Iraq,40
+climate_trace,IR,Iran,133
+climate_trace,IT,Italy,303
+climate_trace,JM,Jamaica,2
+climate_trace,JO,Jordan,35
+climate_trace,JP,Japan,173
+climate_trace,KE,Kenya,8
+climate_trace,KG,Kyrgyzstan,5
+climate_trace,KH,Cambodia,135
+climate_trace,KP,North Korea,17
+climate_trace,KR,South Korea,146
+climate_trace,KW,Kuwait,7
+climate_trace,KZ,Kazakhstan,20
+climate_trace,LA,Laos,13
+climate_trace,LB,Lebanon,3
+climate_trace,LK,Sri Lanka,114
+climate_trace,LR,Liberia,1
+climate_trace,LS,Lesotho,2
+climate_trace,LT,Lithuania,21
+climate_trace,LU,Luxembourg,3
+climate_trace,LV,Latvia,2
+climate_trace,LY,Libya,13
+climate_trace,MA,Morocco,35
+climate_trace,MD,Moldova,9
+climate_trace,MG,Madagascar,9
+climate_trace,MK,North Macedonia,12
+climate_trace,MM,Myanmar,34
+climate_trace,MN,Mongolia,6
+climate_trace,MO,Macao,2
+climate_trace,MP,Northern Mariana Islands,3
+climate_trace,MQ,Martinique,2
+climate_trace,MU,Mauritius,11
+climate_trace,MW,Malawi,1
+climate_trace,MX,Mexico,100
+climate_trace,MY,Malaysia,52
+climate_trace,MZ,Mozambique,3
+climate_trace,NA,Namibia,1
+climate_trace,NE,Niger,3
+climate_trace,NG,Nigeria,27
+climate_trace,NI,Nicaragua,12
+climate_trace,NL,Netherlands,96
+climate_trace,NO,Norway,11
+climate_trace,NP,Nepal,28
+climate_trace,NZ,New Zealand,8
+climate_trace,OM,Oman,12
+climate_trace,PA,Panama,1
+climate_trace,PE,Peru,37
+climate_trace,PG,Papua New Guinea,1
+climate_trace,PH,Philippines,44
+climate_trace,PK,Pakistan,197
+climate_trace,PL,Poland,172
+climate_trace,PR,Puerto Rico,77
+climate_trace,PS,Palestine,2
+climate_trace,PT,Portugal,154
+climate_trace,PY,Paraguay,6
+climate_trace,QA,Qatar,9
+climate_trace,RE,Réunion,1
+climate_trace,RO,Romania,52
+climate_trace,RS,Serbia,24
+climate_trace,RU,Russia,171
+climate_trace,RW,Rwanda,1
+climate_trace,SA,Saudi Arabia,50
+climate_trace,SD,Sudan,8
+climate_trace,SE,Sweden,17
+climate_trace,SG,Singapore,10
+climate_trace,SI,Slovenia,8
+climate_trace,SK,Slovakia,12
+climate_trace,SL,Sierra Leone,1
+climate_trace,SN,Senegal,4
+climate_trace,SR,Suriname,1
+climate_trace,SV,El Salvador,29
+climate_trace,SY,Syria,5
+climate_trace,TD,Chad,3
+climate_trace,TG,Togo,1
+climate_trace,TH,Thailand,116
+climate_trace,TJ,Tajikistan,3
+climate_trace,TM,Turkmenistan,9
+climate_trace,TN,Tunisia,43
+climate_trace,TR,Türkiye,691
+climate_trace,TT,Trinidad & Tobago,3
+climate_trace,TW,Taiwan,172
+climate_trace,TZ,Tanzania,6
+climate_trace,UA,Ukraine,39
+climate_trace,UG,Uganda,3
+climate_trace,US,US,15265
+climate_trace,UY,Uruguay,4
+climate_trace,UZ,Uzbekistan,28
+climate_trace,VE,Venezuela,17
+climate_trace,VI,U.S. Virgin Islands,2
+climate_trace,VN,Vietnam,694
+climate_trace,YE,Yemen,8
+climate_trace,ZA,South Africa,31
+climate_trace,ZM,Zambia,7
+climate_trace,ZW,Zimbabwe,3
+documented_events,GB,UK,1
+documented_events,JP,Japan,2
+documented_events,RO,Romania,1
+documented_events,US,US,4
+europe_reported_facilities,AT,Austria,11
+europe_reported_facilities,BE,Belgium,50
+europe_reported_facilities,BG,Bulgaria,10
+europe_reported_facilities,CH,Switzerland,11
+europe_reported_facilities,CY,Cyprus,2
+europe_reported_facilities,CZ,Czechia,21
+europe_reported_facilities,DE,Germany,172
+europe_reported_facilities,DK,Denmark,8
+europe_reported_facilities,EE,Estonia,4
+europe_reported_facilities,ES,Spain,117
+europe_reported_facilities,FI,Finland,10
+europe_reported_facilities,FR,France,188
+europe_reported_facilities,GB,UK,149
+europe_reported_facilities,GR,Greece,3
+europe_reported_facilities,HR,Croatia,9
+europe_reported_facilities,HU,Hungary,19
+europe_reported_facilities,IE,Ireland,9
+europe_reported_facilities,IS,Iceland,1
+europe_reported_facilities,IT,Italy,111
+europe_reported_facilities,LT,Lithuania,3
+europe_reported_facilities,LU,Luxembourg,3
+europe_reported_facilities,LV,Latvia,4
+europe_reported_facilities,NL,Netherlands,41
+europe_reported_facilities,NO,Norway,22
+europe_reported_facilities,PL,Poland,37
+europe_reported_facilities,PT,Portugal,25
+europe_reported_facilities,RO,Romania,30
+europe_reported_facilities,RS,Serbia,3
+europe_reported_facilities,SE,Sweden,20
+europe_reported_facilities,SI,Slovenia,3
+europe_reported_facilities,SK,Slovakia,8
+gb_food_manufacturers,GB,UK,8295
+global_energy_monitor,AE,United Arab Emirates,25
+global_energy_monitor,AF,Afghanistan,11
+global_energy_monitor,AL,Albania,5
+global_energy_monitor,AM,Armenia,4
+global_energy_monitor,AO,Angola,13
+global_energy_monitor,AR,Argentina,21
+global_energy_monitor,AT,Austria,12
+global_energy_monitor,AU,Australia,33
+global_energy_monitor,AZ,Azerbaijan,9
+global_energy_monitor,BA,Bosnia,3
+global_energy_monitor,BB,Barbados,1
+global_energy_monitor,BD,Bangladesh,54
+global_energy_monitor,BE,Belgium,13
+global_energy_monitor,BF,Burkina Faso,9
+global_energy_monitor,BG,Bulgaria,5
+global_energy_monitor,BH,Bahrain,3
+global_energy_monitor,BI,Burundi,2
+global_energy_monitor,BJ,Benin,6
+global_energy_monitor,BN,Brunei,1
+global_energy_monitor,BO,Bolivia,10
+global_energy_monitor,BR,Brazil,127
+global_energy_monitor,BT,Bhutan,4
+global_energy_monitor,BW,Botswana,3
+global_energy_monitor,BY,Belarus,5
+global_energy_monitor,BZ,Belize,1
+global_energy_monitor,CA,Canada,28
+global_energy_monitor,CD,Congo - Kinshasa,10
+global_energy_monitor,CG,Congo - Brazzaville,6
+global_energy_monitor,CH,Switzerland,8
+global_energy_monitor,CI,Côte d’Ivoire,9
+global_energy_monitor,CL,Chile,17
+global_energy_monitor,CM,Cameroon,13
+global_energy_monitor,CN,China,1860
+global_energy_monitor,CO,Colombia,26
+global_energy_monitor,CR,Costa Rica,4
+global_energy_monitor,CU,Cuba,7
+global_energy_monitor,CY,Cyprus,2
+global_energy_monitor,CZ,Czechia,8
+global_energy_monitor,DE,Germany,69
+global_energy_monitor,DJ,Djibouti,3
+global_energy_monitor,DK,Denmark,1
+global_energy_monitor,DO,Dominican Republic,8
+global_energy_monitor,DZ,Algeria,28
+global_energy_monitor,EC,Ecuador,5
+global_energy_monitor,EE,Estonia,1
+global_energy_monitor,EG,Egypt,39
+global_energy_monitor,EH,Western Sahara,4
+global_energy_monitor,ER,Eritrea,2
+global_energy_monitor,ES,Spain,58
+global_energy_monitor,ET,Ethiopia,10
+global_energy_monitor,FI,Finland,9
+global_energy_monitor,FJ,Fiji,4
+global_energy_monitor,FR,France,68
+global_energy_monitor,GA,Gabon,3
+global_energy_monitor,GB,UK,25
+global_energy_monitor,GE,Georgia,4
+global_energy_monitor,GF,French Guiana,1
+global_energy_monitor,GH,Ghana,12
+global_energy_monitor,GN,Guinea,5
+global_energy_monitor,GP,Guadeloupe,1
+global_energy_monitor,GR,Greece,11
+global_energy_monitor,GT,Guatemala,7
+global_energy_monitor,GW,Guinea-Bissau,1
+global_energy_monitor,HK,Hong Kong,2
+global_energy_monitor,HN,Honduras,3
+global_energy_monitor,HR,Croatia,5
+global_energy_monitor,HT,Haiti,1
+global_energy_monitor,HU,Hungary,5
+global_energy_monitor,ID,Indonesia,62
+global_energy_monitor,IE,Ireland,6
+global_energy_monitor,IL,Israel,3
+global_energy_monitor,IN,India,456
+global_energy_monitor,IQ,Iraq,39
+global_energy_monitor,IR,Iran,136
+global_energy_monitor,IT,Italy,90
+global_energy_monitor,JM,Jamaica,1
+global_energy_monitor,JO,Jordan,7
+global_energy_monitor,JP,Japan,73
+global_energy_monitor,KE,Kenya,18
+global_energy_monitor,KG,Kyrgyzstan,9
+global_energy_monitor,KH,Cambodia,10
+global_energy_monitor,KP,North Korea,21
+global_energy_monitor,KR,South Korea,52
+global_energy_monitor,KW,Kuwait,5
+global_energy_monitor,KZ,Kazakhstan,28
+global_energy_monitor,LA,Laos,21
+global_energy_monitor,LB,Lebanon,3
+global_energy_monitor,LK,Sri Lanka,6
+global_energy_monitor,LR,Liberia,3
+global_energy_monitor,LS,Lesotho,1
+global_energy_monitor,LT,Lithuania,1
+global_energy_monitor,LU,Luxembourg,4
+global_energy_monitor,LV,Latvia,2
+global_energy_monitor,LY,Libya,14
+global_energy_monitor,MA,Morocco,24
+global_energy_monitor,MD,Moldova,3
+global_energy_monitor,ME,Montenegro,1
+global_energy_monitor,MG,Madagascar,3
+global_energy_monitor,MK,North Macedonia,2
+global_energy_monitor,ML,Mali,7
+global_energy_monitor,MM,Myanmar,23
+global_energy_monitor,MN,Mongolia,10
+global_energy_monitor,MO,Macao,1
+global_energy_monitor,MQ,Martinique,1
+global_energy_monitor,MR,Mauritania,6
+global_energy_monitor,MW,Malawi,4
+global_energy_monitor,MX,Mexico,53
+global_energy_monitor,MY,Malaysia,38
+global_energy_monitor,MZ,Mozambique,19
+global_energy_monitor,NA,Namibia,4
+global_energy_monitor,NC,New Caledonia,1
+global_energy_monitor,NE,Niger,3
+global_energy_monitor,NG,Nigeria,20
+global_energy_monitor,NI,Nicaragua,3
+global_energy_monitor,NL,Netherlands,6
+global_energy_monitor,NO,Norway,3
+global_energy_monitor,NP,Nepal,74
+global_energy_monitor,NZ,New Zealand,3
+global_energy_monitor,OM,Oman,12
+global_energy_monitor,PA,Panama,3
+global_energy_monitor,PE,Peru,12
+global_energy_monitor,PG,Papua New Guinea,2
+global_energy_monitor,PH,Philippines,39
+global_energy_monitor,PK,Pakistan,40
+global_energy_monitor,PL,Poland,22
+global_energy_monitor,PR,Puerto Rico,2
+global_energy_monitor,PS,Palestine,1
+global_energy_monitor,PT,Portugal,10
+global_energy_monitor,PY,Paraguay,4
+global_energy_monitor,QA,Qatar,5
+global_energy_monitor,RE,Réunion,1
+global_energy_monitor,RO,Romania,16
+global_energy_monitor,RS,Serbia,6
+global_energy_monitor,RU,Russia,97
+global_energy_monitor,RW,Rwanda,5
+global_energy_monitor,SA,Saudi Arabia,35
+global_energy_monitor,SD,Sudan,6
+global_energy_monitor,SE,Sweden,9
+global_energy_monitor,SG,Singapore,1
+global_energy_monitor,SI,Slovenia,3
+global_energy_monitor,SK,Slovakia,6
+global_energy_monitor,SL,Sierra Leone,2
+global_energy_monitor,SN,Senegal,5
+global_energy_monitor,SO,Somalia,1
+global_energy_monitor,SR,Suriname,1
+global_energy_monitor,SS,South Sudan,2
+global_energy_monitor,SV,El Salvador,4
+global_energy_monitor,SY,Syria,14
+global_energy_monitor,SZ,Eswatini,1
+global_energy_monitor,TD,Chad,3
+global_energy_monitor,TG,Togo,5
+global_energy_monitor,TH,Thailand,29
+global_energy_monitor,TJ,Tajikistan,8
+global_energy_monitor,TL,Timor-Leste,1
+global_energy_monitor,TM,Turkmenistan,4
+global_energy_monitor,TN,Tunisia,12
+global_energy_monitor,TR,Türkiye,105
+global_energy_monitor,TT,Trinidad & Tobago,3
+global_energy_monitor,TW,Taiwan,16
+global_energy_monitor,TZ,Tanzania,9
+global_energy_monitor,UA,Ukraine,25
+global_energy_monitor,UG,Uganda,10
+global_energy_monitor,US,US,192
+global_energy_monitor,UY,Uruguay,5
+global_energy_monitor,UZ,Uzbekistan,27
+global_energy_monitor,VE,Venezuela,17
+global_energy_monitor,VN,Vietnam,126
+global_energy_monitor,XK,Kosovo,1
+global_energy_monitor,YE,Yemen,8
+global_energy_monitor,ZA,South Africa,26
+global_energy_monitor,ZM,Zambia,8
+global_energy_monitor,ZW,Zimbabwe,14
+industrial_assets_2022,,,30
+industrial_assets_2022,AE,United Arab Emirates,46
+industrial_assets_2022,AF,Afghanistan,2
+industrial_assets_2022,AL,Albania,5
+industrial_assets_2022,AM,Armenia,4
+industrial_assets_2022,AO,Angola,7
+industrial_assets_2022,AR,Argentina,48
+industrial_assets_2022,AS,American Samoa,1
+industrial_assets_2022,AT,Austria,125
+industrial_assets_2022,AU,Australia,85
+industrial_assets_2022,AW,Aruba,1
+industrial_assets_2022,AZ,Azerbaijan,4
+industrial_assets_2022,BA,Bosnia,4
+industrial_assets_2022,BB,Barbados,2
+industrial_assets_2022,BD,Bangladesh,59
+industrial_assets_2022,BE,Belgium,268
+industrial_assets_2022,BF,Burkina Faso,4
+industrial_assets_2022,BG,Bulgaria,168
+industrial_assets_2022,BH,Bahrain,6
+industrial_assets_2022,BI,Burundi,1
+industrial_assets_2022,BJ,Benin,4
+industrial_assets_2022,BN,Brunei,2
+industrial_assets_2022,BO,Bolivia,12
+industrial_assets_2022,BR,Brazil,215
+industrial_assets_2022,BS,Bahamas,1
+industrial_assets_2022,BT,Bhutan,3
+industrial_assets_2022,BW,Botswana,1
+industrial_assets_2022,BY,Belarus,6
+industrial_assets_2022,CA,Canada,353
+industrial_assets_2022,CD,Congo - Kinshasa,7
+industrial_assets_2022,CG,Congo - Brazzaville,5
+industrial_assets_2022,CH,Switzerland,116
+industrial_assets_2022,CI,Côte d’Ivoire,5
+industrial_assets_2022,CL,Chile,16
+industrial_assets_2022,CM,Cameroon,7
+industrial_assets_2022,CN,China,2673
+industrial_assets_2022,CO,Colombia,61
+industrial_assets_2022,CR,Costa Rica,8
+industrial_assets_2022,CU,Cuba,7
+industrial_assets_2022,CY,Cyprus,22
+industrial_assets_2022,CZ,Czechia,196
+industrial_assets_2022,DE,Germany,677
+industrial_assets_2022,DJ,Djibouti,1
+industrial_assets_2022,DK,Denmark,120
+industrial_assets_2022,DO,Dominican Republic,25
+industrial_assets_2022,DZ,Algeria,21
+industrial_assets_2022,EC,Ecuador,10
+industrial_assets_2022,EE,Estonia,8
+industrial_assets_2022,EG,Egypt,38
+industrial_assets_2022,EH,Western Sahara,2
+industrial_assets_2022,ER,Eritrea,2
+industrial_assets_2022,ES,Spain,701
+industrial_assets_2022,ET,Ethiopia,7
+industrial_assets_2022,FI,Finland,74
+industrial_assets_2022,FJ,Fiji,1
+industrial_assets_2022,FR,France,637
+industrial_assets_2022,GA,Gabon,2
+industrial_assets_2022,GB,UK,1061
+industrial_assets_2022,GE,Georgia,6
+industrial_assets_2022,GF,French Guiana,1
+industrial_assets_2022,GG,Guernsey,2
+industrial_assets_2022,GH,Ghana,8
+industrial_assets_2022,GN,Guinea,3
+industrial_assets_2022,GP,Guadeloupe,1
+industrial_assets_2022,GR,Greece,176
+industrial_assets_2022,GT,Guatemala,21
+industrial_assets_2022,GU,Guam,2
+industrial_assets_2022,HN,Honduras,5
+industrial_assets_2022,HR,Croatia,32
+industrial_assets_2022,HT,Haiti,1
+industrial_assets_2022,HU,Hungary,231
+industrial_assets_2022,ID,Indonesia,72
+industrial_assets_2022,IE,Ireland,481
+industrial_assets_2022,IL,Israel,38
+industrial_assets_2022,IM,Isle of Man,21
+industrial_assets_2022,IN,India,1202
+industrial_assets_2022,IQ,Iraq,16
+industrial_assets_2022,IR,Iran,88
+industrial_assets_2022,IS,Iceland,6
+industrial_assets_2022,IT,Italy,907
+industrial_assets_2022,JE,Jersey,15
+industrial_assets_2022,JM,Jamaica,3
+industrial_assets_2022,JO,Jordan,18
+industrial_assets_2022,JP,Japan,282
+industrial_assets_2022,KE,Kenya,11
+industrial_assets_2022,KG,Kyrgyzstan,3
+industrial_assets_2022,KH,Cambodia,6
+industrial_assets_2022,KP,North Korea,7
+industrial_assets_2022,KR,South Korea,289
+industrial_assets_2022,KW,Kuwait,4
+industrial_assets_2022,KZ,Kazakhstan,12
+industrial_assets_2022,LA,Laos,6
+industrial_assets_2022,LB,Lebanon,4
+industrial_assets_2022,LI,Liechtenstein,1
+industrial_assets_2022,LK,Sri Lanka,6
+industrial_assets_2022,LR,Liberia,1
+industrial_assets_2022,LS,Lesotho,1
+industrial_assets_2022,LT,Lithuania,17
+industrial_assets_2022,LU,Luxembourg,10
+industrial_assets_2022,LV,Latvia,35
+industrial_assets_2022,LY,Libya,7
+industrial_assets_2022,MA,Morocco,21
+industrial_assets_2022,MC,Monaco,1
+industrial_assets_2022,MD,Moldova,3
+industrial_assets_2022,ME,Montenegro,1
+industrial_assets_2022,MG,Madagascar,2
+industrial_assets_2022,MK,North Macedonia,3
+industrial_assets_2022,ML,Mali,3
+industrial_assets_2022,MM,Myanmar,14
+industrial_assets_2022,MN,Mongolia,6
+industrial_assets_2022,MQ,Martinique,1
+industrial_assets_2022,MR,Mauritania,4
+industrial_assets_2022,MT,Malta,12
+industrial_assets_2022,MU,Mauritius,1
+industrial_assets_2022,MW,Malawi,2
+industrial_assets_2022,MX,Mexico,409
+industrial_assets_2022,MY,Malaysia,75
+industrial_assets_2022,MZ,Mozambique,8
+industrial_assets_2022,NA,Namibia,2
+industrial_assets_2022,NC,New Caledonia,1
+industrial_assets_2022,NE,Niger,1
+industrial_assets_2022,NG,Nigeria,17
+industrial_assets_2022,NI,Nicaragua,5
+industrial_assets_2022,NL,Netherlands,467
+industrial_assets_2022,NO,Norway,10
+industrial_assets_2022,NP,Nepal,18
+industrial_assets_2022,NZ,New Zealand,14
+industrial_assets_2022,OM,Oman,12
+industrial_assets_2022,PA,Panama,5
+industrial_assets_2022,PE,Peru,14
+industrial_assets_2022,PG,Papua New Guinea,1
+industrial_assets_2022,PH,Philippines,42
+industrial_assets_2022,PK,Pakistan,45
+industrial_assets_2022,PL,Poland,307
+industrial_assets_2022,PR,Puerto Rico,78
+industrial_assets_2022,PT,Portugal,216
+industrial_assets_2022,PY,Paraguay,6
+industrial_assets_2022,QA,Qatar,5
+industrial_assets_2022,RE,Réunion,1
+industrial_assets_2022,RO,Romania,32
+industrial_assets_2022,RS,Serbia,11
+industrial_assets_2022,RU,Russia,119
+industrial_assets_2022,RW,Rwanda,2
+industrial_assets_2022,SA,Saudi Arabia,33
+industrial_assets_2022,SD,Sudan,6
+industrial_assets_2022,SE,Sweden,94
+industrial_assets_2022,SG,Singapore,33
+industrial_assets_2022,SI,Slovenia,92
+industrial_assets_2022,SK,Slovakia,83
+industrial_assets_2022,SL,Sierra Leone,1
+industrial_assets_2022,SN,Senegal,3
+industrial_assets_2022,SR,Suriname,1
+industrial_assets_2022,SV,El Salvador,10
+industrial_assets_2022,SY,Syria,11
+industrial_assets_2022,SZ,Eswatini,1
+industrial_assets_2022,TD,Chad,2
+industrial_assets_2022,TG,Togo,4
+industrial_assets_2022,TH,Thailand,60
+industrial_assets_2022,TJ,Tajikistan,1
+industrial_assets_2022,TM,Turkmenistan,4
+industrial_assets_2022,TN,Tunisia,11
+industrial_assets_2022,TR,Türkiye,244
+industrial_assets_2022,TT,Trinidad & Tobago,2
+industrial_assets_2022,TZ,Tanzania,7
+industrial_assets_2022,UA,Ukraine,33
+industrial_assets_2022,UG,Uganda,5
+industrial_assets_2022,US,US,7772
+industrial_assets_2022,UY,Uruguay,7
+industrial_assets_2022,UZ,Uzbekistan,11
+industrial_assets_2022,VE,Venezuela,27
+industrial_assets_2022,VI,U.S. Virgin Islands,1
+industrial_assets_2022,VN,Vietnam,135
+industrial_assets_2022,YE,Yemen,6
+industrial_assets_2022,ZA,South Africa,50
+industrial_assets_2022,ZM,Zambia,6
+industrial_assets_2022,ZW,Zimbabwe,7
+open_supply_hub_2022,AE,United Arab Emirates,55
+open_supply_hub_2022,AF,Afghanistan,3
+open_supply_hub_2022,AI,Anguilla,2
+open_supply_hub_2022,AL,Albania,67
+open_supply_hub_2022,AM,Armenia,3
+open_supply_hub_2022,AO,Angola,1
+open_supply_hub_2022,AR,Argentina,255
+open_supply_hub_2022,AT,Austria,65
+open_supply_hub_2022,AU,Australia,91
+open_supply_hub_2022,BA,Bosnia,31
+open_supply_hub_2022,BB,Barbados,2
+open_supply_hub_2022,BD,Bangladesh,8408
+open_supply_hub_2022,BE,Belgium,124
+open_supply_hub_2022,BG,Bulgaria,333
+open_supply_hub_2022,BH,Bahrain,4
+open_supply_hub_2022,BJ,Benin,2
+open_supply_hub_2022,BO,Bolivia,2
+open_supply_hub_2022,BR,Brazil,5828
+open_supply_hub_2022,BS,Bahamas,2
+open_supply_hub_2022,BW,Botswana,1
+open_supply_hub_2022,BY,Belarus,21
+open_supply_hub_2022,BZ,Belize,3
+open_supply_hub_2022,CA,Canada,261
+open_supply_hub_2022,CH,Switzerland,70
+open_supply_hub_2022,CI,Côte d’Ivoire,1
+open_supply_hub_2022,CL,Chile,6
+open_supply_hub_2022,CN,China,35172
+open_supply_hub_2022,CO,Colombia,67
+open_supply_hub_2022,CR,Costa Rica,6
+open_supply_hub_2022,CY,Cyprus,5
+open_supply_hub_2022,CZ,Czechia,57
+open_supply_hub_2022,DE,Germany,872
+open_supply_hub_2022,DK,Denmark,125
+open_supply_hub_2022,DO,Dominican Republic,62
+open_supply_hub_2022,DZ,Algeria,3
+open_supply_hub_2022,EC,Ecuador,3
+open_supply_hub_2022,EE,Estonia,29
+open_supply_hub_2022,EG,Egypt,242
+open_supply_hub_2022,ER,Eritrea,1
+open_supply_hub_2022,ES,Spain,735
+open_supply_hub_2022,ET,Ethiopia,122
+open_supply_hub_2022,FI,Finland,13
+open_supply_hub_2022,FJ,Fiji,1
+open_supply_hub_2022,FR,France,288
+open_supply_hub_2022,GB,UK,1099
+open_supply_hub_2022,GE,Georgia,13
+open_supply_hub_2022,GH,Ghana,8
+open_supply_hub_2022,GR,Greece,147
+open_supply_hub_2022,GT,Guatemala,171
+open_supply_hub_2022,HK,Hong Kong,2
+open_supply_hub_2022,HN,Honduras,111
+open_supply_hub_2022,HR,Croatia,43
+open_supply_hub_2022,HT,Haiti,44
+open_supply_hub_2022,HU,Hungary,45
+open_supply_hub_2022,ID,Indonesia,1530
+open_supply_hub_2022,IE,Ireland,17
+open_supply_hub_2022,IL,Israel,16
+open_supply_hub_2022,IN,India,9980
+open_supply_hub_2022,IO,British Indian Ocean Territory,1
+open_supply_hub_2022,IS,Iceland,2
+open_supply_hub_2022,IT,Italy,3086
+open_supply_hub_2022,JM,Jamaica,1
+open_supply_hub_2022,JO,Jordan,72
+open_supply_hub_2022,JP,Japan,595
+open_supply_hub_2022,KE,Kenya,49
+open_supply_hub_2022,KG,Kyrgyzstan,8
+open_supply_hub_2022,KH,Cambodia,920
+open_supply_hub_2022,KR,South Korea,874
+open_supply_hub_2022,KW,Kuwait,2
+open_supply_hub_2022,KY,Cayman Islands,1
+open_supply_hub_2022,KZ,Kazakhstan,2
+open_supply_hub_2022,LA,Laos,33
+open_supply_hub_2022,LB,Lebanon,2
+open_supply_hub_2022,LK,Sri Lanka,822
+open_supply_hub_2022,LS,Lesotho,14
+open_supply_hub_2022,LT,Lithuania,86
+open_supply_hub_2022,LU,Luxembourg,7
+open_supply_hub_2022,LV,Latvia,16
+open_supply_hub_2022,MA,Morocco,472
+open_supply_hub_2022,MD,Moldova,63
+open_supply_hub_2022,MG,Madagascar,62
+open_supply_hub_2022,MK,North Macedonia,87
+open_supply_hub_2022,ML,Mali,2
+open_supply_hub_2022,MM,Myanmar,476
+open_supply_hub_2022,MT,Malta,3
+open_supply_hub_2022,MU,Mauritius,75
+open_supply_hub_2022,MX,Mexico,589
+open_supply_hub_2022,MY,Malaysia,138
+open_supply_hub_2022,MZ,Mozambique,2
+open_supply_hub_2022,NG,Nigeria,3
+open_supply_hub_2022,NI,Nicaragua,83
+open_supply_hub_2022,NL,Netherlands,216
+open_supply_hub_2022,NO,Norway,23
+open_supply_hub_2022,NP,Nepal,10
+open_supply_hub_2022,NZ,New Zealand,27
+open_supply_hub_2022,OM,Oman,1
+open_supply_hub_2022,PA,Panama,2
+open_supply_hub_2022,PE,Peru,90
+open_supply_hub_2022,PH,Philippines,163
+open_supply_hub_2022,PK,Pakistan,1541
+open_supply_hub_2022,PL,Poland,308
+open_supply_hub_2022,PR,Puerto Rico,2
+open_supply_hub_2022,PT,Portugal,1339
+open_supply_hub_2022,PY,Paraguay,8
+open_supply_hub_2022,QA,Qatar,4
+open_supply_hub_2022,RO,Romania,618
+open_supply_hub_2022,RS,Serbia,59
+open_supply_hub_2022,RU,Russia,14
+open_supply_hub_2022,RW,Rwanda,4
+open_supply_hub_2022,SA,Saudi Arabia,1
+open_supply_hub_2022,SC,Seychelles,2
+open_supply_hub_2022,SE,Sweden,68
+open_supply_hub_2022,SG,Singapore,54
+open_supply_hub_2022,SI,Slovenia,17
+open_supply_hub_2022,SK,Slovakia,22
+open_supply_hub_2022,SM,San Marino,1
+open_supply_hub_2022,SV,El Salvador,109
+open_supply_hub_2022,SY,Syria,2
+open_supply_hub_2022,SZ,Eswatini,1
+open_supply_hub_2022,TD,Chad,2
+open_supply_hub_2022,TH,Thailand,486
+open_supply_hub_2022,TJ,Tajikistan,9
+open_supply_hub_2022,TM,Turkmenistan,3
+open_supply_hub_2022,TN,Tunisia,560
+open_supply_hub_2022,TR,Türkiye,7126
+open_supply_hub_2022,TZ,Tanzania,10
+open_supply_hub_2022,UA,Ukraine,111
+open_supply_hub_2022,UG,Uganda,1
+open_supply_hub_2022,US,US,5156
+open_supply_hub_2022,UY,Uruguay,15
+open_supply_hub_2022,VE,Venezuela,4
+open_supply_hub_2022,VG,British Virgin Islands,4
+open_supply_hub_2022,VN,Vietnam,3134
+open_supply_hub_2022,WS,Samoa,8
+open_supply_hub_2022,YT,Mayotte,1
+open_supply_hub_2022,ZA,South Africa,82
+san_francisco_manufacturing,US,US,1164
+seoul_permits,KR,South Korea,10553
+supplier_disclosures,AR,Argentina,4
+supplier_disclosures,BD,Bangladesh,228
+supplier_disclosures,BG,Bulgaria,2
+supplier_disclosures,BR,Brazil,45
+supplier_disclosures,CA,Canada,2
+supplier_disclosures,CN,China,1047
+supplier_disclosures,CO,Colombia,3
+supplier_disclosures,CR,Costa Rica,1
+supplier_disclosures,CZ,Czechia,2
+supplier_disclosures,DE,Germany,4
+supplier_disclosures,DK,Denmark,1
+supplier_disclosures,DO,Dominican Republic,1
+supplier_disclosures,EG,Egypt,34
+supplier_disclosures,ES,Spain,21
+supplier_disclosures,FR,France,5
+supplier_disclosures,GB,UK,11
+supplier_disclosures,GE,Georgia,2
+supplier_disclosures,GT,Guatemala,1
+supplier_disclosures,HN,Honduras,4
+supplier_disclosures,HR,Croatia,5
+supplier_disclosures,ID,Indonesia,125
+supplier_disclosures,IN,India,306
+supplier_disclosures,IT,Italy,71
+supplier_disclosures,JO,Jordan,5
+supplier_disclosures,JP,Japan,41
+supplier_disclosures,KE,Kenya,1
+supplier_disclosures,KH,Cambodia,85
+supplier_disclosures,KR,South Korea,18
+supplier_disclosures,LA,Laos,1
+supplier_disclosures,LK,Sri Lanka,3
+supplier_disclosures,LU,Luxembourg,1
+supplier_disclosures,MA,Morocco,28
+supplier_disclosures,MC,Monaco,1
+supplier_disclosures,MG,Madagascar,3
+supplier_disclosures,MM,Myanmar,4
+supplier_disclosures,MT,Malta,1
+supplier_disclosures,MU,Mauritius,2
+supplier_disclosures,MX,Mexico,6
+supplier_disclosures,MY,Malaysia,7
+supplier_disclosures,NI,Nicaragua,1
+supplier_disclosures,NL,Netherlands,6
+supplier_disclosures,PE,Peru,6
+supplier_disclosures,PH,Philippines,2
+supplier_disclosures,PK,Pakistan,54
+supplier_disclosures,PL,Poland,2
+supplier_disclosures,PT,Portugal,86
+supplier_disclosures,RO,Romania,9
+supplier_disclosures,RS,Serbia,1
+supplier_disclosures,SE,Sweden,2
+supplier_disclosures,SI,Slovenia,1
+supplier_disclosures,SV,El Salvador,11
+supplier_disclosures,TH,Thailand,34
+supplier_disclosures,TN,Tunisia,5
+supplier_disclosures,TR,Türkiye,296
+supplier_disclosures,TW,Taiwan,24
+supplier_disclosures,UA,Ukraine,3
+supplier_disclosures,US,US,16
+supplier_disclosures,VN,Vietnam,365
+supplier_disclosures,ZA,South Africa,2
+toyota_manufacturing,JP,Japan,11
+us_epa_echo,AS,American Samoa,3
+us_epa_echo,GU,Guam,11
+us_epa_echo,MP,Northern Mariana Islands,1
+us_epa_echo,PR,Puerto Rico,415
+us_epa_echo,US,US,89946
+us_epa_echo,VI,U.S. Virgin Islands,11
+vancouver_food_manufacturing,CA,Canada,564
+wikidata,,,117
+wikidata,AL,Albania,2
+wikidata,AM,Armenia,4
+wikidata,AR,Argentina,5
+wikidata,AT,Austria,56
+wikidata,AU,Australia,27
+wikidata,AZ,Azerbaijan,6
+wikidata,BA,Bosnia,2
+wikidata,BD,Bangladesh,1
+wikidata,BE,Belgium,197
+wikidata,BG,Bulgaria,17
+wikidata,BR,Brazil,25
+wikidata,BY,Belarus,23
+wikidata,BZ,Belize,1
+wikidata,CA,Canada,57
+wikidata,CD,Congo - Kinshasa,1
+wikidata,CH,Switzerland,21
+wikidata,CL,Chile,6
+wikidata,CN,China,11
+wikidata,CO,Colombia,1
+wikidata,CU,Cuba,2
+wikidata,CZ,Czechia,143
+wikidata,DE,Germany,393
+wikidata,DK,Denmark,58
+wikidata,DZ,Algeria,4
+wikidata,EE,Estonia,5
+wikidata,EG,Egypt,3
+wikidata,ES,Spain,169
+wikidata,FI,Finland,112
+wikidata,FR,France,114
+wikidata,GB,UK,115
+wikidata,GE,Georgia,1
+wikidata,GL,Greenland,1
+wikidata,GR,Greece,7
+wikidata,HR,Croatia,6
+wikidata,HT,Haiti,1
+wikidata,HU,Hungary,204
+wikidata,ID,Indonesia,14
+wikidata,IE,Ireland,6
+wikidata,IL,Israel,17
+wikidata,IN,India,13
+wikidata,IQ,Iraq,2
+wikidata,IR,Iran,27
+wikidata,IT,Italy,33
+wikidata,JP,Japan,80
+wikidata,KG,Kyrgyzstan,1
+wikidata,KP,North Korea,3
+wikidata,KR,South Korea,1
+wikidata,KZ,Kazakhstan,7
+wikidata,LK,Sri Lanka,1
+wikidata,LT,Lithuania,2
+wikidata,LU,Luxembourg,6
+wikidata,LV,Latvia,3
+wikidata,MA,Morocco,1
+wikidata,MD,Moldova,3
+wikidata,MK,North Macedonia,1
+wikidata,MX,Mexico,4
+wikidata,MZ,Mozambique,2
+wikidata,NE,Niger,1
+wikidata,NG,Nigeria,2
+wikidata,NL,Netherlands,136
+wikidata,NO,Norway,89
+wikidata,NZ,New Zealand,14
+wikidata,PE,Peru,2
+wikidata,PH,Philippines,3
+wikidata,PK,Pakistan,1
+wikidata,PL,Poland,174
+wikidata,PS,Palestine,1
+wikidata,PT,Portugal,18
+wikidata,RO,Romania,7
+wikidata,RS,Serbia,3
+wikidata,RU,Russia,212
+wikidata,SD,Sudan,2
+wikidata,SE,Sweden,66
+wikidata,SG,Singapore,1
+wikidata,SI,Slovenia,2
+wikidata,SK,Slovakia,12
+wikidata,SY,Syria,1
+wikidata,TG,Togo,1
+wikidata,TH,Thailand,1
+wikidata,TR,Türkiye,17
+wikidata,TT,Trinidad & Tobago,1
+wikidata,TW,Taiwan,17
+wikidata,UA,Ukraine,59
+wikidata,US,US,341
+wikidata,UY,Uruguay,7
+wikidata,VE,Venezuela,2
+wikidata,VN,Vietnam,1
+wikidata,ZA,South Africa,2
