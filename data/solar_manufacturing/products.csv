@@ -1,0 +1,155 @@
+product_id,operation_id,product,product_basis,source_id
+USPV:product:1,USPV:d07e88f6bb6e4003db7b282c,Silicon / silicon metal,published_segment_and_subsector,1
+USPV:product:2,USPV:69ded244025b49d879b092d7,Polysilicon / Siemens,published_segment_and_subsector,2
+USPV:product:3,USPV:e85f37d5727a0ceae9d50fce,Wafers / wafers,published_segment_and_subsector,3
+USPV:product:4,USPV:518184958ed12f19dc41e967,Cells / PERC,published_segment_and_subsector,4
+USPV:product:5,USPV:abd01d262c524be05333247c,Modules / c-Si,published_segment_and_subsector,5
+USPV:product:6,USPV:379fb2a82cdb6642f3a14e85,S-BOS / racking,published_segment_and_subsector,6
+USPV:product:7,USPV:cd201906e5bc47be9696bf6e,E-BOS / combiner boxes,published_segment_and_subsector,7
+USPV:product:8,USPV:0e60799b328df7422e7ba3eb,Inverters / optimizers,published_segment_and_subsector,8
+USPV:product:9,USPV:739e208717af1ff7e5b34bfc,Components / float glass,published_segment_and_subsector,9
+USPV:product:11,USPV:a0cf1c77eee2f6d0df6be58a,Tools / field installation tools,published_segment_and_subsector,11
+USPV:product:12,USPV:f910a4287fcf1f22d44a206e,E-BOS / interconnection hardware,published_segment_and_subsector,12
+USPV:product:13,USPV:7a9394d9e5bc1b8b223daf9b,S-BOS / trackers,published_segment_and_subsector,13
+USPV:product:15,USPV:8df2ea578e91a59bd24a0572,S-BOS / trackers,published_segment_and_subsector,15
+USPV:product:16,USPV:8fedad2a40673ae7ad7f7c58,S-BOS / tracker components,published_segment_and_subsector,16
+USPV:product:17,USPV:b362ddfb51ddc6cd65ab587d,S-BOS / tracker components,published_segment_and_subsector,17
+USPV:product:32,USPV:740ac2eedb8aa29fc31b5658,Inverters / multiple inverter types,published_segment_and_subsector,32
+USPV:product:33,USPV:8a9e6d2fc931020bd36228ad,Inverters / multiple inverter types,published_segment_and_subsector,33
+USPV:product:36,USPV:63f76f2d79856c8b14e3ece3,Modules / CdTe,published_segment_and_subsector,36
+USPV:product:40,USPV:0b2976ce0e119ce66348489e,Modules / c-Si,published_segment_and_subsector,40
+USPV:product:42,USPV:6f9553d951e9c2c08895ed70,Silicon / silicon metal,published_segment_and_subsector,42
+USPV:product:43,USPV:e9efe21b0152587285248419,Silicon / silicon metal,published_segment_and_subsector,43
+USPV:product:44,USPV:312575883e9fd2d66121c004,Modules / c-Si,published_segment_and_subsector,44
+USPV:product:45,USPV:1bda7f6075324a65ed80c44e,Inverters / multiple inverter types,published_segment_and_subsector,45
+USPV:product:48,USPV:3fd181b4b0a1726bde825bb0,Modules / c-Si,published_segment_and_subsector,48
+USPV:product:49,USPV:a905faffff4698fdf9b756e8,S-BOS / tracker components,published_segment_and_subsector,49
+USPV:product:50,USPV:35e820c239385d1f6964b2b9,S-BOS / skids,published_segment_and_subsector,50
+USPV:product:52,USPV:526e64ffcb3fef25a505aab3,Modules / c-Si,published_segment_and_subsector,52
+USPV:product:53,USPV:dfda3cebefbb2c4be47e43d3,Silicon / silicon metal,published_segment_and_subsector,53
+USPV:product:57,USPV:66493317f5d68382175c9420,S-BOS / racking,published_segment_and_subsector,57
+USPV:product:58,USPV:6e283e0add8837cfd273f79b,S-BOS / racking,published_segment_and_subsector,58
+USPV:product:59,USPV:5917cc94ff496217cf8a023a,S-BOS / racking,published_segment_and_subsector,59
+USPV:product:60,USPV:af5f258d0f427c5a4c37bf40,S-BOS / racking,published_segment_and_subsector,60
+USPV:product:61,USPV:eb67ea6b8463890019da90e4,Inverters / residential inverters,published_segment_and_subsector,61
+USPV:product:64,USPV:8544be2a3c0681b80d452c2b,Modules / c-Si,published_segment_and_subsector,64
+USPV:product:65,USPV:39705b25bdc74d06f6c1deac,S-BOS / racking,published_segment_and_subsector,65
+USPV:product:66,USPV:ce6fad2d57e7be320de520f8,S-BOS / racking,published_segment_and_subsector,66
+USPV:product:67,USPV:3d91370d3d25517e5714f589,S-BOS / racking,published_segment_and_subsector,67
+USPV:product:68,USPV:de9af96dd69b65cf44f14693,Modules / c-Si,published_segment_and_subsector,68
+USPV:product:127,USPV:de9af96dd69b65cf44f14693,Modules / c-Si,published_segment_and_subsector,127
+USPV:product:72,USPV:bf99c5b91dc59287772ba5da,E-BOS / combiner boxes,published_segment_and_subsector,72
+USPV:product:73,USPV:66a920a1d271a84284886971,E-BOS / combiner boxes,published_segment_and_subsector,73
+USPV:product:74,USPV:f64f8986bad1ba043b873797,Modules / c-Si,published_segment_and_subsector,74
+USPV:product:75,USPV:fe06b654b1d71d2caf6a4b89,Modules / c-Si,published_segment_and_subsector,75
+USPV:product:77,USPV:8e2e72af4894b2da51504577,Inverters / hybrid inverters,published_segment_and_subsector,77
+USPV:product:79,USPV:8b59d8d5109af6df134f344f,Modules / c-Si,published_segment_and_subsector,79
+USPV:product:80,USPV:1f32e1a928e36322caa067f8,S-BOS / racking,published_segment_and_subsector,80
+USPV:product:81,USPV:9cc46cd0a843b546c0c32c35,Modules / c-Si,published_segment_and_subsector,81
+USPV:product:84,USPV:83f2a7e6a0067983bb76a8ff,Inverters / utility inverters,published_segment_and_subsector,84
+USPV:product:86,USPV:7ec3f96a63455e995886e77c,S-BOS / racking,published_segment_and_subsector,86
+USPV:product:87,USPV:4201869c3858c63fa6c6f25f,Polysilicon / Siemens,published_segment_and_subsector,87
+USPV:product:89,USPV:1d6d9e12599725e7d8cabbd5,Silicon / silicon metal,published_segment_and_subsector,89
+USPV:product:91,USPV:3e9e8cd87f1f66e71bcbb7ea,E-BOS / combiner boxes,published_segment_and_subsector,91
+USPV:product:92,USPV:8f695fdb08926a2d60ff304a,Components / encapsulant,published_segment_and_subsector,92
+USPV:product:93,USPV:622e6454eea363cf5b15d27e,Components / sealants,published_segment_and_subsector,93
+USPV:product:95,USPV:2e3d89321f2aef4b08d8c025,Components / sealants,published_segment_and_subsector,95
+USPV:product:96,USPV:a6dcce51c61cb46b905bd51e,Components / silanes,published_segment_and_subsector,96
+USPV:product:97,USPV:b6e3fc2e0f1a79dc83aaf0c7,S-BOS / racking,published_segment_and_subsector,97
+USPV:product:98,USPV:e944a7f68cef70e83e5fc653,E-BOS / cable management,published_segment_and_subsector,98
+USPV:product:99,USPV:1f33b5f6cf229a894aceb7c6,E-BOS / cable management,published_segment_and_subsector,99
+USPV:product:100,USPV:8a581746a0dfffa1a677f78f,S-BOS / ballast,published_segment_and_subsector,100
+USPV:product:103,USPV:d14f1b926e55d46450b3f504,Inverters / utility inverters,published_segment_and_subsector,103
+USPV:product:105,USPV:6bb5f82fc34c67e07ed23c53,S-BOS / tracker components,published_segment_and_subsector,105
+USPV:product:108,USPV:7bec6bf50a7d35edc74d8dab,Components / sealants,published_segment_and_subsector,108
+USPV:product:109,USPV:6e00e34c67a96c58844d48b7,Inverters / microinverters,published_segment_and_subsector,109
+USPV:product:110,USPV:f5dffefd4d0861eec6187464,E-BOS / transformers,published_segment_and_subsector,110
+USPV:product:113,USPV:9b30bf67f07a75d5a7b2dd5c,Components / frames,published_segment_and_subsector,113
+USPV:product:114,USPV:064e8c57c244fdd9d0413442,S-BOS / tracker components,published_segment_and_subsector,114
+USPV:product:115,USPV:3571e11a297af56e9907d053,S-BOS / tracker components,published_segment_and_subsector,115
+USPV:product:116,USPV:46dee15b429ecc461645715e,S-BOS / racking,published_segment_and_subsector,116
+USPV:product:117,USPV:894384db24f7c87f2d6551ec,E-BOS / tracker components,published_segment_and_subsector,117
+USPV:product:118,USPV:507468ef0cbcc7deee9ad40c,Components / backsheets,published_segment_and_subsector,118
+USPV:product:119,USPV:d28faf55b9fa364b454b8353,Modules / c-Si,published_segment_and_subsector,119
+USPV:product:121,USPV:44a47875f0c614e21c71ff42,S-BOS / tracker components,published_segment_and_subsector,121
+USPV:product:122,USPV:db5a656c98df44a567d4ef11,S-BOS / tracker components,published_segment_and_subsector,122
+USPV:product:123,USPV:6edac7767a60b0b4ceae5a09,Inverters / multiple inverter types,published_segment_and_subsector,123
+USPV:product:124,USPV:4b999d7aa173a2f1de56e3bf,S-BOS / tracker components,published_segment_and_subsector,124
+USPV:product:126,USPV:98e9d3632911b0903a7a8683,Components / graphite,published_segment_and_subsector,126
+USPV:product:128,USPV:882d62e5ea90f563a03a8f1a,S-BOS / tracker components,published_segment_and_subsector,128
+USPV:product:130,USPV:2a8b54c1fdd7779c699c5c7c,S-BOS / tracker components,published_segment_and_subsector,130
+USPV:product:131,USPV:9e713f9932112fe0781e2d18,S-BOS / racking,published_segment_and_subsector,131
+USPV:product:132,USPV:59079e296711650afc776a49,Components / silanes,published_segment_and_subsector,132
+USPV:product:133,USPV:ffab461ccf17c5a687c8ed50,Modules / c-Si,published_segment_and_subsector,133
+USPV:product:134,USPV:f52ec6bcf5d9de086aac7c88,Modules / c-Si,published_segment_and_subsector,134
+USPV:product:135,USPV:a386d25b29eed987d975bd3d,Modules / c-Si,published_segment_and_subsector,135
+USPV:product:136,USPV:cf07b81091365f8d350fd34d,Components / junction boxes,published_segment_and_subsector,136
+USPV:product:137,USPV:df5b46d48ad6d31a367ef8ab,S-BOS / tracker components,published_segment_and_subsector,137
+USPV:product:138,USPV:1328f25cd4f7d7737c3654b3,Components / backsheets,published_segment_and_subsector,138
+USPV:product:139,USPV:6b02a8c762280f76ef8dd472,Tools / production tools,published_segment_and_subsector,139
+USPV:product:140,USPV:09b0fba69de0c6850155a7c4,Tools / production tools,published_segment_and_subsector,140
+USPV:product:141,USPV:485335e0354e91c1b25f7bc4,S-BOS / racking,published_segment_and_subsector,141
+USPV:product:142,USPV:e3c004bc5b37e18553b753f9,Modules / c-Si,published_segment_and_subsector,142
+USPV:product:204,USPV:e3c004bc5b37e18553b753f9,Cells / c-Si,published_segment_and_subsector,204
+USPV:product:217,USPV:e3c004bc5b37e18553b753f9,Wafers / wafers,published_segment_and_subsector,217
+USPV:product:143,USPV:b14a704fac62f04e9eba9402,Modules / c-Si,published_segment_and_subsector,143
+USPV:product:144,USPV:8b5374ce3402b841664ef226,Components / connectors,published_segment_and_subsector,144
+USPV:product:145,USPV:fb0011ba9bd475394f7175f2,S-BOS / racking,published_segment_and_subsector,145
+USPV:product:146,USPV:473c5235be03e0b1e5acd010,Inverters / multiple inverter types,published_segment_and_subsector,146
+USPV:product:147,USPV:d9831d850a13ebc35a0d4ba2,S-BOS / trackers,published_segment_and_subsector,147
+USPV:product:148,USPV:12d8121c3c25b8457f9e1c96,Modules / c-Si,published_segment_and_subsector,148
+USPV:product:149,USPV:93bf9081a3bacdc3dfc085b9,Inverters / multiple inverter types,published_segment_and_subsector,149
+USPV:product:150,USPV:20a1647184c261ac3211b39c,Modules / c-Si,published_segment_and_subsector,150
+USPV:product:151,USPV:b6fd31e30a1bf3b9eb6662e9,Modules / c-Si,published_segment_and_subsector,151
+USPV:product:152,USPV:8710fa525128e86ca71cc650,Modules / c-Si,published_segment_and_subsector,152
+USPV:product:155,USPV:a539d8af5d09bc13f9bb61ef,Modules / c-Si,published_segment_and_subsector,155
+USPV:product:157,USPV:de4e0b4c171b3e5b80c11208,S-BOS / torque tubes,published_segment_and_subsector,157
+USPV:product:160,USPV:d299a67c2735ad1fb6c410a2,Components / sealants,published_segment_and_subsector,160
+USPV:product:161,USPV:80007e5d9fc2a364f1eb8492,Modules / CdTe,published_segment_and_subsector,161
+USPV:product:162,USPV:aeb41a00dcd49827231eeb61,Modules / c-Si,published_segment_and_subsector,162
+USPV:product:164,USPV:96a8c5569e260d971a5e6603,Inverters / utility inverters,published_segment_and_subsector,164
+USPV:product:166,USPV:4b6b10b51f3501e87d29a4c5,S-BOS / racking,published_segment_and_subsector,166
+USPV:product:167,USPV:f2ca270da8f31061c0459a53,Inverters / multiple inverter types,published_segment_and_subsector,167
+USPV:product:168,USPV:8d19686d3543bf600724cd17,Inverters / utility inverters,published_segment_and_subsector,168
+USPV:product:169,USPV:0590dba7ffe669788fc39165,Modules / c-Si,published_segment_and_subsector,169
+USPV:product:171,USPV:ebefd5e9c157be7561a9ce31,Modules / c-Si,published_segment_and_subsector,171
+USPV:product:172,USPV:2c9a598be33657dcde28736b,Modules / c-Si,published_segment_and_subsector,172
+USPV:product:173,USPV:9e817f5d44cf1139d032f951,Cells / PERC,published_segment_and_subsector,173
+USPV:product:174,USPV:b3ec5f9a29427c33626772d8,Components / solar glass,published_segment_and_subsector,174
+USPV:product:175,USPV:ba8d815bb31ce1814402bfd1,Components / frames,published_segment_and_subsector,175
+USPV:product:176,USPV:5174c5d52652f95ac0cf7b08,Modules / c-Si,published_segment_and_subsector,176
+USPV:product:177,USPV:7b620a70130651c57054a50b,E-BOS / transformers,published_segment_and_subsector,177
+USPV:product:178,USPV:11377d97b43e9703a38122ba,Components / solar glass,published_segment_and_subsector,178
+USPV:product:180,USPV:1b9b43d507b48d416dbde6ee,Modules / c-Si,published_segment_and_subsector,180
+USPV:product:181,USPV:f4c100b2c86a29a2a41e9f2e,Modules / c-Si,published_segment_and_subsector,181
+USPV:product:183,USPV:7e7605a9afa20c9d942dc3bf,S-BOS / ground screws,published_segment_and_subsector,183
+USPV:product:184,USPV:c60b50b1ddf9b11ba2de68b6,E-BOS / combiner boxes,published_segment_and_subsector,184
+USPV:product:186,USPV:3a86a8f25ee459a064e3404d,S-BOS / trackers,published_segment_and_subsector,186
+USPV:product:187,USPV:ed127334633f416ee76d793c,Modules / c-Si,published_segment_and_subsector,187
+USPV:product:188,USPV:260d2e1d4aa4f1a4ce8649fa,Inverters / utility inverters,published_segment_and_subsector,188
+USPV:product:189,USPV:acc0b9acc629b0c98895dc1d,Modules / CdTe,published_segment_and_subsector,189
+USPV:product:190,USPV:3c63b9c1b6036d26240c1c9a,Components / frames,published_segment_and_subsector,190
+USPV:product:191,USPV:48773f438d64145444f3daa7,Components / frames,published_segment_and_subsector,191
+USPV:product:192,USPV:74d846c25cb77a5252ed9fbf,Modules / CdTe,published_segment_and_subsector,192
+USPV:product:193,USPV:212bc44b961baac8d7f1ab36,Modules / c-Si,published_segment_and_subsector,193
+USPV:product:195,USPV:e24e85c1031ef89a7c08ca33,Modules / c-Si,published_segment_and_subsector,195
+USPV:product:198,USPV:2ffceee00a1d92e44d88465e,Components / connectors,published_segment_and_subsector,198
+USPV:product:199,USPV:06b15fa381857976a014182e,S-BOS / ground screws,published_segment_and_subsector,199
+USPV:product:200,USPV:0fd26d2136f146a6d6d9db14,Components / sealants,published_segment_and_subsector,200
+USPV:product:209,USPV:0fd26d2136f146a6d6d9db14,Components / encapsulant,published_segment_and_subsector,209
+USPV:product:210,USPV:0fd26d2136f146a6d6d9db14,Components / junction box pottant,published_segment_and_subsector,210
+USPV:product:201,USPV:be4447989f2ebddab7e05a36,Modules / c-Si,published_segment_and_subsector,201
+USPV:product:202,USPV:e45af62d4c3fd400addc24b7,E-BOS / combiner boxes,published_segment_and_subsector,202
+USPV:product:203,USPV:2319b9f99bb5ad5565e746f8,S-BOS / ground screws,published_segment_and_subsector,203
+USPV:product:205,USPV:23d908d1ad5cded549a8a837,Modules / c-Si,published_segment_and_subsector,205
+USPV:product:206,USPV:1a103f70ff30e491132dcc47,Cells / HJT,published_segment_and_subsector,206
+USPV:product:207,USPV:33e6072fb7cae3aeb9af6ce5,E-BOS / medium-voltage power stations,published_segment_and_subsector,207
+USPV:product:208,USPV:cdb1c3bc90f516bdf1b219a9,Components / solar glass,published_segment_and_subsector,208
+USPV:product:211,USPV:59e804d917b34a4beeca5bb7,Inverters / multiple inverter types,published_segment_and_subsector,211
+USPV:product:212,USPV:b1266162d43fd9566f180bee,Modules / c-Si,published_segment_and_subsector,212
+USPV:product:213,USPV:695c14054b75c46a8c49cf42,Modules / c-Si,published_segment_and_subsector,213
+USPV:product:214,USPV:d19629c7ae8c687a25ce3110,Modules / perovskites,published_segment_and_subsector,214
+USPV:product:215,USPV:e7bf249779760be1f2eb54e9,S-BOS / trackers,published_segment_and_subsector,215
+USPV:product:216,USPV:1c9ca742d8c9489d7db76cb7,Modules / c-Si,published_segment_and_subsector,216
+USPV:product:219,USPV:39bba85e5f23cb592f03597c,Modules / CdTe,published_segment_and_subsector,219
+USPV:product:220,USPV:318b10a5936b934d7532073e,Modules / c-Si,published_segment_and_subsector,220

@@ -1,0 +1,51 @@
+country,segment,entries,entries_with_positive_capacity,map_retrieved
+Austria,Inverter,1,1,2026-12-26
+Austria,Module,2,2,2026-12-26
+Belgium,Module,2,2,2026-12-26
+Croatia,Module,1,1,2026-12-26
+Denmark,Module,2,2,2026-12-26
+Estonia,Module,1,1,2026-12-26
+Finland,Cell,1,1,2026-12-26
+Finland,Module,2,2,2026-12-26
+France,Cell Prod. Equipment,1,0,2026-12-26
+France,Ingot,1,1,2026-12-26
+France,Module,10,10,2026-12-26
+France,Module Prod. Equipment,1,0,2026-12-26
+France,Polysilicon Prod. Equipment,1,0,2026-12-26
+France,Tracker,3,0,2026-12-26
+France,Wafer,1,1,2026-12-26
+France,Wafer Prod. Equipment,1,0,2026-12-26
+Germany,Cell,3,3,2026-12-26
+Germany,Cell Prod. Equipment,6,0,2026-12-26
+Germany,Ingots Prod. Equipment,1,0,2026-12-26
+Germany,Inverter,7,6,2026-12-26
+Germany,Module,8,8,2026-12-26
+Germany,Module Prod. Equipment,10,0,2026-12-26
+Germany,Module component,2,0,2026-12-26
+Germany,Polysilicon,1,1,2026-12-26
+Germany,Tracker,4,0,2026-12-26
+Germany,Wafer,1,1,2026-12-26
+Germany,Wafer Prod. Equipment,8,0,2026-12-26
+Hungary,Cell,1,1,2026-12-26
+Hungary,Module Prod. Equipment,1,0,2026-12-26
+Italy,Cell,1,1,2026-12-26
+Italy,Inverter,1,1,2026-12-26
+Italy,Module,7,7,2026-12-26
+Italy,Module Prod. Equipment,2,0,2026-12-26
+Italy,Module component,2,0,2026-12-26
+Italy,Tracker,3,0,2026-12-26
+Lithuania,Module,4,4,2026-12-26
+Lithuania,Module component,1,0,2026-12-26
+Netherlands,Module,5,5,2026-12-26
+Netherlands,Module Prod. Equipment,1,0,2026-12-26
+Netherlands,Module component,1,0,2026-12-26
+Norway,Ingot,1,1,2026-12-26
+Norway,Wafer,1,1,2026-12-26
+Poland,Module,4,4,2026-12-26
+Portugal,Module,2,2,2026-12-26
+Slovenia,Module,1,1,2026-12-26
+Spain,Inverter,4,4,2026-12-26
+Spain,Module,1,1,2026-12-26
+Spain,Module Prod. Equipment,1,0,2026-12-26
+Spain,Tracker,7,0,2026-12-26
+Switzerland,Module,3,3,2026-12-26

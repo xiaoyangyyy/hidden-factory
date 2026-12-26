@@ -1,0 +1,117 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+USPVORG:ac65c2a82757b544ed8d55dd,DOE_PV,,DC Alabama,US,published_network_name
+USPVORG:9b796bdb378f9564000e9c37,DOE_PV,,Hemlock Semiconductor,US,published_network_name
+USPVORG:90eb0654243e5da5ad030977,DOE_PV,,Corning,US,published_network_name
+USPVORG:c315d018e88ea47afcec1536,DOE_PV,,Suniva,US,published_network_name
+USPVORG:2b38f492a86c61374f38717f,DOE_PV,,Auxin Solar,US,published_network_name
+USPVORG:7e71515d0fca2c07d34e5688,DOE_PV,,Dalsin Industries,US,published_network_name
+USPVORG:672c7c5573bbcf6b4749681c,DOE_PV,,Shoals Technologies Group,US,published_network_name
+USPVORG:81174e1999ea9c9b33f9eff7,DOE_PV,,Alencon Systems,US,published_network_name
+USPVORG:239b8fac4a4cd208b6172ae4,DOE_PV,,NSG Glass North America,US,published_network_name
+USPVORG:c5d51ae2cdbb812c1159e889,DOE_PV,,Terabase,US,published_network_name
+USPVORG:4b5a20312b0236eddbe2807e,DOE_PV,,Aderis Energy,US,published_network_name
+USPVORG:1cd5997d587b52fdb6c06dc1,DOE_PV,,AllEarth Renewables,US,published_network_name
+USPVORG:7a9eb6a6ed2ac9f54e792966,DOE_PV,,Array Technologies,US,published_network_name
+USPVORG:7552222163ad763623ed88ff,DOE_PV,,Atkore,US,published_network_name
+USPVORG:5fae4d3f82f5dc6bef443ceb,DOE_PV,,BCI Steel,US,published_network_name
+USPVORG:dc050c8161420a0671f5a415,DOE_PV,,EPC Power Corp,US,published_network_name
+USPVORG:d6a462e38939b3768357d752,DOE_PV,,First Solar,US,published_network_name
+USPVORG:7b78c2a00fa07e3d2678501f,DOE_PV,,Crossroads Solar,US,published_network_name
+USPVORG:96fcdfc47cedc33e3cfdb413,DOE_PV,,Globe Metallurgical,US,published_network_name
+USPVORG:f3ab88d74cd23e7a4ca442d7,DOE_PV,,Heliene,US,published_network_name
+USPVORG:c65ae8271f4b538294976c0b,DOE_PV,,Ingeteam,US,published_network_name
+USPVORG:08c44a38600b6c1d88568c38,DOE_PV,,Jinko,US,published_network_name
+USPVORG:ea267915e680cc1817f4ac17,DOE_PV,,JM Steel,US,published_network_name
+USPVORG:3144c590758348ae030de039,DOE_PV,,Lindsay Precast,US,published_network_name
+USPVORG:191f702354a5f5feb78cec9c,DOE_PV,,Merlin Solar,US,published_network_name
+USPVORG:b3807b5ee14bfec72e3c915b,DOE_PV,,Mississippi Silicon,US,published_network_name
+USPVORG:6e0596852da286e0e31c2215,DOE_PV,,OMCO Solar,US,published_network_name
+USPVORG:d600761f7b3405a5b90cae31,DOE_PV,,Outback Power Technologies,US,published_network_name
+USPVORG:9e692d07c78a22b208cba2f8,DOE_PV,,Mission Solar,US,published_network_name
+USPVORG:9d36669c380db4532bdb216c,DOE_PV,,Preformed Line Products,US,published_network_name
+USPVORG:31aaf6b765f475206d32c46b,DOE_PV,,ProSolar,US,published_network_name
+USPVORG:6fd981815ffb53c6aafcd647,DOE_PV,,PV Racking,US,published_network_name
+USPVORG:0c10339bf18c022a2d584a73,DOE_PV,,Qcells,US,published_network_name
+USPVORG:fa8fdc5883db8f229679f354,DOE_PV,,Silfab Solar,US,published_network_name
+USPVORG:3527111dd64611e7705e2e82,DOE_PV,,Sol-Ark,US,published_network_name
+USPVORG:243300af583ec259ab1b8580,DOE_PV,,Sunspark USA/SolarMax Technology,US,published_network_name
+USPVORG:bd92469448b67437fd27c54e,DOE_PV,,Tamarack,US,published_network_name
+USPVORG:a12c0942dece8bddbcc9e641,DOE_PV,,SunTegra,US,published_network_name
+USPVORG:8ef4d9c7fa18c0e22056403f,DOE_PV,,TMEIC,US,published_network_name
+USPVORG:cc2ede42b225b9818640c147,DOE_PV,,Unirac,US,published_network_name
+USPVORG:b6fecb87228ba4b26918a852,DOE_PV,,Wacker Polysilicon North America,US,published_network_name
+USPVORG:834da0e4a4869cbee84c7dc3,DOE_PV,,WVA Manufacturing,US,published_network_name
+USPVORG:414b59386a4793c28af900b6,DOE_PV,,Bentek Corporation,US,published_network_name
+USPVORG:b28d85ccd2bd97f5f399d286,DOE_PV,,H. B. Fuller,US,published_network_name
+USPVORG:20c016f13ef20665dc244fd2,DOE_PV,,REC Silicon,US,published_network_name
+USPVORG:854038e6047a55b60891a26e,DOE_PV,,Am-Tec Designs,US,published_network_name
+USPVORG:c34d43ae3f25c6e426a332cb,DOE_PV,,CAB Solar,US,published_network_name
+USPVORG:69268fe8e9d24fe030a89b6a,DOE_PV,,Oldcastle Infrastructure,US,published_network_name
+USPVORG:50c38b3996d4ec27d31ac41a,DOE_PV,,Yaskawa America,US,published_network_name
+USPVORG:1680728e07ad5e967230a1e9,DOE_PV,,MSS Steel Tubes,US,published_network_name
+USPVORG:8bec841f61267cf1a53efe8d,DOE_PV,,Dow,US,published_network_name
+USPVORG:6fd12ea0627fc0b7ab5fe5a5,DOE_PV,,Flex (Enphase),US,published_network_name
+USPVORG:ddb48e98ae4e827706a87bd2,DOE_PV,,Prolec,US,published_network_name
+USPVORG:176f42be073085535decd781,DOE_PV,,Ice Industries,US,published_network_name
+USPVORG:8c3453fb9bb1d994d847ed7b,DOE_PV,,Lock Joint Tube,US,published_network_name
+USPVORG:922a61333dd7eaccd4594f33,DOE_PV,,RBI Solar,US,published_network_name
+USPVORG:9fe621fe6ac3a69a5321f09e,DOE_PV,,Asteelflash/USI,US,published_network_name
+USPVORG:bc38d95c422841e4a8cc281d,DOE_PV,,Endurans Solar,US,published_network_name
+USPVORG:916ae33683a0b0ee7e5fc98c,DOE_PV,,Hightec Solar,US,published_network_name
+USPVORG:90c9de16f3eaa48af32b600e,DOE_PV,,Unimacts Solar Manufacturing,US,published_network_name
+USPVORG:ee6b64e90d5ec864d15e500b,DOE_PV,,Extruded Aluminum Corporation,US,published_network_name
+USPVORG:201a82471d8d65a90f7f2374,DOE_PV,,Salcomp (Enphase),US,published_network_name
+USPVORG:0a7e4a52e1cd12f48010b516,DOE_PV,,Steel Dynamics,US,published_network_name
+USPVORG:6aa96227d950cdf362c28f65,DOE_PV,,Mersen,US,published_network_name
+USPVORG:668d4450a67ab148a5c712a5,DOE_PV,,Dahlstrom Roll Form,US,published_network_name
+USPVORG:8a37e38169d98ce3ce2ccd3f,DOE_PV,,Priefert Steel,US,published_network_name
+USPVORG:d0a8f92f52e24cfe14b97cff,DOE_PV,,Array Technologies (formerly APA Solar Racking),US,published_network_name
+USPVORG:379c21ace7ed3eff1f17e20f,DOE_PV,,Canadian Solar,US,published_network_name
+USPVORG:f711c79ab3918e7af00f1ac0,DOE_PV,,Illuminate USA,US,published_network_name
+USPVORG:5efe07e2c4736b3d56fbabb3,DOE_PV,,GAF Energy,US,published_network_name
+USPVORG:418f117008609f6bcfd4a46c,DOE_PV,,Amphenol,US,published_network_name
+USPVORG:fba14cd694173c80fc68b5a9,DOE_PV,,Alpha Steel,US,published_network_name
+USPVORG:864873689adfbe7b3db3d7c0,DOE_PV,,Dupont Photovoltaics Solutions,US,published_network_name
+USPVORG:cf40dccaa56091cf03e3bc68,DOE_PV,,Sinton Instruments,US,published_network_name
+USPVORG:3280a9cde6af2e03c3fd51c3,DOE_PV,,Tau Science,US,published_network_name
+USPVORG:84ba1d8b5e33fa25a0733a09,DOE_PV,,Sirius PV (Elin Energy),US,published_network_name
+USPVORG:52370ae35bb83b833a08c483,DOE_PV,,Stäubli,US,published_network_name
+USPVORG:4f51d644a38dfc63dca5370f,DOE_PV,,Flex (SolarEdge),US,published_network_name
+USPVORG:f3ce0e95b105d6d4d1d57ada,DOE_PV,,PV Hardware,US,published_network_name
+USPVORG:7a0e9d733691695a67371187,DOE_PV,,CHERP Inc.,US,published_network_name
+USPVORG:08fd1816b13e54cef6883129,DOE_PV,,Jabil (SolarEdge),US,published_network_name
+USPVORG:dbb41509c63cf8a12f0a0785,DOE_PV,,Sinotec Solar,US,published_network_name
+USPVORG:ae6ed1f55dbc9f8b45ade233,DOE_PV,,Hounen Solar,US,published_network_name
+USPVORG:2d5231b7ae2c7b748e0e6eac,DOE_PV,,Imperial Star Solar,US,published_network_name
+USPVORG:4c77e82a6d3c33ca94271539,DOE_PV,,SEG Solar,US,published_network_name
+USPVORG:5154917f4b1cb36659733dd0,DOE_PV,,Quanex,US,published_network_name
+USPVORG:76397e573f5e83cd36fd62c5,DOE_PV,,Runergy,US,published_network_name
+USPVORG:ad1a68f6005e94e91041b875,DOE_PV,,Siemens,US,published_network_name
+USPVORG:8f34313490e648e0a3711218,DOE_PV,,KB Racking,US,published_network_name
+USPVORG:031a8ea4a048725e074e67ef,DOE_PV,,SolarEdge,US,published_network_name
+USPVORG:6f285d019f1be51bf17f25a6,DOE_PV,,T1 Energy,US,published_network_name
+USPVORG:e23cf1b161d6b389f44c7fbe,DOE_PV,,Waaree Energies,US,published_network_name
+USPVORG:94a5edf3241387670438bc82,DOE_PV,,Bila Solar,US,published_network_name
+USPVORG:af5315f21d07afac64d2879b,DOE_PV,,ES Foundry,US,published_network_name
+USPVORG:9649c0a5282b7d390dcd524a,DOE_PV,,Inox Solar Americas,US,published_network_name
+USPVORG:284e79b963bef93d257616c8,DOE_PV,,MGM Transformers / VanTran Transformers,US,published_network_name
+USPVORG:b6ed0d773939d8a1ebf7a4bc,DOE_PV,,Vitro Architectural Glass,US,published_network_name
+USPVORG:de6cbd314786b52e9c82559e,DOE_PV,,American Panel Solutions,US,published_network_name
+USPVORG:5799b1ffbb61abbe96e5b6cd,DOE_PV,,Terrasmart,US,published_network_name
+USPVORG:feaa44068361aef24f3806d5,DOE_PV,,Toyo Solar,US,published_network_name
+USPVORG:70bef002518bb85385bbcaaa,DOE_PV,,Yaskawa Solectria Solar,US,published_network_name
+USPVORG:47ed6a14bfbd2c332d1eb8a6,DOE_PV,,Welser Profiles (Origami),US,published_network_name
+USPVORG:b4fad83b23a8508c20942d0e,DOE_PV,,Unimacts Solar Manufacturing (Origami),US,published_network_name
+USPVORG:5a3dd38aadc04f585637b169,DOE_PV,,Tesla,US,published_network_name
+USPVORG:7f9d48cffbbcf3a0cf1643ac,DOE_PV,,Solarlink,US,published_network_name
+USPVORG:4b822cbc54f9fad9826ccff8,DOE_PV,,Staubli,US,published_network_name
+USPVORG:66ca39679552285d150e962e,DOE_PV,,American Steel and Aluminum,US,published_network_name
+USPVORG:4cc47bf8e09f964260121581,DOE_PV,,Novagard,US,published_network_name
+USPVORG:f16e27ee9256cfd7bc8f1f2a,DOE_PV,,US Modules,US,published_network_name
+USPVORG:777b53f6afc40636cdf872c1,DOE_PV,,Solx Energy,US,published_network_name
+USPVORG:2430579fd9edb0783c23c2d5,DOE_PV,,CEP (SMA Solar),US,published_network_name
+USPVORG:c7299a0954c56dea50b6cb04,DOE_PV,,Stewart Glass,US,published_network_name
+USPVORG:3e6af72129bf50b9757f6813,DOE_PV,,Translucent Solar,US,published_network_name
+USPVORG:8b3cb66dcc241c5ebb374fb0,DOE_PV,,Tandem PV,US,published_network_name
+USPVORG:830304206bd86c444310b661,DOE_PV,,Fortified Solar,US,published_network_name
+USPVORG:5c49b5d2e124d8084e09e79f,DOE_PV,,TerrePower,US,published_network_name

@@ -1,0 +1,347 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+EIA820O:486772bb5b80013646e2a6f5,EIA820,,Age Refining & Marketing,US,normalized_reporting_company
+EIA820O:6f21c6714f62e8f86c2fbf8b,EIA820,,Amerada Hess Corp.,US,normalized_reporting_company
+EIA820O:b9b5bf4c9dc4a817eef5d690,EIA820,,Amoco Oil Co.,US,normalized_reporting_company
+EIA820O:1b9a2201244ac386e187b8ad,EIA820,,Arco Alaska Inc.,US,normalized_reporting_company
+EIA820O:81a719c928ad3206546c6400,EIA820,,Arco Products Co.,US,normalized_reporting_company
+EIA820O:62196cd17d382f72ecd3afb2,EIA820,,Ashland Oil Inc.,US,normalized_reporting_company
+EIA820O:958cc1566d9709931b17ebd3,EIA820,,BHP Petroleum Americas Refining Inc.,US,normalized_reporting_company
+EIA820O:55f17e1b37af127a4a2300ba,EIA820,,BP Oil Corp.,US,normalized_reporting_company
+EIA820O:195c2a11eb023991e637d7fb,EIA820,,Barrett Refining Corp.,US,normalized_reporting_company
+EIA820O:1ba511377a62f90a72b67893,EIA820,,Bayway Refining Co.,US,normalized_reporting_company
+EIA820O:1f2ab574c2e5c0e57c542f14,EIA820,,Berry Petroleum Co.,US,normalized_reporting_company
+EIA820O:84489bf9f2a3281e090d67e4,EIA820,,BIG WEST OIL CO,US,normalized_reporting_company
+EIA820O:52a253962754653d8c898710,EIA820,,Bloomfield Refining Co.,US,normalized_reporting_company
+EIA820O:f982d9e0a707dd1be7f6a64f,EIA820,,CALCASIEU REFINING CO,US,normalized_reporting_company
+EIA820O:b52cddc3c398175124ba65fa,EIA820,,Calumet Lubricants Co. L.P.,US,normalized_reporting_company
+EIA820O:fdcd7d27e7933bde0e47151a,EIA820,,Canal Refining Co.,US,normalized_reporting_company
+EIA820O:58b2ff93ef7afbb9a88813f3,EIA820,,Caribbean Petroleum Corp.,PR,normalized_reporting_company
+EIA820O:99259411a9fae81d80fc0987,EIA820,,Cenex,US,normalized_reporting_company
+EIA820O:5333c8ed64d6ffd9d1f42aaf,EIA820,,Chemoil Refining Corp.,US,normalized_reporting_company
+EIA820O:21b24570786f27f834acaebc,EIA820,,Chevron U.S.A. Inc.,US,normalized_reporting_company
+EIA820O:c78efd8bc8d8defc963cd072,EIA820,,CITGO ASPHALT REFINING CO,US,normalized_reporting_company
+EIA820O:73bb145aae00e91231e424c5,EIA820,,CITGO PETROLEUM CORP,US,normalized_reporting_company
+EIA820O:e13820d4697498275b91906b,EIA820,,CITGO REFINING & CHEMICAL INC,US,normalized_reporting_company
+EIA820O:b8a081c6533441e6a72fe024,EIA820,,Clark Oil & Refining Corp,US,normalized_reporting_company
+EIA820O:e109179ef937d565d47f40f8,EIA820,,Coastal Eagle Point Oil Co.,US,normalized_reporting_company
+EIA820O:5dacb1972ddc8bc28555043d,EIA820,,Coastal Mobile Refining Co.,US,normalized_reporting_company
+EIA820O:e712489d5ab1aaabc8054d07,EIA820,,Coastal Refining & Marketing Inc.,US,normalized_reporting_company
+EIA820O:31f3c2030ebdcfa8fb4bc125,EIA820,,COLORADO REFINING CO,US,normalized_reporting_company
+EIA820O:0015c75c2ccb83d2198e756d,EIA820,,Conoco Inc.,US,normalized_reporting_company
+EIA820O:47c1d53a04668c17ca9e753e,EIA820,,COUNTRYMARK COOPERATIVE INC,US,normalized_reporting_company
+EIA820O:77dc56aa78a5983757c3ffa0,EIA820,,Cross Oil & Refining Co. Inc.,US,normalized_reporting_company
+EIA820O:2c79540e86b5323301e70c8e,EIA820,,CROWN CENTRAL PETROLEUM CORP,US,normalized_reporting_company
+EIA820O:e1c2fd91298814d0177b3982,EIA820,,Crysen Refining Inc.,US,normalized_reporting_company
+EIA820O:732cc61ad40b6250e8b47260,EIA820,,Cyril Petrochemical Corp.,US,normalized_reporting_company
+EIA820O:1e77d36dc55b57f3da493a18,EIA820,,Deer Park Refg Ltd Partnership,US,normalized_reporting_company
+EIA820O:da7d55ee7b2bb7f499eace24,EIA820,,Diamond Shamrock Refining & Marketing Co.,US,normalized_reporting_company
+EIA820O:ce27b03ef56e7ea2a6abd7de,EIA820,,Dubach Gas Co.,US,normalized_reporting_company
+EIA820O:4d7bb23e35d48cc1575b7897,EIA820,,Ergon Inc.,US,normalized_reporting_company
+EIA820O:50dd51add184e088cd73a494,EIA820,,Exxon Co. U.S.A.,US,normalized_reporting_company
+EIA820O:e8b754a55591feb56f119437,EIA820,,Farmland Industries Inc.,US,normalized_reporting_company
+EIA820O:e4592d37f0cadef737c8ed8a,EIA820,,Fina Oil & Chemical Co.,US,normalized_reporting_company
+EIA820O:85a7367979e38460e9046f30,EIA820,,Frontier Refining Co.,US,normalized_reporting_company
+EIA820O:b494c89fe6c783113355ba25,EIA820,,GIANT REFINING CO,US,normalized_reporting_company
+EIA820O:70f225530bdce112d1ecfdbc,EIA820,,Gold Line Refining Ltd.,US,normalized_reporting_company
+EIA820O:3c448ee507f73d8ce080f0a1,EIA820,,Howell Hydrocarbons & Chemical Inc.,US,normalized_reporting_company
+EIA820O:eeb6e16db643e709e267056b,EIA820,,HUNT REFINING CO,US,normalized_reporting_company
+EIA820O:61ab9bf94b68f4d401fc21b5,EIA820,,Huntway Refining Co.,US,normalized_reporting_company
+EIA820O:aead541f4b10f5c936f39969,EIA820,,Indian Refining,US,normalized_reporting_company
+EIA820O:49a687647653a2f0405b654f,EIA820,,"Intermountain Refining Co., Inc.",US,normalized_reporting_company
+EIA820O:8011bb0e93e286df693cc07c,EIA820,,KERN OIL & REFINING CO,US,normalized_reporting_company
+EIA820O:fbf0e8e04640715caae12c2b,EIA820,,Kerr-McGee Refining Corp.,US,normalized_reporting_company
+EIA820O:26ad64942b3245ccb5584818,EIA820,,Koch Refining Co.,US,normalized_reporting_company
+EIA820O:34a421254a46b7ff561472e8,EIA820,,"LL&E Petroleum Marketing, Inc.",US,normalized_reporting_company
+EIA820O:3927d7aedb9500fdbd29253f,EIA820,,LA GLORIA OIL & GAS CO,US,normalized_reporting_company
+EIA820O:1aa5a978ddea9b6a11fecd97,EIA820,,Laketon Refining Corp.,US,normalized_reporting_company
+EIA820O:438430a8950b11f520591b15,EIA820,,Landmark Petroleum Inc.,US,normalized_reporting_company
+EIA820O:e974d7023e026074e9620d95,EIA820,,LION OIL CO,US,normalized_reporting_company
+EIA820O:b608116f64657a8dc4e7c8da,EIA820,,LITTLE AMERICA REFINING CO,US,normalized_reporting_company
+EIA820O:9ce5921cbd5520bc9822bdc3,EIA820,,LUNDAY THAGARD CO,US,normalized_reporting_company
+EIA820O:6ff7cfc58c3f376101093fbc,EIA820,,LYONDELL CITGO REFINING CO LTD,US,normalized_reporting_company
+EIA820O:c9935139d4ab0b6ee7019533,EIA820,,Mapco Petroleum Inc.,US,normalized_reporting_company
+EIA820O:fb1dc72e807fe17ffaa0e443,EIA820,,Marathon Oil Co.,US,normalized_reporting_company
+EIA820O:1435b354c581772b31c3484d,EIA820,,Mobil Oil Corp.,US,normalized_reporting_company
+EIA820O:5296b5dc48d58d10726cbbf2,EIA820,,MONTANA REFINING CO,US,normalized_reporting_company
+EIA820O:2c5f50ba504a0bc13d9e7d5e,EIA820,,Murphy Oil U.S.A. Inc.,US,normalized_reporting_company
+EIA820O:2c8002c0820e939ee51249d2,EIA820,,National Cooperative Refinery Assoc.,US,normalized_reporting_company
+EIA820O:bf15069548c5a83fb59d4106,EIA820,,NAVAJO REFINING CO,US,normalized_reporting_company
+EIA820O:592a7b8d059de8c30fc1c9fd,EIA820,,Pacific Refining Co.,US,normalized_reporting_company
+EIA820O:a278ef5035ef758c1c6d6575,EIA820,,PARAMOUNT PETROLEUM CORP,US,normalized_reporting_company
+EIA820O:ac0bf8b1f1fd3e76c9fb6829,EIA820,,Peerless Oil & Chemical,PR,normalized_reporting_company
+EIA820O:087d21afcff64851a200836d,EIA820,,Pennzoil Producing Co.,US,normalized_reporting_company
+EIA820O:90619a7d6a477341b0b755af,EIA820,,Petro Source Refining Partners,US,normalized_reporting_company
+EIA820O:d56c16cee1ad5796569821e0,EIA820,,PETRO STAR INC,US,normalized_reporting_company
+EIA820O:e9bc388e1dc420fbb25bba5d,EIA820,,Petroleum Fuel & Terminal,US,normalized_reporting_company
+EIA820O:a7327c874d85941381ce8b7e,EIA820,,Petrolite Corp.,US,normalized_reporting_company
+EIA820O:cd0febd95e0aaea6cdd93e8c,EIA820,,Petrowax Pennsylvania Inc.,US,normalized_reporting_company
+EIA820O:b7004724412f1bb85fcd220a,EIA820,,Phibro Energy U.S.A. Inc.,US,normalized_reporting_company
+EIA820O:15a6862f3227eca23c1d1bb2,EIA820,,Phillips 66 Co.,US,normalized_reporting_company
+EIA820O:bbdf3ae7a441289593c8208a,EIA820,,Phillips Puerto Rico Core Inc.,PR,normalized_reporting_company
+EIA820O:268ddd620535a9f85d0380ce,EIA820,,PLACID REFINING CO,US,normalized_reporting_company
+EIA820O:9f7787a314ffb75814155dcf,EIA820,,Powerine Oil Co.,US,normalized_reporting_company
+EIA820O:b8a4db6ba05de076af512d1e,EIA820,,Pride Refining Inc.,US,normalized_reporting_company
+EIA820O:312e15e403f2e058b1dc051e,EIA820,,Quaker State Corp.,US,normalized_reporting_company
+EIA820O:bc9540fc3486f14a648b6be8,EIA820,,SAN JOAQUIN REFINING CO INC,US,normalized_reporting_company
+EIA820O:cc9a18875d67cde2d9865371,EIA820,,Shell Oil Co.,US,normalized_reporting_company
+EIA820O:d03e94e9bac55989eb9866c7,EIA820,,SINCLAIR OIL CORP,US,normalized_reporting_company
+EIA820O:2d7a8c6105570a1ec8b208c5,EIA820,,SOMERSET REFINERY INC,US,normalized_reporting_company
+EIA820O:1ed90c456c11d3f20d8aad09,EIA820,,Sound Refining Inc.,US,normalized_reporting_company
+EIA820O:7e851a785314847be328e20a,EIA820,,SOUTH HAMPTON REFINING CO,US,normalized_reporting_company
+EIA820O:c30be92535f562b31392f558,EIA820,,Southland Oil Co.,US,normalized_reporting_company
+EIA820O:e247f6b77996c0c371b28c17,EIA820,,Southwestern Refining Co. Inc.,US,normalized_reporting_company
+EIA820O:7c01323f52fafb2b4e0f9c50,EIA820,,St. Rose Refining Inc.,US,normalized_reporting_company
+EIA820O:eb949aec25b74d5469f5b5bd,EIA820,,Star Enterprise,US,normalized_reporting_company
+EIA820O:049e8707ed7e880a0d9801ef,EIA820,,Sun Co Inc.,US,normalized_reporting_company
+EIA820O:ce5429afd534b09e73a62af8,EIA820,,Sun Refining & Marketing,US,normalized_reporting_company
+EIA820O:682ba6b7c16ec300f1b1fcfb,EIA820,,Sunbelt Refining Co.,US,normalized_reporting_company
+EIA820O:5235b3636338b3cd164b98d1,EIA820,,Sunland Refining Corp.,US,normalized_reporting_company
+EIA820O:6e7c17b14ac63c6c9f59af6d,EIA820,,TENBY INC,US,normalized_reporting_company
+EIA820O:56a5049ffb6edbc9f24f9373,EIA820,,TESORO PETROLEUM CORP,US,normalized_reporting_company
+EIA820O:8b59ace8aa6f9c35abbb0863,EIA820,,Texaco Refining & Marketing Inc.,US,normalized_reporting_company
+EIA820O:491f0d55b560188749a94d41,EIA820,,Tosco Northwest Co.,US,normalized_reporting_company
+EIA820O:589929310b4d3a5d0d529bb3,EIA820,,Tosco Refining Co.,US,normalized_reporting_company
+EIA820O:0e0a344ecd07241f596d9d61,EIA820,,Total Petroleum Inc.,US,normalized_reporting_company
+EIA820O:623ec01bafd3e07a89410a5e,EIA820,,Trifinery,US,normalized_reporting_company
+EIA820O:744bc8054abee213a5d4c8c4,EIA820,,U.S. Oil & Refining Co.,US,normalized_reporting_company
+EIA820O:c008abf27830c0fc8a750765,EIA820,,Ultramar Inc.,US,normalized_reporting_company
+EIA820O:5ae358ca01d986c284b77c62,EIA820,,UNITED REFINING CO,US,normalized_reporting_company
+EIA820O:c232055b8004e4e7aa266ee6,EIA820,,Uno-Ven Co.,US,normalized_reporting_company
+EIA820O:fa1a7306b8b1569d96a8cd3c,EIA820,,Unocal Corp.,US,normalized_reporting_company
+EIA820O:fd290d81b02f0c48d5d01eca,EIA820,,Valero Refining Co.,US,normalized_reporting_company
+EIA820O:5c50a9b938764fb4ca7ae32d,EIA820,,Witco Corp.,US,normalized_reporting_company
+EIA820O:f185b40f9383f2914786ae4f,EIA820,,WYOMING REFINING CO,US,normalized_reporting_company
+EIA820O:62d63756cd503437bed0aa69,EIA820,,Young Refining Corp.,US,normalized_reporting_company
+EIA820O:1b38165d11deddb765ed42d3,EIA820,,Arcadia Refining,US,normalized_reporting_company
+EIA820O:3f5e833349581e9f20e907eb,EIA820,,Astor Corp/Petrowax Refining Division,US,normalized_reporting_company
+EIA820O:e7bf6d72ab549240c106d089,EIA820,,Clark Refining & Marketing,US,normalized_reporting_company
+EIA820O:cf1e0d7c62b7dc3396651566,EIA820,,ERGON REFINING INC,US,normalized_reporting_company
+EIA820O:f9e01bfb73f14f6b9edb12a2,EIA820,,Lunday Thagard,US,normalized_reporting_company
+EIA820O:bc414e7be8b0194eab7b0bfd,EIA820,,Neste Trifinery Petro Serve,US,normalized_reporting_company
+EIA820O:b972e517428684662a7fa83b,EIA820,,Santa Maria Refining Co.,US,normalized_reporting_company
+EIA820O:39df39fbe062d9a4040cdbb7,EIA820,,Transamerican Refining Co,US,normalized_reporting_company
+EIA820O:1bb6c418393555d292fc66c7,EIA820,,Ultramar Refining,US,normalized_reporting_company
+EIA820O:ba8cbd74c305a4d1e14d93e1,EIA820,,Basis Petroleum Inc.,US,normalized_reporting_company
+EIA820O:c19607e75352b5478271882a,EIA820,,Clark Refining and Marketing,US,normalized_reporting_company
+EIA820O:0a7b766234a7d7d5716b46fd,EIA820,,Frontier Refining,US,normalized_reporting_company
+EIA820O:e41b71f7e99260eb2ece79ef,EIA820,,GIANT INDUSTRIES INC,US,normalized_reporting_company
+EIA820O:443136d478706cf515f17866,EIA820,,Shell Chemical,US,normalized_reporting_company
+EIA820O:92924701963638e960c872b7,EIA820,,WYNNEWOOD REFINING CO,US,normalized_reporting_company
+EIA820O:df4c6bff227fb56796d9c9ec,EIA820,,AMERICAN REFINING GROUP INC,US,normalized_reporting_company
+EIA820O:8b6c05a37614a254b9dc8f8e,EIA820,,BP Amoco PLC,US,normalized_reporting_company
+EIA820O:deb331041036bc1b65e862f9,EIA820,,C & H Refy Inc.,US,normalized_reporting_company
+EIA820O:486c0d9cb636e5c9f1755579,EIA820,,CALUMET LUBRICANTS CO LP,US,normalized_reporting_company
+EIA820O:941c58e3026b5bb29ea3ac21,EIA820,,CENEX HARVEST STATES COOP,US,normalized_reporting_company
+EIA820O:be327d220e0ef6a8b17c308e,EIA820,,CHALMETTE REFINING LLC,US,normalized_reporting_company
+EIA820O:7a5b69135f660260c8af733e,EIA820,,Equilon Enterprises LLC,US,normalized_reporting_company
+EIA820O:6dc4be58bce30cd9f008dd42,EIA820,,ERGON WEST VIRGINIA INC,US,normalized_reporting_company
+EIA820O:5fa27014aa9f4d016c6920a5,EIA820,,FORELAND REFINING CORP,US,normalized_reporting_company
+EIA820O:6cfa52567399778bdb20c596,EIA820,,Golden Bear Oil Specialties,US,normalized_reporting_company
+EIA820O:4b6ea29715848f12323463de,EIA820,,Hovensa LLC,VI,normalized_reporting_company
+EIA820O:b0e8d12fe3ffb9353f639f68,EIA820,,Inland Refining Inc.,US,normalized_reporting_company
+EIA820O:0eba09fbb45c9e4d66b5d14f,EIA820,,Marathon Ashland Petro LLC,US,normalized_reporting_company
+EIA820O:efb3f62d43ef8096f7a34b43,EIA820,,Motiva Enterprises LLC,US,normalized_reporting_company
+EIA820O:1cd9f14c00a00882b26fad54,EIA820,,Orion Refining Corp.,US,normalized_reporting_company
+EIA820O:e985f43e0f1ef3c19e784703,EIA820,,PDV Midwest Refining LLC,US,normalized_reporting_company
+EIA820O:5356bc628891296b3f0edde9,EIA820,,Pennzoil - Quaker State Corp.,US,normalized_reporting_company
+EIA820O:42b249170ea6a376e67bdfc4,EIA820,,SILVER EAGLE REFINING,US,normalized_reporting_company
+EIA820O:553871234af596a2b74edebf,EIA820,,Specified Fuels & Chemls LLC,US,normalized_reporting_company
+EIA820O:6f4b31bfc99e38788b1c3035,EIA820,,TPI Petroleum Inc.,US,normalized_reporting_company
+EIA820O:31a20fb5d3258aed393a9d00,EIA820,,TESORO HAWAII CORP,US,normalized_reporting_company
+EIA820O:bfe9e9b4ada21b3c0e6b07ed,EIA820,,Tesoro Northwest Co.,US,normalized_reporting_company
+EIA820O:9275fab4df9155621f3c6e99,EIA820,,Williams Alaska Petro Inc.,US,normalized_reporting_company
+EIA820O:e23349973397806b459931ef,EIA820,,Williams Refining LLC,US,normalized_reporting_company
+EIA820O:97af0937c789747218ff83b4,EIA820,,Cooperative Rfng LLC,US,normalized_reporting_company
+EIA820O:adbaac94810bbedd0c43762d,EIA820,,Deer Park Refg Ltd Ptnrshp,US,normalized_reporting_company
+EIA820O:bcf83e4f60c5b8ee4e2afddb,EIA820,,ExxonMobil Refg & Supply Co,US,normalized_reporting_company
+EIA820O:51411de2189edecfc516dae7,EIA820,,Frontier El Dorado Refg Co.,US,normalized_reporting_company
+EIA820O:a7be50ede19680276b8028d4,EIA820,,Frontier Refg Inc.,US,normalized_reporting_company
+EIA820O:13fb883792a63a3fd75ca9b3,EIA820,,Greka Energy,US,normalized_reporting_company
+EIA820O:88cafe61217877889713b5d5,EIA820,,Koch Petroleum Group Inc.,US,normalized_reporting_company
+EIA820O:0bb1596ff597501acaa1a4d7,EIA820,,Alon USA LP,US,normalized_reporting_company
+EIA820O:de0690ab43aed795947e1e8b,EIA820,,Atlantic Richfield Co.,US,normalized_reporting_company
+EIA820O:fc9fcee781f52eae9baa845f,EIA820,,Atofina Petrochemicals Inc.,US,normalized_reporting_company
+EIA820O:35ca91bd818efaf97081e6af,EIA820,,Haltermann Products,US,normalized_reporting_company
+EIA820O:954613b617165cd83ee956df,EIA820,,NCRA,US,normalized_reporting_company
+EIA820O:c67c2b84348d146feae151de,EIA820,,"Phillips Alaska, Inc.",US,normalized_reporting_company
+EIA820O:733711260cc2190db17dabc2,EIA820,,Premcor Refg Group Inc,US,normalized_reporting_company
+EIA820O:8dc975ace411557805f60e86,EIA820,,Tosco Petro Co.,US,normalized_reporting_company
+EIA820O:e2db981c0eb10d0e69327b65,EIA820,,American International Rfy Inc,US,normalized_reporting_company
+EIA820O:f106a309d9c1fa33c95d6e13,EIA820,,BP Expl (Alaska) Inc,US,normalized_reporting_company
+EIA820O:550759bbe47a34cdc8d0f87b,EIA820,,BP PRODUCTS NORTH AMERICA INC,US,normalized_reporting_company
+EIA820O:4bad4ae2701accc2e9220ed6,EIA820,,BP West Coast Products LLC,US,normalized_reporting_company
+EIA820O:fbdf8193a79a9c8dad151e57,EIA820,,Chevron Phillips Chem PR Core,PR,normalized_reporting_company
+EIA820O:df86bcfd638b6487b0b1a470,EIA820,,Coastal Mobile Refg Co.,US,normalized_reporting_company
+EIA820O:1b3ff819125d83e98510a226,EIA820,,Colorado Refg Co.,US,normalized_reporting_company
+EIA820O:c57286d1b2636a74c58a5591,EIA820,,"Cross Oil Refining and Mktg, Inc.",US,normalized_reporting_company
+EIA820O:b91bd462708947e783565f80,EIA820,,Diamond Shamrock Refg & Mktg,US,normalized_reporting_company
+EIA820O:94c289d858725b5500adbef2,EIA820,,Edgington Oil Co.,US,normalized_reporting_company
+EIA820O:9adc524803f1543290195d56,EIA820,,FLINT HILLS RESOURCES LP,US,normalized_reporting_company
+EIA820O:4e3d1b1d76857306fee30aa8,EIA820,,FRONTIER REFINING & MARKETING INC,US,normalized_reporting_company
+EIA820O:ba7d23bfd6a20505cea3ab30,EIA820,,SHELL CHEM YABUCOA INC,PR,normalized_reporting_company
+EIA820O:61457f8c83bfbcb43405579f,EIA820,,Shell Chemical LP,US,normalized_reporting_company
+EIA820O:5f44b27de14c3de3c959c4b7,EIA820,,SUNOCO INC,US,normalized_reporting_company
+EIA820O:a7089048a9c38d3b8d7aab00,EIA820,,SUNOCO INC (R&M),US,normalized_reporting_company
+EIA820O:3d155bd9cc3af8034452903c,EIA820,,TPI Petro Inc.,US,normalized_reporting_company
+EIA820O:b78825edc12cbc111fe65c6c,EIA820,,Tesoro West Coast,US,normalized_reporting_company
+EIA820O:4dbc389900b2e85f53129682,EIA820,,Tricor Refining LLC,US,normalized_reporting_company
+EIA820O:690f3c66d28e6c2a1b638db3,EIA820,,Trigeant LTD,US,normalized_reporting_company
+EIA820O:d5fd7b8e35824bbfe37b15cd,EIA820,,VALERO REFINING CO CALIFORNIA,US,normalized_reporting_company
+EIA820O:80f8e0473704e5ef3d4c32f4,EIA820,,VALERO REFINING CO LOUISIANA,US,normalized_reporting_company
+EIA820O:51001c8b629c2791c10b522b,EIA820,,VALERO REFINING CO NEW JERSEY,US,normalized_reporting_company
+EIA820O:53352b04c5876f158e6ec1bd,EIA820,,VALERO REFINING CO TEXAS,US,normalized_reporting_company
+EIA820O:7c44448f94cff5a799f52c24,EIA820,,AGE REFINING INC,US,normalized_reporting_company
+EIA820O:1dd96fab20f4ea09e7c07463,EIA820,,Crown Central Petro Corp,US,normalized_reporting_company
+EIA820O:f52030048c0dfa0df901d912,EIA820,,Giant Yorktown Refg,US,normalized_reporting_company
+EIA820O:f311dbdc2bc278b77b1d0995,EIA820,,Shell Chem LP,US,normalized_reporting_company
+EIA820O:db0b24c32fd79023b155b3ea,EIA820,,Shell Oil Products US,US,normalized_reporting_company
+EIA820O:c98951298baae49901281074,EIA820,,Tesoro Refg & Mktg Co,US,normalized_reporting_company
+EIA820O:9283f5e77d131fdfdeb75481,EIA820,,CONOCOPHILLIPS,US,normalized_reporting_company
+EIA820O:04de78218ce4b74053f688c5,EIA820,,HOLLY CORP REFINING & MARKETING,US,normalized_reporting_company
+EIA820O:ed5b44edfa19b951ce69fb23,EIA820,,HUNT SOUTHLAND REFINING COMPANY,US,normalized_reporting_company
+EIA820O:e91da2bbabea7a8b41a6d505,EIA820,,PREMCOR REFINING GROUP INC,US,normalized_reporting_company
+EIA820O:7fdcbb7c0cb5a27c113c8f68,EIA820,,SUNCOR ENERGY (USA) INC,US,normalized_reporting_company
+EIA820O:ba045ceb44004e19e7aa7d27,EIA820,,TRIGEANT EP LTD,US,normalized_reporting_company
+EIA820O:06e1556d17be6b24d5f60f09,EIA820,,VALERO ENERGY CORPORATION,US,normalized_reporting_company
+EIA820O:99fa2aa289f6af23c4196835,EIA820,,VALERO SAINT CHARLES REFINERY,US,normalized_reporting_company
+EIA820O:c8493a9f078bdc95f45652e1,EIA820,,WESTERN REFINING COMPANY LP,US,normalized_reporting_company
+EIA820O:b4db8a599a64732f1f5fcc9e,EIA820,,BP EXPLORATION ALASKA INC,US,normalized_reporting_company
+EIA820O:169ca7923c9ba15e73bd1469,EIA820,,CALUMET SHREVEPORT LLC,US,normalized_reporting_company
+EIA820O:a5ab50505cb6a60ca1d93e1a,EIA820,,CHEVRON USA INC,US,normalized_reporting_company
+EIA820O:dc788a8e34742357ca4680d4,EIA820,,COFFEYVILLE RESOURCES REFINING & MKG,US,normalized_reporting_company
+EIA820O:04f1a034874d703f4f3f3c23,EIA820,,CONOCOPHILLIPS ALASKA INC,US,normalized_reporting_company
+EIA820O:224acfdd5a79e8fb4a0e177c,EIA820,,CROSS OIL REFINING & MARKETING INC,US,normalized_reporting_company
+EIA820O:ce4b62489c354cbe168362f0,EIA820,,DEER PARK REFINING LTD PARTNERSHIP,US,normalized_reporting_company
+EIA820O:4b901b38bd08229a1d0aebb5,EIA820,,DOW HALTERMANN PRODUCTS,US,normalized_reporting_company
+EIA820O:69f1bfb4a21a0cbe48bc65ac,EIA820,,EDGINGTON OIL CO INC,US,normalized_reporting_company
+EIA820O:bb917536a2a92d4b055ac0d3,EIA820,,EXXONMOBIL REFINING & SUPPLY CO,US,normalized_reporting_company
+EIA820O:b2eb563cd68d040c3f5fa2d0,EIA820,,FLINT HILLS RESOURCES ALASKA LLC,US,normalized_reporting_company
+EIA820O:006c6d68e1884a5361bba8cc,EIA820,,FRONTIER REFINING INC,US,normalized_reporting_company
+EIA820O:ba2b9cf60021a57ab0f5c9cc,EIA820,,GIANT YORKTOWN REFINING,US,normalized_reporting_company
+EIA820O:aaa639cef6291eb5eed7f8d3,EIA820,,HUNT SOUTHLAND REFINING CO,US,normalized_reporting_company
+EIA820O:359629d0f274ef10f8f4ea95,EIA820,,MARATHON ASHLAND PETROLEUM LLC,US,normalized_reporting_company
+EIA820O:d36741980bff03be4008fa8d,EIA820,,MURPHY OIL USA INC,US,normalized_reporting_company
+EIA820O:194a336eeb82ec881414e964,EIA820,,TESORO REFINING & MARKETING CO,US,normalized_reporting_company
+EIA820O:3162560d85cf516d22cfc963,EIA820,,TOTAL PETROCHEMICALS INC,US,normalized_reporting_company
+EIA820O:13e75fa76752f9e0ff1bd069,EIA820,,US OIL & REFINING CO,US,normalized_reporting_company
+EIA820O:249794bff4336337345f42fd,EIA820,,ALON USA ENERGY INC,US,normalized_reporting_company
+EIA820O:dcc0aa0d09cec698a37f7c70,EIA820,,BIG WEST OF CALIFORNIA,US,normalized_reporting_company
+EIA820O:b924fa8563eb293f551bef56,EIA820,,COFFEYVILLE RESOURCES LLC,US,normalized_reporting_company
+EIA820O:c731882328cbd97f8a73daa2,EIA820,,CONOCOPHILLIPS COMPANY,US,normalized_reporting_company
+EIA820O:eb7b9f736ed399f5efc09314,EIA820,,DELEK REFINING LTD,US,normalized_reporting_company
+EIA820O:7a7762c2f599dd079231dabc,EIA820,,FRONTIER EL DORADO REFINING CO,US,normalized_reporting_company
+EIA820O:75aa914c6bbdd7fdaf69b118,EIA820,,GOODWAY REFINING LLC,US,normalized_reporting_company
+EIA820O:9fd962d7bb2002a359a99f6a,EIA820,,GULF ATLANTIC OPERATIONS LLC,US,normalized_reporting_company
+EIA820O:487a08dc862f1a48f3e59b52,EIA820,,HESS CORPORATION,US,normalized_reporting_company
+EIA820O:80f23797d105b847acf2f221,EIA820,,MARATHON PETROLEUM CO LLC,US,normalized_reporting_company
+EIA820O:8d59ba35edd09bf6b7bab375,EIA820,,PARAMOUNT PETROLEUM CORPORATION,US,normalized_reporting_company
+EIA820O:3d5f455742f785e269d327eb,EIA820,,PASADENA REFINING SYSTEMS INC,US,normalized_reporting_company
+EIA820O:1d08ef8c50ea34a412eb9ad9,EIA820,,PELICAN REFINING COMPANY LLC,US,normalized_reporting_company
+EIA820O:d3793de14802b71eb9baf766,EIA820,,SOUTH HAMPTON RESOURCES INC,US,normalized_reporting_company
+EIA820O:362be8e366f3e0ea71ef4af4,EIA820,,VALERO REFINING CO OKLAHOMA,US,normalized_reporting_company
+EIA820O:33367a400767f7680708c554,EIA820,,VALERO REFINING NEW ORLEANS LLC,US,normalized_reporting_company
+EIA820O:323fd4031cba0e11816ede6b,EIA820,,EXCEL PARALUBES,US,normalized_reporting_company
+EIA820O:5729fca3bf8d46952b0430ef,EIA820,,HOUSTON REFINING LP,US,normalized_reporting_company
+EIA820O:b2dd10bfa9628073d9318ebe,EIA820,,TESORO ALASKA PETROLEUM CO,US,normalized_reporting_company
+EIA820O:710ce6cf4d1dec3eba01a624,EIA820,,WRB REFINING LLC,US,normalized_reporting_company
+EIA820O:1ed1c2ffbd78f1fc6fa21212,EIA820,,COFFEYVILLE RESOURCES RFG & MKTG LLC,US,normalized_reporting_company
+EIA820O:c05d0a3d746cee6815468d6b,EIA820,,EQUISTAR CHEMICALS LP,US,normalized_reporting_company
+EIA820O:39799bbb8e7689269b3c9f45,EIA820,,LIMA REFINING COMPANY,US,normalized_reporting_company
+EIA820O:591d8e22cfdec592e2259181,EIA820,,VALERO REFINING CO TEXAS LP,US,normalized_reporting_company
+EIA820O:37a1da1ea8e94c67959bf40c,EIA820,,VENTURA REFINING & TRANSMISSION LLC,US,normalized_reporting_company
+EIA820O:5f68897c93625fe210eed017,EIA820,,WESTERN REFINING SOUTHWEST INC,US,normalized_reporting_company
+EIA820O:bfed9f115f8ffa0e11cda8e8,EIA820,,WESTERN REFINING YORKTOWN INC,US,normalized_reporting_company
+EIA820O:87d38a1f4aa6fe2376b0d628,EIA820,,ALON REFINING KROTZ SPRINGS INC,US,normalized_reporting_company
+EIA820O:b083a55f566f959ca863809c,EIA820,,BELVIEU ENVIRONMENTAL FUELS,US,normalized_reporting_company
+EIA820O:d3c1fd387cb8b33da8078705,EIA820,,BP-HUSKY REFINING LLC,US,normalized_reporting_company
+EIA820O:5feea2b3da9cf3832dfbb7ca,EIA820,,NORTHCUT REFINING LLC,US,normalized_reporting_company
+EIA820O:0b75bfb361d45a3a0fe8aa83,EIA820,,NUSTAR ASPHALT REFINING LLC,US,normalized_reporting_company
+EIA820O:b1b13f155b8d2025c08ee3d7,EIA820,,SINCLAIR TULSA REFINING CO,US,normalized_reporting_company
+EIA820O:bf740a8f330397cc42eee855,EIA820,,SINCLAIR WYOMING REFINING CO,US,normalized_reporting_company
+EIA820O:66909de5057509567afa9cf3,EIA820,,SOMERSET ENERGY REFINING LLC,US,normalized_reporting_company
+EIA820O:75da0c5650093751284299b7,EIA820,,GARCO ENERGY LLC,US,normalized_reporting_company
+EIA820O:fc10b0f149205b6ed7b9f587,EIA820,,HOLLY REFINING & MARKETING CO,US,normalized_reporting_company
+EIA820O:9a16302acadb0d85a077445a,EIA820,,MARTIN MIDSTREAM PARTNERS LP,US,normalized_reporting_company
+EIA820O:ee779b6e27a9e867673d6fc7,EIA820,,ALON BAKERSFIELD OPERATING INC,US,normalized_reporting_company
+EIA820O:7923f8c9d83af12baf099529,EIA820,,DELAWARE CITY REFINING CO LLC,US,normalized_reporting_company
+EIA820O:dd04b4270ac85a9b3c8b6072,EIA820,,PAULSBORO REFINING CO LLC,US,normalized_reporting_company
+EIA820O:6b2dca744072da78e62f090f,EIA820,,ST PAUL PARK REFINING CO LLC,US,normalized_reporting_company
+EIA820O:48285a0ea31a6422cac5db17,EIA820,,COFFEYVILLE RESOURCES RFG & MKTG,US,normalized_reporting_company
+EIA820O:66d8150d4140f9a64461a54d,EIA820,,CONTINENTAL REFINING COMPANY LLC,US,normalized_reporting_company
+EIA820O:2cab42afd442378287263613,EIA820,,LAZARUS ENERGY LLC,US,normalized_reporting_company
+EIA820O:fd0e73c84902f45668b2db15,EIA820,,NAVAJO REFINING CO LLC,US,normalized_reporting_company
+EIA820O:39d783de6708acb777c3f574,EIA820,,NUSTAR REFINING LLC,US,normalized_reporting_company
+EIA820O:26b8d91b6d708f8b3bdf8b99,EIA820,,SANTA MARIA REFINING COMPANY,US,normalized_reporting_company
+EIA820O:2879acd9c35c496d1268a335,EIA820,,TOLEDO REFINING CO LLC,US,normalized_reporting_company
+EIA820O:042c13cd45ec956d041f1821,EIA820,,WRB REFINING LP,US,normalized_reporting_company
+EIA820O:c36f5960016d0f3ef4c44579,EIA820,,ANTELOPE REFINING LLC,US,normalized_reporting_company
+EIA820O:6385a9d5e679ceb062ecbd03,EIA820,,CALUMET LUBRICANTS CO,US,normalized_reporting_company
+EIA820O:112ba2f385528e86271d0a92,EIA820,,CALUMET MONTANA REFINING LLC,US,normalized_reporting_company
+EIA820O:753158bca3982ea55b9d615b,EIA820,,MONROE ENERGY LLC,US,normalized_reporting_company
+EIA820O:a489ea104b09790fe036f8aa,EIA820,,PHILADELPHIA ENERGY SOLUTIONS,US,normalized_reporting_company
+EIA820O:a428596087c2ef5510980615,EIA820,,PHILLIPS 66 COMPANY,US,normalized_reporting_company
+EIA820O:aacc2a9a4ad1cd3be435542b,EIA820,,TOTAL PETROCHEMICALS & REFINING USA,US,normalized_reporting_company
+EIA820O:4586c3d1bfde61040fffe13c,EIA820,,DAKOTA PRAIRIE REFINERY LLC,US,normalized_reporting_company
+EIA820O:ec98211f43732f94ef6c78b9,EIA820,,KINDER MORGAN ENERGY PARTNERS LP,US,normalized_reporting_company
+EIA820O:f754fe396c6c3b2462f6881a,EIA820,,MARATHON PETROLEUM CO LP,US,normalized_reporting_company
+EIA820O:0448de6a08df265065002cff,EIA820,,PAR PETROLEUM CORP,US,normalized_reporting_company
+EIA820O:d6442c4a52e2987053d1150c,EIA820,,AXEON SPECIALTY PRODUCTS LLC,US,normalized_reporting_company
+EIA820O:98d97461694572f9e409d334,EIA820,,DAKOTA PRAIRIE REFINING LLC,US,normalized_reporting_company
+EIA820O:2c27582dc6fb1e0c6a9cca88,EIA820,,KINDER MORGAN CRUDE & CONDENSATE,US,normalized_reporting_company
+EIA820O:cf56eed5d65303a894826d80,EIA820,,BUCKEYE TEXAS PROCESSING LLC,US,normalized_reporting_company
+EIA820O:423ef2f8bec4bab6b66b3099,EIA820,,CHS MCPHERSON REFINERY INC,US,normalized_reporting_company
+EIA820O:ce146aa3338d53194cffd914,EIA820,,HAWAII INDEPENDENT ENERGY LLC,US,normalized_reporting_company
+EIA820O:a1955faa12971338e823138e,EIA820,,HOLLYFRONTIER CHEYENNE REFINING LLC,US,normalized_reporting_company
+EIA820O:c1c73e10e80f1229bb2838f0,EIA820,,HOLLYFRONTIER EL DORADO REFINING LLC,US,normalized_reporting_company
+EIA820O:bda54cd85d275f7c943a664a,EIA820,,HOLLYFRONTIER NAVAJO REFINING LLC,US,normalized_reporting_company
+EIA820O:56cfdff1928a1e81cca6130e,EIA820,,HOLLYFRONTIER TULSA REFINING LLC,US,normalized_reporting_company
+EIA820O:b643e2dc996a63dd18ca1322,EIA820,,HOLLYFRONTIER WOODS CROSS REFINING LLC,US,normalized_reporting_company
+EIA820O:81621ae5a4221391b6c174b9,EIA820,,PETROMAX REFINING CO LLC,US,normalized_reporting_company
+EIA820O:3ada9937973c0f60f5bf9374,EIA820,,HERMES CONSOLIDATED LLC,US,normalized_reporting_company
+EIA820O:af8a84b6d0f3754b4e21fd8c,EIA820,,HOLLYFRONTIER WOODS CROSS REFINING L,US,normalized_reporting_company
+EIA820O:11bcbc4c2d5ea2e392c134b7,EIA820,,ISLAND ENERGY SERVICES DOWNSTREAM,US,normalized_reporting_company
+EIA820O:9ef409da5718e6813d55398a,EIA820,,MAGELLAN TERMINAL HOLDINGS LP,US,normalized_reporting_company
+EIA820O:7ee741c5cc49efb0c870a829,EIA820,,TORRANCE REFINING CO LLC,US,normalized_reporting_company
+EIA820O:46d12e539d4c0b9bab059f67,EIA820,,CALUMET SAN ANTONIO REFINING LLC,US,normalized_reporting_company
+EIA820O:99e973f35e9e13e24752c40b,EIA820,,DIAMOND SHAMROCK REFINING CO LP,US,normalized_reporting_company
+EIA820O:82c2ca38d6fb89b01c1a8348,EIA820,,PAR HAWAII REFINING LLC,US,normalized_reporting_company
+EIA820O:fca389414546bbd5fd18e35f,EIA820,,SUPERIOR REFINING COMPANY LLC,US,normalized_reporting_company
+EIA820O:bceadf671bb3606c9c4dd1e0,EIA820,,TESORO ALASKA COMPANY LLC,US,normalized_reporting_company
+EIA820O:4ad710ac4cf539f049479d9d,EIA820,,VALERO REF COMPANY TENNESSEE LLC,US,normalized_reporting_company
+EIA820O:54acee816b2bc9102d05dc33,EIA820,,VALERO REFINING - MERAUX LLC,US,normalized_reporting_company
+EIA820O:aee24eb335a4463d30aae007,EIA820,,CALUMET COTTON VALLEY REFINING LLC,US,normalized_reporting_company
+EIA820O:277253a7325c63308d30aa06,EIA820,,CALUMET PRINCETON REFINING LLC,US,normalized_reporting_company
+EIA820O:7cfb677a09a83572d64c8ac5,EIA820,,CALUMET SHREVEPORT REFINING LLC,US,normalized_reporting_company
+EIA820O:c7a76e8973efb4a33cf18a25,EIA820,,TARGA CHANNELVIEW LLC,US,normalized_reporting_company
+EIA820O:ceae78454bafeee0273d873d,EIA820,,LIMETREE BAY REFINING LLC,VI,normalized_reporting_company
+EIA820O:1d320a876e723b6d77654cf8,EIA820,,THE SAN ANTONIO REFINERY LLC,US,normalized_reporting_company
+EIA820O:fb065fe972d7962334ec1fea,EIA820,,CALIFORNIA ASPHALT PRODUCTION INC,US,normalized_reporting_company
+EIA820O:51ea647f4565e3e8aaec76e4,EIA820,,HARTREE CHANNELVIEW LLC,US,normalized_reporting_company
+EIA820O:23f322514466d3c4f6cfb4dc,EIA820,,HILCORP NORTH SLOPE LLC,US,normalized_reporting_company
+EIA820O:095d3088f193ecadd37a42aa,EIA820,,MARTINEZ REFINING CO LLC,US,normalized_reporting_company
+EIA820O:6b673882174b467d37abc839,EIA820,,COUNTRYMARK REFINING & LOGISTICS LLC,US,normalized_reporting_company
+EIA820O:f74fbf94ef0a32e77240d98e,EIA820,,HOLLYFRONTIER PUGET SOUND REFG LLC,US,normalized_reporting_company
+EIA820O:985b94ed4a3f6ec25b574f6c,EIA820,,MAGELLAN PROCESSING LP,US,normalized_reporting_company
+EIA820O:fecc251bf7613b7318baadc7,EIA820,,SINCLAIR CASPER REFINING COMPANY,US,normalized_reporting_company
+EIA820O:6c8e4520aeedeb33093c39cd,EIA820,,TALLEY ASPHALT PRODUCTS INC,US,normalized_reporting_company
+EIA820O:8da7a1119e36ea91d8b0d1cb,EIA820,,TEXAS INTERNATIONAL TERMINALS,US,normalized_reporting_company
+EIA820O:9b4c7d295a9e05c0c1df8049,EIA820,,TOTALENERGIES PETROCHEM & REFG USA,US,normalized_reporting_company
+EIA820O:b9df021e54e3764fe089c1e7,EIA820,,DEER PARK REFINING LP,US,normalized_reporting_company
+EIA820O:1600be6e5ba6c63cacca09ce,EIA820,,HF SINCLAIR CASPER REFINING COMPANY,US,normalized_reporting_company
+EIA820O:b02e26de787f3bd38b585b24,EIA820,,HF SINCLAIR EL DORADO REFINING LLC,US,normalized_reporting_company
+EIA820O:6b322f891f36e7c271779d4f,EIA820,,HF SINCLAIR NAVAJO REFINING LLC,US,normalized_reporting_company
+EIA820O:d15fd1bd4b37cc4b41b4671a,EIA820,,HF SINCLAIR PUGET SOUND REFG LLC,US,normalized_reporting_company
+EIA820O:cc48cdd6c028bf2035f27b9e,EIA820,,HF SINCLAIR TULSA REFINING LLC,US,normalized_reporting_company
+EIA820O:a90b002f86758d826cf2d234,EIA820,,HF SINCLAIR WOODS CROSS REFINING LLC,US,normalized_reporting_company
+EIA820O:3f84419ff042c6f1533ce428,EIA820,,HF SINCLAIR WYOMING REFINING CO,US,normalized_reporting_company
+EIA820O:b590a04f38c9621c27096753,EIA820,,VERTEX REFINING ALABAMA LLC,US,normalized_reporting_company
+EIA820O:65e2b0a8fb5bf413eafee1b0,EIA820,,CPI OPERATIONS LLC,US,normalized_reporting_company
+EIA820O:3d30efe251248477c68e8728,EIA820,,CVR REFINING CVL LLC,US,normalized_reporting_company
+EIA820O:ca4b6b43f83ffc9b036dded0,EIA820,,CVR REFINING WYN LLC,US,normalized_reporting_company
+EIA820O:bd279012f2b2cf9102528f32,EIA820,,ENTERPRISE PROD TEXAS OPERATING LLC,US,normalized_reporting_company
+EIA820O:b99932a2516bee4cbf9b67bf,EIA820,,HARTREE REFINING LLC,US,normalized_reporting_company
+EIA820O:658533b1af793979470e6b2b,EIA820,,OHIO REFINING COMPANY LLC,US,normalized_reporting_company
+EIA820O:c50eb4a6fed76d43fab2183a,EIA820,,PAR MONTANA LLC,US,normalized_reporting_company
+EIA820O:ad077dd50e25a6f6f473fc16,EIA820,,TARGA DOWNSTREAM LLC,US,normalized_reporting_company
+EIA820O:8240747dc12fa45d49f5bb65,EIA820,,TRECORA HYDROCARBONS LLC,US,normalized_reporting_company
+EIA820O:286d5133a77924d6f49efac2,EIA820,,PASADENA PERFORMANCE PRODUCTS LLC,US,normalized_reporting_company

@@ -1,0 +1,297 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+EIACH:2026T13p1r143,EIACH:2026T13p1r143,EIA_CH,2026T13p1r143,,Primary Energy Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r159,EIACH:2026T13p1r159,EIA_CH,2026T13p1r159,,GNC Energy Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r176,EIACH:2026T13p1r176,EIA_CH,2026T13p1r176,,Saint Mary's Refining Co,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r192,EIACH:2026T13p1r192,EIA_CH,2026T13p1r192,,Cibro Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r209,EIACH:2026T13p1r209,EIA_CH,2026T13p1r209,,Calumet Lubricants Co LP,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r225,EIACH:2026T13p1r225,EIA_CH,2026T13p1r225,,Young Refining Corp.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r242,EIACH:2026T13p1r242,EIA_CH,2026T13p1r242,,Sunoco Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r258,EIACH:2026T13p1r258,EIA_CH,2026T13p1r258,,Western Refining Yorktown Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r283,EIACH:2026T13p1r283,EIA_CH,2026T13p1r283,,Sunoco Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r299,EIACH:2026T13p1r299,EIA_CH,2026T13p1r299,,Chevron USA Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r316,EIACH:2026T13p1r316,EIA_CH,2026T13p1r316,,Hess Corporation,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r332,EIACH:2026T13p1r332,EIA_CH,2026T13p1r332,,Axeon Specialty Products LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r357,EIACH:2026T13p1r357,EIA_CH,2026T13p1r357,,Axeon Specialty Products LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r381,EIACH:2026T13p1r381,EIA_CH,2026T13p1r381,,Philadelphia Energy Solutions,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r426,EIACH:2026T13p1r426,EIA_CH,2026T13p1r426,,Coastal Refining & Mktg,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r443,EIACH:2026T13p1r443,EIA_CH,2026T13p1r443,,Intercoastal Energy Svcs Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r467,EIACH:2026T13p1r467,EIA_CH,2026T13p1r467,,Farmland Industries,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r484,EIACH:2026T13p1r484,EIA_CH,2026T13p1r484,,Coastal Refining & Mktg,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r500,EIACH:2026T13p1r500,EIA_CH,2026T13p1r500,,Coastal Refining & Mktg,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r517,EIACH:2026T13p1r517,EIA_CH,2026T13p1r517,,Crystal Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r533,EIACH:2026T13p1r533,EIA_CH,2026T13p1r533,,Marathon,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r550,EIACH:2026T13p1r550,EIA_CH,2026T13p1r550,,Indian Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r566,EIACH:2026T13p1r566,EIA_CH,2026T13p1r566,,Cyril Petrochemical Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r583,EIACH:2026T13p1r583,EIA_CH,2026T13p1r583,,Laketon Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r599,EIACH:2026T13p1r599,EIA_CH,2026T13p1r599,,"Total Petroleum, Inc.",110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r616,EIACH:2026T13p1r616,EIA_CH,2026T13p1r616,,TPI Petro Inc.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r632,EIACH:2026T13p1r632,EIA_CH,2026T13p1r632,,Premcor Refining Group,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r649,EIACH:2026T13p1r649,EIA_CH,2026T13p1r649,,Premcor Refining Group,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r665,EIACH:2026T13p1r665,EIA_CH,2026T13p1r665,,Ventura Refining & Transmission LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r690,EIACH:2026T13p1r690,EIA_CH,2026T13p1r690,,Continental Refining Company LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p1r714,EIACH:2026T13p1r714,EIA_CH,2026T13p1r714,,Dakota Prairie Refining LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r143,EIACH:2026T13p2r143,EIA_CH,2026T13p2r143,,"Imron Refining, Inc.",110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r159,EIACH:2026T13p2r159,EIA_CH,2026T13p2r159,,Eagle Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r176,EIACH:2026T13p2r176,EIA_CH,2026T13p2r176,,Vulcan Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r192,EIACH:2026T13p2r192,EIA_CH,2026T13p2r192,,Sabine Resources,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r209,EIACH:2026T13p2r209,EIA_CH,2026T13p2r209,,Rattlesnake Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r225,EIACH:2026T13p2r225,EIA_CH,2026T13p2r225,,Longview Refining Assoc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r242,EIACH:2026T13p2r242,EIA_CH,2026T13p2r242,,Thriftway Co,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r258,EIACH:2026T13p2r258,EIA_CH,2026T13p2r258,,El Paso Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r275,EIACH:2026T13p2r275,EIA_CH,2026T13p2r275,,Dubach Gas,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r291,EIACH:2026T13p2r291,EIA_CH,2026T13p2r291,,Amerada Hess,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r308,EIACH:2026T13p2r308,EIA_CH,2026T13p2r308,,Barrett Refg Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r324,EIACH:2026T13p2r324,EIA_CH,2026T13p2r324,,Arcadia Refining & Mktg,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r341,EIACH:2026T13p2r341,EIA_CH,2026T13p2r341,,Canal Refg Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r357,EIACH:2026T13p2r357,EIA_CH,2026T13p2r357,,Gold Line Refining LTD,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r374,EIACH:2026T13p2r374,EIA_CH,2026T13p2r374,,Petrolite Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r390,EIACH:2026T13p2r390,EIA_CH,2026T13p2r390,,Pride Refining Inc.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r407,EIACH:2026T13p2r407,EIA_CH,2026T13p2r407,,Shell Oil Co,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r423,EIACH:2026T13p2r423,EIA_CH,2026T13p2r423,,Berry Petroleum Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r440,EIACH:2026T13p2r440,EIA_CH,2026T13p2r440,,Dow Haltermann Products,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r456,EIACH:2026T13p2r456,EIA_CH,2026T13p2r456,,Hunt Southland Refining Co,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r473,EIACH:2026T13p2r473,EIA_CH,2026T13p2r473,,Gulf Atlantic Operations LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r497,EIACH:2026T13p2r497,EIA_CH,2026T13p2r497,,Western Refining Southwest Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r522,EIACH:2026T13p2r522,EIA_CH,2026T13p2r522,,Trigeant LTD,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r538,EIACH:2026T13p2r538,EIA_CH,2026T13p2r538,,Pelican Refining Company LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r563,EIACH:2026T13p2r563,EIA_CH,2026T13p2r563,,Shell Oil Products US,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r579,EIACH:2026T13p2r579,EIA_CH,2026T13p2r579,,Western Refining Southwest Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r604,EIACH:2026T13p2r604,EIA_CH,2026T13p2r604,,Shell Oil Products US,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r620,EIACH:2026T13p2r620,EIA_CH,2026T13p2r620,,Phillips 66 Company,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r637,EIACH:2026T13p2r637,EIA_CH,2026T13p2r637,,Houston Refining LP,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r674,EIACH:2026T13p2r674,EIA_CH,2026T13p2r674,,Amoco Oil Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r690,EIACH:2026T13p2r690,EIA_CH,2026T13p2r690,,Landmark Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r707,EIACH:2026T13p2r707,EIA_CH,2026T13p2r707,,Pennzoil Producing Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r723,EIACH:2026T13p2r723,EIA_CH,2026T13p2r723,,Antelope Refining LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p2r740,EIACH:2026T13p2r740,EIA_CH,2026T13p2r740,,HollyFrontier Cheyenne Refining LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r143,EIACH:2026T13p3r143,EIA_CH,2026T13p3r143,,Gibson Oil & Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r159,EIACH:2026T13p3r159,EIA_CH,2026T13p3r159,,Chevron USA Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r176,EIACH:2026T13p3r176,EIA_CH,2026T13p3r176,,Anchor Refining Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r192,EIACH:2026T13p3r192,EIA_CH,2026T13p3r192,,Golden West,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r209,EIACH:2026T13p3r209,EIA_CH,2026T13p3r209,,Eco Asphalt Inc.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r225,EIACH:2026T13p3r225,EIA_CH,2026T13p3r225,,Fletcher Oil & Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r242,EIACH:2026T13p3r242,EIA_CH,2026T13p3r242,,Sunbelt Refining,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r258,EIACH:2026T13p3r258,EIA_CH,2026T13p3r258,,Chemoil Refining Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r275,EIACH:2026T13p3r275,EIA_CH,2026T13p3r275,,Powerine Oil Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r291,EIACH:2026T13p3r291,EIA_CH,2026T13p3r291,,Sunland Refining Corp.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r308,EIACH:2026T13p3r308,EIA_CH,2026T13p3r308,,Intermountain Refining Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r324,EIACH:2026T13p3r324,EIA_CH,2026T13p3r324,,Pacific Refining Co.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r341,EIACH:2026T13p3r341,EIA_CH,2026T13p3r341,,Sound Refining Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r357,EIACH:2026T13p3r357,EIA_CH,2026T13p3r357,,Chevron USA Inc.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r374,EIACH:2026T13p3r374,EIA_CH,2026T13p3r374,,Foreland Refining Corp.,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r390,EIACH:2026T13p3r390,EIA_CH,2026T13p3r390,,Tricor Refining LLC,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r407,EIACH:2026T13p3r407,EIA_CH,2026T13p3r407,,Paramount Petroleum Corporation,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r431,EIACH:2026T13p3r431,EIA_CH,2026T13p3r431,,Tenby Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r448,EIACH:2026T13p3r448,EIA_CH,2026T13p3r448,,Flint Hills Resources LP,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r464,EIACH:2026T13p3r464,EIA_CH,2026T13p3r464,,Alon Bakersfield Operating Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r489,EIACH:2026T13p3r489,EIA_CH,2026T13p3r489,,Paramount Petroleum Corporation,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r513,EIACH:2026T13p3r513,EIA_CH,2026T13p3r513,,Tesoro Refining & Marketing Co,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r538,EIACH:2026T13p3r538,EIA_CH,2026T13p3r538,,California Asphalt Production Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r562,EIACH:2026T13p3r562,EIA_CH,2026T13p3r562,,Phillips 66 Company,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p3r579,EIACH:2026T13p3r579,EIA_CH,2026T13p3r579,,Phillips 66 Company,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p4r143,EIACH:2026T13p4r143,EIA_CH,2026T13p4r143,,Arochem International,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p4r159,EIACH:2026T13p4r159,EIA_CH,2026T13p4r159,,Peerless Oil & Chemical,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p4r176,EIACH:2026T13p4r176,EIA_CH,2026T13p4r176,,Chevron Phillips Chem,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p4r192,EIACH:2026T13p4r192,EIA_CH,2026T13p4r192,,Caribbean Petroleum Corp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p4r209,EIACH:2026T13p4r209,EIA_CH,2026T13p4r209,,Shell Chem Yabucoa Inc,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T13p4r225,EIACH:2026T13p4r225,EIA_CH,2026T13p4r225,,Port Hamilton Refg & Transp Lllp,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2006T13p1r166,EIACH:2006T13p1r166,EIA_CH,2006T13p1r166,,Goodway Refining LLC,110,petroleum_refinery,2006,2006,notice_row
+EIACH:2006T13p1r257,EIACH:2006T13p1r257,EIA_CH,2006T13p1r257,,Pelican Refining Company LLC,110,petroleum_refinery,2006,2006,notice_row
+EIACH:2006T13p1r352,EIACH:2006T13p1r352,EIA_CH,2006T13p1r352,,Dow Haltermann Products,110,petroleum_refinery,2006,2006,notice_row
+EIACH:2006T13p1r413,EIACH:2006T13p1r413,EIA_CH,2006T13p1r413,,Caribbean Petroleum Corp,110,petroleum_refinery,2006,2006,notice_row
+EIACH:2007T13p1r172,EIACH:2007T13p1r172,EIA_CH,2007T13p1r172,,Excel Paralubes,110,petroleum_refinery,2007,2007,notice_row
+EIACH:2007T13p1r269,EIACH:2007T13p1r269,EIA_CH,2007T13p1r269,,Hunt Southland Refining Co,110,petroleum_refinery,2007,2007,notice_row
+EIACH:2008T13p1r188,EIACH:2008T13p1r188,EIA_CH,2008T13p1r188,,Ventura Refining & Transmission LLC,110,petroleum_refinery,2008,2008,notice_row
+EIACH:2008T13p1r289,EIACH:2008T13p1r289,EIA_CH,2008T13p1r289,,Equistar Chemicals LP,110,petroleum_refinery,2008,2008,notice_row
+EIACH:2008T13p1r385,EIACH:2008T13p1r385,EIA_CH,2008T13p1r385,,Gulf Atlantic Operations LLC,110,petroleum_refinery,2008,2008,notice_row
+EIACH:2009T13p1r195,EIACH:2009T13p1r195,EIA_CH,2009T13p1r195,,Northcut Refining LLC,110,petroleum_refinery,2009,2009,notice_row
+EIACH:2009T13p1r299,EIACH:2009T13p1r299,EIA_CH,2009T13p1r299,,Belvieu Environmental Fuels,110,petroleum_refinery,2009,2009,notice_row
+EIACH:2009T13p1r347,EIACH:2009T13p1r347,EIA_CH,2009T13p1r347,,ConocoPhillips Company,110,petroleum_refinery,2009,2009,notice_row
+EIACH:2009T13p1r451,EIACH:2009T13p1r451,EIA_CH,2009T13p1r451,,Paramount Petroleum Corporation,110,petroleum_refinery,2009,2009,notice_row
+EIACH:2010T13p1r195,EIACH:2010T13p1r195,EIA_CH,2010T13p1r195,,Sunoco Inc,110,petroleum_refinery,2010,2010,notice_row
+EIACH:2010T13p1r222,EIACH:2010T13p1r222,EIA_CH,2010T13p1r222,,Valero Energy Corp,110,petroleum_refinery,2010,2010,notice_row
+EIACH:2010T13p1r281,EIACH:2010T13p1r281,EIA_CH,2010T13p1r281,,Shell Chem Yabucoa Inc,110,petroleum_refinery,2010,2010,notice_row
+EIACH:2011T11p1r195,EIACH:2011T11p1r195,EIA_CH,2011T11p1r195,,Delaware City Refining Co LLC,110,petroleum_refinery,2011,2011,notice_row
+EIACH:2011T11p1r303,EIACH:2011T11p1r303,EIA_CH,2011T11p1r303,,Belvieu Environmental Fuels,110,petroleum_refinery,2011,2011,notice_row
+EIACH:2012T11p1r195,EIACH:2012T11p1r195,EIA_CH,2012T11p1r195,,Lazarus Energy LLC,110,petroleum_refinery,2012,2012,notice_row
+EIACH:2012T11p1r299,EIACH:2012T11p1r299,EIA_CH,2012T11p1r299,,Paramount Petroleum Corporation,110,petroleum_refinery,2012,2012,notice_row
+EIACH:2012T11p1r407,EIACH:2012T11p1r407,EIA_CH,2012T11p1r407,,ConocoPhillips Company,110,petroleum_refinery,2012,2012,notice_row
+EIACH:2012T11p1r434,EIACH:2012T11p1r434,EIA_CH,2012T11p1r434,,Western Refining Yorktown Inc,110,petroleum_refinery,2012,2012,notice_row
+EIACH:2012T11p1r466,EIACH:2012T11p1r466,EIA_CH,2012T11p1r466,,Sunoco Inc,110,petroleum_refinery,2012,2012,notice_row
+EIACH:2012T11p1r514,EIACH:2012T11p1r514,EIA_CH,2012T11p1r514,,Tenby Inc,110,petroleum_refinery,2012,2012,notice_row
+EIACH:2013T11p1r195,EIACH:2013T11p1r195,EIA_CH,2013T11p1r195,,Monroe Energy LLC,110,petroleum_refinery,2013,2013,notice_row
+EIACH:2013T11p1r299,EIACH:2013T11p1r299,EIA_CH,2013T11p1r299,,ChevronUSA Inc,110,petroleum_refinery,2013,2013,notice_row
+EIACH:2013T11p1r347,EIACH:2013T11p1r347,EIA_CH,2013T11p1r347,,Western Refining Southwest Inc,110,petroleum_refinery,2013,2013,notice_row
+EIACH:2013T11p1r409,EIACH:2013T11p1r409,EIA_CH,2013T11p1r409,,Hovensa LLC,110,petroleum_refinery,2013,2013,notice_row
+EIACH:2014T11p1r195,EIACH:2014T11p1r195,EIA_CH,2014T11p1r195,,Hess Corporation,110,petroleum_refinery,2014,2014,notice_row
+EIACH:2015T11p1r195,EIACH:2015T11p1r195,EIA_CH,2015T11p1r195,,Dakota Prairie Refining LLC,110,petroleum_refinery,2015,2015,notice_row
+EIACH:2015T11p1r243,EIACH:2015T11p1r243,EIA_CH,2015T11p1r243,,Kinder Morgan Crude & Condensate,110,petroleum_refinery,2015,2015,notice_row
+EIACH:2015T11p1r351,EIACH:2015T11p1r351,EIA_CH,2015T11p1r351,,Axeon Specialty Products LLC,110,petroleum_refinery,2015,2015,notice_row
+EIACH:2015T11p1r403,EIACH:2015T11p1r403,EIA_CH,2015T11p1r403,,Ventura Refining & Transmission LLC,110,petroleum_refinery,2015,2015,notice_row
+EIACH:2015T11p1r455,EIACH:2015T11p1r455,EIA_CH,2015T11p1r455,,Trigeant LTD,110,petroleum_refinery,2015,2015,notice_row
+EIACH:2015T11p1r503,EIACH:2015T11p1r503,EIA_CH,2015T11p1r503,,Flint Hills Resources LP,110,petroleum_refinery,2015,2015,notice_row
+EIACH:2016T11p1r195,EIACH:2016T11p1r195,EIA_CH,2016T11p1r195,,Buckeye Texas Processing LLC,110,petroleum_refinery,2016,2016,notice_row
+EIACH:2016T11p1r227,EIACH:2016T11p1r227,EIA_CH,2016T11p1r227,,Petromax Refining Co LLC,110,petroleum_refinery,2016,2016,notice_row
+EIACH:2016T11p1r331,EIACH:2016T11p1r331,EIA_CH,2016T11p1r331,,Pelican Refining Company LLC,110,petroleum_refinery,2016,2016,notice_row
+EIACH:2017T11p1r195,EIACH:2017T11p1r195,EIA_CH,2017T11p1r195,,Magellan Terminal Holdings LP,110,petroleum_refinery,2017,2017,notice_row
+EIACH:2017T11p1r303,EIACH:2017T11p1r303,EIA_CH,2017T11p1r303,,Antelope Refining LLC,110,petroleum_refinery,2017,2017,notice_row
+EIACH:2018T11p1r178,EIACH:2018T11p1r178,EIA_CH,2018T11p1r178,,Axeon Specialty Products LLC,110,petroleum_refinery,2018,2018,notice_row
+EIACH:2018T11p1r213,EIACH:2018T11p1r213,EIA_CH,2018T11p1r213,,Shell Oil Products US,110,petroleum_refinery,2018,2018,notice_row
+EIACH:2018T11p1r247,EIACH:2018T11p1r247,EIA_CH,2018T11p1r247,,Paramount Petroleum Corporation,110,petroleum_refinery,2018,2018,notice_row
+EIACH:2018T11p1r263,EIACH:2018T11p1r263,EIA_CH,2018T11p1r263,,Alon Bakersfield Operating Inc,110,petroleum_refinery,2018,2018,notice_row
+EIACH:2018T11p1r337,EIACH:2018T11p1r337,EIA_CH,2018T11p1r337,,Marathon Petroleum Co LP,110,petroleum_refinery,2018,2018,notice_row
+EIACH:2018T11p1r371,EIACH:2018T11p1r371,EIA_CH,2018T11p1r371,,Suncor Energy (USA) Inc,110,petroleum_refinery,2018,2018,notice_row
+EIACH:2019T11p1r195,EIACH:2019T11p1r195,EIA_CH,2019T11p1r195,,Targa Channelview LLC,110,petroleum_refinery,2019,2019,notice_row
+EIACH:2019T11p1r299,EIACH:2019T11p1r299,EIA_CH,2019T11p1r299,,Suncor Energy (USA) Inc,110,petroleum_refinery,2019,2019,notice_row
+EIACH:2019T11p1r326,EIACH:2019T11p1r326,EIA_CH,2019T11p1r326,,Suncor Energy (USA) Inc,110,petroleum_refinery,2019,2019,notice_row
+EIACH:2019T11p1r374,EIACH:2019T11p1r374,EIA_CH,2019T11p1r374,,Tesoro Refining & Marketing Co,110,petroleum_refinery,2019,2019,notice_row
+EIACH:2019T11p1r401,EIACH:2019T11p1r401,EIA_CH,2019T11p1r401,,Par Hawaii Refining LLC,110,petroleum_refinery,2019,2019,notice_row
+EIACH:2020T11p1r195,EIACH:2020T11p1r195,EIA_CH,2020T11p1r195,,Limetree Bay Refining LLC,110,petroleum_refinery,2020,2020,notice_row
+EIACH:2020T11p1r299,EIACH:2020T11p1r299,EIA_CH,2020T11p1r299,,Continental Refining Company LLC,110,petroleum_refinery,2020,2020,notice_row
+EIACH:2020T11p1r407,EIACH:2020T11p1r407,EIA_CH,2020T11p1r407,,Flint Hills Resources LP,110,petroleum_refinery,2020,2020,notice_row
+EIACH:2020T11p1r434,EIACH:2020T11p1r434,EIA_CH,2020T11p1r434,,Flint Hills Resources LP,110,petroleum_refinery,2020,2020,notice_row
+EIACH:2021T11p1r195,EIACH:2021T11p1r195,EIA_CH,2021T11p1r195,,Philadelphia Energy Solutions,110,petroleum_refinery,2021,2021,notice_row
+EIACH:2021T11p1r243,EIACH:2021T11p1r243,EIA_CH,2021T11p1r243,,Dakota Prairie Refining LLC,110,petroleum_refinery,2021,2021,notice_row
+EIACH:2021T11p1r291,EIACH:2021T11p1r291,EIA_CH,2021T11p1r291,,Shell Oil Products US,110,petroleum_refinery,2021,2021,notice_row
+EIACH:2021T11p1r318,EIACH:2021T11p1r318,EIA_CH,2021T11p1r318,,Western Refining Southwest Inc,110,petroleum_refinery,2021,2021,notice_row
+EIACH:2021T11p1r366,EIACH:2021T11p1r366,EIA_CH,2021T11p1r366,,HollyFrontier Cheyenne Refining LLC,110,petroleum_refinery,2021,2021,notice_row
+EIACH:2021T11p1r418,EIACH:2021T11p1r418,EIA_CH,2021T11p1r418,,Tesoro Refining & Marketing Co,110,petroleum_refinery,2021,2021,notice_row
+EIACH:2022T11p1r195,EIACH:2022T11p1r195,EIA_CH,2022T11p1r195,,Texas International Terminals,110,petroleum_refinery,2022,2022,notice_row
+EIACH:2022T11p1r243,EIACH:2022T11p1r243,EIA_CH,2022T11p1r243,,Talley Asphalt Products Inc,110,petroleum_refinery,2022,2022,notice_row
+EIACH:2022T11p1r347,EIACH:2022T11p1r347,EIA_CH,2022T11p1r347,,Phillips 66 Company,110,petroleum_refinery,2022,2022,notice_row
+EIACH:2023T11p1r195,EIACH:2023T11p1r195,EIA_CH,2023T11p1r195,,California Asphalt Production Inc,110,petroleum_refinery,2023,2023,notice_row
+EIACH:2023T11p1r254,EIACH:2023T11p1r254,EIA_CH,2023T11p1r254,,Port Hamilton Refg & Transp Lllp,110,petroleum_refinery,2023,2023,notice_row
+EIACH:2024T11p1r195,EIACH:2024T11p1r195,EIA_CH,2024T11p1r195,,Targa Downstream LLC,110,petroleum_refinery,2024,2024,notice_row
+EIACH:2024T11p1r222,EIACH:2024T11p1r222,EIA_CH,2024T11p1r222,,Enterprise Prod Texas Operating LLC,110,petroleum_refinery,2024,2024,notice_row
+EIACH:2024T11p1r331,EIACH:2024T11p1r331,EIA_CH,2024T11p1r331,,CPI Operations LLC,110,petroleum_refinery,2024,2024,notice_row
+EIACH:2025T11p1r201,EIACH:2025T11p1r201,EIA_CH,2025T11p1r201,,Pasadena Performance Products LLC,110,petroleum_refinery,2025,2025,notice_row
+EIACH:2025T11p1r315,EIACH:2025T11p1r315,EIA_CH,2025T11p1r315,,Phillips 66 Company,110,petroleum_refinery,2025,2025,notice_row
+EIACH:2026T11p1r201,EIACH:2026T11p1r201,EIA_CH,2026T11p1r201,,Houston Refining LP,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2026T11p1r249,EIACH:2026T11p1r249,EIA_CH,2026T11p1r249,,Phillips 66 Company,110,petroleum_refinery,2026,2026,notice_row
+EIACH:2006T14p1r107,EIACH:2006T14p1r107,EIA_CH,2006T14p1r107,,Paramount Petroleum Corp,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r135,EIACH:2006T14p1r135,EIA_CH,2006T14p1r135,,"Coffeyville Acquisitions, LLC/Coffeyville Resources, LLC",110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r163,EIACH:2006T14p1r163,EIA_CH,2006T14p1r163,,Valero Energy Corp,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r181,EIACH:2006T14p1r181,EIA_CH,2006T14p1r181,,Valero Energy Corp,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r198,EIACH:2006T14p1r198,EIA_CH,2006T14p1r198,,Valero Energy Corp,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r215,EIACH:2006T14p1r215,EIA_CH,2006T14p1r215,,Valero Energy Corp,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r243,EIACH:2006T14p1r243,EIA_CH,2006T14p1r243,,Compagnie Nationale a Portefeuille/Astra Oil,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r271,EIACH:2006T14p1r271,EIA_CH,2006T14p1r271,,Delek Group Ltd/Delek USA,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r299,EIACH:2006T14p1r299,EIA_CH,2006T14p1r299,,Flying J,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r327,EIACH:2006T14p1r327,EIA_CH,2006T14p1r327,,Gulf Atlantic Refining & Marketing,110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2006T14p1r356,EIACH:2006T14p1r356,EIA_CH,2006T14p1r356,,Suncor Energy Inc/Suncor Energy (USA),110,petroleum_refinery,2006,2006,sale_notice_row
+EIACH:2007T14p1r131,EIACH:2007T14p1r131,EIA_CH,2007T14p1r131,,"Petroleo Brasileiro, S.A. (Petrobras)",110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r169,EIACH:2007T14p1r169,EIA_CH,2007T14p1r169,,WRB Refining LLC,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r182,EIACH:2007T14p1r182,EIA_CH,2007T14p1r182,,WRB Refining LLC,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r220,EIACH:2007T14p1r220,EIA_CH,2007T14p1r220,,Alon Israel Oil Co/ Alon USA Energy/Edgington Oil Co,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r258,EIACH:2007T14p1r258,EIA_CH,2007T14p1r258,,Connacher Oil & Gas/Montana Refining,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r306,EIACH:2007T14p1r306,EIA_CH,2007T14p1r306,,Lyondell Chemical Co/Houston Refining LP,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r353,EIACH:2007T14p1r353,EIA_CH,2007T14p1r353,,Alon Israel Oil Co/ Alon USA Energy/Paramount Petroleum Co,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r366,EIACH:2007T14p1r366,EIA_CH,2007T14p1r366,,Alon Israel Oil Co/ Alon USA Energy/Paramount Petroleum Co,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2007T14p1r414,EIACH:2007T14p1r414,EIA_CH,2007T14p1r414,,Compagnie Nationale a Portefeuille/Astra Oil/US Oil & Refining,110,petroleum_refinery,2007,2007,sale_notice_row
+EIACH:2008T14p1r135,EIACH:2008T14p1r135,EIA_CH,2008T14p1r135,,Western Refining Inc.,110,petroleum_refinery,2008,2008,sale_notice_row
+EIACH:2008T14p1r146,EIACH:2008T14p1r146,EIA_CH,2008T14p1r146,,Western Refining Inc.,110,petroleum_refinery,2008,2008,sale_notice_row
+EIACH:2008T14p1r156,EIACH:2008T14p1r156,EIA_CH,2008T14p1r156,,Western Refining Inc.,110,petroleum_refinery,2008,2008,sale_notice_row
+EIACH:2008T14p1r192,EIACH:2008T14p1r192,EIA_CH,2008T14p1r192,,Access Industries,110,petroleum_refinery,2008,2008,sale_notice_row
+EIACH:2008T14p1r228,EIACH:2008T14p1r228,EIA_CH,2008T14p1r228,,Tesoro Corp,110,petroleum_refinery,2008,2008,sale_notice_row
+EIACH:2008T14p1r264,EIACH:2008T14p1r264,EIA_CH,2008T14p1r264,,USA Energy Corp,110,petroleum_refinery,2008,2008,sale_notice_row
+EIACH:2008T14p1r300,EIACH:2008T14p1r300,EIA_CH,2008T14p1r300,,Husky Energy Inc,110,petroleum_refinery,2008,2008,sale_notice_row
+EIACH:2009T14p1r135,EIACH:2009T14p1r135,EIA_CH,2009T14p1r135,,Nustar Energy LP/Nustar Asphalt Refining LLC,110,petroleum_refinery,2009,2009,sale_notice_row
+EIACH:2009T14p1r146,EIACH:2009T14p1r146,EIA_CH,2009T14p1r146,,Nustar Energy LP/Nustar Asphalt Refining LLC,110,petroleum_refinery,2009,2009,sale_notice_row
+EIACH:2009T14p1r182,EIACH:2009T14p1r182,EIA_CH,2009T14p1r182,,BP-Husky Refining LLC,110,petroleum_refinery,2009,2009,sale_notice_row
+EIACH:2009T14p1r227,EIACH:2009T14p1r227,EIA_CH,2009T14p1r227,,Alon Israel Oil Company LTD/Alon Refining Krotz Springs,110,petroleum_refinery,2009,2009,sale_notice_row
+EIACH:2009T14p1r263,EIACH:2009T14p1r263,EIA_CH,2009T14p1r263,,Midsouth Energy LLC/Somerset Energy Refining LLC,110,petroleum_refinery,2009,2009,sale_notice_row
+EIACH:2010T14p1r145,EIACH:2010T14p1r145,EIA_CH,2010T14p1r145,,Petroleo Brasileiro (Petrobras)/Pasadena Refining Systems Inc.,110,petroleum_refinery,2010,2010,sale_notice_row
+EIACH:2010T14p1r180,EIACH:2010T14p1r180,EIA_CH,2010T14p1r180,,Holly Corp./Holly Refining & Marketing Co.,110,petroleum_refinery,2010,2010,sale_notice_row
+EIACH:2010T14p1r225,EIACH:2010T14p1r225,EIA_CH,2010T14p1r225,,Garco Energy LLC,110,petroleum_refinery,2010,2010,sale_notice_row
+EIACH:2010T14p1r270,EIACH:2010T14p1r270,EIA_CH,2010T14p1r270,,Martin Resources Management GRP/Martin Midstream Partners LP,110,petroleum_refinery,2010,2010,sale_notice_row
+EIACH:2010T14p1r306,EIACH:2010T14p1r306,EIA_CH,2010T14p1r306,,Holly Corp./Holly Refining & Marketing Co.,110,petroleum_refinery,2010,2010,sale_notice_row
+EIACH:2011T12p1r135,EIACH:2011T12p1r135,EIA_CH,2011T12p1r135,,Alon Israel Oil Co. Ltd./Alon Bakersfield Operating Inc.,110,petroleum_refinery,2011,2011,sale_notice_row
+EIACH:2011T12p1r180,EIACH:2011T12p1r180,EIA_CH,2011T12p1r180,,PBF Energy Co. LLC/Delaware City Refining Co. LLC,110,petroleum_refinery,2011,2011,sale_notice_row
+EIACH:2011T12p1r225,EIACH:2011T12p1r225,EIA_CH,2011T12p1r225,,Northern Tier Energy LLC/St. Paul Park Refining Co. LLC,110,petroleum_refinery,2011,2011,sale_notice_row
+EIACH:2011T12p1r270,EIACH:2011T12p1r270,EIA_CH,2011T12p1r270,,PBF Energy Co. LLC/Paulsboro Refining Co. LLC,110,petroleum_refinery,2011,2011,sale_notice_row
+EIACH:2012T12p1r124,EIACH:2012T12p1r124,EIA_CH,2012T12p1r124,,PBF Energy Co. LLC/Toledo Refining Co. LLC,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r157,EIACH:2012T12p1r157,EIA_CH,2012T12p1r157,,NuStar Energy LP/NuStar Refining LLC,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r182,EIACH:2012T12p1r182,EIA_CH,2012T12p1r182,,Delek Group Ltd./Lion Oil Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r207,EIACH:2012T12p1r207,EIA_CH,2012T12p1r207,,Black Elk Refining LLC/Wyoming Refining Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r240,EIACH:2012T12p1r240,EIA_CH,2012T12p1r240,,HollyFrontier Corp./Frontier El Dorado Refining Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r273,EIACH:2012T12p1r273,EIA_CH,2012T12p1r273,,HollyFrontier Corp./Frontier Refining Inc.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r298,EIACH:2012T12p1r298,EIA_CH,2012T12p1r298,,HollyFrontier Corp./Holly Refining & Marketing Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r308,EIACH:2012T12p1r308,EIA_CH,2012T12p1r308,,HollyFrontier Corp./Holly Refining & Marketing Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r319,EIACH:2012T12p1r319,EIA_CH,2012T12p1r319,,HollyFrontier Corp./Holly Refining & Marketing Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r344,EIACH:2012T12p1r344,EIA_CH,2012T12p1r344,,HollyFrontier Corp./Navajo Refining Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r369,EIACH:2012T12p1r369,EIA_CH,2012T12p1r369,,Calumet Lubricants Co./Calumet Lubricants Co. LP,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r394,EIACH:2012T12p1r394,EIA_CH,2012T12p1r394,,Valero Energy Corp./Valero Energy Corp.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r419,EIACH:2012T12p1r419,EIA_CH,2012T12p1r419,,CVR Energy Inc./Wynnewood Refining Co.,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r451,EIACH:2012T12p1r451,EIA_CH,2012T12p1r451,,Continental Refining Co. LLC/Continental Refining Co. LLC,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2012T12p1r476,EIACH:2012T12p1r476,EIA_CH,2012T12p1r476,,Royal Dutch/Shell Group/Shell Oil Products US,110,petroleum_refinery,2012,2012,sale_notice_row
+EIACH:2013T12p1r124,EIACH:2013T12p1r124,EIA_CH,2013T12p1r124,,Antelope Refining LLC,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r149,EIACH:2013T12p1r149,EIA_CH,2013T12p1r149,,Delta Air Lines/Monroe Energy LLC,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r174,EIACH:2013T12p1r174,EIA_CH,2013T12p1r174,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r185,EIACH:2013T12p1r185,EIA_CH,2013T12p1r185,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r195,EIACH:2013T12p1r195,EIA_CH,2013T12p1r195,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r206,EIACH:2013T12p1r206,EIA_CH,2013T12p1r206,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r216,EIACH:2013T12p1r216,EIA_CH,2013T12p1r216,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r227,EIACH:2013T12p1r227,EIA_CH,2013T12p1r227,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r237,EIACH:2013T12p1r237,EIA_CH,2013T12p1r237,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r248,EIACH:2013T12p1r248,EIA_CH,2013T12p1r248,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r258,EIACH:2013T12p1r258,EIA_CH,2013T12p1r258,,Phillips 66 Company,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r291,EIACH:2013T12p1r291,EIA_CH,2013T12p1r291,,Nustar Asphalt LLC (50% Nustar Energy LP and 50% Lindsay Goldberg LLC),110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r302,EIACH:2013T12p1r302,EIA_CH,2013T12p1r302,,Nustar Asphalt LLC (50% Nustar Energy LP and 50% Lindsay Goldberg LLC),110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r334,EIACH:2013T12p1r334,EIA_CH,2013T12p1r334,,Carlyle Group/Philadelphia Energy Solutions Refining and Marketing LLC,110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2013T12p1r367,EIACH:2013T12p1r367,EIA_CH,2013T12p1r367,,"Calumet Specialty Products Partners, L.P./Calumet Montana Refining LLC",110,petroleum_refinery,2013,2013,sale_notice_row
+EIACH:2014T12p1r132,EIACH:2014T12p1r132,EIA_CH,2014T12p1r132,,"Calumet Specialty Products Partners, L.P./Calumet Lubricants Co.",110,petroleum_refinery,2014,2014,sale_notice_row
+EIACH:2014T12p1r157,EIACH:2014T12p1r157,EIA_CH,2014T12p1r157,,Marathon Petroleum Corp/Marathon Petroleum Co. LP,110,petroleum_refinery,2014,2014,sale_notice_row
+EIACH:2014T12p1r182,EIACH:2014T12p1r182,EIA_CH,2014T12p1r182,,Tesoro Corp/Tesoro Refining & Marketing Co.,110,petroleum_refinery,2014,2014,sale_notice_row
+EIACH:2014T12p1r207,EIACH:2014T12p1r207,EIA_CH,2014T12p1r207,,PAR Petroleum/Hawaii Independent Energy LLC,110,petroleum_refinery,2014,2014,sale_notice_row
+EIACH:2015T12p1r132,EIACH:2015T12p1r132,EIA_CH,2015T12p1r132,,Lindsay Goldberg LLC/Axeon Speciality Products LLC,110,petroleum_refinery,2015,2015,sale_notice_row
+EIACH:2015T12p1r165,EIACH:2015T12p1r165,EIA_CH,2015T12p1r165,,Lindsay Goldberg LLC/Axeon Specialty Products LLC,110,petroleum_refinery,2015,2015,sale_notice_row
+EIACH:2016T12p1r124,EIACH:2016T12p1r124,EIA_CH,2016T12p1r124,,CHS Inc./CHS McPherson Refinery Inc.,110,petroleum_refinery,2016,2016,sale_notice_row
+EIACH:2016T12p1r149,EIACH:2016T12p1r149,EIA_CH,2016T12p1r149,,PBF Energy Co LLC/Chalmette Refining LLC,110,petroleum_refinery,2016,2016,sale_notice_row
+EIACH:2017T12p1r124,EIACH:2017T12p1r124,EIA_CH,2017T12p1r124,,PAR Pacific Holdings/Hermes Consolidated LLC,110,petroleum_refinery,2017,2017,sale_notice_row
+EIACH:2017T12p1r149,EIACH:2017T12p1r149,EIA_CH,2017T12p1r149,,Tesoro Corp/Tesoro Refining and Marketing Co,110,petroleum_refinery,2017,2017,sale_notice_row
+EIACH:2017T12p1r182,EIACH:2017T12p1r182,EIA_CH,2017T12p1r182,,PBF Energy Co LLC/Torrance Refining Co LLC,110,petroleum_refinery,2017,2017,sale_notice_row
+EIACH:2017T12p1r215,EIACH:2017T12p1r215,EIA_CH,2017T12p1r215,,Western Refining Inc/St. Paul Park Refining Co LLC,110,petroleum_refinery,2017,2017,sale_notice_row
+EIACH:2017T12p1r248,EIACH:2017T12p1r248,EIA_CH,2017T12p1r248,,Island Energy Services LLC/Island Energy Services Downstream,110,petroleum_refinery,2017,2017,sale_notice_row
+EIACH:2018T12p1r124,EIACH:2018T12p1r124,EIA_CH,2018T12p1r124,,Royal Dutch Shell Group/Shell Oil Products US,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r135,EIACH:2018T12p1r135,EIA_CH,2018T12p1r135,,Royal Dutch Shell Group/Shell Oil Products US,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r160,EIACH:2018T12p1r160,EIA_CH,2018T12p1r160,,Saudi Aramco/Motiva Enterprises LLC,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r185,EIACH:2018T12p1r185,EIA_CH,2018T12p1r185,,Andeavor/ St. Paul Park Refining Co LLC,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r210,EIACH:2018T12p1r210,EIA_CH,2018T12p1r210,,Andeavor/Western Refining Company LP,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r235,EIACH:2018T12p1r235,EIA_CH,2018T12p1r235,,Andeavor/Western Refining Southwest Inc,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r260,EIACH:2018T12p1r260,EIA_CH,2018T12p1r260,,Delek US Holdings Inc/Alon Refining Krotz Springs Inc,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r285,EIACH:2018T12p1r285,EIA_CH,2018T12p1r285,,Delek US Holdings Inc/Alon USA LP,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2018T12p1r318,EIACH:2018T12p1r318,EIA_CH,2018T12p1r318,,Husky Energy Inc/Calumet Lubricants LP,110,petroleum_refinery,2018,2018,sale_notice_row
+EIACH:2019T12p1r132,EIACH:2019T12p1r132,EIA_CH,2019T12p1r132,,Marathon Petroleum/Dakota Prairie Refining LLC,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r165,EIACH:2019T12p1r165,EIA_CH,2019T12p1r165,,Marathon Petroleum/St. Paul Park Refining Co LLC,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r198,EIACH:2019T12p1r198,EIA_CH,2019T12p1r198,,Marathon Petroleum/Tesoro Alaska Petroleum Co,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r231,EIACH:2019T12p1r231,EIA_CH,2019T12p1r231,,Marathon Petroleum/Tesoro Refining and Marketing Co,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r250,EIACH:2019T12p1r250,EIA_CH,2019T12p1r250,,Marathon Petroleum/Tesoro Refining and Marketing Co,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r268,EIACH:2019T12p1r268,EIA_CH,2019T12p1r268,,Marathon Petroleum/Tesoro Refining and Marketing Co,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r287,EIACH:2019T12p1r287,EIA_CH,2019T12p1r287,,Marathon Petroleum/Tesoro Refining and Marketing Co,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r306,EIACH:2019T12p1r306,EIA_CH,2019T12p1r306,,Marathon Petroleum/Tesoro Refining and Marketing Co,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r339,EIACH:2019T12p1r339,EIA_CH,2019T12p1r339,,Marathon Petroleum/Western Refining Company LP,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r372,EIACH:2019T12p1r372,EIA_CH,2019T12p1r372,,Marathon Petroleum/Western Refining Southwest Inc,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2019T12p1r412,EIACH:2019T12p1r412,EIA_CH,2019T12p1r412,,Par Pacific Holdings/Par Hawaii Refining LLC,110,petroleum_refinery,2019,2019,sale_notice_row
+EIACH:2020T12p1r132,EIACH:2020T12p1r132,EIA_CH,2020T12p1r132,,Par Pacific Holdings/U.S. Oil & Refining Co,110,petroleum_refinery,2020,2020,sale_notice_row
+EIACH:2020T12p1r173,EIACH:2020T12p1r173,EIA_CH,2020T12p1r173,,Chevron Corp/Pasadena Refining Systems Inc,110,petroleum_refinery,2020,2020,sale_notice_row
+EIACH:2020T12p1r214,EIACH:2020T12p1r214,EIA_CH,2020T12p1r214,,Starlight Relativity Acquisition Co/The San Antonio Refinery LLC,110,petroleum_refinery,2020,2020,sale_notice_row
+EIACH:2021T12p1r132,EIACH:2021T12p1r132,EIA_CH,2021T12p1r132,,PBF Energy Co LLC/ Martinez Refining Co LLC,110,petroleum_refinery,2021,2021,sale_notice_row
+EIACH:2021T12p1r165,EIACH:2021T12p1r165,EIA_CH,2021T12p1r165,,Hilcorp Energy Co/Hilcorp North Slope LLC,110,petroleum_refinery,2021,2021,sale_notice_row
+EIACH:2021T12p1r198,EIACH:2021T12p1r198,EIA_CH,2021T12p1r198,,Hartree Partners LP/Hartree Channelview LLC,110,petroleum_refinery,2021,2021,sale_notice_row
+EIACH:2022T12p1r125,EIACH:2022T12p1r125,EIA_CH,2022T12p1r125,,Cenovus Energy Inc/Lima Refining Co,110,petroleum_refinery,2022,2022,sale_notice_row
+EIACH:2022T12p1r151,EIACH:2022T12p1r151,EIA_CH,2022T12p1r151,,Cenovus Energy Inc/Superior Refining Co LLC,110,petroleum_refinery,2022,2022,sale_notice_row
+EIACH:2022T12p1r185,EIACH:2022T12p1r185,EIA_CH,2022T12p1r185,,HollyFrontier Corp/HollyFrontier Puget Sound Refining LLC,110,petroleum_refinery,2022,2022,sale_notice_row
+EIACH:2023T12p1r133,EIACH:2023T12p1r133,EIA_CH,2023T12p1r133,,Port Hamilton Refining and Transportation LLLP/Port Hamilton Refining and Transportation LLLP,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r159,EIACH:2023T12p1r159,EIA_CH,2023T12p1r159,,PEMEX/Deer Park Refining LP,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r185,EIACH:2023T12p1r185,EIA_CH,2023T12p1r185,,Vertex Energy/Vertex Refining Alabama LLC,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r219,EIACH:2023T12p1r219,EIA_CH,2023T12p1r219,,HF Sinclair Corp/El Dorado Refining LLC,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r253,EIACH:2023T12p1r253,EIA_CH,2023T12p1r253,,HF Sinclair Corp/Navajo Refining LLC,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r286,EIACH:2023T12p1r286,EIA_CH,2023T12p1r286,,HF Sinclair Corp/Puget Sound Refining LLC,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r320,EIACH:2023T12p1r320,EIA_CH,2023T12p1r320,,HF Sinclair Corp/Tulsa Refining LLC,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r331,EIACH:2023T12p1r331,EIA_CH,2023T12p1r331,,HF Sinclair Corp/Tulsa Refining LLC,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r365,EIACH:2023T12p1r365,EIA_CH,2023T12p1r365,,HF Sinclair Corp/Woods Cross Refining LLC,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r391,EIACH:2023T12p1r391,EIA_CH,2023T12p1r391,,HF Sinclair Corp/Sinclair Casper Refining CO,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2023T12p1r425,EIACH:2023T12p1r425,EIA_CH,2023T12p1r425,,HF Sinclair Corp/Sinclair Wyoming Refining CO,110,petroleum_refinery,2023,2023,sale_notice_row
+EIACH:2024T12p1r133,EIACH:2024T12p1r133,EIA_CH,2024T12p1r133,,Cenovus Energy Inc/Ohio Refining Co LLC,110,petroleum_refinery,2024,2024,sale_notice_row
+EIACH:2024T12p1r159,EIACH:2024T12p1r159,EIA_CH,2024T12p1r159,,Par Pacific Holdings/Par Montana LLC,110,petroleum_refinery,2024,2024,sale_notice_row
+EIACH:2024T12p1r193,EIACH:2024T12p1r193,EIA_CH,2024T12p1r193,,Oneok Inc/Magellan Processing LP,110,petroleum_refinery,2024,2024,sale_notice_row

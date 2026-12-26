@@ -1,0 +1,155 @@
+operation_id,product_id,source_data_row,listing_title,sector,subsector,facility_type,nameplate_raw,nameplate_value_nonzero,unit,capacity_flag,source_large_flag
+USPV:d07e88f6bb6e4003db7b282c,USPV:product:1,1,DC Alabama,Silicon,silicon metal,Manufacturing,42 kt/yr,42.0,kt/yr,positive,TRUE
+USPV:69ded244025b49d879b092d7,USPV:product:2,2,Hemlock Semiconductor,Polysilicon,Siemens,Manufacturing,32 kt/yr,32.0,kt/yr,positive,TRUE
+USPV:e85f37d5727a0ceae9d50fce,USPV:product:3,3,Corning,Wafers,wafers,Manufacturing,2500 MWdc/yr,2500.0,MWdc/yr,positive,TRUE
+USPV:518184958ed12f19dc41e967,USPV:product:4,4,Suniva,Cells,PERC,HQ and Manufacturing,1000 MWdc/yr,1000.0,MWdc/yr,positive,TRUE
+USPV:abd01d262c524be05333247c,USPV:product:5,5,Auxin Solar,Modules,c-Si,HQ and Manufacturing,150 MWdc/yr,150.0,MWdc/yr,positive,FALSE
+USPV:379fb2a82cdb6642f3a14e85,USPV:product:6,6,Dalsin Industries,S-BOS,racking,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:cd201906e5bc47be9696bf6e,USPV:product:7,7,Shoals Technologies Group,E-BOS,combiner boxes,HQ and Manufacturing,31500 MWdc/yr,31500.0,MWdc/yr,positive,TRUE
+USPV:0e60799b328df7422e7ba3eb,USPV:product:8,8,Alencon Systems,Inverters,optimizers,HQ and Manufacturing,750 MWdc/yr,750.0,MWdc/yr,positive,FALSE
+USPV:739e208717af1ff7e5b34bfc,USPV:product:9,9,NSG Glass North America,Components,float glass,Manufacturing,5000 MWdc/yr,5000.0,MWdc/yr,positive,TRUE
+USPV:a0cf1c77eee2f6d0df6be58a,USPV:product:11,11,Terabase,Tools,field installation tools,Manufacturing,10000 MWdc/yr,10000.0,MWdc/yr,positive,TRUE
+USPV:f910a4287fcf1f22d44a206e,USPV:product:12,12,Aderis Energy,E-BOS,interconnection hardware,HQ and Manufacturing,500 MWdc/yr,500.0,MWdc/yr,positive,FALSE
+USPV:7a9394d9e5bc1b8b223daf9b,USPV:product:13,13,AllEarth Renewables,S-BOS,trackers,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:8df2ea578e91a59bd24a0572,USPV:product:15,15,Array Technologies,S-BOS,trackers,HQ and Manufacturing,6000 MWdc/yr,6000.0,MWdc/yr,positive,TRUE
+USPV:8fedad2a40673ae7ad7f7c58,USPV:product:16,16,Atkore,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:b362ddfb51ddc6cd65ab587d,USPV:product:17,17,BCI Steel,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:740ac2eedb8aa29fc31b5658,USPV:product:32,32,EPC Power Corp,Inverters,multiple inverter types,Manufacturing,2000 MWac/yr,2000.0,MWac/yr,positive,TRUE
+USPV:8a9e6d2fc931020bd36228ad,USPV:product:33,33,EPC Power Corp,Inverters,multiple inverter types,HQ and Manufacturing,2000 MWac/yr,2000.0,MWac/yr,positive,TRUE
+USPV:63f76f2d79856c8b14e3ece3,USPV:product:36,36,First Solar,Modules,CdTe,Manufacturing,3800 MWdc/yr,3800.0,MWdc/yr,positive,TRUE
+USPV:0b2976ce0e119ce66348489e,USPV:product:40,40,Crossroads Solar,Modules,c-Si,HQ and Manufacturing,50 MWdc/yr,50.0,MWdc/yr,positive,FALSE
+USPV:6f9553d951e9c2c08895ed70,USPV:product:42,42,Globe Metallurgical,Silicon,silicon metal,Manufacturing,16 kt/yr,16.0,kt/yr,positive,TRUE
+USPV:e9efe21b0152587285248419,USPV:product:43,43,Globe Metallurgical,Silicon,silicon metal,Manufacturing,24 kt/yr,24.0,kt/yr,positive,TRUE
+USPV:312575883e9fd2d66121c004,USPV:product:44,44,Heliene,Modules,c-Si,Manufacturing,800 MWdc/yr,800.0,MWdc/yr,positive,FALSE
+USPV:1bda7f6075324a65ed80c44e,USPV:product:45,45,Ingeteam,Inverters,multiple inverter types,Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:3fd181b4b0a1726bde825bb0,USPV:product:48,48,Jinko,Modules,c-Si,Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:a905faffff4698fdf9b756e8,USPV:product:49,49,JM Steel,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:35e820c239385d1f6964b2b9,USPV:product:50,50,Lindsay Precast,S-BOS,skids,HQ and Manufacturing,10000 MWdc/yr,10000.0,MWdc/yr,positive,TRUE
+USPV:526e64ffcb3fef25a505aab3,USPV:product:52,52,Merlin Solar,Modules,c-Si,Manufacturing,5 MWdc/yr,5.0,MWdc/yr,positive,FALSE
+USPV:dfda3cebefbb2c4be47e43d3,USPV:product:53,53,Mississippi Silicon,Silicon,silicon metal,HQ and Manufacturing,36 kt/yr,36.0,kt/yr,positive,TRUE
+USPV:66493317f5d68382175c9420,USPV:product:57,57,OMCO Solar,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:6e283e0add8837cfd273f79b,USPV:product:58,58,OMCO Solar,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:5917cc94ff496217cf8a023a,USPV:product:59,59,OMCO Solar,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:af5f258d0f427c5a4c37bf40,USPV:product:60,60,OMCO Solar,S-BOS,racking,HQ and Manufacturing,13000 MWdc/yr,13000.0,MWdc/yr,positive,TRUE
+USPV:eb67ea6b8463890019da90e4,USPV:product:61,61,Outback Power Technologies,Inverters,residential inverters,HQ and Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:8544be2a3c0681b80d452c2b,USPV:product:64,64,Mission Solar,Modules,c-Si,HQ and Manufacturing,1000 MWdc/yr,1000.0,MWdc/yr,positive,TRUE
+USPV:39705b25bdc74d06f6c1deac,USPV:product:65,65,Preformed Line Products,S-BOS,racking,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:ce6fad2d57e7be320de520f8,USPV:product:66,66,ProSolar,S-BOS,racking,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:3d91370d3d25517e5714f589,USPV:product:67,67,PV Racking,S-BOS,racking,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:de9af96dd69b65cf44f14693,USPV:product:68,68,Qcells,Modules,c-Si,Manufacturing,3700 MWdc/yr,3700.0,MWdc/yr,positive,TRUE
+USPV:de9af96dd69b65cf44f14693,USPV:product:127,127,Qcells,Modules,c-Si,Manufacturing,1400 MWdc/yr,1400.0,MWdc/yr,positive,TRUE
+USPV:bf99c5b91dc59287772ba5da,USPV:product:72,72,Shoals Technologies Group,E-BOS,combiner boxes,Manufacturing,5250 MWdc/yr,5250.0,MWdc/yr,positive,TRUE
+USPV:66a920a1d271a84284886971,USPV:product:73,73,Shoals Technologies Group,E-BOS,combiner boxes,Manufacturing,9750 MWdc/yr,9750.0,MWdc/yr,positive,TRUE
+USPV:f64f8986bad1ba043b873797,USPV:product:74,74,Silfab Solar,Modules,c-Si,Manufacturing,400 MWdc/yr,400.0,MWdc/yr,positive,FALSE
+USPV:fe06b654b1d71d2caf6a4b89,USPV:product:75,75,Silfab Solar,Modules,c-Si,Manufacturing,400 MWdc/yr,400.0,MWdc/yr,positive,FALSE
+USPV:8e2e72af4894b2da51504577,USPV:product:77,77,Sol-Ark,Inverters,hybrid inverters,HQ and Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:8b59d8d5109af6df134f344f,USPV:product:79,79,Sunspark USA/SolarMax Technology,Modules,c-Si,HQ and Manufacturing,250 MWdc/yr,250.0,MWdc/yr,positive,FALSE
+USPV:1f32e1a928e36322caa067f8,USPV:product:80,80,Tamarack,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:9cc46cd0a843b546c0c32c35,USPV:product:81,81,SunTegra,Modules,c-Si,HQ and Manufacturing,10 MWdc/yr,10.0,MWdc/yr,positive,FALSE
+USPV:83f2a7e6a0067983bb76a8ff,USPV:product:84,84,TMEIC,Inverters,utility inverters,Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:7ec3f96a63455e995886e77c,USPV:product:86,86,Unirac,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:4201869c3858c63fa6c6f25f,USPV:product:87,87,Wacker Polysilicon North America,Polysilicon,Siemens,Manufacturing,19 kt/yr,19.0,kt/yr,positive,TRUE
+USPV:1d6d9e12599725e7d8cabbd5,USPV:product:89,89,WVA Manufacturing,Silicon,silicon metal,Manufacturing,73 kt/yr,73.0,kt/yr,positive,TRUE
+USPV:3e9e8cd87f1f66e71bcbb7ea,USPV:product:91,91,Bentek Corporation,E-BOS,combiner boxes,HQ and Manufacturing,5000 MWdc/yr,5000.0,MWdc/yr,positive,TRUE
+USPV:8f695fdb08926a2d60ff304a,USPV:product:92,92,H. B. Fuller,Components,encapsulant,Manufacturing,4000 MWdc/yr,4000.0,MWdc/yr,positive,TRUE
+USPV:622e6454eea363cf5b15d27e,USPV:product:93,93,H. B. Fuller,Components,sealants,Manufacturing,3000 MWdc/yr,3000.0,MWdc/yr,positive,TRUE
+USPV:2e3d89321f2aef4b08d8c025,USPV:product:95,95,H. B. Fuller,Components,sealants,Manufacturing,4000 MWdc/yr,4000.0,MWdc/yr,positive,TRUE
+USPV:a6dcce51c61cb46b905bd51e,USPV:product:96,96,REC Silicon,Components,silanes,Manufacturing,2 MWdc/yr,2.0,MWdc/yr,positive,FALSE
+USPV:b6e3fc2e0f1a79dc83aaf0c7,USPV:product:97,97,Am-Tec Designs,S-BOS,racking,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:e944a7f68cef70e83e5fc653,USPV:product:98,98,CAB Solar,E-BOS,cable management,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:1f33b5f6cf229a894aceb7c6,USPV:product:99,99,CAB Solar,E-BOS,cable management,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:8a581746a0dfffa1a677f78f,USPV:product:100,100,Oldcastle Infrastructure,S-BOS,ballast,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:d14f1b926e55d46450b3f504,USPV:product:103,103,Yaskawa America,Inverters,utility inverters,Manufacturing,1250 MWac/yr,1250.0,MWac/yr,positive,TRUE
+USPV:6bb5f82fc34c67e07ed23c53,USPV:product:105,105,MSS Steel Tubes,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:7bec6bf50a7d35edc74d8dab,USPV:product:108,108,Dow,Components,sealants,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:6e00e34c67a96c58844d48b7,USPV:product:109,109,Flex (Enphase),Inverters,microinverters,Manufacturing,2400 MWac/yr,2400.0,MWac/yr,positive,TRUE
+USPV:f5dffefd4d0861eec6187464,USPV:product:110,110,Prolec,E-BOS,transformers,Manufacturing,11500 units/yr,11500.0,units/yr,positive,TRUE
+USPV:9b30bf67f07a75d5a7b2dd5c,USPV:product:113,113,Ice Industries,Components,frames,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:064e8c57c244fdd9d0413442,USPV:product:114,114,Lock Joint Tube,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:3571e11a297af56e9907d053,USPV:product:115,115,Lock Joint Tube,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:46dee15b429ecc461645715e,USPV:product:116,116,RBI Solar,S-BOS,racking,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:894384db24f7c87f2d6551ec,USPV:product:117,117,Asteelflash/USI,E-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:507468ef0cbcc7deee9ad40c,USPV:product:118,118,Endurans Solar,Components,backsheets,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:d28faf55b9fa364b454b8353,USPV:product:119,119,Hightec Solar,Modules,c-Si,HQ and Manufacturing,100 MWdc/yr,100.0,MWdc/yr,positive,FALSE
+USPV:44a47875f0c614e21c71ff42,USPV:product:121,121,Unimacts Solar Manufacturing,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:db5a656c98df44a567d4ef11,USPV:product:122,122,Extruded Aluminum Corporation,S-BOS,tracker components,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:6edac7767a60b0b4ceae5a09,USPV:product:123,123,Salcomp (Enphase),Inverters,multiple inverter types,Manufacturing,2400 MWac/yr,2400.0,MWac/yr,positive,TRUE
+USPV:4b999d7aa173a2f1de56e3bf,USPV:product:124,124,Steel Dynamics,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:98e9d3632911b0903a7a8683,USPV:product:126,126,Mersen,Components,graphite,Manufacturing,0 kt/yr,,kt/yr,zero_uninterpreted,FALSE
+USPV:882d62e5ea90f563a03a8f1a,USPV:product:128,128,Dahlstrom Roll Form,S-BOS,tracker components,HQ and Manufacturing,>1 million components/yr,,,unparsed,TRUE
+USPV:2a8b54c1fdd7779c699c5c7c,USPV:product:130,130,Priefert Steel,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:9e713f9932112fe0781e2d18,USPV:product:131,131,Array Technologies (formerly APA Solar Racking),S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:59079e296711650afc776a49,USPV:product:132,132,REC Silicon,Components,silanes,Manufacturing,18 MWdc/yr,18.0,MWdc/yr,positive,FALSE
+USPV:ffab461ccf17c5a687c8ed50,USPV:product:133,133,Canadian Solar,Modules,c-Si,Manufacturing,5000 MWdc/yr,5000.0,MWdc/yr,positive,TRUE
+USPV:f52ec6bcf5d9de086aac7c88,USPV:product:134,134,Illuminate USA,Modules,c-Si,HQ and Manufacturing,5000 MWdc/yr,5000.0,MWdc/yr,positive,TRUE
+USPV:a386d25b29eed987d975bd3d,USPV:product:135,135,GAF Energy,Modules,c-Si,HQ and Manufacturing,250 MWdc/yr,250.0,MWdc/yr,positive,FALSE
+USPV:cf07b81091365f8d350fd34d,USPV:product:136,136,Amphenol,Components,junction boxes,Manufacturing,4800 MWdc/yr,4800.0,MWdc/yr,positive,TRUE
+USPV:df5b46d48ad6d31a367ef8ab,USPV:product:137,137,Alpha Steel,S-BOS,tracker components,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:1328f25cd4f7d7737c3654b3,USPV:product:138,138,Dupont Photovoltaics Solutions,Components,backsheets,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:6b02a8c762280f76ef8dd472,USPV:product:139,139,Sinton Instruments,Tools,production tools,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:09b0fba69de0c6850155a7c4,USPV:product:140,140,Tau Science,Tools,production tools,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:485335e0354e91c1b25f7bc4,USPV:product:141,141,OMCO Solar,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:e3c004bc5b37e18553b753f9,USPV:product:142,142,Qcells,Modules,c-Si,Manufacturing,3300 MWdc/yr,3300.0,MWdc/yr,positive,TRUE
+USPV:e3c004bc5b37e18553b753f9,USPV:product:204,204,Qcells,Cells,c-Si,Manufacturing,3300 MWdc/yr,3300.0,MWdc/yr,positive,TRUE
+USPV:e3c004bc5b37e18553b753f9,USPV:product:217,217,Qcells,Wafers,wafers,Manufacturing,3300 MWdc/yr,3300.0,MWdc/yr,positive,TRUE
+USPV:b14a704fac62f04e9eba9402,USPV:product:143,143,Sirius PV (Elin Energy),Modules,c-Si,Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:8b5374ce3402b841664ef226,USPV:product:144,144,Stäubli,Components,connectors,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:fb0011ba9bd475394f7175f2,USPV:product:145,145,OMCO Solar,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:473c5235be03e0b1e5acd010,USPV:product:146,146,Flex (SolarEdge),Inverters,multiple inverter types,Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:d9831d850a13ebc35a0d4ba2,USPV:product:147,147,PV Hardware,S-BOS,trackers,Manufacturing,6000 MWdc/yr,6000.0,MWdc/yr,positive,TRUE
+USPV:12d8121c3c25b8457f9e1c96,USPV:product:148,148,CHERP Inc.,Modules,c-Si,HQ and Manufacturing,15 MWdc/yr,15.0,MWdc/yr,positive,FALSE
+USPV:93bf9081a3bacdc3dfc085b9,USPV:product:149,149,Jabil (SolarEdge),Inverters,multiple inverter types,Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:20a1647184c261ac3211b39c,USPV:product:150,150,Sinotec Solar,Modules,c-Si,HQ and Manufacturing,300 MWdc/yr,300.0,MWdc/yr,positive,FALSE
+USPV:b6fd31e30a1bf3b9eb6662e9,USPV:product:151,151,Hounen Solar,Modules,c-Si,HQ and Manufacturing,1000 MWdc/yr,1000.0,MWdc/yr,positive,TRUE
+USPV:8710fa525128e86ca71cc650,USPV:product:152,152,Imperial Star Solar,Modules,c-Si,Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:a539d8af5d09bc13f9bb61ef,USPV:product:155,155,SEG Solar,Modules,c-Si,Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:de4e0b4c171b3e5b80c11208,USPV:product:157,157,Unimacts Solar Manufacturing,S-BOS,torque tubes,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:d299a67c2735ad1fb6c410a2,USPV:product:160,160,Quanex,Components,sealants,Manufacturing,1500000 L/yr,1500000.0,L/yr,positive,TRUE
+USPV:80007e5d9fc2a364f1eb8492,USPV:product:161,161,First Solar,Modules,CdTe,Manufacturing,3500 MWdc/yr,3500.0,MWdc/yr,positive,TRUE
+USPV:aeb41a00dcd49827231eeb61,USPV:product:162,162,Runergy,Modules,c-Si,Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:96a8c5569e260d971a5e6603,USPV:product:164,164,Siemens,Inverters,utility inverters,Manufacturing,800 MWac/yr,800.0,MWac/yr,positive,FALSE
+USPV:4b6b10b51f3501e87d29a4c5,USPV:product:166,166,KB Racking,S-BOS,racking,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:f2ca270da8f31061c0459a53,USPV:product:167,167,SolarEdge,Inverters,multiple inverter types,Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:8d19686d3543bf600724cd17,USPV:product:168,168,TMEIC,Inverters,utility inverters,Manufacturing,9000 MWac/yr,9000.0,MWac/yr,positive,TRUE
+USPV:0590dba7ffe669788fc39165,USPV:product:169,169,T1 Energy,Modules,c-Si,Manufacturing,5000 MWdc/yr,5000.0,MWdc/yr,positive,TRUE
+USPV:ebefd5e9c157be7561a9ce31,USPV:product:171,171,Waaree Energies,Modules,c-Si,HQ and Manufacturing,1600 MWdc/yr,1600.0,MWdc/yr,positive,TRUE
+USPV:2c9a598be33657dcde28736b,USPV:product:172,172,Bila Solar,Modules,c-Si,HQ and Manufacturing,500 MWdc/yr,500.0,MWdc/yr,positive,FALSE
+USPV:9e817f5d44cf1139d032f951,USPV:product:173,173,ES Foundry,Cells,PERC,HQ and Manufacturing,3000 MWdc/yr,3000.0,MWdc/yr,positive,TRUE
+USPV:b3ec5f9a29427c33626772d8,USPV:product:174,174,NSG Glass North America,Components,solar glass,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:ba8d815bb31ce1814402bfd1,USPV:product:175,175,Priefert Steel,Components,frames,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:5174c5d52652f95ac0cf7b08,USPV:product:176,176,Inox Solar Americas,Modules,c-Si,Manufacturing,3000 MWdc/yr,3000.0,MWdc/yr,positive,TRUE
+USPV:7b620a70130651c57054a50b,USPV:product:177,177,MGM Transformers / VanTran Transformers,E-BOS,transformers,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:11377d97b43e9703a38122ba,USPV:product:178,178,Vitro Architectural Glass,Components,solar glass,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:1b9b43d507b48d416dbde6ee,USPV:product:180,180,Heliene,Modules,c-Si,Manufacturing,500 MWdc/yr,500.0,MWdc/yr,positive,FALSE
+USPV:f4c100b2c86a29a2a41e9f2e,USPV:product:181,181,American Panel Solutions,Modules,c-Si,Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:7e7605a9afa20c9d942dc3bf,USPV:product:183,183,Terrasmart,S-BOS,ground screws,Manufacturing,500 MWdc/yr,500.0,MWdc/yr,positive,FALSE
+USPV:c60b50b1ddf9b11ba2de68b6,USPV:product:184,184,Terrasmart,E-BOS,combiner boxes,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:3a86a8f25ee459a064e3404d,USPV:product:186,186,PV Hardware,S-BOS,trackers,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:ed127334633f416ee76d793c,USPV:product:187,187,Toyo Solar,Modules,c-Si,Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:260d2e1d4aa4f1a4ce8649fa,USPV:product:188,188,Yaskawa Solectria Solar,Inverters,utility inverters,Manufacturing,0 MWac/yr,,MWac/yr,zero_uninterpreted,FALSE
+USPV:acc0b9acc629b0c98895dc1d,USPV:product:189,189,First Solar,Modules,CdTe,Manufacturing,3300 MWdc/yr,3300.0,MWdc/yr,positive,TRUE
+USPV:3c63b9c1b6036d26240c1c9a,USPV:product:190,190,Welser Profiles (Origami),Components,frames,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:48773f438d64145444f3daa7,USPV:product:191,191,Unimacts Solar Manufacturing (Origami),Components,frames,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:74d846c25cb77a5252ed9fbf,USPV:product:192,192,First Solar,Modules,CdTe,Manufacturing,3500 MWdc/yr,3500.0,MWdc/yr,positive,TRUE
+USPV:212bc44b961baac8d7f1ab36,USPV:product:193,193,Tesla,Modules,c-Si,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:e24e85c1031ef89a7c08ca33,USPV:product:195,195,Solarlink,Modules,c-Si,HQ and Manufacturing,2000 MWdc/yr,2000.0,MWdc/yr,positive,TRUE
+USPV:2ffceee00a1d92e44d88465e,USPV:product:198,198,Staubli,Components,connectors,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:06b15fa381857976a014182e,USPV:product:199,199,American Steel and Aluminum,S-BOS,ground screws,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:0fd26d2136f146a6d6d9db14,USPV:product:200,200,Novagard,Components,sealants,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,TRUE
+USPV:0fd26d2136f146a6d6d9db14,USPV:product:209,209,Novagard,Components,encapsulant,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,TRUE
+USPV:0fd26d2136f146a6d6d9db14,USPV:product:210,210,Novagard,Components,junction box pottant,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,TRUE
+USPV:be4447989f2ebddab7e05a36,USPV:product:201,201,US Modules,Modules,c-Si,HQ and Manufacturing,400 MWdc/yr,400.0,MWdc/yr,positive,FALSE
+USPV:e45af62d4c3fd400addc24b7,USPV:product:202,202,Shoals Technologies Group,E-BOS,combiner boxes,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:2319b9f99bb5ad5565e746f8,USPV:product:203,203,American Steel and Aluminum,S-BOS,ground screws,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:23d908d1ad5cded549a8a837,USPV:product:205,205,Solx Energy,Modules,c-Si,HQ and Manufacturing,800 MWdc/yr,800.0,MWdc/yr,positive,FALSE
+USPV:1a103f70ff30e491132dcc47,USPV:product:206,206,Canadian Solar,Cells,HJT,Manufacturing,6300 MWdc/yr,6300.0,MWdc/yr,positive,TRUE
+USPV:33e6072fb7cae3aeb9af6ce5,USPV:product:207,207,CEP (SMA Solar),E-BOS,medium-voltage power stations,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:cdb1c3bc90f516bdf1b219a9,USPV:product:208,208,Stewart Glass,Components,solar glass,Manufacturing,1500 MWdc/yr,1500.0,MWdc/yr,positive,TRUE
+USPV:59e804d917b34a4beeca5bb7,USPV:product:211,211,EPC Power Corp,Inverters,multiple inverter types,Manufacturing,27000 MWac/yr,27000.0,MWac/yr,positive,TRUE
+USPV:b1266162d43fd9566f180bee,USPV:product:212,212,SEG Solar,Modules,c-Si,Manufacturing,4000 MWdc/yr,4000.0,MWdc/yr,positive,TRUE
+USPV:695c14054b75c46a8c49cf42,USPV:product:213,213,Translucent Solar,Modules,c-Si,HQ and Manufacturing,1200 MWdc/yr,1200.0,MWdc/yr,positive,TRUE
+USPV:d19629c7ae8c687a25ce3110,USPV:product:214,214,Tandem PV,Modules,perovskites,HQ and Manufacturing,40 MWdc/yr,40.0,MWdc/yr,positive,FALSE
+USPV:e7bf249779760be1f2eb54e9,USPV:product:215,215,Array Technologies,S-BOS,trackers,Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:1c9ca742d8c9489d7db76cb7,USPV:product:216,216,Fortified Solar,Modules,c-Si,HQ and Manufacturing,0 MWdc/yr,,MWdc/yr,zero_uninterpreted,FALSE
+USPV:39bba85e5f23cb592f03597c,USPV:product:219,219,First Solar,Modules,CdTe,Manufacturing,3400 MWdc/yr,3400.0,MWdc/yr,positive,TRUE
+USPV:318b10a5936b934d7532073e,USPV:product:220,220,TerrePower,Modules,c-Si,Manufacturing,65 MWdc/yr,65.0,MWdc/yr,positive,FALSE

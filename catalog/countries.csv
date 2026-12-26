@@ -659,6 +659,7 @@ industrial_assets_2022,ZA,South Africa,50
 industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
 korea_industrial_parks,KR,South Korea,2810
+mexico_denue,MX,Mexico,28468
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
 open_supply_hub_2022,AI,Anguilla,2
@@ -795,153 +796,358 @@ open_supply_hub_2022,VN,Vietnam,3134
 open_supply_hub_2022,WS,Samoa,8
 open_supply_hub_2022,YT,Mayotte,1
 open_supply_hub_2022,ZA,South Africa,82
-osm_history,,,160
-osm_history,AE,United Arab Emirates,1
-osm_history,AF,Afghanistan,1
-osm_history,AL,Albania,1
-osm_history,AM,Armenia,4
-osm_history,AO,Angola,2
-osm_history,AR,Argentina,66
-osm_history,AT,Austria,163
-osm_history,AU,Australia,47
-osm_history,AZ,Azerbaijan,11
-osm_history,BA,Bosnia,7
-osm_history,BD,Bangladesh,8
-osm_history,BE,Belgium,69
-osm_history,BF,Burkina Faso,8
-osm_history,BG,Bulgaria,23
-osm_history,BH,Bahrain,5
+osm_history,,,420
+osm_history,AE,United Arab Emirates,6
+osm_history,AF,Afghanistan,3
+osm_history,AL,Albania,18
+osm_history,AM,Armenia,17
+osm_history,AO,Angola,25
+osm_history,AQ,Antarctica,2
+osm_history,AR,Argentina,285
+osm_history,AT,Austria,252
+osm_history,AU,Australia,143
+osm_history,AW,Aruba,1
+osm_history,AX,Åland Islands,2
+osm_history,AZ,Azerbaijan,51
+osm_history,BA,Bosnia,18
+osm_history,BB,Barbados,8
+osm_history,BD,Bangladesh,671
+osm_history,BE,Belgium,214
+osm_history,BF,Burkina Faso,17
+osm_history,BG,Bulgaria,84
+osm_history,BH,Bahrain,6
 osm_history,BI,Burundi,2
-osm_history,BJ,Benin,3
-osm_history,BO,Bolivia,4
-osm_history,BR,Brazil,197
-osm_history,BW,Botswana,3
-osm_history,BY,Belarus,47
-osm_history,BZ,Belize,1
-osm_history,CA,Canada,347
-osm_history,CD,Congo - Kinshasa,3
-osm_history,CH,Switzerland,116
-osm_history,CI,Côte d’Ivoire,6
+osm_history,BJ,Benin,13
+osm_history,BO,Bolivia,79
+osm_history,BR,Brazil,5427
+osm_history,BT,Bhutan,3
+osm_history,BW,Botswana,5
+osm_history,BY,Belarus,127
+osm_history,BZ,Belize,9
+osm_history,CA,Canada,489
+osm_history,CD,Congo - Kinshasa,67
+osm_history,CG,Congo - Brazzaville,65
+osm_history,CH,Switzerland,257
+osm_history,CI,Côte d’Ivoire,352
 osm_history,CK,Cook Islands,1
-osm_history,CL,Chile,38
-osm_history,CM,Cameroon,3
-osm_history,CN,China,95
-osm_history,CO,Colombia,239
-osm_history,CR,Costa Rica,52
-osm_history,CU,Cuba,20
-osm_history,CW,Curaçao,8
-osm_history,CY,Cyprus,3
-osm_history,CZ,Czechia,187
-osm_history,DE,Germany,3273
-osm_history,DK,Denmark,43
+osm_history,CL,Chile,87
+osm_history,CM,Cameroon,7
+osm_history,CN,China,593
+osm_history,CO,Colombia,384
+osm_history,CR,Costa Rica,126
+osm_history,CU,Cuba,252
+osm_history,CV,Cape Verde,1
+osm_history,CW,Curaçao,9
+osm_history,CY,Cyprus,4
+osm_history,CZ,Czechia,263
+osm_history,DE,Germany,5296
+osm_history,DK,Denmark,342
 osm_history,DM,Dominica,1
-osm_history,DO,Dominican Republic,4
-osm_history,DZ,Algeria,37
-osm_history,EC,Ecuador,18
-osm_history,EE,Estonia,17
-osm_history,EG,Egypt,3
-osm_history,ES,Spain,289
-osm_history,ET,Ethiopia,12
-osm_history,FI,Finland,85
-osm_history,FJ,Fiji,3
+osm_history,DO,Dominican Republic,8
+osm_history,DZ,Algeria,197
+osm_history,EC,Ecuador,69
+osm_history,EE,Estonia,23
+osm_history,EG,Egypt,8
+osm_history,ER,Eritrea,1
+osm_history,ES,Spain,607
+osm_history,ET,Ethiopia,25
+osm_history,FI,Finland,147
+osm_history,FJ,Fiji,7
 osm_history,FK,Falkland Islands,2
 osm_history,FO,Faroe Islands,21
-osm_history,FR,France,466
-osm_history,GA,Gabon,1
-osm_history,GB,UK,334
-osm_history,GE,Georgia,6
-osm_history,GH,Ghana,7
-osm_history,GR,Greece,11
-osm_history,GT,Guatemala,11
-osm_history,GY,Guyana,11
-osm_history,HR,Croatia,24
-osm_history,HT,Haiti,119
-osm_history,HU,Hungary,47
-osm_history,ID,Indonesia,181
-osm_history,IE,Ireland,43
-osm_history,IL,Israel,11
+osm_history,FR,France,1197
+osm_history,GA,Gabon,4
+osm_history,GB,UK,850
+osm_history,GE,Georgia,14
+osm_history,GG,Guernsey,1
+osm_history,GH,Ghana,17
+osm_history,GN,Guinea,209
+osm_history,GR,Greece,42
+osm_history,GT,Guatemala,16
+osm_history,GY,Guyana,15
+osm_history,HK,Hong Kong,4
+osm_history,HN,Honduras,4
+osm_history,HR,Croatia,44
+osm_history,HT,Haiti,186
+osm_history,HU,Hungary,346
+osm_history,ID,Indonesia,302
+osm_history,IE,Ireland,69
+osm_history,IL,Israel,12
 osm_history,IM,Isle of Man,3
-osm_history,IN,India,172
-osm_history,IQ,Iraq,35
-osm_history,IR,Iran,28
-osm_history,IS,Iceland,5
-osm_history,IT,Italy,463
-osm_history,JO,Jordan,2
-osm_history,JP,Japan,315
-osm_history,KE,Kenya,264
-osm_history,KH,Cambodia,39
-osm_history,KR,South Korea,13
-osm_history,KZ,Kazakhstan,83
-osm_history,LA,Laos,2
-osm_history,LK,Sri Lanka,21
-osm_history,LT,Lithuania,5
-osm_history,LU,Luxembourg,5
-osm_history,LV,Latvia,20
-osm_history,MA,Morocco,9
-osm_history,MD,Moldova,2
-osm_history,MG,Madagascar,7
-osm_history,MK,North Macedonia,15
-osm_history,ML,Mali,1
-osm_history,MM,Myanmar,2
-osm_history,MN,Mongolia,7
-osm_history,MR,Mauritania,2
-osm_history,MU,Mauritius,2
-osm_history,MW,Malawi,4
-osm_history,MX,Mexico,12
-osm_history,MY,Malaysia,38
-osm_history,NA,Namibia,1
-osm_history,NG,Nigeria,22
-osm_history,NI,Nicaragua,5
-osm_history,NL,Netherlands,681
-osm_history,NO,Norway,38
-osm_history,NP,Nepal,10
-osm_history,NZ,New Zealand,19
-osm_history,OM,Oman,2
-osm_history,PA,Panama,1
-osm_history,PE,Peru,247
+osm_history,IN,India,686
+osm_history,IQ,Iraq,122
+osm_history,IR,Iran,522
+osm_history,IS,Iceland,8
+osm_history,IT,Italy,2525
+osm_history,JM,Jamaica,3
+osm_history,JO,Jordan,8
+osm_history,JP,Japan,1312
+osm_history,KE,Kenya,303
+osm_history,KG,Kyrgyzstan,11
+osm_history,KH,Cambodia,100
+osm_history,KN,St. Kitts & Nevis,5
+osm_history,KP,North Korea,3
+osm_history,KR,South Korea,271
+osm_history,KZ,Kazakhstan,97
+osm_history,LA,Laos,15
+osm_history,LB,Lebanon,27
+osm_history,LC,St. Lucia,7
+osm_history,LI,Liechtenstein,2
+osm_history,LK,Sri Lanka,82
+osm_history,LR,Liberia,50
+osm_history,LT,Lithuania,15
+osm_history,LU,Luxembourg,9
+osm_history,LV,Latvia,30
+osm_history,LY,Libya,22
+osm_history,MA,Morocco,161
+osm_history,MD,Moldova,10
+osm_history,ME,Montenegro,2
+osm_history,MG,Madagascar,13
+osm_history,MK,North Macedonia,20
+osm_history,ML,Mali,34
+osm_history,MM,Myanmar,160
+osm_history,MN,Mongolia,8
+osm_history,MR,Mauritania,6
+osm_history,MT,Malta,2
+osm_history,MU,Mauritius,11
+osm_history,MW,Malawi,8
+osm_history,MX,Mexico,228
+osm_history,MY,Malaysia,189
+osm_history,MZ,Mozambique,7
+osm_history,NA,Namibia,8
+osm_history,NC,New Caledonia,2
+osm_history,NE,Niger,17
+osm_history,NG,Nigeria,243
+osm_history,NI,Nicaragua,45
+osm_history,NL,Netherlands,812
+osm_history,NO,Norway,97
+osm_history,NP,Nepal,84
+osm_history,NZ,New Zealand,32
+osm_history,OM,Oman,3
+osm_history,PA,Panama,8
+osm_history,PE,Peru,324
 osm_history,PF,French Polynesia,1
-osm_history,PG,Papua New Guinea,7
-osm_history,PH,Philippines,167
-osm_history,PK,Pakistan,7
-osm_history,PL,Poland,339
-osm_history,PS,Palestine,154
-osm_history,PT,Portugal,175
-osm_history,PY,Paraguay,2
-osm_history,RO,Romania,37
-osm_history,RS,Serbia,14
-osm_history,RU,Russia,1011
-osm_history,RW,Rwanda,22
-osm_history,SA,Saudi Arabia,18
-osm_history,SE,Sweden,60
-osm_history,SI,Slovenia,47
-osm_history,SK,Slovakia,58
-osm_history,SN,Senegal,11
-osm_history,SR,Suriname,1
-osm_history,SV,El Salvador,15
+osm_history,PG,Papua New Guinea,8
+osm_history,PH,Philippines,389
+osm_history,PK,Pakistan,335
+osm_history,PL,Poland,825
+osm_history,PM,St. Pierre & Miquelon,1
+osm_history,PR,Puerto Rico,11
+osm_history,PS,Palestine,170
+osm_history,PT,Portugal,424
+osm_history,PY,Paraguay,63
+osm_history,RO,Romania,117
+osm_history,RS,Serbia,32
+osm_history,RU,Russia,1358
+osm_history,RW,Rwanda,24
+osm_history,SA,Saudi Arabia,27
+osm_history,SD,Sudan,19
+osm_history,SE,Sweden,111
+osm_history,SG,Singapore,3
+osm_history,SI,Slovenia,57
+osm_history,SK,Slovakia,148
+osm_history,SL,Sierra Leone,8
+osm_history,SM,San Marino,1
+osm_history,SN,Senegal,22
+osm_history,SR,Suriname,3
+osm_history,SV,El Salvador,52
+osm_history,SY,Syria,1
 osm_history,SZ,Eswatini,1
-osm_history,TG,Togo,6
-osm_history,TH,Thailand,36
-osm_history,TN,Tunisia,21
-osm_history,TR,Türkiye,26
+osm_history,TD,Chad,3
+osm_history,TG,Togo,22
+osm_history,TH,Thailand,96
+osm_history,TJ,Tajikistan,3
+osm_history,TM,Turkmenistan,12
+osm_history,TN,Tunisia,70
+osm_history,TR,Türkiye,724
 osm_history,TT,Trinidad & Tobago,31
-osm_history,TW,Taiwan,7
-osm_history,TZ,Tanzania,16
-osm_history,UA,Ukraine,341
-osm_history,UG,Uganda,23
-osm_history,US,US,499
-osm_history,UY,Uruguay,12
-osm_history,UZ,Uzbekistan,24
-osm_history,VE,Venezuela,18
-osm_history,VN,Vietnam,30
-osm_history,XK,Kosovo,1
-osm_history,YE,Yemen,3
-osm_history,ZA,South Africa,16
-osm_history,ZM,Zambia,1
-osm_history,ZW,Zimbabwe,1
+osm_history,TW,Taiwan,90
+osm_history,TZ,Tanzania,291
+osm_history,UA,Ukraine,574
+osm_history,UG,Uganda,118
+osm_history,US,US,1218
+osm_history,UY,Uruguay,26
+osm_history,UZ,Uzbekistan,52
+osm_history,VE,Venezuela,57
+osm_history,VN,Vietnam,80
+osm_history,VU,Vanuatu,2
+osm_history,XK,Kosovo,13
+osm_history,YE,Yemen,25
+osm_history,ZA,South Africa,27
+osm_history,ZM,Zambia,17
+osm_history,ZW,Zimbabwe,3
+overture,AE,United Arab Emirates,77
+overture,AF,Afghanistan,1
+overture,AL,Albania,14
+overture,AM,Armenia,9
+overture,AO,Angola,5
+overture,AR,Argentina,407
+overture,AT,Austria,228
+overture,AU,Australia,686
+overture,AW,Aruba,2
+overture,AZ,Azerbaijan,7
+overture,BA,Bosnia,14
+overture,BD,Bangladesh,137
+overture,BE,Belgium,357
+overture,BF,Burkina Faso,1
+overture,BG,Bulgaria,50
+overture,BH,Bahrain,1
+overture,BM,Bermuda,1
+overture,BO,Bolivia,38
+overture,BR,Brazil,3119
+overture,BT,Bhutan,1
+overture,BW,Botswana,7
+overture,BY,Belarus,17
+overture,BZ,Belize,2
+overture,CA,Canada,845
+overture,CD,Congo - Kinshasa,3
+overture,CG,Congo - Brazzaville,1
+overture,CH,Switzerland,371
+overture,CI,Côte d’Ivoire,2
+overture,CL,Chile,132
+overture,CM,Cameroon,1
+overture,CN,China,128
+overture,CO,Colombia,309
+overture,CR,Costa Rica,44
+overture,CY,Cyprus,12
+overture,CZ,Czechia,174
+overture,DE,Germany,2464
+overture,DK,Denmark,212
+overture,DO,Dominican Republic,22
+overture,DZ,Algeria,28
+overture,EC,Ecuador,103
+overture,EE,Estonia,26
+overture,EG,Egypt,120
+overture,ES,Spain,1494
+overture,ET,Ethiopia,3
+overture,FI,Finland,159
+overture,FJ,Fiji,1
+overture,FO,Faroe Islands,1
+overture,FR,France,1379
+overture,GB,UK,1784
+overture,GD,Grenada,1
+overture,GE,Georgia,15
+overture,GH,Ghana,8
+overture,GI,Gibraltar,1
+overture,GM,Gambia,2
+overture,GP,Guadeloupe,2
+overture,GR,Greece,144
+overture,GT,Guatemala,42
+overture,GY,Guyana,2
+overture,HK,Hong Kong,31
+overture,HN,Honduras,11
+overture,HR,Croatia,46
+overture,HT,Haiti,1
+overture,HU,Hungary,122
+overture,ID,Indonesia,856
+overture,IE,Ireland,52
+overture,IL,Israel,35
+overture,IM,Isle of Man,2
+overture,IN,India,2687
+overture,IQ,Iraq,11
+overture,IR,Iran,9
+overture,IS,Iceland,4
+overture,IT,Italy,2046
+overture,JE,Jersey,1
+overture,JM,Jamaica,5
+overture,JO,Jordan,20
+overture,JP,Japan,834
+overture,KE,Kenya,29
+overture,KH,Cambodia,24
+overture,KR,South Korea,344
+overture,KW,Kuwait,5
+overture,KZ,Kazakhstan,16
+overture,LA,Laos,7
+overture,LB,Lebanon,23
+overture,LI,Liechtenstein,2
+overture,LK,Sri Lanka,64
+overture,LR,Liberia,2
+overture,LS,Lesotho,1
+overture,LT,Lithuania,24
+overture,LU,Luxembourg,15
+overture,LV,Latvia,39
+overture,LY,Libya,8
+overture,MA,Morocco,39
+overture,MD,Moldova,15
+overture,ME,Montenegro,2
+overture,MK,North Macedonia,10
+overture,ML,Mali,1
+overture,MM,Myanmar,13
+overture,MN,Mongolia,4
+overture,MO,Macao,1
+overture,MQ,Martinique,1
+overture,MR,Mauritania,1
+overture,MT,Malta,10
+overture,MU,Mauritius,6
+overture,MV,Maldives,1
+overture,MW,Malawi,4
+overture,MX,Mexico,1478
+overture,MY,Malaysia,377
+overture,MZ,Mozambique,4
+overture,NA,Namibia,6
+overture,NC,New Caledonia,8
+overture,NG,Nigeria,60
+overture,NI,Nicaragua,10
+overture,NL,Netherlands,485
+overture,NO,Norway,162
+overture,NP,Nepal,13
+overture,NZ,New Zealand,136
+overture,OM,Oman,6
+overture,PA,Panama,14
+overture,PE,Peru,197
+overture,PG,Papua New Guinea,1
+overture,PH,Philippines,354
+overture,PK,Pakistan,150
+overture,PL,Poland,401
+overture,PM,St. Pierre & Miquelon,1
+overture,PR,Puerto Rico,19
+overture,PS,Palestine,3
+overture,PT,Portugal,171
+overture,PY,Paraguay,50
+overture,QA,Qatar,12
+overture,RE,Réunion,8
+overture,RO,Romania,115
+overture,RS,Serbia,51
+overture,RU,Russia,136
+overture,RW,Rwanda,1
+overture,SA,Saudi Arabia,18
+overture,SD,Sudan,5
+overture,SE,Sweden,295
+overture,SG,Singapore,60
+overture,SI,Slovenia,24
+overture,SK,Slovakia,53
+overture,SL,Sierra Leone,1
+overture,SN,Senegal,1
+overture,SO,Somalia,1
+overture,SR,Suriname,5
+overture,SS,South Sudan,1
+overture,SV,El Salvador,19
+overture,SY,Syria,2
+overture,SZ,Eswatini,1
+overture,TH,Thailand,647
+overture,TN,Tunisia,14
+overture,TR,Türkiye,1509
+overture,TT,Trinidad & Tobago,7
+overture,TW,Taiwan,461
+overture,TZ,Tanzania,6
+overture,UA,Ukraine,98
+overture,UG,Uganda,9
+overture,US,US,7245
+overture,UY,Uruguay,23
+overture,UZ,Uzbekistan,11
+overture,VE,Venezuela,25
+overture,VI,U.S. Virgin Islands,1
+overture,VN,Vietnam,505
+overture,XK,Kosovo,14
+overture,YE,Yemen,5
+overture,ZA,South Africa,501
+overture,ZM,Zambia,5
+overture,ZW,Zimbabwe,18
 san_francisco_manufacturing,US,US,1164
 seoul_permits,KR,South Korea,10553
 shanghai_hong_list,CN,China,507
 shanghai_manufacturing_1947,CN,China,8519
+solar_manufacturing,US,US,149
 supplier_disclosures,AR,Argentina,4
 supplier_disclosures,BD,Bangladesh,228
 supplier_disclosures,BG,Bulgaria,2
@@ -1014,6 +1220,12 @@ us_epa_tri,MP,Northern Mariana Islands,1
 us_epa_tri,PR,Puerto Rico,243
 us_epa_tri,US,US,28870
 us_epa_tri,VI,U.S. Virgin Islands,3
+us_refinery_capacity,PR,Puerto Rico,8
+us_refinery_capacity,US,US,647
+us_refinery_capacity,VI,U.S. Virgin Islands,4
+us_refinery_notices,PR,Puerto Rico,7
+us_refinery_notices,US,US,284
+us_refinery_notices,VI,U.S. Virgin Islands,5
 vancouver_food_manufacturing,CA,Canada,564
 wikidata,,,117
 wikidata,AL,Albania,2

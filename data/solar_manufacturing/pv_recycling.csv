@@ -1,0 +1,33 @@
+source_data_row,name,state,city,latitude,longitude,subsector,facility_type,capacity_raw
+10,Echo Environmental Holdings,Texas,Carrollton,32.950774,-96.937502,both c-Si and CdTe,HQ and Manufacturing,6 kt/yr
+22,Electronic Recyclers International,Washington,Sumner,47.221009,-122.228386,both c-Si and CdTe,Manufacturing,0 kt/yr
+23,Electronic Recyclers International,California,Fresno,36.687412,-119.774968,both c-Si and CdTe,Manufacturing,0 kt/yr
+24,Electronic Recyclers International,Arizona,Goodyear,33.448739,-112.365453,both c-Si and CdTe,Manufacturing,0 kt/yr
+25,Electronic Recyclers International,Colorado,Aurora,39.766734,-104.82558,both c-Si and CdTe,Manufacturing,0 kt/yr
+26,Electronic Recyclers International,Texas,Flower Mound,32.98804,-97.035394,both c-Si and CdTe,Manufacturing,0 kt/yr
+27,Electronic Recyclers International,Indiana,Plainfield,39.688746,-86.339272,both c-Si and CdTe,Manufacturing,0 kt/yr
+28,Electronic Recyclers International,North Carolina,Badin,35.409931,-80.115693,both c-Si and CdTe,Manufacturing,0 kt/yr
+29,Electronic Recyclers International,New Jersey,Lincoln Park,40.92019,-74.287895,both c-Si and CdTe,Manufacturing,0 kt/yr
+31,Electronic Recyclers International,Massachusetts,Holliston,42.183504,-71.436615,both c-Si and CdTe,Manufacturing,0 kt/yr
+34,FabTech Enterprises,Arizona,Gilbert,33.281656,-111.777303,c-Si,HQ and Manufacturing,0 kt/yr
+35,FabTech Enterprises,Georgia,Savannah,32.163875,-81.238744,c-Si,Manufacturing,0 kt/yr
+38,First Solar,Ohio,Perrysburg,41.557131,-83.552986,CdTe,Manufacturing,500 kt/yr
+46,Interco,Illinois,Madison,38.684816,-90.160471,both c-Si and CdTe,HQ and Manufacturing,60 kt/yr
+71,Recycle 1234,California,Union City,37.592963,-122.038108,c-Si,HQ and Manufacturing,0 kt/yr
+82,The Retrofit Companies,Minnesota,Little Canada,45.030431,-93.099979,c-Si,HQ and Manufacturing,0 kt/yr
+83,The Retrofit Companies,Minnesota,Owatonna,44.096484,-93.234402,c-Si,Manufacturing,0 kt/yr
+90,Zeep Technologies,Massachusetts,South Hadley,42.216145,-72.555323,c-Si,HQ and Manufacturing,0 kt/yr
+106,TerrePower,Tennessee,Sparta,35.95384,-85.578739,c-Si,Manufacturing,2500 kt/yr
+111,SPR North Carolina Headquarters,North Carolina,Salisbury,35.609985,-80.554088,both c-Si and CdTe,HQ and Manufacturing,93 kt/yr
+120,Solarcycle,Texas,Odessa,31.922118,-102.404747,c-Si,Manufacturing,500 MWdc/yr
+125,Com2 Recycling Solutions,Illinois,Carol Stream,41.90855,-88.104263,c-Si,Manufacturing,4.5 kt/yr
+129,OnePlanet Solar Recycling,Florida,Green Cove Springs,29.979712,-81.680963,c-Si,HQ and Manufacturing,19 kt/yr
+154,Solarcycle,Arizona,Mesa,33.337613,-111.671264,CdTe,HQ and Manufacturing,0 MWdc/yr
+156,SPR Georgia Regional Receiving and Processing Campus,Georgia,Lawrenceville,33.971829,-83.977762,c-Si,Manufacturing,31 kt/yr
+158,PV Circonomy,California,Menifee,33.635547,-117.174963,c-Si,HQ and Manufacturing,0 kt/yr
+170,SPR West Texas Regional Receiving and Processing Campus,Texas,Breckenridge,32.671977,-98.904838,c-Si,Manufacturing,62 kt/yr
+179,Commercial Solar Panel Recycling,New Jersey,Phillipsburg,40.693226,-75.180238,c-Si,HQ and Manufacturing,0 kt/yr
+185,Computer Recycling,New Jersey,Union,40.692618,-74.299341,both c-Si and CdTe,HQ and Manufacturing,0 kt/yr
+196,Comstock,Nevada,Silver Springs,39.405615,-119.232228,both c-Si and CdTe,HQ and Manufacturing,100 kt/yr
+197,Solarcycle,Georgia,Cedertown,34.043718,-85.221317,c-Si,Manufacturing,1000 MWdc/yr
+218,SPR California Regional Receiving and Processing Campus,California,Porterville,36.041569,-119.018443,c-Si,Manufacturing,31 kt/yr
