@@ -1,0 +1,1105 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+EPR:26602,EPR,IS,sland,Akranes,301,Grundartangi,,64.357314,-21.785483,latest_reported_point,reported_facility_id,
+EPR:8482,EPR,LV,Latvija,?ekavas nov.,LV-2123,"Latvijas Republika, ?ekavas nov., ?ekavas pag., ?ekava . 1",,56.829158,24.197981,latest_reported_point,reported_facility_id,11eaf14d7dca162dee02d437
+EPR:6687,EPR,LV,Latvija,Broc?ni,LV-3851,Liepnieku iela 15,,56.690591,22.566302,latest_reported_point,reported_facility_id,c6b6d5c668ac4a33f38b8e91
+EPR:18,EPR,LT,N/A,Juodeikiai,LT-89467,N/A,,56.312821,22.914165,latest_reported_point,reported_facility_id,
+EPR:14212,EPR,GR,Thessaly,ALMYROS,37100,TSIGGELI AREA,,39.169977,22.840557,latest_reported_point,reported_facility_id,
+EPR:14239,EPR,GR,"East Macedonia,Thrace",KAVALA,64006,"10 KM NATIONAL ROAD KAVALAS - XANTHIS, NEA KARVALI",,40.959837,24.481749,latest_reported_point,reported_facility_id,c034a652b1310916e322b1d3
+EPR:14290,EPR,GR,Attica,ASPROPYRGOS,19300,17 KM ATHENS - KORINTHOS NEW NATIONAL ROAD,,38.032359,23.602761,latest_reported_point,reported_facility_id,e922788c492af71c54f90bfe
+EPR:8254,EPR,LV,Latvija,Bauskas nov.,LV-3901,"Latvijas Republika, Bauskas nov., Ceraukstes pag., Janeikas Mazzelti?i 1",,56.419447,24.233618,latest_reported_point,reported_facility_id,52f2875af7ae7e0a553322dd
+EPR:14369,EPR,LU,Luxembourg (Grand-Duch),Esch-sur-Alzette,4221,rue de Luxembourg 66,,49.52597,5.89753,latest_reported_point,reported_facility_id,a4f90fd2e1715528269fea62
+EPR:14370,EPR,LU,Luxembourg (Grand-Duch),Esch-sur-Alzette,4221,rue de Luxembourg 66,,49.5019,5.95579,latest_reported_point,reported_facility_id,a4f90fd2e1715528269fea62
+EPR:14371,EPR,LU,Luxembourg (Grand-Duch),Rumelange,3701,Langengrund,,49.4530057,6.0129333,latest_reported_point,reported_facility_id,
+EPR:5787,EPR,EE,ESTONIA,Kohtla-Jrve linn,30197,Jrvekla tee 1,,59.407448,27.234771,latest_reported_point,reported_facility_id,0dc199ac4e8e82fc3557017c
+EPR:9276,EPR,CZ,Central Moravia,Hranice,75301,B?lotnsk 288,,49.5611667,17.7609556,latest_reported_point,reported_facility_id,880ea9a94ff9f4d91b1a23df
+EPR:14158,EPR,CZ,Central Moravia,Valask Mezi??,75701,Masarykova 753,,49.4947157,17.9550447,latest_reported_point,reported_facility_id,9ac65c881c5cfdc9f3c6a8be
+EPR:11390,EPR,CZ,Moravian Silesia,Marinsk Hory a Hulvky,70900,trambersk 2871/47,,49.8162307,18.2568517,latest_reported_point,reported_facility_id,6981d8b89bfc798eea548701
+EPR:10344,EPR,CZ,North-East,Pardubice,53006,P?erovsk 560,,50.0314659,15.7450812,latest_reported_point,reported_facility_id,fa5eb707592826fd49422f51
+EPR:12856,EPR,CZ,North-West,?kovice,41112,N/A 27,,50.4895264,14.0450946,latest_reported_point,reported_facility_id,e6ec3eb139d73eb5e0800696
+EPR:10954,EPR,CZ,North-West,Lovosice,41002,Tereznsk 57,,50.5121062,14.0795285,latest_reported_point,reported_facility_id,48f3a317177ec90dab640e05
+EPR:11123,EPR,CZ,Central Bohemia,Kralupy nad Vltavou,27801,O. Wichterleho 809,,50.2584094,14.3286918,latest_reported_point,reported_facility_id,886927609fae7582e951f7a0
+EPR:11124,EPR,CZ,North-West,Litvnov,43601,N/A 2,,50.5623143,13.6056552,latest_reported_point,reported_facility_id,d99d3f966fac22663319713c
+EPR:10556,EPR,CZ,Central Bohemia,Neratovice,27711,Prce 657,,50.2738737,14.5240889,latest_reported_point,reported_facility_id,d6f0cd457a766b6f4a56024f
+EPR:12860,EPR,CZ,North-East,Pardubice VII,53002,N/A 103,,50.0571924,15.7154049,latest_reported_point,reported_facility_id,7e5607d5a0e6cc96351ab847
+EPR:12964,EPR,CZ,Central Bohemia,Kralupy nad Vltavou,27801,O. Wichterleho 810,,50.2595206,14.3278585,latest_reported_point,reported_facility_id,8089afcab71a0e3bdfc169d5
+EPR:10554,EPR,CZ,Prague,Praha 16,15300,K cementrn? 1261/25,,49.9961879,14.3397878,latest_reported_point,reported_facility_id,ad5ea5133665690c68d21e04
+EPR:10555,EPR,CZ,South-East,Mokr-Horkov,66404,N/A 359,,49.216411,16.7716823,latest_reported_point,reported_facility_id,da74adfdf734a7a2ed00b649
+EPR:10362,EPR,CZ,North-East,Prachovice,53804,Tovrn 296,,49.8954586,15.6404404,latest_reported_point,reported_facility_id,a68932d4f390a44b83f685ce
+EPR:8344,EPR,CZ,South-East,?r nad Szavou,59101,Strojrensk 675/6,,49.5551194,15.9318424,latest_reported_point,reported_facility_id,1577340c6e380abfd400658c
+EPR:5784,EPR,EE,ESTONIA,Kunda linn,44106,Jaama 2,,59.496441,26.531091,latest_reported_point,reported_facility_id,6ff301ff3133b315fbe0b5fc
+EPR:2,EPR,LT,Lietuva,Jonalaukis,LT-55550,N/A,,55.082596,24.33405,latest_reported_point,reported_facility_id,
+EPR:15,EPR,LT,N/A,Naujoji Akmen?,LT-85118,J. Dalinkevi?iaus gatv? 2,,56.314365,22.913087,latest_reported_point,reported_facility_id,e8d563699930979c89fcdc1c
+EPR:6041,EPR,SI,West Slovenia,Deskle,5210,Anhovo 1,,46.06865,13.628036,latest_reported_point,reported_facility_id,21af613fdb0f3e0a142b1618
+EPR:7450,EPR,SI,East Slovenia,Trbovlje,1420,Kolodvorska cesta 5,,46.128575,15.03495,latest_reported_point,reported_facility_id,e1028570ff579fe79d7017a7
+EPR:9119,EPR,SK,Bratislava,Bratislava,82412,Vl?ie hrdlo 1,,48.119024,17.18056,latest_reported_point,reported_facility_id,5ea7c084d245b487f3f7213e
+EPR:22982,EPR,SK,Bratislava,Bratislava,82412,Vl?ie hrdlo does not exist,,48.124164,17.171301,latest_reported_point,reported_facility_id,
+EPR:9121,EPR,SK,West Slovakia,a?a,92703,a?a does not exist,,48.181531,17.937156,latest_reported_point,reported_facility_id,
+EPR:9139,EPR,SK,Bratislava,Rohonk,90638,Rohonk does not exist,,48.458203,17.189656,latest_reported_point,reported_facility_id,
+EPR:10660,EPR,SK,East Slovakia,Tur?a nad Bodvou,04402,Tur?a nad Bodvou does not exist,,48.592156,20.842372,latest_reported_point,reported_facility_id,
+EPR:10918,EPR,SK,West Slovakia,Horn Srnie,91442,Cementrska 14/14,,48.997314,18.103758,latest_reported_point,reported_facility_id,ee189cc5265e233d72a4b99e
+EPR:10929,EPR,SK,West Slovakia,Ladce,01863,J.Kr?a does not exist,,49.033025,18.292761,latest_reported_point,reported_facility_id,
+EPR:8944,EPR,FI,South Finland,PORVOO,06850,Petrokemiantie,,60.30049,25.52109,latest_reported_point,reported_facility_id,
+EPR:6144,EPR,FI,South Finland,LAPPOHJA,10820,Koverharintie 303,,59.87787,23.21386,latest_reported_point,reported_facility_id,9fe348e87d10deac25fc7979
+EPR:8369,EPR,FI,South Finland,PARAINEN,21600,Skrbblentie 18,,60.28556,22.28753,latest_reported_point,reported_facility_id,85ff36ae33848ba5ffe7b15e
+EPR:7150,EPR,FI,South Finland,NAANTALI,21100,Jalostamontie,,60.45368,22.06781,latest_reported_point,reported_facility_id,
+EPR:7705,EPR,FI,South Finland,UUSIKAUPUNKI,23500,Hangontie 1,,60.7895,21.34788,latest_reported_point,reported_facility_id,bf67c7689b90ffb2e2dfff6f
+EPR:8226,EPR,FI,South Finland,LAPPEENRANTA,53500,POIKKITIE 1,,61.03066,28.17439,latest_reported_point,reported_facility_id,feec28ef9b04c7ff5010a6ed
+EPR:7437,EPR,FI,East Finland,SIILINJRVI,71801,Nilsintie 501,,63.1279,27.72002,latest_reported_point,reported_facility_id,abffb0fc1d0204d6c21979b7
+EPR:7681,EPR,FI,North Finland,TORNIO,95400,Terstie,,65.7842,24.1758,latest_reported_point,reported_facility_id,
+EPR:167296,EPR,RO,NorthEast,Bacau,600289,Chimiei nr. 1,,46.5142777,26.9433055,latest_reported_point,reported_facility_id,47a9cbb9bc4061cef7334626
+EPR:167317,EPR,RO,NorthEast,CORDUN,611038,Soseaua Roman - Iasi km 333,,46.9653,26.890833,latest_reported_point,reported_facility_id,f3f8deb0ad17a3da9cbb8fa3
+EPR:22731,EPR,RO,NorthEast,Ta?ca,617455,DN 12C nr. FN,,46.898055,26.028611,latest_reported_point,reported_facility_id,ef4659053ed0cf1a1b4b2e11
+EPR:82806,EPR,RO,NorthEast,Savinesti,617410,"Uzinei, nr. 2",,46.8734667,26.4738639,latest_reported_point,reported_facility_id,9ccb0cc27d668d94e3b5d7e3
+EPR:167336,EPR,RO,SouthEast,NAVODARI,905700,"DJ 226,km.23",,44.3413222,28.6497388,latest_reported_point,reported_facility_id,e4e062273bfa3e74b9fff99b
+EPR:167344,EPR,RO,SouthEast,Tulcea,820004,Soseaua Tulcea-Murighiol km 4-5,,45.1589933,28.86018,latest_reported_point,reported_facility_id,e8cd3bb97324ac0628f391ad
+EPR:167345,EPR,RO,SouthMuntenia,PITESTI,110490,Bulevardul Petrochimistilor nr. 127,,44.81319,24.931669,latest_reported_point,reported_facility_id,d8d537929b329c9503595fb0
+EPR:167348,EPR,RO,SouthMuntenia,"Campulung, Com. Valea Mare Pravat",117805,,,45.2901138,25.1110277,latest_reported_point,reported_facility_id,
+EPR:241658,EPR,RO,SouthMuntenia,VALEA MARE PRAVAT,117805,,,45.2951305,25.1092611,latest_reported_point,reported_facility_id,
+EPR:22776,EPR,RO,SouthMuntenia,PITESTI,110490,Bulevardul Petrochimistilor nr.127,,44.8185833,24.9235611,latest_reported_point,reported_facility_id,d8d537929b329c9503595fb0
+EPR:167354,EPR,RO,SouthMuntenia,TARGOVISTE,130087,Soseaua Gaesti nr.9-11,,44.908225,25.4592278,latest_reported_point,reported_facility_id,74fea6a89c67614684e9b928
+EPR:167355,EPR,RO,SouthMuntenia,FIENI,135100,Str. Aurel Rainu nr.34,,45.1226667,25.4175861,latest_reported_point,reported_facility_id,b2b2c3f9b2bb84140a19d74a
+EPR:167363,EPR,RO,SouthMuntenia,SLOBOZIA,920120,sos. Calarasi km. 4,,44.5331962,27.3884258,latest_reported_point,reported_facility_id,be3f7a09b0da103a40eeaee1
+EPR:167374,EPR,RO,SouthMuntenia,Ploiesti,100410,Str. Mihai Bravu nr.235,,44.9472211,26.0777777,latest_reported_point,reported_facility_id,7ad38b9d4d1ee7e0b5ae926b
+EPR:167375,EPR,RO,SouthMuntenia,comuna BRAZI,107080,"Trandafirilor, nr. 65",,44.863889,26.019444,latest_reported_point,reported_facility_id,805903d5ac7b22dbcd94e2d8
+EPR:167380,EPR,RO,SouthMuntenia,Turnu Magurele,145200,Str. Portului nr. 1,,43.7166666,24.8929599,latest_reported_point,reported_facility_id,abf3c0ff8c8b58b16723a09f
+EPR:167388,EPR,RO,SouthWest Oltenia,ISALNITA,207340,"Mihai Eminescu, nr. 105",,44.37709,23.72179,latest_reported_point,reported_facility_id,1c6334084352eba86384185c
+EPR:167400,EPR,RO,SouthWest Oltenia,RAMNICU VALCEA,240050,Uzinei nr.1,,45.0479999,24.2995833,latest_reported_point,reported_facility_id,5a3d8307f467ae49a9799951
+EPR:167414,EPR,RO,West,CHISCADAGA,337457,Principala nr. 1,,45.9543153,22.8687022,latest_reported_point,reported_facility_id,bf38719c4687165cb8b9c95c
+EPR:167428,EPR,RO,NorthWest,CHISTAG,417022,Str. Viitorului nr. 2,,47.0363638,22.3327777,latest_reported_point,reported_facility_id,ca0dfd930acbb02680e1719e
+EPR:167442,EPR,RO,Centre,OCNA MURES,515700,MIHAI EMINESCU NR.1,,46.3944277,23.8603111,latest_reported_point,reported_facility_id,dd515cf27c7d5711b90dfbe7
+EPR:167449,EPR,RO,Centre,Hoghiz,507095,Str. Padurii nr. 1,,45.9516516,25.281858,latest_reported_point,reported_facility_id,c79eac1f4834b17423c55902
+EPR:167462,EPR,RO,Centre,TARGU MURES,540237,"Str. Gh. Doja, nr. 300",,46.513361,24.505444,latest_reported_point,reported_facility_id,113ba313b78b5295e1d579a8
+EPR:167337,EPR,RO,SouthEast,MEDGIDIA,905600,POPORULUI NR. 1,,44.2402777,28.310138,latest_reported_point,reported_facility_id,17f78395fdf8baeeacc4ceb2
+EPR:167401,EPR,RO,SouthWest Oltenia,Rm Valcea,240050,"Uzinei, nr. 2",,45.0364999,24.2918888,latest_reported_point,reported_facility_id,307964465eb2d663eba82b98
+EPR:14390,EPR,GB,Northern Ireland,COOKSTOWN,BT80 9AR,29 Sandholes Road --,,54.6178,-6.7661,latest_reported_point,reported_facility_id,037ade11b3b767420983fb89
+EPR:32921,EPR,GB,Northern Ireland,Derrylin,BT92 9AU,Gortmullen Cement Works --,,54.1497,-7.5717,latest_reported_point,reported_facility_id,
+EPR:14396,EPR,GB,Northern Ireland,DUNGANNON,BT71 6LN,Killyman Road industrial Estate --,,54.495,-6.7389,latest_reported_point,reported_facility_id,
+EPR:14391,EPR,GB,Northern Ireland,LONDONDERRY,BT47 1TU,PO Box 15 Maydown Works --,,55.0325,-7.2394,latest_reported_point,reported_facility_id,e56453be6a37d35dde24a35c
+EPR:14465,EPR,GB,Highlands and Islands,Stromness,KW16 3NP,"Flotta Oil Terminal, Flotta --",,58.8403,-3.11158,latest_reported_point,reported_facility_id,
+EPR:14485,EPR,GB,South Western Scotland,Greenock,PA16 0EQ,"Larkfield Industrial Estate, Earnhill Road --",,55.9439,-4.83316,latest_reported_point,reported_facility_id,
+EPR:14488,EPR,GB,South Western Scotland,Dalry,KA24 5JP,"Rye Bridge, Drakemyre --",,55.7165,-4.71353,latest_reported_point,reported_facility_id,
+EPR:14510,EPR,GB,Eastern Scotland,Glenrothes,KY7 5PY,Queensway Industrial Estate --,,56.1984,-3.1686,latest_reported_point,reported_facility_id,
+EPR:14531,EPR,GB,Eastern Scotland,Cowdenbeath,KY4 8EP,"Fife Ethylene Plant, Mossmorran --",,56.0936,-3.30912,latest_reported_point,reported_facility_id,
+EPR:14542,EPR,GB,Eastern Scotland,Dunbar,EH42 1SL,"Dunbar Works, Oxwell Mains --",,55.9791,-2.46997,latest_reported_point,reported_facility_id,
+EPR:13016,EPR,GB,Cheshire,Runcorn,WA7 4JE,Po Box 9 --,,53.3146,-2.74295,latest_reported_point,reported_facility_id,7a24ebe95ffcb05247af171d
+EPR:13019,EPR,GB,Lancashire,Preston,PR4 0RZ,"Lea Town, Preston --",,53.7749,-2.79734,latest_reported_point,reported_facility_id,
+EPR:32137,EPR,GB,Cheshire,Widnes,WA8 0PB,Desoto Road --,,53.351,-2.7466,latest_reported_point,reported_facility_id,
+EPR:13095,EPR,GB,Tees Valley and Durham,Middlesbrough,TS2 1TT,Seaton Road --,,54.5994,-1.18579,latest_reported_point,reported_facility_id,
+EPR:13096,EPR,GB,Tees Valley and Durham,Redcar,TS10 4YA,PO Box 99 Wilton International Redcar --,,54.5899,-1.10398,latest_reported_point,reported_facility_id,360837e3fa311598d3d56e20
+EPR:13122,EPR,GB,Cheshire,Runcorn,WA7 4JE,"P.O. Box 9, Runcorn --",,53.3191,-2.74903,latest_reported_point,reported_facility_id,fde811de174580cd7e980d90
+EPR:13123,EPR,GB,Cheshire,Warrington,WA7 4QE,"Rocksavage Site, Runcorn --",,53.3191,-2.74904,latest_reported_point,reported_facility_id,
+EPR:13132,EPR,GB,Tees Valley and Durham,Redcar,TS10 4XY,"PO Box 401, Redcar --",,54.5829,-1.12734,latest_reported_point,reported_facility_id,27c0fcd8fc7ba50d47a22482
+EPR:13144,EPR,GB,Lancashire,Clitheroe,BB7 4QB,West Bradford Road --,,53.8845,-2.38653,latest_reported_point,reported_facility_id,
+EPR:13145,EPR,GB,East Wales,Newport,NP19 4XE,"Corporation Road, Newport",,51.561002,-2.964025,latest_reported_point,reported_facility_id,
+EPR:13154,EPR,GB,Cheshire,Chester,CH2 4LB,"Kemira Road, Ince --",,53.281,-2.79711,latest_reported_point,reported_facility_id,
+EPR:13200,EPR,GB,Tees Valley and Durham,Billingham,TS23 1PR,"Po Box 8, Billingham --",,54.587,-1.27657,latest_reported_point,reported_facility_id,ddc29203436469b8519527cd
+EPR:13205,EPR,GB,Greater Manchester,Manchester,M27 8LS,"Mel Chemicals, Manchester --",,53.5126,-2.35976,latest_reported_point,reported_facility_id,
+EPR:13232,EPR,GB,East Yorkshire and Northern Lincolnshire,Grimsby,DN41 8DP,"Po Box 26, Grimsby --",,53.6147,-0.160258,latest_reported_point,reported_facility_id,4ea4ab8e5a88f8e824e2201d
+EPR:13256,EPR,GB,East Yorkshire and Northern Lincolnshire,Grimsby,DN31 2SR,"Pyewipe, Grimsby --",,53.5844,-0.11627,latest_reported_point,reported_facility_id,
+EPR:13298,EPR,GB,Tees Valley and Durham,MIDDLESBROUGH,TS2 1TT,"SEATON ROAD, MIDDLESBROUGH --",,54.5993,-1.18783,latest_reported_point,reported_facility_id,
+EPR:13362,EPR,GB,"Berkshire, Buckinghamshire and Oxfordshire",Rugby,CV21 2RY,Lawford Road --,,51.9448,-1.34864,latest_reported_point,reported_facility_id,
+EPR:13363,EPR,GB,East Yorkshire and Northern Lincolnshire,Barton-Upon-Humber,DN18 6JL,"Sluice Road, Barton On Humber --",,53.6738,-0.536158,latest_reported_point,reported_facility_id,
+EPR:13364,EPR,GB,East Anglia,Barrington,CB22 7RQ,Haslingfield Road,,52.135248,0.0395711,latest_reported_point,reported_facility_id,
+EPR:13486,EPR,GB,Inner London,London,E16 2EW,"Factory Road , London --",,51.5015,0.047184,latest_reported_point,reported_facility_id,
+EPR:13490,EPR,GB,Tees Valley and Durham,Billingham,TS23 1TX,Billingham Fertiliser Works --,,54.5819,-1.26706,latest_reported_point,reported_facility_id,
+EPR:13491,EPR,GB,"Gloucestershire, Wiltshire and Bristol/Bath area",Bristol,BS10 7SJ,"Severn Road, Bristol --",,51.5427,-2.66255,latest_reported_point,reported_facility_id,
+EPR:13503,EPR,GB,Tees Valley and Durham,Hartlepool,TS25 2DD,Tees Road --,,54.6317,-1.20358,latest_reported_point,reported_facility_id,
+EPR:13540,EPR,GB,Tees Valley and Durham,Middlesbrough,TS2 1TX,Po Box 62 Seal Sands --,,54.5758,-1.24505,latest_reported_point,reported_facility_id,7de41cb446265f73f27dd65e
+EPR:31181,EPR,GB,West Midlands,Bournville,B30 2LU,Bournville Lane --,,52.4172,-1.93026,latest_reported_point,reported_facility_id,
+EPR:31245,EPR,GB,Greater Manchester,Stockport,SK7 5BJ,"Bramall Moor Lane, Hazel Grove --",,53.3762,-2.14276,latest_reported_point,reported_facility_id,
+EPR:13686,EPR,GB,Derbyshire and Nottinghamshire,Hope Valley,S33 6RP,"Pindale Road, Hope Valley --",,53.3387,-1.75383,latest_reported_point,reported_facility_id,
+EPR:13687,EPR,GB,East Wales,Barry,CF62 3ZR,Barry --,,51.3941,-3.38969,latest_reported_point,reported_facility_id,
+EPR:31401,EPR,GB,Greater Manchester,Manchester,M28 2UT,"Priestley Road, Manchester --",,53.5143,-2.36158,latest_reported_point,reported_facility_id,
+EPR:13691,EPR,GB,Shropshire and Staffordshire,Stoke-on-Trent,ST10 3EQ,Yelsway Lane --,,53.0436,-1.87467,latest_reported_point,reported_facility_id,
+EPR:13694,EPR,GB,Kent,Gravesend,DA11 9AN,"The Shore, Northfleet --",,51.4453,0.353063,latest_reported_point,reported_facility_id,
+EPR:13695,EPR,GB,"Gloucestershire, Wiltshire and Bristol/Bath area",WESTBURY,BA13 4LX,"TROWBRIDGE ROAD, WESTBURY --",,51.273,-2.16094,latest_reported_point,reported_facility_id,
+EPR:13696,EPR,GB,Tees Valley and Durham,Middlesbrough,TS2 1TT,"North Tees Works, Middlesbrough --",,54.5993,-1.18781,latest_reported_point,reported_facility_id,
+EPR:13708,EPR,GB,East Yorkshire and Northern Lincolnshire,Hull,HU12 8DS,"Saltend, Hull --",,53.7371,-0.238916,latest_reported_point,reported_facility_id,
+EPR:63582,EPR,GB,Outer London,LONDON,SE10 0PA,Tunnel Avenue --,,51.4934,0.0057519,latest_reported_point,reported_facility_id,
+EPR:13717,EPR,GB,Essex,Stanford-Le-Hope,SS17 9LL,The Manorway --,,51.515,0.52444,latest_reported_point,reported_facility_id,
+EPR:31630,EPR,GB,Cumbria,Seascale,CA20 1PG,"Sellafield Works, Seascale --",,54.4191,-3.50084,latest_reported_point,reported_facility_id,
+EPR:13739,EPR,GB,East Anglia,Norwich,NR13 3ST,"Cantley Sugar Factory, Cantley --",,52.5757,1.52025,latest_reported_point,reported_facility_id,
+EPR:13740,EPR,GB,East Anglia,Kings Lynn,PE33 9QG,"Stoke Ferry, Kings Lynn --",,52.5513,0.452083,latest_reported_point,reported_facility_id,
+EPR:13741,EPR,GB,East Anglia,Bury St Edmunds,IP32 7BB,Hollow Road --,,52.2537,0.726931,latest_reported_point,reported_facility_id,
+EPR:13743,EPR,GB,Derbyshire and Nottinghamshire,Newark,NG24 1DL,"Muskham Road, Newark --",,53.0881,-0.817416,latest_reported_point,reported_facility_id,
+EPR:13747,EPR,GB,Cheshire,Northwich,CW9 7TH,Brunner Mond (UK) Ltd --,,53.2646,-2.45394,latest_reported_point,reported_facility_id,
+EPR:13748,EPR,GB,Cheshire,Northwich,CW8 4DT,Winnington/Wallerscote Site --,,53.269,-2.53224,latest_reported_point,reported_facility_id,
+EPR:32473,EPR,GB,East Yorkshire and Northern Lincolnshire,HULL,HU12 0SU,"Dimlington Road, Easington --",,53.6602,0.113679,latest_reported_point,reported_facility_id,
+EPR:13756,EPR,GB,Cheshire,ELLESMERE PORT,CH65 4HT,Lees Lane --,,53.2775,-2.88089,latest_reported_point,reported_facility_id,
+EPR:13772,EPR,GB,"Leicestershire, Rutland and Northamptonshire",Stamford,PE9 3SX,"Ketton Works, Stamford --",,52.6367,-0.546337,latest_reported_point,reported_facility_id,
+EPR:13773,EPR,GB,East Wales,Mold,CH7 4HB,"Padeswood Works, Mold --",,53.155,-3.06201,latest_reported_point,reported_facility_id,
+EPR:13774,EPR,GB,Lancashire,Clitheroe,BB7 4QF,"West Bradford Road, Clitheroe --",,53.8883,-2.38443,latest_reported_point,reported_facility_id,
+EPR:13784,EPR,GB,Greater Manchester,Manchester,M17 1PA,"Trafford Park Road, Trafford Park --",,53.4768,-2.32887,latest_reported_point,reported_facility_id,
+EPR:32810,EPR,GB,West Wales and The Valleys,Pembrokeshire,SA73 3FB,"Milford Haven Terminal, Milford Haven --",,51.7352,-5.06443,latest_reported_point,reported_facility_id,
+EPR:32820,EPR,GB,Derbyshire and Nottinghamshire,BUXTON DERBYSHIRE,SK17 8TG,WORMHILL --,,53.2768,-1.85719,latest_reported_point,reported_facility_id,
+EPR:13816,EPR,GB,East Yorkshire and Northern Lincolnshire,Immingham,DN40 3DW,"Eastfield Road, Immingham --",,53.6317,-0.244064,latest_reported_point,reported_facility_id,
+EPR:13819,EPR,GB,Tees Valley and Durham,Middlesbrough,TS2 1UH,Seal Sands --,,54.62,-1.17299,latest_reported_point,reported_facility_id,
+EPR:13828,EPR,GB,East Wales,Newport,NP19 4QZ,"Llanwern Works, Newport --",,51.5763,-2.93793,latest_reported_point,reported_facility_id,
+EPR:13832,EPR,GB,South Yorkshire,Rotherham,S60 1DW,Aldwarke Lane --,,53.4498,-1.32388,latest_reported_point,reported_facility_id,
+EPR:13881,EPR,GB,Tees Valley and Durham,MIDDLESBROUGH,TS6 8JB,Wilton International --,,54.5842,-1.125,latest_reported_point,reported_facility_id,
+EPR:13894,EPR,GB,Tees Valley and Durham,Redcar,TS10 4XZ,Po Box 1923 --,,54.5834,-1.11494,latest_reported_point,reported_facility_id,3d696df17819d8fec8975f02
+EPR:7040,EPR,DK,North Jutland,Aalborg st,9220,Rrdalsvej 44,,57.0625386,9.9764903,latest_reported_point,reported_facility_id,95d732e17d344f94d9674e77
+EPR:6208,EPR,DK,Zealand,Nakskov,4900,Tietgensvej 1,,54.8205296,11.1151198,latest_reported_point,reported_facility_id,765aba9f7ca61c6f4bbd54db
+EPR:10286,EPR,DK,Zealand,Kalundborg,4400,Melbyvej 17,,55.6542359,11.0970341,latest_reported_point,reported_facility_id,0b6dc5e8ce402376f84758c9
+EPR:6220,EPR,PL,Pomerania,Gda?sk,80-718,Elbl?ska 135,,54.345,18.732,latest_reported_point,reported_facility_id,38f56e13e08c47167c420c3f
+EPR:6668,EPR,PL,?wi?tokrzyskie,Ostrowiec ?wi?tokrzyski,27-400,Samsonowicza 2,,50.94671,21.4481,latest_reported_point,reported_facility_id,44cc9e53464b59bd86b8972d
+EPR:6453,EPR,PL,Silesia,Zawiercie,42-400,Pi?sudskiego 82,,50.494444,19.457222,latest_reported_point,reported_facility_id,2d9f785a277eafd52c3917fd
+EPR:6470,EPR,PL,Silesia,?aziska Grne,43-170,Cieszy?ska 23,,50.133469,18.831242,latest_reported_point,reported_facility_id,6dd84c47038db59d1ddb1c95
+EPR:20707,EPR,PL,CuiaviaPomerania,Piechcin,88-192,,,52.73621,17.506502,latest_reported_point,reported_facility_id,
+EPR:6451,EPR,PL,Silesia,Rudniki,42-240,Mstowska 10,,50.875311,19.256029,latest_reported_point,reported_facility_id,c712bb789a5f6c9fe0b9a3b8
+EPR:496,EPR,PL,Lublin,Rejowiec Fabryczny,22-170,Fabryczna 1,,51.121376,23.225262,latest_reported_point,reported_facility_id,3ec0c050461f7e2488d1b53b
+EPR:495,EPR,PL,Lublin,Che?m,22-100,Fabryczna 6,,51.138611,23.553889,latest_reported_point,reported_facility_id,27ee6cb9b47e46eb2d428081
+EPR:5103,EPR,PL,Opole,Opole,45-005,Budowlanych 9,,50.679329,17.913222,latest_reported_point,reported_facility_id,6ba07fd50163f620281118c2
+EPR:79695,EPR,PL,Lesser Poland,Krakw,31-983,Cementowa 2,,50.076886,20.11628,latest_reported_point,reported_facility_id,6a01486a4c80c23804eb1797
+EPR:1299,EPR,PL,?d?,Tr?baczew,98-355,Przemys?owa 17,,51.104828,18.93802,latest_reported_point,reported_facility_id,d2e644cd521c286fc808493f
+EPR:6670,EPR,PL,?wi?tokrzyskie,Sitkwka-Nowiny,26-052,Zak?adowa 3,,50.807236,20.530143,latest_reported_point,reported_facility_id,cfa234fd1c0a7520ac097365
+EPR:6669,EPR,PL,?wi?tokrzyskie,Karsy,27-530,brak 77,,50.902626,21.680992,latest_reported_point,reported_facility_id,b082104e6be0c5accdf672cc
+EPR:5119,EPR,PL,Opole,K?dzierzyn-Ko?le,47-220,Mostowa 30a,,50.304717,18.257825,latest_reported_point,reported_facility_id,ed472fef50d3da8a6403ae5e
+EPR:7118,EPR,PL,West Pomerania,Police,72-010,Ku?nicka 1,,53.575283,14.541092,latest_reported_point,reported_facility_id,c8ab84e076ffa2791f202326
+EPR:21119,EPR,PL,CuiaviaPomerania,Janikowo,88-160,Przemys?owa 30,,52.764444,18.110833,latest_reported_point,reported_facility_id,68eb2f9a6392e6d86b41419b
+EPR:21118,EPR,PL,CuiaviaPomerania,Inowroc?aw,88-101,Fabryczna 4,,52.75149,18.248763,latest_reported_point,reported_facility_id,1f9baa5418c38d1f0e3e0490
+EPR:21133,EPR,PL,CuiaviaPomerania,W?oc?awek,87-805,Toru?ska 222,,52.706191,18.965406,latest_reported_point,reported_facility_id,33351cf1d7ccc2b584de29ac
+EPR:4949,EPR,PL,Masovia,Zygmuntowo,06-450,brak 38,,52.840418,20.268403,latest_reported_point,reported_facility_id,9e937c699396bc660e757a9c
+EPR:4675,EPR,PL,Lesser Poland,Tarnw,33-101,Kwiatkowskiego 8,,50.022777,20.921666,latest_reported_point,reported_facility_id,35738eee5f3f472845528b15
+EPR:22323,EPR,PL,Greater Poland,Gr?bkowo,63-930,brak 73,,51.676097,17.104625,latest_reported_point,reported_facility_id,69aa9b79aceaa7acbfd5ffb9
+EPR:21091,EPR,PL,Lesser Poland,O?wi?cim,32-600,Chemikw 1,,50.04,19.273889,latest_reported_point,reported_facility_id,aec467fd65cb22d28bb02d58
+EPR:509,EPR,PL,Lublin,Pu?awy,24-110,Aleja Tysi?clecia Pa?stwa Polskiego 13,,51.45975,21.97791,latest_reported_point,reported_facility_id,8d477c4465ba953352cb650d
+EPR:218,EPR,PL,Lower Silesia,Brzeg Dolny,56-120,Sienkiewicza 4,,51.274266,16.736984,latest_reported_point,reported_facility_id,1c836f81a3b1f099ea3452d1
+EPR:4659,EPR,PL,Lesser Poland,Krakw,30-969,Ujastek 1,,50.080333,20.092361,latest_reported_point,reported_facility_id,e00fc25c4812b23b20642e22
+EPR:167215,EPR,PL,Opole,G??binw 30,48-300,,,50.464336,17.26746,latest_reported_point,reported_facility_id,
+EPR:175198,EPR,EE,ESTONIA,Kohtla-Jrve,30198,Keemia vikekoht 12j,,59.386708,27.238024,latest_reported_point,reported_facility_id,5415282b7948269966b9b62c
+EPR:5953,EPR,EE,ESTONIA,"Auvere kla, Vaivara vald",40107,,,59.273229,27.895654,latest_reported_point,reported_facility_id,
+EPR:4945,EPR,PL,Masovia,Warszawa,01-949,Kasprowicza 132,,52.29226,20.9196,latest_reported_point,reported_facility_id,2f9f66baa167e34e2879a709
+EPR:22391,EPR,PL,Masovia,?yse,07-437,Ko?cielna 25,,53.360833,21.574167,latest_reported_point,reported_facility_id,d9931066f563df302dbdf047
+EPR:167338,EPR,RO,SouthEast,NAVODARI,905700,"Drum Judetean 226 , Km 23",,44.3375555,28.6466056,latest_reported_point,reported_facility_id,b4f4c8f7a66a91427b2bc25e
+EPR:15788,EPR,BG,North-East,Devnya,9160,Industrialna zona,,43.20079,27.660154,latest_reported_point,reported_facility_id,
+EPR:15805,EPR,BG,South-Central,Dimitrovgrad,6405,kvartal Vulkan,,42.069168,25.544722,latest_reported_point,reported_facility_id,
+EPR:15823,EPR,BG,North-West,Zlatna Panega,5760,Shipka 2,,43.088184,24.170937,latest_reported_point,reported_facility_id,28b09588e0be9f4c0014f726
+EPR:15833,EPR,BG,South-East,Burgas,8104,Zapadna Industrialna Zona,,42.54544,27.336508,latest_reported_point,reported_facility_id,
+EPR:15841,EPR,BG,South-Central,Dimitrovgrad,6403,"""HIMKOMBINATSKA"" 3",,42.05,25.617222,latest_reported_point,reported_facility_id,d2ad60c58eb610327b4176a2
+EPR:15868,EPR,BG,North-East,Devnya,9160,Promishlena zona - yug,,43.263611,27.708887,latest_reported_point,reported_facility_id,
+EPR:15871,EPR,BG,South-West,Pernik,2304,Vladaysko vastanie 1,,42.593002,23.10493,latest_reported_point,reported_facility_id,48bdcde0616e2a57bbfe6530
+EPR:15892,EPR,BG,North-West,Beli izvor,3040,s. Beli izvor,,43.28318,23.463966,latest_reported_point,reported_facility_id,
+EPR:15811,EPR,BG,North-East,Devnya,9160,Promishlena Zona,,43.235107,27.594131,latest_reported_point,reported_facility_id,
+EPR:668,EPR,FR,Picardie,BUCY-LE-LONG,02880,route de Soissons,,49.38,3.39,latest_reported_point,reported_facility_id,
+EPR:688,EPR,FR,Picardie,ORIGNY-SAINTE-BENOITE,02390,"11, rue Pasteur",,49.82,3.52,latest_reported_point,reported_facility_id,ddb72cc44795a483681a27d5
+EPR:744,EPR,FR,Picardie,EPPEVILLE,80400,"90, rue du Marchal Leclerc",,49.73,3.04,latest_reported_point,reported_facility_id,d3d0202d4a43d06f9d169de7
+EPR:751,EPR,FR,Picardie,MESNIL-SAINT-NICAISE,80190,46 Rue de Nesle / BP 70007,,49.77,2.91,latest_reported_point,reported_facility_id,ff7f8c495f62c4c96c711a07
+EPR:17359,EPR,FR,Picardie,TROSLY-BREUIL,60350,Usine de Lamotte - BP 1,,49.39,2.96,latest_reported_point,reported_facility_id,e2482cc81c9b1ec959b76f87
+EPR:783,EPR,FR,Aquitaine,AMBES,33810,Chemin de Pietru,,45.01,-0.54,latest_reported_point,reported_facility_id,
+EPR:785,EPR,FR,Aquitaine,AMBES,33810,Zone Industrielle du Bec B.P. N 3,,45.01,-0.54,latest_reported_point,reported_facility_id,67de333fbcd4bcc5116815bc
+EPR:787,EPR,FR,Aquitaine,BASSENS,33530,Rue Edouard Michelin,,44.9,-0.52,latest_reported_point,reported_facility_id,
+EPR:846,EPR,FR,Aquitaine,PARDIES,64150,Route des usines Ple 5,,43.36,-0.58,latest_reported_point,reported_facility_id,4fea4ef02f4029cd138c2feb
+EPR:863,EPR,FR,Basse-Normandie,RANVILLE,14860,Route de Colombelles,,49.22,-0.26,latest_reported_point,reported_facility_id,
+EPR:926,EPR,FR,Bourgogne,LEZINNES,89160,BP5,,47.8,4.07,latest_reported_point,reported_facility_id,
+EPR:17524,EPR,FR,Bourgogne,CLAMECY,58500,CI Saint Roch - BP 25,,47.46,3.51,latest_reported_point,reported_facility_id,e84166d5a6e880c762648b68
+EPR:1014,EPR,FR,Auvergne,COMMENTRY,03600,"3, Rue Henri Chatain",,46.27,2.74,latest_reported_point,reported_facility_id,016d26fc368ffffc8c2bfde0
+EPR:1016,EPR,FR,Auvergne,CRECHY,03150,Les Andrivaux,,46.26,3.42,latest_reported_point,reported_facility_id,
+EPR:1074,EPR,FR,Champagne-Ardenne,BAZANCOURT,51110,113 route de pomacle - Les sohettes CS 20003,,49.37,4.17,latest_reported_point,reported_facility_id,a417fe42cf90373c86c25530
+EPR:1089,EPR,FR,Champagne-Ardenne,CONNANTRE,51230,Route de Mesnil Broussy,,48.73,3.91,latest_reported_point,reported_facility_id,
+EPR:1099,EPR,FR,Champagne-Ardenne,VITRY-LE-FRANCOIS,51301,BP 80007,,48.72,4.59,latest_reported_point,reported_facility_id,694b6f34ba94abf57af3c9ac
+EPR:1119,EPR,FR,Champagne-Ardenne,VILLETTE-SUR-AUBE,10700,Route dArcis-sur-Aube CS 70053,,48.52,4.1,latest_reported_point,reported_facility_id,eaeb2e00581a108a182d6442
+EPR:69353,EPR,FR,Champagne-Ardenne,BAZANCOURT,51110,1 route dpartementale 20A,,49.37,4.17,latest_reported_point,reported_facility_id,db9bc86fcb6b5ced3609dc7d
+EPR:1132,EPR,FR,Haute-Normandie,LILLEBONNE,76170,BP 90024,,49.5,0.53,latest_reported_point,reported_facility_id,4431d24d6dd91afbfa0083eb
+EPR:1137,EPR,FR,Haute-Normandie,NOTRE-DAME-DE-GRAVENCHON,76330,ZI de PORT JEROME AVENUE KENNEDY BLOC 70 - CD 110,,49.48,0.57,latest_reported_point,reported_facility_id,4bc2e61379699bff4590a2f8
+EPR:1142,EPR,FR,Haute-Normandie,GONFREVILLE-LORCHER,76700,YARA France - Usine du Havre Route de la Brque Port du Havre 4260 B.P. 68,,49.48,0.22,latest_reported_point,reported_facility_id,788919f7641c8ef565b5e788
+EPR:1146,EPR,FR,Haute-Normandie,NOTRE-DAME-DE-GRAVENCHON,76330,Avenue Kennedy BP 52,,49.48,0.57,latest_reported_point,reported_facility_id,c2bb43a405cd8c5f207e24ed
+EPR:1151,EPR,FR,Haute-Normandie,GONFREVILLE-LORCHER,76700,Route de la Chimie,,49.48,0.22,latest_reported_point,reported_facility_id,
+EPR:1153,EPR,FR,Haute-Normandie,PETIT-COURONNE,76650,72 rue Aristide Briand,,49.38,1.03,latest_reported_point,reported_facility_id,33a7a9c4028e9f2e271b5b77
+EPR:1173,EPR,FR,Haute-Normandie,HAVRE,76065,Port 5459 Route industrielle BP 1369,,49.49,0.13,latest_reported_point,reported_facility_id,b8d7a7beb0dcab72d730367f
+EPR:1189,EPR,FR,Haute-Normandie,DIEPPE,76379,Zone rouge. ZI Delaporte. ROUXMESNIL BOUTEILLES,,49.92,1.08,latest_reported_point,reported_facility_id,
+EPR:1197,EPR,FR,Haute-Normandie,OUDALLE,76430,ROUTE DU CANAL DE TANCARVILLE,,49.48,0.28,latest_reported_point,reported_facility_id,
+EPR:1201,EPR,FR,Haute-Normandie,OISSEL,76350,Boulevard Dambourney,,49.34,1.07,latest_reported_point,reported_facility_id,
+EPR:1202,EPR,FR,Haute-Normandie,GRAND-QUEVILLY,76121,30 rue de lindustrie,,49.4,1.04,latest_reported_point,reported_facility_id,e6c9d991be5bc0b4af15dec7
+EPR:1203,EPR,FR,Haute-Normandie,ETREPAGNY,27150,Route de Gamaches BP 7,,49.31,1.61,latest_reported_point,reported_facility_id,2979d1d99c05f93616b54530
+EPR:17722,EPR,FR,Haute-Normandie,LILLEBONNE,76170,Les Herbages - BP 80059,,49.5,0.53,latest_reported_point,reported_facility_id,3840f18eafe1679b9801d745
+EPR:1272,EPR,FR,Franche-Comt,ROCHEFORT-SUR-NENON,39701,ZI BP13,,47.12,5.55,latest_reported_point,reported_facility_id,c27f8ca06025fa25e84a3080
+EPR:1294,EPR,FR,Franche-Comt,TAVAUX,39500,"2, avenue de la Rpublique CS 10001",,47.03,5.4,latest_reported_point,reported_facility_id,c9cda7d20d911feec7b2863a
+EPR:2903,EPR,FR,Rhne-Alpes,ANGLEFORT,01350,Route de la gare,,45.9,5.79,latest_reported_point,reported_facility_id,
+EPR:2930,EPR,FR,Rhne-Alpes,CRUAS,07350,Quartier CARABAS BP 5,,44.65,4.75,latest_reported_point,reported_facility_id,ddb53bc50d04fffdbfe542c0
+EPR:2934,EPR,FR,Rhne-Alpes,TEIL,07407,BP 5,,44.54,4.66,latest_reported_point,reported_facility_id,e659b84fb3e46ae24bc6a197
+EPR:2937,EPR,FR,Rhne-Alpes,TOURNON-SUR-RHONE,07300,Les Iles Frays,,45.05,4.81,latest_reported_point,reported_facility_id,
+EPR:2953,EPR,FR,Rhne-Alpes,MONTALIEU-VERCIEU,38390,Route des usines,,45.81,5.4,latest_reported_point,reported_facility_id,
+EPR:2960,EPR,FR,Rhne-Alpes,CROLLES,38926,"850, rue Jean Monnet",,45.28,5.88,latest_reported_point,reported_facility_id,26fcd3f68e1de0577fb65e93
+EPR:2970,EPR,FR,Rhne-Alpes,LIVET-ET-GAVET,38220,route des six valles,,45.09,5.91,latest_reported_point,reported_facility_id,
+EPR:2976,EPR,FR,Rhne-Alpes,PONT-DE-CLAIX,38800,Rue Lavoisier BP 105,,45.12,5.7,latest_reported_point,reported_facility_id,6b6ee810aa46caa00fffd1d8
+EPR:2986,EPR,FR,Rhne-Alpes,SAINT-EGREVE,38522,1 rue du Lac,,45.23,5.68,latest_reported_point,reported_facility_id,c1f11567d8afb93ccdbb7e27
+EPR:3020,EPR,FR,Rhne-Alpes,LOZANNE,69380,BP1,,45.85,4.68,latest_reported_point,reported_facility_id,
+EPR:3022,EPR,FR,Rhne-Alpes,COLLONGES-AU-MONT-DOR,69660,15 rue Pierre PAYS BP52,,45.82,4.84,latest_reported_point,reported_facility_id,e0fce4f9442eab68d5454a47
+EPR:3030,EPR,FR,Rhne-Alpes,PIERRE-BENITE,69491,B.P. 20 rue Henri MOISSAN,,45.7,4.82,latest_reported_point,reported_facility_id,13abed44cc2d4caad7b1425f
+EPR:3032,EPR,FR,Rhne-Alpes,SAINT-FONS,69192,Avenue Albert Ramboz,,45.7,4.85,latest_reported_point,reported_facility_id,
+EPR:3040,EPR,FR,Rhne-Alpes,SAINT-FONS,69192,Rue Prosper Monnet - BP 53,,45.7,4.85,latest_reported_point,reported_facility_id,b9bec930fef1754e5413ccd6
+EPR:3057,EPR,FR,Rhne-Alpes,FEYZIN,69551,CS76022,,45.67,4.85,latest_reported_point,reported_facility_id,296a7a4f61cb6ae2a4c22281
+EPR:3074,EPR,FR,Rhne-Alpes,MONTRICHER-ALBANNE,73870,Usine Montricher,,45.21,6.4,latest_reported_point,reported_facility_id,
+EPR:3075,EPR,FR,Rhne-Alpes,AIGUEBLANCHE,73260,Usine de Chateau-Feuillet,,45.51,6.51,latest_reported_point,reported_facility_id,
+EPR:3114,EPR,FR,Rhne-Alpes,ROUSSILLON,38150,BP 66 rue Gaston Monmousson,,45.37,4.81,latest_reported_point,reported_facility_id,c0fd64d8d08be5f174a522d5
+EPR:3989,EPR,FR,Lorraine,NEUVES-MAISONS,54230,222 rue Victor de Lespinats BP 1,,48.61,6.1,latest_reported_point,reported_facility_id,cad35d4bad38e5f14d5fc67a
+EPR:3991,EPR,FR,Lorraine,PONT-A-MOUSSON,54705,Avenue Camille Cavallier BP 129,,48.92,6.05,latest_reported_point,reported_facility_id,1f3b8fd9eac27bd42e9a2d38
+EPR:3996,EPR,FR,Lorraine,XEUILLEY,54990,16 route de Pierreville,,48.56,6.09,latest_reported_point,reported_facility_id,fc2ee70bbc95ebd1c892dd72
+EPR:4026,EPR,FR,Lorraine,AMNEVILLE,57360,BP 3,,49.25,6.13,latest_reported_point,reported_facility_id,1440e34047eb4e0555e24f68
+EPR:4031,EPR,FR,Lorraine,HEMING,57830,Route de Lorquin,,48.69,6.97,latest_reported_point,reported_facility_id,
+EPR:4040,EPR,FR,Lorraine,FLORANGE,57190,17 avenue des Tilleuls,,49.32,6.12,latest_reported_point,reported_facility_id,54def877516875f46d8fcc19
+EPR:17890,EPR,FR,Lorraine,SAINT-AVOLD,57501,Plate-forme de Carling Route Nationale RN33,,49.12,6.71,latest_reported_point,reported_facility_id,61d9c14c20796f65c2f0518c
+EPR:4051,EPR,FR,Lorraine,FLORANGE,57190,17 avenue des Tilleuls,,49.32,6.12,latest_reported_point,reported_facility_id,54def877516875f46d8fcc19
+EPR:17914,EPR,FR,Lorraine,SAINT-AVOLD,57508,BP90290,,49.12,6.71,latest_reported_point,reported_facility_id,d66d05fa1ce89495b302e567
+EPR:17916,EPR,FR,Lorraine,SARRALBE,57430,Rue Ernest Solvay,,48.99,7.01,latest_reported_point,reported_facility_id,
+EPR:4104,EPR,FR,Loire Region,SAINT-PIERRE-LA-COUR,53410,Route de Bral sous Vitr,,48.1,-1.02,latest_reported_point,reported_facility_id,
+EPR:4109,EPR,FR,Loire Region,MONTOIR-DE-BRETAGNE,44550,ZONE INDUSTRIELLE & PORTUAIRE - BP 11,,47.32,-2.14,latest_reported_point,reported_facility_id,2b6cd06b464245a950f73496
+EPR:4145,EPR,FR,Loire Region,DONGES,44480,RAFFINERIE DE DONGES - BP 33,,47.33,-2.07,latest_reported_point,reported_facility_id,3fd04533774f026516619625
+EPR:17964,EPR,FR,Loire Region,SAINT-FULGENT,85250,Rue du stade,,46.87,-1.16,latest_reported_point,reported_facility_id,
+EPR:4214,EPR,FR,Provence-Alpes-COte d Azur,CONTES,06391,BP 49,,43.8,7.32,latest_reported_point,reported_facility_id,6baf36801ecf4e5aa2b17cc6
+EPR:4217,EPR,FR,Provence-Alpes-COte d Azur,BLAUSASC,06440,La Grave de Peille,,43.79,7.36,latest_reported_point,reported_facility_id,
+EPR:4243,EPR,FR,Provence-Alpes-COte d Azur,MARSEILLE,13374,123 boulevard de la Milllire - CS 90108,,43.29,5.42,latest_reported_point,reported_facility_id,e9e3f4ab9214f4e2177b6dfb
+EPR:4257,EPR,FR,Provence-Alpes-COte d Azur,MARTIGUES,13117,BP 2,,43.38,5.04,latest_reported_point,reported_facility_id,f6be3136d1d82cb46b0712bf
+EPR:4259,EPR,FR,Provence-Alpes-COte d Azur,BERRE-LETANG,13131,C.D. 21,,43.5,5.16,latest_reported_point,reported_facility_id,a9623592898aa4d451b6da04
+EPR:4260,EPR,FR,Provence-Alpes-COte d Azur,FOS-SUR-MER,13270,Carrefour du Caban - RD 268 BP60111,,43.45,4.9,latest_reported_point,reported_facility_id,6df4cff2cfaa023216fd5215
+EPR:4263,EPR,FR,Provence-Alpes-COte d Azur,FOS-SUR-MER,13775,BP 80201- ZIP de Fos/Caban - Route du Quai Minralier,,43.45,4.9,latest_reported_point,reported_facility_id,9bbac5509305ae450bad1853
+EPR:4264,EPR,FR,Provence-Alpes-COte d Azur,BERRE-LETANG,13130,Chemin dpartemental 54,,43.5,5.16,latest_reported_point,reported_facility_id,7bc611fd1507dc8e0f0468bd
+EPR:4265,EPR,FR,Provence-Alpes-COte d Azur,BERRE-LETANG,13130,Chemin Dpartemental 21F,,43.5,5.16,latest_reported_point,reported_facility_id,cc78e7f4c26e60b077c7f15b
+EPR:4267,EPR,FR,Provence-Alpes-COte d Azur,BERRE-LETANG,13130,BP 14,,43.5,5.16,latest_reported_point,reported_facility_id,a9560cc327149e2ad118ae01
+EPR:4271,EPR,FR,Provence-Alpes-COte d Azur,FOS-SUR-MER,13771,Route du Guigonnet,,43.45,4.9,latest_reported_point,reported_facility_id,
+EPR:4272,EPR,FR,Provence-Alpes-COte d Azur,FOS-SUR-MER,13771,BP 20 001,,43.45,4.9,latest_reported_point,reported_facility_id,5150140667362bfd6ec0b456
+EPR:4274,EPR,FR,Provence-Alpes-COte d Azur,CHATEAUNEUF-LES-MARTIGUES,13165,La Mde BP 90020,,43.38,5.14,latest_reported_point,reported_facility_id,f3cba9f63cee74929d608af0
+EPR:4283,EPR,FR,Provence-Alpes-COte d Azur,SEPTEMES-LES-VALLONS,13240,BP6,,43.39,5.38,latest_reported_point,reported_facility_id,
+EPR:4290,EPR,FR,Provence-Alpes-COte d Azur,MARTIGUES,13117,BP 15,,43.38,5.04,latest_reported_point,reported_facility_id,643c60c3bc424b9144e583ef
+EPR:4291,EPR,FR,Provence-Alpes-COte d Azur,PORT-DE-BOUC,13110,ZI LA GAFETE BP 28,,43.42,4.99,latest_reported_point,reported_facility_id,d7618eca7b9bdbb07dd9f0f6
+EPR:104458,EPR,FR,Provence-Alpes-COte d Azur,MARTIGUES,13500,AIR LIQUIDE Hydrogne - SMR Lavra - site ptrochimique de Lavra,,43.38,5.04,latest_reported_point,reported_facility_id,
+EPR:4311,EPR,FR,le-de-France,MORMANT,77720,Usine de Grandpuits - CS 20798,,48.59,2.88,latest_reported_point,reported_facility_id,704daf6e6c91a39f42f4980b
+EPR:4312,EPR,FR,le-de-France,MORMANT,77720,BP 13,,48.59,2.88,latest_reported_point,reported_facility_id,c30263270b0819753e2ab701
+EPR:18069,EPR,FR,le-de-France,MITRY-MORY,77290,ZI de Mitry Compans Rue Decauville,,48.97,2.61,latest_reported_point,reported_facility_id,
+EPR:4317,EPR,FR,le-de-France,MITRY-MORY,77290,rue Gay Lussac,,48.97,2.61,latest_reported_point,reported_facility_id,
+EPR:4320,EPR,FR,le-de-France,MONTEREAU-FAULT-YONNE,77130,"36, rue de la Grande Haie",,48.39,2.96,latest_reported_point,reported_facility_id,c58815bc3ba2a7506f1ac882
+EPR:4339,EPR,FR,le-de-France,AUBERGENVILLE,78415,Bd Pierre Lefaucheux CS 30508,,48.96,1.84,latest_reported_point,reported_facility_id,0e08db70f1130422155594f9
+EPR:4341,EPR,FR,le-de-France,GARGENVILLE,78440,rue Victor Hugo,,48.99,1.81,latest_reported_point,reported_facility_id,
+EPR:4359,EPR,FR,le-de-France,CORBEIL-ESSONNES,91105,"224, bd John Kennedy",,48.6,2.46,latest_reported_point,reported_facility_id,c9bb1e317709a46efb5ef611
+EPR:4426,EPR,FR,Languedoc-Roussillon,NARBONNE,11785,Zone industrielle de Malvsi CS 10222,,43.16,3.02,latest_reported_point,reported_facility_id,efd4f0160fbafff72fdfed87
+EPR:4428,EPR,FR,Languedoc-Roussillon,PORT-LA-NOUVELLE,11210,780 Avenue dOccitanie,,43.02,3.03,latest_reported_point,reported_facility_id,893c348503191b8f11415418
+EPR:4433,EPR,FR,Languedoc-Roussillon,BEAUCAIRE,30302,Usine de Beaucaire - Route de Saint Gilles,,43.77,4.59,latest_reported_point,reported_facility_id,
+EPR:4439,EPR,FR,Languedoc-Roussillon,LAUDUN-LARDOISE,30290,400 rue Keller BP n2 LARDOISE,,44.1,4.66,latest_reported_point,reported_facility_id,b2c6898eee171aa0c2e520ef
+EPR:4462,EPR,FR,Languedoc-Roussillon,SALINDRES,30340,Avenue Jean Moulin,,44.16,4.16,latest_reported_point,reported_facility_id,
+EPR:4476,EPR,FR,Alsace,BEINHEIM,67930,Route du Rhin - CS 20004,,48.85,8.09,latest_reported_point,reported_facility_id,39a1d2b5a86472c28353a773
+EPR:4492,EPR,FR,Alsace,OTTMARSHEIM,68490,Zone Industrielle - CD52 - CS 10028,,47.78,7.49,latest_reported_point,reported_facility_id,aaa4fe0389e550b41364378a
+EPR:4494,EPR,FR,Alsace,MUNDOLSHEIM,67455,BP 23440,,48.64,7.71,latest_reported_point,reported_facility_id,15822fc95577815dbefc390f
+EPR:4501,EPR,FR,Alsace,CHALAMPE,68490,Chemin Dpartemental 52,,47.83,7.54,latest_reported_point,reported_facility_id,23209b5a8aec38cf13e61ec2
+EPR:4507,EPR,FR,Alsace,WANTZENAU,67610,BP7 rue du Ried,,48.65,7.83,latest_reported_point,reported_facility_id,0deca72ba3be6c1a6270692a
+EPR:4511,EPR,FR,Alsace,CHALAMPE,68490,Route Dpartemental 52,,47.83,7.54,latest_reported_point,reported_facility_id,874782de391c070511d8482f
+EPR:4548,EPR,FR,Alsace,ALTKIRCH,68131,1 route de Thann BP 21,,47.62,7.24,latest_reported_point,reported_facility_id,627fd73e2d968e521bae89ff
+EPR:4576,EPR,FR,Alsace,CHALAMPE,68490,Activit Indutrielle linde gas Usine solvay route Dpartemental 52,,47.83,7.54,latest_reported_point,reported_facility_id,17c243a736903673a988f926
+EPR:4621,EPR,FR,Midi-Pyrnes,MARTRES-TOLOSANE,31220,"77, Avenue des Pyrnes",,43.2,1.0,latest_reported_point,reported_facility_id,48ea6ca4318dd0ebcc4a2823
+EPR:4679,EPR,FR,Nord-Pas-de-Calais,DANNES,62187,Route dEtaples BP 1,,50.59,1.6,latest_reported_point,reported_facility_id,c8f3a203c8c988d8c2c53de3
+EPR:4698,EPR,FR,Nord-Pas-de-Calais,GRAVELINES,59820,"ZIP des Huttes, Port 8898, Route Duvigneau",,50.99,2.14,latest_reported_point,reported_facility_id,dff7bb3953ad54ca3712250c
+EPR:4711,EPR,FR,Nord-Pas-de-Calais,DUNKERQUE,59381,Port 2015 - 2025 Route de lOuvrage Ouest - B.P. 94519,,51.03,2.36,latest_reported_point,reported_facility_id,876bc6488cbc523d003ae134
+EPR:4713,EPR,FR,Nord-Pas-de-Calais,DOUAI,59500,Rue du Grand Marais,,50.38,3.09,latest_reported_point,reported_facility_id,
+EPR:4727,EPR,FR,Nord-Pas-de-Calais,ESCAUDOEUVRES,59161,Rue dErre CS 50001,,50.19,3.27,latest_reported_point,reported_facility_id,93c388db7d40b0b483f128a8
+EPR:4751,EPR,FR,Nord-Pas-de-Calais,MAZINGARBE,62670,Chemin des soldats,,50.46,2.72,latest_reported_point,reported_facility_id,
+EPR:4752,EPR,FR,Nord-Pas-de-Calais,LUMBRES,62380,BP 50020 Rue Jean Baptiste Macaux,,50.7,2.11,latest_reported_point,reported_facility_id,31da90aa72257edd12d0cd41
+EPR:4755,EPR,FR,Nord-Pas-de-Calais,LOON-PLAGE,59279,Port 4531 4531 Route des Dunes,,51.0,2.22,latest_reported_point,reported_facility_id,851e956e5c7be7b7d9c49a38
+EPR:4786,EPR,FR,Nord-Pas-de-Calais,LOON-PLAGE,59279,Zone industrielle de Mardyck - BP 79,,51.0,2.22,latest_reported_point,reported_facility_id,a3e3df515223cedc612903b5
+EPR:4789,EPR,FR,Nord-Pas-de-Calais,LILLERS,62190,100 RUE DE VERDUN BP 89,,50.56,2.48,latest_reported_point,reported_facility_id,31943fe3781dea92089c62b9
+EPR:4798,EPR,FR,Nord-Pas-de-Calais,LOON-PLAGE,59279,"Port 4690, 4690 route du fortelet",,51.0,2.22,latest_reported_point,reported_facility_id,fee462fe72663409f1914981
+EPR:4848,EPR,FR,Nord-Pas-de-Calais,LESTREM,62136,rue de la Haute Loge,,50.61,2.67,latest_reported_point,reported_facility_id,
+EPR:18317,EPR,FR,Poitou-Charentes,CHIRE-EN-MONTREUIL,86190,Zone industrielle,,46.62,0.11,latest_reported_point,reported_facility_id,
+EPR:4906,EPR,FR,Poitou-Charentes,COURONNE,16400,rue Lonard Jarraud,,45.6,0.1,latest_reported_point,reported_facility_id,
+EPR:4907,EPR,FR,Poitou-Charentes,AIRVAULT,79600,Rue du Fief dArgent,,46.83,-0.13,latest_reported_point,reported_facility_id,
+EPR:4925,EPR,FR,Poitou-Charentes,BUSSAC-FORET,17210,Usine de BUSSAC,,45.2,-0.37,latest_reported_point,reported_facility_id,
+EPR:5295,EPR,FR,Centre,VILLIERS-AU-BOUIN,37330,Usine de Villiers-au-Bouin,,47.58,0.28,latest_reported_point,reported_facility_id,
+EPR:5310,EPR,FR,Centre,ARTENAY,45410,Route de Paris,,48.07,1.87,latest_reported_point,reported_facility_id,
+EPR:5333,EPR,FR,Centre,BEFFES,18320,Usine de Beffes,,47.09,3.0,latest_reported_point,reported_facility_id,
+EPR:7834,EPR,FR,Martinique,LAMENTIN,97292,ZI Californie BP 436,,14.6268612,-60.9918051,latest_reported_point,reported_facility_id,58858596bd55061b7385b714
+EPR:86181,EPR,GB,East Yorkshire and Northern Lincolnshire,Immingham,DN40 3LU,Eastfield Road --,,53.6399,-0.257035,latest_reported_point,reported_facility_id,
+EPR:13018,EPR,GB,Hampshire and Isle of Wight,SOUTHAMPTON,SO45 3TY,CADLAND ROAD --,,50.8403,-1.38501,latest_reported_point,reported_facility_id,
+EPR:200448,EPR,GB,Cheshire,Runcorn,WA7 4JE,Crown Gate --,,53.3257,-2.69449,latest_reported_point,reported_facility_id,
+EPR:32238,EPR,GB,Greater Manchester,MANCHESTER,M31 4EH,"HEATH FARM LANE, MANCHESTER --",,53.4178,-2.41224,latest_reported_point,reported_facility_id,
+EPR:13457,EPR,GB,West Wales and The Valleys,Merthyr Tydfil,CF48 2TA,"Pengarnddu Industrial Estate, Merthyr Tydfil --",,51.7701,-3.33484,latest_reported_point,reported_facility_id,
+EPR:31222,EPR,GB,Lincoinshire,Grantham,NG33 5AY,"PAS (Grantham) Ltd, Grantham --",,52.8305,-0.607132,latest_reported_point,reported_facility_id,
+EPR:32908,EPR,GB,Tees Valley and Durham,MIDDLESBROUGH,TS2 1UB,"Seal Sands Road, Seal Sands --",,54.6108,-1.1941,latest_reported_point,reported_facility_id,
+EPR:31838,EPR,GB,Shropshire and Staffordshire,BURTON-ON-TRENT,DE14 1BG,Station Street --,,52.8068,-1.63549,latest_reported_point,reported_facility_id,
+EPR:32071,EPR,GB,West Yorkshire,Todmorden,OL14 5RT,Halifax Road --,,53.7151,-2.08549,latest_reported_point,reported_facility_id,
+EPR:192073,EPR,NO,Sr-stlandet,Tolvsrd,3153,Essoveien 100,,59.3211441,10.5136118,latest_reported_point,reported_facility_id,7129466a3fac8eadb709969a
+EPR:192117,EPR,NO,Agder og Rogaland,yestranda,4484,yesletta 61,,58.2768364,6.891349,latest_reported_point,reported_facility_id,c54bce8dce39f3aa4f0a5832
+EPR:192135,EPR,NO,Agder og Rogaland,Sauda,4200,Birkelandsvegen 1,,59.646965,6.360833,latest_reported_point,reported_facility_id,cd2bd8c2c1919759794a5619
+EPR:192197,EPR,NO,Vestlandet,Tyssedal,5770,Naustbakken 1,,60.1151352,6.55428,latest_reported_point,reported_facility_id,49cda01293a0dcf64a6ba649
+EPR:192083,EPR,NO,Sr-stlandet,Brevik,3950,Setrevegen 2,,59.06192,9.68933,latest_reported_point,reported_facility_id,b5bde2e85de05866db675005
+EPR:192093,EPR,NO,Sr-stlandet,STATHELLE,3962,Herreveien 801,,59.10155,9.58691,latest_reported_point,reported_facility_id,e3fd7f34dab6c9f8943a0eba
+EPR:192094,EPR,NO,Sr-stlandet,STATHELLE,3962,Herreveien 801,,59.09613,9.593346,latest_reported_point,reported_facility_id,e3fd7f34dab6c9f8943a0eba
+EPR:192390,EPR,NO,Nord-Norge,Kjpsvik,8590,Behrens vei 15,,68.09417,16.3739433,latest_reported_point,reported_facility_id,ece0c9a04fa5067d9305944e
+EPR:192383,EPR,NO,Nord-Norge,Straumen,8226,Valjord,,67.36347,15.5893822,latest_reported_point,reported_facility_id,
+EPR:192417,EPR,NO,Nord-Norge,FINNSNES,9308,Ferroveien 1,,69.2225952,18.0821819,latest_reported_point,reported_facility_id,d94e215dec273c3e144b9707
+EPR:192380,EPR,NO,Nord-Norge,Glomfjord,8160,rnesveien 3,,66.80845,13.9804668,latest_reported_point,reported_facility_id,d24a3e56340ee8620dccf291
+EPR:192365,EPR,NO,Nord-Norge,Mo i Rana,8601,Mo industripark,,66.31256,14.1634941,latest_reported_point,reported_facility_id,
+EPR:192369,EPR,NO,Nord-Norge,Mo i Rana,8626,Valselypa 22,,66.31336,14.16755,latest_reported_point,reported_facility_id,367381b5e629dbc146a7c1d0
+EPR:192295,EPR,NO,Trndelag,Kyrksterra,7200,Hollaveien 482,,63.3178329,9.143573,latest_reported_point,reported_facility_id,2cdf9b8684f71fee03238b2d
+EPR:192199,EPR,NO,Vestlandet,lvik,5614,lvikvegen 1055,,60.43092,6.430421,latest_reported_point,reported_facility_id,449d0cdbde581728afaf0218
+EPR:192287,EPR,NO,Vestlandet,Kjrsvikbugen,6699,Kjrsvikbugen,,63.4124222,8.68502,latest_reported_point,reported_facility_id,
+EPR:192262,EPR,NO,Vestlandet,Svelgen,6723,Gunnar Scheldrups veg 1,,61.77319,5.29649,latest_reported_point,reported_facility_id,837c151a3438a009f82ee5c3
+EPR:192086,EPR,NO,Sr-stlandet,Porsgrunn,3936,Hydrovegen 55,,59.1204567,9.621395,latest_reported_point,reported_facility_id,5e055777a4c636c2b8dbf727
+EPR:192328,EPR,NO,Trndelag,Orkanger,7300,Byveien 10,,63.32585,9.894434,latest_reported_point,reported_facility_id,c2ee83e4432832a653ad7b06
+EPR:192368,EPR,NO,Nord-Norge,Mo i Rana,8626,Halvor Heyerdahls vei 33,,66.31329,14.1576023,latest_reported_point,reported_facility_id,feaf278048394ee2961603d8
+EPR:159598,EPR,RS,N/A,Vrbas,21460,Kulski put 26,,45.587074,19.608192,latest_reported_point,reported_facility_id,c09b5106db34fa7766e026eb
+EPR:159599,EPR,RS,N/A,Vrbas,21467,Kulski put bb,,45.518196,19.523306,latest_reported_point,reported_facility_id,
+EPR:213290,EPR,RS,N/A,Novi Sad,21000,Sentandenski put 324,,45.366137,19.789381,latest_reported_point,reported_facility_id,8bb01a39923639571f1f6e22
+EPR:13271,EPR,GB,Lancashire,Thornton-Cleveleys,FY5 4QD,Fleetwood Road North --,,53.8771,-2.99672,latest_reported_point,reported_facility_id,
+EPR:167631,EPR,GB,"Herefordshire, Worcestershire and Warwickshire",Rugby,CV21 2RY,Lawford Road --,,52.3763,-1.28604,latest_reported_point,reported_facility_id,
+EPR:31214,EPR,GB,North Yorkshire,North Yorkshire,YO17 9HG,"Hugden Way, Malton --",,54.1323,-0.772898,latest_reported_point,reported_facility_id,
+EPR:31372,EPR,GB,Devon,Cullompton,EX15 2PJ,Lloyd Maunder Road --,,50.8914,-3.38009,latest_reported_point,reported_facility_id,
+EPR:13836,EPR,GB,Tees Valley and Durham,REDCAR,TS10 5QW,Teeside Works --,,54.5903,-1.16276,latest_reported_point,reported_facility_id,
+EPR:130159,EPR,GB,South Yorkshire,Wombwell,S73 0UN,"Meadow Gate, Valley Park Industrial Estate --",,53.5174,-1.37967,latest_reported_point,reported_facility_id,
+EPR:159789,EPR,GB,Cheshire,RUNCORN,WA7 4JE,Crown Gate --,,53.3257,-2.69451,latest_reported_point,reported_facility_id,
+EPR:14490,EPR,GB,South Western Scotland,Irvine,KA11 5AP,"Shewalton Road, Shewalton --",,55.5957,-4.62844,latest_reported_point,reported_facility_id,
+EPR:14493,EPR,GB,South Western Scotland,Girvan,KA26 9PT,"Ladywell Avenue, Grangestone Industrial Estate --",,55.2607,-4.83221,latest_reported_point,reported_facility_id,
+EPR:14524,EPR,GB,Eastern Scotland,Grangemouth,FK3 9XH,Boness Road --,,56.0201,-3.68557,latest_reported_point,reported_facility_id,
+EPR:190780,EPR,GB,Derbyshire and Nottinghamshire,Sutton-in-Ashfield,NG17 1JU,"Orchard Way, Calladine Park --",,53.1147,-1.28028,latest_reported_point,reported_facility_id,
+EPR:12854,EPR,CZ,Moravian Silesia,Marinsk Hory a Hulvky,70900,Chemick 2039/1,,49.8349853,18.2331006,latest_reported_point,reported_facility_id,d536b134dcbb3775d58b04e8
+EPR:66316,EPR,CZ,Central Bohemia,Koln,28002,Na Hradbch 126,,50.0696917,15.2247528,latest_reported_point,reported_facility_id,c6c4574d86c9e04d22701639
+EPR:177369,EPR,PL,CuiaviaPomerania,W?oc?awek,87-800,"Krzywa Gra 13,15,17",,52.7,18.97,latest_reported_point,reported_facility_id,61dcf7fab3e62d5eebb693b5
+EPR:649,EPR,IT,Veneto3,MONSELICE,35043,via Solana 8,,45.254166,11.751666,latest_reported_point,reported_facility_id,3d32354572ecbcca12eee90e
+EPR:7370,EPR,IT,Sicily,AUGUSTA,96011,C.da Marcellino SNC,,37.219166,15.175277,latest_reported_point,reported_facility_id,
+EPR:135,EPR,IT,Piedmont,CASSANO SPINOLA,15063,Via Serravalle 26,,44.761111,8.856111,latest_reported_point,reported_facility_id,0a372c7124eaa61c4be97fe4
+EPR:7368,EPR,IT,Sicily,AUGUSTA,96011,Contrada Megara Giannalena SNC,,37.194444,15.180555,latest_reported_point,reported_facility_id,
+EPR:7013,EPR,IT,Apulia,BARLETTA,70051,Via Andria 63,,41.283333,16.283333,latest_reported_point,reported_facility_id,fd1c19f99e756d2602e6a8ea
+EPR:610,EPR,IT,Veneto3,PONTE NELLE ALPI,32014,Localit Cadola 10,,46.166667,12.3,latest_reported_point,reported_facility_id,43d68451037e88e62e763d29
+EPR:6268,EPR,IT,Lazio,GUIDONIA MONTECELIO,00012,Via per Santangelo Romano 14,,42.0,12.716666,latest_reported_point,reported_facility_id,cb763b5ccbdbf6f0ab1ed33d
+EPR:111,EPR,IT,Piedmont,ROBILANTE,12017,Strada Piansottano 1,,44.283333,7.5,latest_reported_point,reported_facility_id,12545272e36ad1cf263e532d
+EPR:5090,EPR,IT,Emilia-Romagna,SANTARCANGELO DI ROMAGNA,47822,Via Santa Maria 196,,44.053312,12.436379,latest_reported_point,reported_facility_id,fd3ecd3f1597436f4e99b831
+EPR:7496,EPR,IT,Sardinia,SINISCOLA,08029,Zona Industriale SNC,,40.5425,9.719166,latest_reported_point,reported_facility_id,
+EPR:2720,EPR,IT,Friuli- Venezia Giulia,TRAVESIO,33090,Via Val Cosa 2,,46.183333,12.866667,latest_reported_point,reported_facility_id,fbd00afeb392c0825f86202e
+EPR:4992,EPR,IT,Emilia-Romagna,VERNASCA,29010,Localit Mocomero SNC,,44.766666,9.8,latest_reported_point,reported_facility_id,
+EPR:6056,EPR,IT,Marche,FALCONARA MARITTIMA,60015,Via Flaminia 685,,43.622222,13.374444,latest_reported_point,reported_facility_id,aa3970c399550ab8346cdebc
+EPR:127,EPR,IT,Piedmont,VILLANOVA D'ASTI,14019,STR PER POIRINO 38,,44.941111,7.926944,latest_reported_point,reported_facility_id,94ad83e8161bbd9c4a8479f9
+EPR:357,EPR,IT,Lombardy,SCANZOROSCIATE,24020,VIA ENRICO FERMI 51,,45.713611,9.766666,latest_reported_point,reported_facility_id,4b21f5a292f5fd79decf53d0
+EPR:110,EPR,IT,Piedmont,BORGO SAN DALMAZZO,12011,REG Italcementi 5,,44.316667,7.466667,latest_reported_point,reported_facility_id,b5389ac7938ca7a4b83036ca
+EPR:410,EPR,IT,Lombardy,BRONI,27043,VIA Circonvallazione 23,,45.0625,9.254722,latest_reported_point,reported_facility_id,141383405093a02abd60e2be
+EPR:354,EPR,IT,Lombardy,CALUSCO DADDA,24033,Via Vittorio Emanuele 419,,45.684722,9.466666,latest_reported_point,reported_facility_id,08a8d7687fd727f18cd15291
+EPR:7236,EPR,IT,Calabria,CASTROVILLARI,87012,STS 105 Frascineto SNC,,39.833333,16.233333,latest_reported_point,reported_facility_id,3fca38071d8b59030fd3001f
+EPR:6264,EPR,IT,Lazio,COLLEFERRO,00034,Via Sabotino snc,,41.736666,13.004166,latest_reported_point,reported_facility_id,
+EPR:7343,EPR,IT,Sicily,ISOLA DELLE FEMMINE,90040,Via delle cementerie 10,,38.190833,13.25,latest_reported_point,reported_facility_id,08ebdab0db83b24fa66424fa
+EPR:7137,EPR,IT,Basilicata,MATERA,75100,Localit Trasanello snc,,40.675277,16.656944,latest_reported_point,reported_facility_id,
+EPR:650,EPR,IT,Veneto3,MONSELICE,35043,VIA Cementeria 13,,45.233333,11.716667,latest_reported_point,reported_facility_id,998e4d3286b9ba610785bf78
+EPR:7352,EPR,IT,N/A,PORTO EMPEDOCLE,92014,LOC Vicenzella SNC,,37.283333,13.533333,latest_reported_point,reported_facility_id,
+EPR:387,EPR,IT,Lombardy,REZZATO,25086,Via Gardesana 84,,45.515277,10.344444,latest_reported_point,reported_facility_id,7f719e4fe83c77147e6a3051
+EPR:6871,EPR,IT,Campania,SALERNO,84100,VIA Cupa Siglia localit Fuorni SNC,,40.661111,14.868611,latest_reported_point,reported_facility_id,
+EPR:7508,EPR,IT,Sardinia,SAMATZAI,09020,SP188 km 3 snc,,39.469722,9.024166,latest_reported_point,reported_facility_id,4c9c5d0b958368bfc2ea6b9c
+EPR:517,EPR,IT,Trento,CALAVINO,38072,LOC Ponte oliveti SNC,,46.040556,10.963889,latest_reported_point,reported_facility_id,
+EPR:6548,EPR,IT,Abruzzi,SCAFA,65027,STS Tiburtina Valeria km 202 SNC,,42.265278,14.0025,latest_reported_point,reported_facility_id,680b4c877a87e98bf9307863
+EPR:1518,EPR,IT,Friuli- Venezia Giulia,TRIESTE,34100,VIA Caboto Giovanni e Sebastiano 17,,45.616667,13.8,latest_reported_point,reported_facility_id,29875d7957d59b707b7ae3af
+EPR:7245,EPR,IT,Calabria,VIBO VALENTIA,89900,VIA Senatore Parodi Delfino 151,,38.708889,16.111667,latest_reported_point,reported_facility_id,c86adb77178fb5cb02b71ff6
+EPR:398,EPR,IT,Lombardy,BRESCIA,25134,VIA SAN POLO 152,,45.533333,10.226944,latest_reported_point,reported_facility_id,df959a482e6bcd68886c86c5
+EPR:392,EPR,IT,Lombardy,BRESCIA,25017,Carlo Nicola Pasini 11,,45.4625,10.459166,latest_reported_point,reported_facility_id,acc834c22955a0949c4add4e
+EPR:6856,EPR,IT,Campania,MADDALONI,81024,NAZIONALE APPIA 257,,41.050555,14.378333,latest_reported_point,reported_facility_id,56014793e60d0eb4e53320c8
+EPR:6858,EPR,IT,Campania,CASERTA,81100,VIA GALATINA (FRAZIONE SAN CLEMENTE) 99,,41.063611,14.368056,latest_reported_point,reported_facility_id,c740f663c0548db2500695e3
+EPR:7354,EPR,IT,Sicily,GELA,93012,LOC PIANA DEL SIGNORE 35,,37.066667,14.283333,latest_reported_point,reported_facility_id,eb31d12aaf532f0c86fe4790
+EPR:307,EPR,IT,Lombardy,POZZUOLO MARTESANA,20060,Via Pietro Ferrero 5,,45.510833,9.449444,latest_reported_point,reported_facility_id,0cf62b58de5660db12064c39
+EPR:108,EPR,IT,Piedmont,ALBA,12051,Piazzale Pietro Ferrero 1,,44.698611,8.023611,latest_reported_point,reported_facility_id,f0d15845485fe9c3dc4aeed8
+EPR:300,EPR,IT,Lombardy,MERONE,22046,VIA VOLTA 1,,45.780833,9.240556,latest_reported_point,reported_facility_id,9e5ba0ebfbabb09b8f8f78bc
+EPR:429,EPR,IT,Lombardy,CREMONA,26100,PLE CADUTI DEL LAVORO 30,,45.1325,9.967778,latest_reported_point,reported_facility_id,477433ed802f2b1bd6232b48
+EPR:4866,EPR,IT,Liguria,BUSALLA,16012,via Carlo Navone 3b,,44.575277,8.946666,latest_reported_point,reported_facility_id,5225c17925dd022880f7c546
+EPR:5157,EPR,IT,Tuscany,COLLESALVETTI,57017,Aurelia 7,,43.588055,10.341388,latest_reported_point,reported_facility_id,ea314f23cd7e80421ea73464
+EPR:5150,EPR,IT,Tuscany,ROSIGNANO MARITTIMO,57016,PIAVE 6,,43.408888,10.473888,latest_reported_point,reported_facility_id,43297abfe818674f6ec6a211
+EPR:7350,EPR,IT,Sicily,MILAZZO,98057,Contrada Mangiavacca s.n.c.,,38.2,15.266666,latest_reported_point,reported_facility_id,
+EPR:5042,EPR,IT,Emilia-Romagna,RAVENNA,48123,VIA BAIONA 170,,44.433333,12.233333,latest_reported_point,reported_facility_id,462a15b95ee9eb50c91e6c26
+EPR:453,EPR,IT,Lombardy,MANTOVA,46100,STRADA CIPATA 79,,45.149722,10.825,latest_reported_point,reported_facility_id,8eb7cac5dee13fc0f23c632a
+EPR:99,EPR,IT,Piedmont,TRECATE,28069,Via San Cassiano 140,,45.433386,8.741663,latest_reported_point,reported_facility_id,0bc3b101fc719fc130148edf
+EPR:101,EPR,IT,Piedmont,NOVARA,28100,VIA G. FAUSER 50,,45.459638,8.642083,latest_reported_point,reported_facility_id,d4a021985d0d924bdeb5c061
+EPR:576,EPR,IT,Veneto3,FUMANE,37022,VIA PROGNI 42,,45.552778,10.891667,latest_reported_point,reported_facility_id,91d4e786b995b891821a9f55
+EPR:5000,EPR,IT,Lombardy,PIACENZA,29122,VIA CAORSANA 14,,46.049722,9.718611,latest_reported_point,reported_facility_id,b172bc75c2ab595dd8b1e26c
+EPR:652,EPR,IT,Veneto3,ESTE,35042,VIA CALDEVIGO 14,,45.234722,11.650278,latest_reported_point,reported_facility_id,34323d4b3492eddcfccbd28a
+EPR:2723,EPR,IT,Friuli- Venezia Giulia,FANNA,33092,via Pradis 2,,46.177777,12.739444,latest_reported_point,reported_facility_id,c0071195075341df964d75f5
+EPR:5174,EPR,IT,Tuscany,CASTEL FOCOGNANO,52016,LOC. RASSINA - VIA DI BEGLIANO 60,,43.658055,11.836666,latest_reported_point,reported_facility_id,f86272b79dee1f29a3dede56
+EPR:292,EPR,IT,Lombardy,CARAVATE,21032,VIA I MAGGIO 13,,45.887222,8.666388,latest_reported_point,reported_facility_id,f064755a6b5a3b3c9a616592
+EPR:6711,EPR,IT,Molise,SESTO CAMPANO,86078,"LOC. CARRERA DEL CONTE S.S. 85 Km. 15,700 SNC",,41.445555,14.065833,latest_reported_point,reported_facility_id,3a795fb0d8364a04cb7e80d0
+EPR:5715,EPR,IT,Umbria,GUBBIO,06024,LOC. GHIGIANO SNC,,43.284444,12.617777,latest_reported_point,reported_facility_id,
+EPR:7360,EPR,IT,Sicily,MODICA,97015,CONTRADA FARGIONE SNC,,36.727777,14.827777,latest_reported_point,reported_facility_id,
+EPR:7361,EPR,IT,Sicily,RAGUSA,97100,CONTRADA TABUNA SNC,,36.903055,14.725277,latest_reported_point,reported_facility_id,
+EPR:7034,EPR,IT,Apulia,GALATINA,73013,VIA CORIGLIANO DOTRANTO SNC,,40.167777,18.199722,latest_reported_point,reported_facility_id,
+EPR:6550,EPR,IT,Abruzzi,PESCARA,65128,VIA Raiale 32,,42.452778,14.1925,latest_reported_point,reported_facility_id,c01d5db9b45ce47e5717b270
+EPR:5714,EPR,IT,Umbria,GUBBIO,06024,"Via dellAssino, Frazione Semonte 46",,43.363611,12.546666,latest_reported_point,reported_facility_id,cdc89a287e208365d1050384
+EPR:412,EPR,IT,Lombardy,SANNAZZARO DE' BURGONDI,27039,VIA ENRICO MATTEI 46,,45.099444,8.891389,latest_reported_point,reported_facility_id,f372b5f9d4beba78ebfd4a4b
+EPR:5044,EPR,IT,Emilia-Romagna,RAVENNA,48123,Via Baiona 192,,44.433333,12.2375,latest_reported_point,reported_facility_id,328c2cca3dc021bcc4b158fe
+EPR:5049,EPR,IT,Emilia-Romagna,RAVENNA,48123,Via Baiona 190,,44.45,12.25,latest_reported_point,reported_facility_id,ae11ae46416c07d34c496efa
+EPR:6267,EPR,IT,Lazio,ROMA,00166,VIA di Malagrotta 226,,41.857222,12.323611,latest_reported_point,reported_facility_id,bb9e04ae0011648f830a7725
+EPR:5142,EPR,IT,Tuscany,GREVE IN CHIANTI,50022,via di Testi 12,,43.605,11.331944,latest_reported_point,reported_facility_id,fe970fa5c2c5323fccf85c34
+EPR:27790,EPR,IT,Marche,CASTELRAIMONDO,62022,Localit Piermarchi SNC,,43.218611,13.084444,latest_reported_point,reported_facility_id,
+EPR:27791,EPR,IT,Abruzzi,CAGNANO AMITERNO,67012,VIA ROMA LOCALITA SAN GIOVANNI 10,,42.463611,13.258611,latest_reported_point,reported_facility_id,a2c9862c0f1488382667b477
+EPR:7363,EPR,IT,Sicily,PRIOLO GARGALLO,96100,SP ex S.S. 114 km 146 SNC,,37.135555,15.219444,latest_reported_point,reported_facility_id,99921f8689b98709a57b33d1
+EPR:7364,EPR,IT,Sicily,PRIOLO GARGALLO,96100,"Strada Provinciale ex SS 114 Litoranea Priolese km 9,5 SNC",,37.179166,15.1825,latest_reported_point,reported_facility_id,c408fc5ed4adb311fcd325c4
+EPR:7365,EPR,IT,Sicily,AUGUSTA,96011,CONTRADA MARCELLINO CASELLA POSTALE 101,,37.221666,15.190555,latest_reported_point,reported_facility_id,53087d39e184347c54e4674f
+EPR:7018,EPR,IT,Apulia,TARANTO,74123,S.S. JONICA 106 snc,,40.484444,17.185,latest_reported_point,reported_facility_id,13541b21ef7edc66a1a40652
+EPR:7024,EPR,IT,Apulia,TARANTO,74123,S.S. 106 Jonica KM 490+395 SNC,,40.486111,17.203056,latest_reported_point,reported_facility_id,77ffaa46295a851cd49f6f9e
+EPR:5722,EPR,IT,Umbria,NARNI,05027,LOC Nera Montoro Strada dello Stabilimento 1,,42.500278,12.5175,latest_reported_point,reported_facility_id,59316fa4b92126b45c300c1e
+EPR:5720,EPR,IT,Umbria,TERNI,05100,Viale B.Brin 218,,42.566666,12.666666,latest_reported_point,reported_facility_id,70858a58e570cb6e459d7108
+EPR:622,EPR,IT,Veneto3,PEDEROBBA,31040,VIA S. GIACOMO 18,,45.877777,11.966666,latest_reported_point,reported_facility_id,1ba4b335b06ad7213f434396
+EPR:1422,EPR,IT,Friuli- Venezia Giulia,TORVISCOSA,33050,PLE FRANCO MARINOTTI 1,,45.833333,13.283333,latest_reported_point,reported_facility_id,4b3a7ec81bbbbd063d321853
+EPR:293,EPR,IT,Lombardy,COMABBIO,21020,via Bongiasca 1364,,45.779444,8.679444,latest_reported_point,reported_facility_id,c502b9a3f2eae30533913c6a
+EPR:625,EPR,IT,Veneto3,VENEZIA,30175,VIA DELLA CHIMICA 5,,45.446944,12.225833,latest_reported_point,reported_facility_id,4bf48c7192b81fa74db7d507
+EPR:637,EPR,IT,Veneto3,VENEZIA,30175,Via della Chimica 5,,45.448333,12.223611,latest_reported_point,reported_facility_id,4bf48c7192b81fa74db7d507
+EPR:626,EPR,IT,Veneto3,VENEZIA,30175,Via dei Petroli 4,,45.460555,12.268611,latest_reported_point,reported_facility_id,b71a1d386adce2a16b86153e
+EPR:568,EPR,IT,Veneto3,VERONA,37100,VIA LUNGADIGE GALTAROSSA 21/C 21/C,,45.433333,11.0,latest_reported_point,reported_facility_id,42e5f09c75cfe13683b6704f
+EPR:131,EPR,IT,Piedmont,ALESSANDRIA,15122,"Piazzale Donegani, fraz. Spinetta marengo 5/6",,44.885555,8.669722,latest_reported_point,reported_facility_id,ca1e65be135c54b81dff13ab
+EPR:642,EPR,IT,Veneto3,VENEZIA,30175,VIA DELLA CHIMICA 5,,45.448333,12.223611,latest_reported_point,reported_facility_id,4bf48c7192b81fa74db7d507
+EPR:261992,EPR,IT,Tuscany,PIOMBINO,57025,L.go Caduti sul Lavoro 21,,42.933333,10.533333,latest_reported_point,reported_facility_id,3c70842f3f3757d6fcde7b20
+EPR:1429,EPR,IT,Friuli- Venezia Giulia,OSOPPO,33010,ZONA INDUSTRIALE RIVOLI DI OSOPPO SNC,,46.230555,13.077777,latest_reported_point,reported_facility_id,
+EPR:5032,EPR,IT,Emilia-Romagna,FERRARA,44122,PIAZZALE DONEGANI 12,,44.853611,11.591388,latest_reported_point,reported_facility_id,4b1df04e884f4b2891c5e465
+EPR:28242,EPR,IT,N/A,CATANZARO,88044,"SS 280 km 16,7 snc",,38.915,16.901388,latest_reported_point,reported_facility_id,5a36e20782e6f2b5fb6ee4f2
+EPR:6545,EPR,IT,Abruzzi,AVEZZANO,67051,VIA PACINOTTI 7,,41.997778,13.424722,latest_reported_point,reported_facility_id,f13e7a3495518f0ef40a6db9
+EPR:1522,EPR,IT,N/A,TRIESTE,34145,Via di Servola 1,,45.617222,13.766944,latest_reported_point,reported_facility_id,d49419d4c42d1ca081927f30
+EPR:191485,EPR,IT,Sicily,MILAZZO,98057,Contrada Mangiavacca SNC,,38.2,15.266667,latest_reported_point,reported_facility_id,
+EPR:191505,EPR,IT,Sicily,SIRACUSA,96010,"Strada Statale 114 Litoranea Priolese km 9,5 c/o Impianti Isab Nord Portineria CR SNC",,37.184166,15.184722,latest_reported_point,reported_facility_id,577f98f6e90de0d89aa90734
+EPR:26647,EPR,IT,Piedmont,ARQUATA SCRIVIA,15061,VIA Serravalle 49,,44.693611,8.875833,latest_reported_point,reported_facility_id,69c0c33965453bf179e5defc
+EPR:5144,EPR,IT,Tuscany,CALENZANO,50041,Piazza Cavalcanti - Settimello 11,,43.85,11.166667,latest_reported_point,reported_facility_id,207236e004ee8088e91e730c
+EPR:27332,EPR,IT,Lombardy,TRIBIANO,20067,VLE Addetta 4/12,,45.404444,9.374722,latest_reported_point,reported_facility_id,68537b4e7335c3512d84da0f
+EPR:117399,EPR,IT,Lombardy,SCANZOROSCIATE,24020,VIA E. Fermi 51,,45.713611,9.766667,latest_reported_point,reported_facility_id,f8b587d0ad7141e8a27d5d07
+EPR:117636,EPR,IT,Basilicata,BARILE,85022,S.S. 93 Km 76 SNC,,40.949722,15.673611,latest_reported_point,reported_facility_id,3eb42022afbfac573c5a2e67
+EPR:27331,EPR,IT,Lombardy,TRIBIANO,20067,VIA PAULLO 9,,45.416389,9.384167,latest_reported_point,reported_facility_id,24d36d096fc8b413bb41067a
+EPR:1437,EPR,IT,Friuli- Venezia Giulia,POZZUOLO DEL FRIULI,33050,VIA BUTTRIO 28,,45.995555,13.206944,latest_reported_point,reported_facility_id,6058b71b81ee15d6c425c4a4
+EPR:394,EPR,IT,Lombardy,BRESCIA,25128,VIA CANOVETTI 13,,45.533333,10.226944,latest_reported_point,reported_facility_id,eceb37d0249aac2848802460
+EPR:120295,EPR,IT,Lombardy,CERESARA,46040,VIA PIBEGA 51/A,,45.251692,10.554536,latest_reported_point,reported_facility_id,f4d0e495ca39c55f2dc99c0a
+EPR:7353,EPR,IT,Sicily,GELA,93012,CONTRADA PIANA DEL SIGNORE SNC,,37.059167,14.266667,latest_reported_point,reported_facility_id,
+EPR:120407,EPR,IT,Veneto3,VENEZIA,30176,via della Chimica 5,,45.4525,12.2175,latest_reported_point,reported_facility_id,4bf48c7192b81fa74db7d507
+EPR:261979,EPR,IT,Emilia-Romagna,PARMA,43122,via Mantova 166,,44.814444,10.378333,latest_reported_point,reported_facility_id,ab8c5ecfc2e04bb833c8e2bf
+EPR:28011,EPR,IT,Veneto3,LONIGO,36045,VIA DOVARO 2,,45.433611,11.363055,latest_reported_point,reported_facility_id,c38dfaaf512c4024ee453b0c
+EPR:238,EPR,IT,Valle dAosta,AOSTA,11100,Via Paravera 16,,45.733611,7.322222,latest_reported_point,reported_facility_id,436ef44df957a019365c4c33
+EPR:241038,EPR,IT,Sicily,MILAZZO,98057,Contrada Mangiavacca s.n.c.,,38.2,15.266666,latest_reported_point,reported_facility_id,
+EPR:192087,EPR,NO,Sr-stlandet,Porsgrunn,3933,Rolighetsvegen 11,,59.1272,9.623832,latest_reported_point,reported_facility_id,377860a397b96c13f6bbb0d5
+EPR:192082,EPR,NO,Sr-stlandet,Porsgrunn,3936,Hydrovegen 55,,59.1219063,9.625256,latest_reported_point,reported_facility_id,5e055777a4c636c2b8dbf727
+EPR:85714,EPR,CH,Espace Mittelland,Cressier,2088,Route de la Raffinerie 21,,47.0400378,7.035795,latest_reported_point,reported_facility_id,9e763b2e7974796c587f5e5f
+EPR:85760,EPR,CH,Rgion lmanique,Eclpens,1312,Zementwerk Eclpens,,46.655662,6.5464214,latest_reported_point,reported_facility_id,
+EPR:85761,EPR,CH,Nordwestschweiz,Wrenlingen,5303,Zementwerk Siggenthal,,47.521722,8.239083,latest_reported_point,reported_facility_id,
+EPR:85762,EPR,CH,Ostschweiz,Untervaz,7204,Zementwerk Untervaz,,46.9154651,9.5529029,latest_reported_point,reported_facility_id,
+EPR:85763,EPR,CH,Nordwestschweiz,Wildegg,5103,Talstrasse 13,,47.4146612,8.1568162,latest_reported_point,reported_facility_id,e9db07c5f1a47c541b41b5c8
+EPR:85764,EPR,CH,Espace Mittelland,Cornaux,2087,Zementwerk,,47.0340072,7.0296172,latest_reported_point,reported_facility_id,
+EPR:85765,EPR,CH,Espace Mittelland,Pry,2603,Zementwerk Reuchenette,,47.1847952,7.2493113,latest_reported_point,reported_facility_id,
+EPR:85824,EPR,CH,Rgion lmanique,Visp,3930,Lonzastrasse,,46.2967013,7.8881991,latest_reported_point,reported_facility_id,
+EPR:85873,EPR,CH,Rgion lmanique,Collombey-le-Grand,1868,Case postale,,46.2861671,6.9520518,latest_reported_point,reported_facility_id,
+EPR:85750,EPR,CH,Nordwestschweiz,Sisseln,4334,Hauptstrasse 4,,47.5476382,7.9786151,latest_reported_point,reported_facility_id,b903d2544c88de5e5c2fa5f1
+EPR:85861,EPR,CH,Espace Mittelland,Gerlafingen,4563,Bahnhofstrasse,,47.1749884,7.5639519,latest_reported_point,reported_facility_id,
+EPR:10163,EPR,CZ,Central Moravia,Valask Mezi??,75701,Masarykova 753,,49.5013981,17.9556752,latest_reported_point,reported_facility_id,9ac65c881c5cfdc9f3c6a8be
+EPR:13813,EPR,GB,Hampshire and Isle of Wight,Southampton,SO45 3ZG,Hythe --,,50.8523,-1.382,latest_reported_point,reported_facility_id,
+EPR:31387,EPR,GB,Outer London,Erith,DA8 1DL,Church Manorway --,,51.4926,0.167927,latest_reported_point,reported_facility_id,
+EPR:13240,EPR,GB,Kent,SHEERNESS,ME12 1TH,"BRIELLE WAY, SHEERNESS --",,51.4401,0.751989,latest_reported_point,reported_facility_id,
+EPR:21055,EPR,PL,Greater Poland,Ko?cian,64-000,Przemys?owa 17,,52.079859,16.669815,latest_reported_point,reported_facility_id,3e93be8c556bbf8ebc5ba592
+EPR:22388,EPR,PL,Pomerania,Duninowo,76-270,brak 39,,54.541665,16.854165,latest_reported_point,reported_facility_id,addcb9ff14af83f8f3316903
+EPR:10916,EPR,SK,Central Slovakia,Oravsk Podzmok,02741,Oravsk Podzmok does not exist,,49.264689,19.369947,latest_reported_point,reported_facility_id,
+EPR:212082,EPR,GB,Tees Valley and Durham,Redcar,TS10 4YA,"Po Box 99, Redcar --",,54.5827,-1.10103,latest_reported_point,reported_facility_id,27fccf28e4a94a053ac0e698
+EPR:13259,EPR,GB,Tees Valley and Durham,Middlesbrough,TS2 1TX,Seal Sands --,,54.5758,-1.24505,latest_reported_point,reported_facility_id,
+EPR:13262,EPR,GB,Hampshire and Isle of Wight,Southampton,SO45 1TX,"Esso Refinery, Southampton --",,50.8339,-1.37656,latest_reported_point,reported_facility_id,
+EPR:31189,EPR,GB,East Yorkshire and Northern Lincolnshire,Hull,HU12 8TB,"Staithes Road, Preston --",,53.7556,-0.204163,latest_reported_point,reported_facility_id,
+EPR:31413,EPR,GB,Outer London,London,NW10 7NY,"Waxlow Road, Harlesden --",,51.5359,-0.26172,latest_reported_point,reported_facility_id,
+EPR:14448,EPR,GB,Eastern Scotland,Leven,KY8 5RL,"Cameronbridge Distillery, Windygates --",,56.1897,-3.05486,latest_reported_point,reported_facility_id,
+EPR:200487,EPR,GB,Eastern Scotland,Grangemouth,FK3 9XH,Boness Road --,,56.0201,-3.68557,latest_reported_point,reported_facility_id,
+EPR:200488,EPR,GB,Eastern Scotland,Grangemouth,FK3 9XH,Boness Road --,,56.0201,-3.68557,latest_reported_point,reported_facility_id,
+EPR:167649,EPR,GB,South Yorkshire,Sheffield,S6 1LL,"Pluto Works, Penistone Road North, Wadsley Bridge --",,53.4182,-1.49894,latest_reported_point,reported_facility_id,
+EPR:181994,EPR,GB,"Berkshire, Buckinghamshire and Oxfordshire",Rugby,CV21 2RY,Lawford Road --,,51.9448,-1.34864,latest_reported_point,reported_facility_id,
+EPR:160474,EPR,GB,Tees Valley and Durham,Middlesbrough,TS90 8WS,Wilton Site --,,54.577,-1.12051,latest_reported_point,reported_facility_id,
+EPR:8591,EPR,SI,East Slovenia,Novo mesto,8501,marjeka cesta 6,,45.817233,15.177469,latest_reported_point,reported_facility_id,d6ec1e4f83b9e35369512597
+EPR:15893,EPR,BG,North-West,Pleven,5800,Zapadna industrialna zona,,43.43723,24.556396,latest_reported_point,reported_facility_id,
+EPR:301411,EPR,FI,South Finland,N/A,N/A,N/A,,60.3177,25.5167,latest_reported_point,reported_facility_id,
+EPR:484,EPR,HU,Central Transdanubia,Dunajvros,2400,Vasm? 1-3.,,46.943314,18.940529,latest_reported_point,reported_facility_id,1e1437742a7b68f782e88a8a
+EPR:471,EPR,HU,Central Transdanubia,Szabadegyhza,2432,Iparterlet Hrsz.: 0351/26,,47.08588,18.719982,latest_reported_point,reported_facility_id,a065afbbcf155595f713f4d4
+EPR:253878,EPR,HU,South Transdanubia,Dunafldvr,7020,Klterlet,,46.83268,18.912516,latest_reported_point,reported_facility_id,
+EPR:298,EPR,HU,Central Transdanubia,Ptfrd?,8105,H?sk tere 14.,,47.158499,18.139487,latest_reported_point,reported_facility_id,dfedf970b86528b751f863ad
+EPR:533,EPR,HU,South Transdanubia,Beremend,7827,PF.: 20.,,45.811201,18.398833,latest_reported_point,reported_facility_id,77f82908168bfcf375ec2db4
+EPR:253857,EPR,HU,South Transdanubia,Kirlyegyhza,7953,klterlet 041/29,,46.016013,17.98419,latest_reported_point,reported_facility_id,a1b44fba7e86938c32d2ed25
+EPR:561,EPR,HU,Central Hungary,Szzhalombatta,2440,Olajmunks t 2.,,47.288829,18.896743,latest_reported_point,reported_facility_id,80ca0e19f22c6b802afedb82
+EPR:854,EPR,HU,Central Hungary,Vc,2600,K?HDPART D?L? 2.,,47.811315,19.104605,latest_reported_point,reported_facility_id,ce36f3a099ade0ebe6b1aad7
+EPR:4986,EPR,HU,North Great Plain,Martf?,5435,Szolnoki 201.,,47.040111,20.29166,latest_reported_point,reported_facility_id,8ccec5dc21a38e5cc1952af3
+EPR:5678,EPR,HU,North Hungaty,Tiszajvros,3580,Gyri t.,,47.910679,21.033317,latest_reported_point,reported_facility_id,
+EPR:5936,EPR,HU,North Hungaty,Tiszajvros,3580,TVK Ipartelep,,47.916708,21.022157,latest_reported_point,reported_facility_id,
+EPR:254003,EPR,HU,North Hungaty,Kazincbarcika,3700,Blyai tr 1.,,48.244695,20.641151,latest_reported_point,reported_facility_id,50030a64b8c361e0d0e71f4e
+EPR:5695,EPR,HU,North Hungaty,Kazincbarcika,3700,Bolyai 1,,48.252601,20.644422,latest_reported_point,reported_facility_id,cbb375ea90aef8a99030ee34
+EPR:5698,EPR,HU,North Hungaty,Miskolc,3508,Fogarasi u. 6.,,48.065306,20.796874,latest_reported_point,reported_facility_id,fa1ee7a42bc44fd6021eac9a
+EPR:7377,EPR,FI,North Finland,RAAHE,92100,Rautaruukintie 155,,64.64789,24.40595,latest_reported_point,reported_facility_id,f53478317f69efdbf58cd6ae
+EPR:240458,EPR,HR,Jadranska Hrvatska,Pula (Pola),52100,Revelanteova 4,,44.8638195,13.8268922,latest_reported_point,reported_facility_id,cd791ba901a72ec4c996a105
+EPR:240417,EPR,HR,Jadranska Hrvatska,Kostrena,51221,Urinj 53,,45.285427,14.5342,latest_reported_point,reported_facility_id,6fab4d11fd1939e691ad1973
+EPR:240387,EPR,HR,N/A,Kutina,44320,Aleja Vukovar 4,,45.466484,16.797533,latest_reported_point,reported_facility_id,de2494fe2855226c89f2610d
+EPR:240452,EPR,HR,Jadranska Hrvatska,Solin,21210,SALONITANSKA 19,,43.539196,16.464178,latest_reported_point,reported_facility_id,3bbbe05d2d517e5300abe037
+EPR:294118,EPR,HR,N/A,Naice,31500,Tajnovac 1,,45.452938,18.039778,latest_reported_point,reported_facility_id,59b30cedc81aab0ce5d09977
+EPR:294093,EPR,HR,N/A,Naice,31500,Tajnovac 1,,45.4529767,18.0398405,latest_reported_point,reported_facility_id,59b30cedc81aab0ce5d09977
+EPR:240384,EPR,HR,N/A,Sisak,44000,Ante Kova?i?a 1,,45.46583,16.382874,latest_reported_point,reported_facility_id,25ca860e5bcb37a217f1a99e
+EPR:240453,EPR,HR,Jadranska Hrvatska,Katel Su?urac,21212,F. TU?MANA 45,,43.54171,16.443523,latest_reported_point,reported_facility_id,6642bf158f0cfffe69ea370a
+EPR:240465,EPR,HR,Jadranska Hrvatska,Koroma?no,52222,Koroma?no bb,,44.96732,14.121223,latest_reported_point,reported_facility_id,
+EPR:159576,EPR,RO,Centre,Fagaras,505200,Sos. Combinatului nr.14,,45.814258,24.974672,latest_reported_point,reported_facility_id,64a1a1dbf529eff6deab0d6b
+EPR:167459,EPR,RO,Centre,SFANTU GHEORGHE,520033,Paraului nr.6,,45.8490236,25.7692544,latest_reported_point,reported_facility_id,67140005772019b39b1bb572
+EPR:167293,EPR,RO,NorthEast,ONESTI,601124,Industriilor nr. 3,,46.252456,26.8151218,latest_reported_point,reported_facility_id,8b839ad4338ba24733347602
+EPR:22798,EPR,RO,SouthMuntenia,Fieni,135100,"Str.Garii, Nr.2",,45.124725,25.4190778,latest_reported_point,reported_facility_id,51e05abb71047c6da4588dc6
+EPR:5741,EPR,NL,South Holland,Dordrecht,3313LA,Baanhoekweg 22,,51.81815,4.7273,latest_reported_point,reported_facility_id,3534b27e3ee81c9d22ad3b40
+EPR:7684,EPR,NL,North Holland,Velsen-Noord,1951JZ,Wenckebachstraat 1,,52.47611,4.61438,latest_reported_point,reported_facility_id,4bb1c83dc2fbbe850bb83d50
+EPR:5933,EPR,NL,Groningen,Delfzijl,9930AD,OOSTERHORN 4,,53.3196,6.94789,latest_reported_point,reported_facility_id,8ba5eaaf1c3bc5859ab8bfb1
+EPR:5677,EPR,NL,South Holland,Botlek Rotterdam,3197KM,Theemsweg 14,,51.88203,4.25287,latest_reported_point,reported_facility_id,330f713a7c51823e89c7826a
+EPR:5979,EPR,NL,South Holland,Botlek Rotterdam,3197LK,Boyneweg 10,,51.87894,4.25933,latest_reported_point,reported_facility_id,f49a1e80c48dc571d6052bd2
+EPR:37170,EPR,NL,South Holland,Botlek Rotterdam,3197KC,Botlekstraat 2,,51.89141,4.26431,latest_reported_point,reported_facility_id,01938b23cf3cb1fa18d9ed4e
+EPR:6128,EPR,NL,South Holland,Botlek Rotterdam,3197KH,Montrealweg 15,,51.88618,4.26066,latest_reported_point,reported_facility_id,ebf793570be60b777dae65d0
+EPR:6322,EPR,NL,South Holland,Vondelingenplaat Rotterdam,3196KL,Vondelingenplaat 17,,51.88852,4.33004,latest_reported_point,reported_facility_id,7c4db38c6fc27de3657acf6b
+EPR:19678,EPR,NL,South Holland,Nieuwerkerk aan den Ijssel,2911CJ,s-Gravenweg 114,,51.95632,4.61786,latest_reported_point,reported_facility_id,d91c1a5948eed5db773fa6e1
+EPR:9399,EPR,NL,North Brabant,Veghel,5462GE,N.C.B.-Laan 80,,51.61507,5.52509,latest_reported_point,reported_facility_id,9fd1dd1818514fefc76a293a
+EPR:9420,EPR,NL,North Brabant,Dinteloord,4671TL,Noordzeedijk 113 Prodlocdo,,51.61818,4.43437,latest_reported_point,reported_facility_id,7a0b26b61c608dddb9b53881
+EPR:121303,EPR,NL,North Brabant,Oud Gastel,4750AA,Steenstraat 20,,51.58212,4.46382,latest_reported_point,reported_facility_id,03bdad0b468d3d6de7a0a055
+EPR:177145,EPR,NL,South Holland,Europoort Rotterdam,3198LH,Merwedeweg 10,,51.92637,4.18356,latest_reported_point,reported_facility_id,a604e4aa2fa4ca7f696336e3
+EPR:191942,EPR,NL,South Holland,Botlek Rotterdam,3197KA,Botlekweg 127,,51.87,4.28742,latest_reported_point,reported_facility_id,5b16dca8d6fc6d6b6545bd34
+EPR:11010,EPR,NL,Drenthe,Klazienaveen,7891EV,Mr. Ovingkanaal Oz 3,,52.72845,6.99788,latest_reported_point,reported_facility_id,4a165b52c2f4f981ea5a325f
+EPR:37176,EPR,NL,South Holland,Botlek Rotterdam,3197KS,WELPLAATWEG 30,,51.87981,4.28194,latest_reported_point,reported_facility_id,27ae8f4cee1b00c9ca872c27
+EPR:5733,EPR,NL,South Holland,Botlek Rotterdam,3197KA,Botlekweg 121,,51.87332,4.29532,latest_reported_point,reported_facility_id,b1e3be239a6e392b843bbf24
+EPR:5732,EPR,NL,South Holland,Botlek Rotterdam,3197KA,Botlekweg 121,,51.87221,4.29626,latest_reported_point,reported_facility_id,b1e3be239a6e392b843bbf24
+EPR:5751,EPR,NL,Groningen,Farmsum,9936HD,Oosterhorn 10,,53.31375,6.96243,latest_reported_point,reported_facility_id,9968f242650c3b5a6b99c258
+EPR:5816,EPR,NL,Groningen,Groningen,9745AG,FABRIEKSLAAN 12,,53.21379,6.49511,latest_reported_point,reported_facility_id,8f44e45bba92e618be631cb2
+EPR:5831,EPR,NL,Groningen,Ter Apelkanaal,9563TM,M en O Weg 13,,52.92103,7.04574,latest_reported_point,reported_facility_id,3d3695cff15a906f378497a2
+EPR:5730,EPR,NL,South Holland,Europoort Rotterdam,3198LS,Moezelweg 255,,51.93494,4.16573,latest_reported_point,reported_facility_id,d01c0686f93e9883e1f0eee6
+EPR:5919,EPR,NL,Groningen,Farmsum,9936TE,Kloosterlaan 11 - 13,,53.29719,6.96541,latest_reported_point,reported_facility_id,29def1eae7cf43af15e32655
+EPR:6083,EPR,NL,South Holland,Zoeterwoude,2382PH,Burgemeester Smeetsweg 1,,52.13775,4.54072,latest_reported_point,reported_facility_id,5a63e5ff1a8396143e15d42d
+EPR:121220,EPR,NL,South Holland,Botlek Rotterdam,3197KG,Merseyweg 10,,51.88524,4.25626,latest_reported_point,reported_facility_id,f92703bb2b02c6f5057d68d1
+EPR:5693,EPR,NL,South Holland,Botlek Rotterdam,3197KG,Merseyweg 10,,51.889,4.2492,latest_reported_point,reported_facility_id,f92703bb2b02c6f5057d68d1
+EPR:6151,EPR,NL,South Holland,Maasvlakte Rotterdam,3199KB,Australiweg 7,,51.96785,4.01932,latest_reported_point,reported_facility_id,05fe66095d35baf17424a527
+EPR:6300,EPR,NL,South Holland,Europoort Rotterdam,3198LC,ELBEWEG 125,,51.95596,4.12249,latest_reported_point,reported_facility_id,006f157b966b7535453ea5d8
+EPR:121221,EPR,NL,South Holland,Europoort Rotterdam,3198LJ,Neckarweg 5,,51.91026,4.21727,latest_reported_point,reported_facility_id,890b2791293d97feb7dd45c2
+EPR:6792,EPR,NL,Limburg,Maastricht,6212NA,Lage Kanaaldijk 115,,50.81815,5.6891,latest_reported_point,reported_facility_id,65b6052025458284fc8f9edc
+EPR:7335,EPR,NL,South Holland,Europoort Rotterdam,3198NB,Markweg 201,,51.96093,4.098,latest_reported_point,reported_facility_id,0c60ceab5504b750a524ccf5
+EPR:19734,EPR,NL,South Holland,Europoort Rotterdam,3198NB,Markweg 201,,51.95975,4.09357,latest_reported_point,reported_facility_id,0c60ceab5504b750a524ccf5
+EPR:7336,EPR,NL,South Holland,Botlek Rotterdam,3197KS,Welplaatweg 12,,51.87111,4.27797,latest_reported_point,reported_facility_id,442b2d961e3d24011088a557
+EPR:5676,EPR,NL,South Holland,Botlek Rotterdam,3197KS,Welplaatweg 12,,51.874,4.27863,latest_reported_point,reported_facility_id,442b2d961e3d24011088a557
+EPR:7887,EPR,NL,North Holland,Koog aan de Zaan,1541KA,Lagendijk 5,,52.46475,4.81186,latest_reported_point,reported_facility_id,290435e5787177c22c761c43
+EPR:9340,EPR,NL,North Brabant,Moerdijk,4782SJ,Chemieweg 25,,51.68785,4.56211,latest_reported_point,reported_facility_id,643c4104c8aa5277a15142be
+EPR:9346,EPR,NL,North Brabant,Bergen op Zoom,4612PX,Plasticslaan 1,,51.51059,4.25585,latest_reported_point,reported_facility_id,cc456acc148e5214aa4f9b81
+EPR:10003,EPR,NL,Zeeland,Nieuwdorp,4455TM,LUXEMBURGWEG 1,,51.44562,3.72704,latest_reported_point,reported_facility_id,fbe7fe4f469bb54c91fa8675
+EPR:10070,EPR,NL,Zeeland,Sas Van Gent,4551LA,NIJVERHEIDSSTRAAT 1,,51.23582,3.8026,latest_reported_point,reported_facility_id,edce765bb51561d1c7da72f7
+EPR:10218,EPR,NL,Zeeland,Ritthem,4389PD,Europaweg Zuid 4,,51.45211,3.68971,latest_reported_point,reported_facility_id,dc7b12b39d6b414dae953e7a
+EPR:10586,EPR,NL,Overijssel,Hengelo,7554RS,Boortorenweg 27,,52.24674,6.79425,latest_reported_point,reported_facility_id,5b8bcfd6e886af1f3dbed085
+EPR:48982,EPR,IE,Southern and Eastern,",",.,Castlemungret .,,52.645,-8.69316,latest_reported_point,reported_facility_id,
+EPR:48983,EPR,IE,Southern and Eastern,",Platin",.,Platin Works .,,53.6843,-6.38553,latest_reported_point,reported_facility_id,
+EPR:7964,EPR,IE,Southern and Eastern,",",.,Whitegate Midleton,,51.8201,-8.24725,latest_reported_point,reported_facility_id,
+EPR:9373,EPR,IE,"Border, Midlands and Western","Ballyconnell,",.,Cement Works Scotchtown,,54.131274,-7.5792108,latest_reported_point,reported_facility_id,
+EPR:9496,EPR,IE,Southern and Eastern,",",.,Killaskillen Kinnegad,,53.4338264,-7.1422173,latest_reported_point,reported_facility_id,
+EPR:19131,EPR,IE,Southern and Eastern,"Dublin 15,",.,Cruiserath Road Mulhuddart,,53.4149,-6.37297,latest_reported_point,reported_facility_id,
+EPR:19159,EPR,IE,Southern and Eastern,"Nangor Road, Clondalkin,Dublin 22",.,"The Pfizer Biotech Campus at Grange Castle, Grange Castle International Business Park Kilmahuddrick, Grange and Nangor Townlands",,53.3253,-6.43475,latest_reported_point,reported_facility_id,
+EPR:158852,EPR,IE,Southern and Eastern,"Navan,",.,Greenhills Beauparc,,53.6684,-6.55722,latest_reported_point,reported_facility_id,
+EPR:8676,EPR,IE,Southern and Eastern,"Clonmel,",.,Ballydine Kilsheelan,,52.3603,-7.50961,latest_reported_point,reported_facility_id,
+EPR:182305,EPR,BE,Antwerpen,Antwerpen,2040,"Scheldelaan,Haven 725 600",,51.33997,4.2766933,latest_reported_point,reported_facility_id,2a70aa204e49f14fa828a6d8
+EPR:202070,EPR,BE,Antwerpen,Antwerpen,2040,"Scheldelaan,Haven 725 600",,51.35627,4.2673345,latest_reported_point,reported_facility_id,2a70aa204e49f14fa828a6d8
+EPR:14594,EPR,BE,Antwerpen,Mortsel,2640,Septestraat 27,,51.1773,4.440648,latest_reported_point,reported_facility_id,4bf2d3fd893ef55d1a9a65cc
+EPR:14685,EPR,BE,East Flanders,Gent,9000,Langerbruggekaai 10,,51.12084,3.7539606,latest_reported_point,reported_facility_id,232f696c13d260705e828e5c
+EPR:14758,EPR,BE,Antwerpen,Antwerpen,2040,Scheldelaan 490,,51.340908,4.2781467,latest_reported_point,reported_facility_id,a3d17b3fff6006c4151dcce6
+EPR:15620,EPR,BE,Antwerpen,Antwerpen,2040,Scheldelaan 420,,51.34265,4.2788363,latest_reported_point,reported_facility_id,b3c7867765df189e950dd1c5
+EPR:14798,EPR,BE,East Flanders,Oudenaarde,9700,Westerring 15,,50.85874,3.5959516,latest_reported_point,reported_facility_id,a1755d8b7947b86b142b01e1
+EPR:14848,EPR,BE,East Flanders,Beveren,9130,Geslecht 1,,51.290928,4.2726126,latest_reported_point,reported_facility_id,158776603ae6a818f440fd7d
+EPR:14726,EPR,BE,Limburg,Ham,3945,Bergstraat 32,,51.084957,5.1451745,latest_reported_point,reported_facility_id,a66642ca4d4999aa0721f40b
+EPR:14805,EPR,BE,Antwerpen,Zwijndrecht,2070,Canadastraat 11,,51.23517,4.3280168,latest_reported_point,reported_facility_id,874d46d7216db68bcc32428f
+EPR:14746,EPR,BE,Antwerpen,Zwijndrecht,2070,Nieuwe Weg 1-3,,51.23303,4.3175244,latest_reported_point,reported_facility_id,9e0366044a938843855d922e
+EPR:14721,EPR,BE,Antwerpen,Beerse,2340,Turnhoutseweg 30,,51.308403,4.8643165,latest_reported_point,reported_facility_id,146411d8fee6ba8cdcedccc3
+EPR:15543,EPR,BE,Antwerpen,Antwerpen,2040,"Scheldelaan,Blokvelden G600 en E650 600",,51.355602,4.267469,latest_reported_point,reported_facility_id,f8e30db4ec8074ad8df30c0d
+EPR:14760,EPR,BE,Antwerpen,Antwerpen,2040,"Scheldelaan,Haven 550 420",,51.295746,4.3199267,latest_reported_point,reported_facility_id,346f3a82d7fced11253d5cb3
+EPR:202030,EPR,BE,Antwerpen,Antwerpen,2040,Scheldelaan 600,,51.33997,4.2766933,latest_reported_point,reported_facility_id,c3575ad4f8e66d39e74b1759
+EPR:15624,EPR,BE,Antwerpen,Turnhout,2300,Visbeekstraat 24,,51.307484,4.911279,latest_reported_point,reported_facility_id,563cc657fefd63bc097e16d7
+EPR:14631,EPR,BE,Limburg,Tessenderlo,3980,H. Hartlaan 21,,51.0586,5.0924473,latest_reported_point,reported_facility_id,937b503d2ccf9d95a0bd13b1
+EPR:14597,EPR,BE,Antwerpen,Geel,2440,Amocolaan 2,,51.114872,5.001269,latest_reported_point,reported_facility_id,6d605499eee21fb44725796d
+EPR:14620,EPR,BE,Antwerpen,Antwerpen,2040,Tijsmanstunnel-West Z/N,,51.30386,4.306186,latest_reported_point,reported_facility_id,
+EPR:14850,EPR,BE,East Flanders,Beveren,9130,Sint-Jansweg 2,,51.26833,4.2699494,latest_reported_point,reported_facility_id,985f73c650919fb828447375
+EPR:14573,EPR,BE,Limburg,Genk,3600,"Swinnenwijerweg,INDUSTRIEZONE GENK-ZUID: ZONE 6A, 3600 GENK 5",,50.938103,5.499037,latest_reported_point,reported_facility_id,a67be65f7e2f81c94085ae16
+EPR:177670,EPR,BE,East Flanders,Gent,9042,Pleitstraat 1,,51.14138,3.7932115,latest_reported_point,reported_facility_id,1df932cce02dfff0f4ae799d
+EPR:182135,EPR,BE,West Flanders,Kuurne,8520,Industrielaan 15,,50.856327,3.2542357,latest_reported_point,reported_facility_id,cd76d6eb1c78e427c8c1e2d9
+EPR:65744,EPR,BE,Antwerpen,Westerlo,2260,Nijverheidsstraat 4,,51.1393,4.9136143,latest_reported_point,reported_facility_id,e70595f01fd90381feb72da9
+EPR:14692,EPR,BE,Antwerpen,Antwerpen,2040,Scheldelaan 460,,51.316147,4.2946625,latest_reported_point,reported_facility_id,24638b3ef176305cffe98fb0
+EPR:14589,EPR,BE,Antwerpen,Antwerpen,2040,Scheldelaan 480,,51.324745,4.2914243,latest_reported_point,reported_facility_id,e6ea75628ac6ce7b18b20926
+EPR:14740,EPR,BE,Antwerpen,Antwerpen,2030,Scheldelaan 10,,51.25782,4.3309717,latest_reported_point,reported_facility_id,f87f76f5686ee26c0384a07c
+EPR:15101,EPR,BE,Lige,Ougre,4102,Place des hauts fourneaux 1,,50.6045,5.5494,latest_reported_point,reported_facility_id,b9f5680c127bf75a493046c1
+EPR:15022,EPR,BE,Hainaut,MARCINELLE (CHARLEROI),6001,RUE DE MARCHIENNE 42,,50.4093,4.4231,latest_reported_point,reported_facility_id,43120eb71d8f3f9a0822f485
+EPR:15102,EPR,BE,Hainaut,MARCHIENNE-AU-PONT,6030,ROUTE DE MONS,,50.4141,4.4123,latest_reported_point,reported_facility_id,
+EPR:15104,EPR,BE,Lige,VIVEGNIS,4683,PONT DE WANDRE,,50.6934,5.6631,latest_reported_point,reported_facility_id,
+EPR:15034,EPR,BE,Hainaut,HARMIGNIES,7022,RUE BLANCART 3,,50.4168,4.0166,latest_reported_point,reported_facility_id,ca8b3d4bbc661a2ebd1413fb
+EPR:15067,EPR,BE,Walloon Brabant,RIXENSART,1330,RUE DE LINSTITUT 89//,,50.7234,4.533,latest_reported_point,reported_facility_id,ca61f847ee9fb0a85e105ebf
+EPR:15036,EPR,BE,Hainaut,GAURAIN-RAMECROIX,7530,GRANDROUTE 260,,50.6004,3.4878,latest_reported_point,reported_facility_id,d19a1c97e708dd19a29523bc
+EPR:15028,EPR,BE,Hainaut,CHARLEROI,6000,RUE DE LACIER 1,,50.4099,4.4312,latest_reported_point,reported_facility_id,68bf8ae11356e6baf51879c6
+EPR:15038,EPR,BE,Hainaut,Antoing,7640,Rue du Coucou 8,,50.576,3.4426,latest_reported_point,reported_facility_id,e7e575ee801fe57cc89c8a54
+EPR:15058,EPR,BE,Hainaut,TERTRE,7333,RUE DE LA CARBO 10,,50.48,3.7986,latest_reported_point,reported_facility_id,c6f3270042046b1db86fbb11
+EPR:15054,EPR,BE,Hainaut,FELUY,7181,PARC INDUSTRIEL DE FELUY-ZONE C,,50.5428,4.2234,latest_reported_point,reported_facility_id,
+EPR:15063,EPR,BE,Lige,ENGIS,4480,RUE JOSEPH WAUTERS 144,,50.5741,5.3864,latest_reported_point,reported_facility_id,2a9e38a7088ec9426930b59d
+EPR:98623,EPR,BE,Lige,Wanze,4520,Lon Charlier 11,,50.5308,5.2071,latest_reported_point,reported_facility_id,9e9a59db4ed6820aff5f6ff0
+EPR:15061,EPR,BE,Hainaut,FELUY,7181,PARC INDUSTRIEL ZONE C,,50.5605,4.2163,latest_reported_point,reported_facility_id,
+EPR:15107,EPR,BE,Hainaut,FELUY,7181,PARC INDUSTRIEL zone A - rue Jean Rostand,,50.5371,4.2142,latest_reported_point,reported_facility_id,
+EPR:15082,EPR,BE,Lige,OREYE,4360,RUE LOUIS MARECHAL 1,,50.7245,5.3524,latest_reported_point,reported_facility_id,ceab0126f52ef271fb130abd
+EPR:15035,EPR,BE,Lige,LIXHE,4600,RUE DES TROIS FERMES,,50.7602,5.6725,latest_reported_point,reported_facility_id,
+EPR:15027,EPR,BE,Hainaut,LA LOUVIERE,7100,RUE DES RIVAUX 2,,50.4829,4.1789,latest_reported_point,reported_facility_id,fcdad9e75bc191344f8afdfd
+EPR:15647,EPR,BE,Hainaut,CHATELET,6200,RUE DES ATELIERS 14,,50.416,4.5355,latest_reported_point,reported_facility_id,34ec4c04bfada7afc0149fc8
+EPR:15024,EPR,BE,Hainaut,MARCHIENNE-AU-PONT,6030,RUE DE CHATELET 266,,50.4099,4.4111,latest_reported_point,reported_facility_id,d700bd949ff6f94eeaa53b7a
+EPR:15021,EPR,BE,Lige,OUGREE,4102,PLACE DES HAUTS FOURNEAUX,,50.6045,5.5494,latest_reported_point,reported_facility_id,
+EPR:202230,EPR,CZ,North-West,st nad Labem-m?sto,40001,Revolu?n 1930/86,,50.6590917,14.0193242,latest_reported_point,reported_facility_id,8405058756e6adb66e4a4a64
+EPR:101926,EPR,CZ,North-West,Sokolov,35601,Tovrn 2093,,50.1812544,12.6678235,latest_reported_point,reported_facility_id,2b00993913a6c41dd46ebee9
+EPR:66389,EPR,CZ,Central Bohemia,Dobrovice,29441,Palackho nm?st 1,,50.3681279,14.9645253,latest_reported_point,reported_facility_id,b25d663aa5969ea7ed39f82c
+EPR:120,EPR,IT,Piedmont,SALUZZO,12037,Via Monviso 24,,44.649444,7.483333,latest_reported_point,reported_facility_id,f5b5464ca909469bd7c22e9b
+EPR:308,EPR,IT,Lombardy,MILANO,20017,Via Pregnana 63,,45.522222,9.032777,latest_reported_point,reported_facility_id,3e5fefb9da53f946dd06bf91
+EPR:191796,EPR,IT,Lazio,POMEZIA,00040,via cesare fiorucci 11,,41.705722,12.57025,latest_reported_point,reported_facility_id,d5cbb7f8dfd63abfd5f5dde1
+EPR:27195,EPR,IT,Lombardy,CREMONA,26100,via Acquaviva 18,,45.149444,9.946944,latest_reported_point,reported_facility_id,143eedb26e84e31335416d22
+EPR:229271,EPR,AT,Tyrol,Kundl,6250,Biochemiestrae 10 10,,47.467304,11.979528,latest_reported_point,reported_facility_id,bdd5e9e2d14b420c6bda07c8
+EPR:229265,EPR,AT,Tyrol,Kundl,6250,Biochemiestrae 10,,47.467304,11.979528,latest_reported_point,reported_facility_id,5af9ede1778f0696217dec6f
+EPR:229213,EPR,AT,Upper Austria,Kirchdorf an der Krems,4560,Hofmannstrasse 4,,47.9,14.0,latest_reported_point,reported_facility_id,de5bc185a9fbfcd78abee415
+EPR:5854,EPR,AT,Lower Austria,Wulzeshofen,2064,Werk Pernhofen 1,,48.721222,16.27811,latest_reported_point,reported_facility_id,45e17e295c45a8c153ce5ccb
+EPR:5824,EPR,AT,Carinthia,Wietersdorf,9373,Wietersdorf 1,,46.850555,14.533056,latest_reported_point,reported_facility_id,90cebca455e52d3d1ea74046
+EPR:301655,EPR,AT,Carinthia,Wietersdorf,9373,Wietersdorf 1,,46.849888,14.533667,latest_reported_point,reported_facility_id,90cebca455e52d3d1ea74046
+EPR:5763,EPR,AT,Upper Austria,Lenzing,4860,Werkstrae 2,,47.966667,13.616667,latest_reported_point,reported_facility_id,5d5f9254d3a5841c0d5d8ed6
+EPR:5851,EPR,AT,Upper Austria,Linz,4020,St. Peterstrae 25,,48.288055,14.328611,latest_reported_point,reported_facility_id,5f20bd4f0b6fcfee2b39ffad
+EPR:229177,EPR,AT,Tyrol,Vils,6682,Bahnhofstrae 27,,47.55153,10.637861,latest_reported_point,reported_facility_id,9ea80070345140b38a8b7306
+EPR:5746,EPR,AT,Upper Austria,Linz,4020,St.-Peter-Strae 25,,48.01786,14.035333,latest_reported_point,reported_facility_id,91d19932c8724d737d71cbe7
+EPR:5823,EPR,AT,Styria,Peggau,8120,Alois Kern Strasse 1,,47.212776,15.345833,latest_reported_point,reported_facility_id,ff1e04515745c2d4a80fa20c
+EPR:159546,EPR,PT,Lisbon,BARREIRO,2836-908,Parque Baia do Tejo - Apartado 2 ..,,38.6741,-9.05225,latest_reported_point,reported_facility_id,2803aceff6ee7fb8d6a91b8f
+EPR:5445,EPR,PT,Lisbon,VILA FRANCA DE XIRA,2616-907,Estrada Nacional n 10 - Salgados da Pvoa - Apartado 88 ..,,38.8809,-9.05026,latest_reported_point,reported_facility_id,b67729cef051ff3b99965449
+EPR:5505,EPR,PT,Lisbon,SEIXAL,2840-996,SN Seixal S.A. Apartado 3 - Aldeia de Paio Pires ..,,38.6299,-9.08216,latest_reported_point,reported_facility_id,ebf88972d2033731fb312be3
+EPR:5356,EPR,PT,Alentejo,SINES,7520-064,Monte - Feio Apartado - 41 ..,,37.9841,-8.83258,latest_reported_point,reported_facility_id,ae3aab1c913c5eebdb42c1cf
+EPR:193138,EPR,PT,Centre,LOURINH,2530-441,Quinta do Perdigo ..,,39.2283,-9.26481,latest_reported_point,reported_facility_id,
+EPR:5360,EPR,PT,Centre,ALCOBAA,2445-011,"CMP - Cimentos Maceira e Pataias, S. A. Fbrica Cibra-Pataias ..",,39.6572,-8.98701,latest_reported_point,reported_facility_id,
+EPR:5361,EPR,PT,Centre,LEIRIA,2405-019,"CMP - Cimentos Maceira e Pataias, S. A. Fbrica Maceira-Liz ..",,39.6864,-8.90367,latest_reported_point,reported_facility_id,
+EPR:5394,EPR,PT,Centre,ESTARREJA,3860-680,Quinta da Industria ..,,40.7739,-8.5741,latest_reported_point,reported_facility_id,
+EPR:5363,EPR,PT,Algarve,LOUL,8100-994,Cerro da Cabea Alta Apartado 45 ..,,37.1343,-8.09759,latest_reported_point,reported_facility_id,11d23aed9614a1bc9b8e9b6b
+EPR:5367,EPR,PT,Centre,COIMBRA,3021-801,Apartado 11 ..,,40.2929,-8.41955,latest_reported_point,reported_facility_id,e811715417ef901b2f8b2a06
+EPR:5362,EPR,PT,Lisbon,VILA FRANCA DE XIRA,2600-540,Praceta Antnio Tefilo Arajo Rato ..,,38.9238,-9.00969,latest_reported_point,reported_facility_id,
+EPR:5408,EPR,PT,Lisbon,SETBAL,2901-864,Outo - Apartado 71 Outo ..,,38.5019,-8.93447,latest_reported_point,reported_facility_id,9e292dfa140fa27ef7f9ef59
+EPR:7424,EPR,SE,EastCentral Sweden,KPING,73136,Nya Hamnvgen 14,,59.4971388,16.00974,latest_reported_point,reported_facility_id,f7a186759a8f85296967f885
+EPR:7646,EPR,SE,NorthCentral Sweden,BORLNGE,78462,Siljansvgen,,60.4906061,15.4512068,latest_reported_point,reported_facility_id,
+EPR:7651,EPR,SE,NorthCentral Sweden,Avesta,77492,Bergsnsgatan 11,,60.1350701,16.1803131,latest_reported_point,reported_facility_id,1be7c857d069461bab40eb60
+EPR:5098,EPR,SE,Smland and islands,DEGERHAMN,386 63,Degerhamnsvgen 44 Mrbylnga,,56.3532868,16.4085868,latest_reported_point,reported_facility_id,b325fa47cb206ff229948fc9
+EPR:8232,EPR,SE,Upper Norrland,LULE,97188,"Svartn, Svartvgen 1",,65.5634928,22.2060106,latest_reported_point,reported_facility_id,c7957b4affb302db1f3dec22
+EPR:6421,EPR,SE,South Sweden,HGANS,26332,Hgans,,56.2087125,12.547383,latest_reported_point,reported_facility_id,
+EPR:42071,EPR,SE,South Sweden,PERSTORP,28480,Perstorp Industripark,,56.1248375,13.3840817,latest_reported_point,reported_facility_id,
+EPR:196,EPR,SE,Stockholm,NYNSHAMN,149 82,Raffinaderivgen,,58.9165642,17.9593726,latest_reported_point,reported_facility_id,
+EPR:539,EPR,SE,EastCentral Sweden,OXELSUND,61380,Nytorgsgatan,,58.6769017,17.1256202,latest_reported_point,reported_facility_id,
+EPR:6797,EPR,SE,West Sweden,GTEBORG,41879,Raffinaderivgen 25,,57.7106401,11.8237557,latest_reported_point,reported_facility_id,bceab3f0fe47128509dc359f
+EPR:6831,EPR,SE,West Sweden,SKVDE,54121,Cementvgen 1,,58.3843717,13.8247762,latest_reported_point,reported_facility_id,fb3710547593ec3c1714a6ea
+EPR:6800,EPR,SE,West Sweden,GTEBORG,40272,Bensinvgen 10,,57.7015739,11.8795847,latest_reported_point,reported_facility_id,67a3d7a286e02a00799ce48d
+EPR:6724,EPR,SE,West Sweden,STENUNGSUND,44485,Uddevallavgen,,58.0832492,11.8255395,latest_reported_point,reported_facility_id,
+EPR:6723,EPR,SE,West Sweden,STENUNGSUND,444 83,Hjlmarevgen,,58.0819296,11.8121124,latest_reported_point,reported_facility_id,
+EPR:6720,EPR,SE,West Sweden,STENUNGSUND,44484,"Sanden, dsml",,58.0957832,11.8568506,latest_reported_point,reported_facility_id,
+EPR:6811,EPR,SE,West Sweden,Vargn,46880,Vargn,,58.3585891,12.3793111,latest_reported_point,reported_facility_id,
+EPR:7323,EPR,SE,EastCentral Sweden,Karlskoga,691 85,Bjrkborns industriomrde,,59.3475279,14.5281991,latest_reported_point,reported_facility_id,
+EPR:157329,EPR,SE,EastCentral Sweden,Norrkping,601 19,Hanholmsvgen 69,,58.6140623,16.229235,latest_reported_point,reported_facility_id,1eb3e3cef2afded9381312c8
+EPR:847,EPR,FR,Aquitaine,LACQ,64170,BP 13,,43.42,-0.61,latest_reported_point,reported_facility_id,cdda5bad32236b6bdb7e3e9a
+EPR:17387,EPR,FR,Aquitaine,LABATUT,40300,"519, Route Royale",,43.55,-0.99,latest_reported_point,reported_facility_id,d9c57f1f103ef228891fc8e9
+EPR:735,EPR,FR,Picardie,AMIENS,80000,Rue de Vaux Espace Industriel Nord,,49.9,2.29,latest_reported_point,reported_facility_id,
+EPR:298865,EPR,FR,Lorraine,SAINT-AVOLD,57508,BP90290,,49.12,6.71,latest_reported_point,reported_facility_id,d66d05fa1ce89495b302e567
+EPR:4030,EPR,FR,Lorraine,FLORANGE,57190,17 avenue des Tilleuls,,49.32,6.12,latest_reported_point,reported_facility_id,54def877516875f46d8fcc19
+EPR:3982,EPR,FR,Lorraine,LANEUVEVILLE-DEVANT-NANCY,54410,34 rue Gilbert Bize,,48.64,6.24,latest_reported_point,reported_facility_id,1c3bcb37e3453c092a5f9157
+EPR:3979,EPR,FR,Lorraine,DOMBASLE-SUR-MEURTHE,54110,Rue Gabriel Pri BP1,,48.61,6.36,latest_reported_point,reported_facility_id,1ddaf66f3f270e8d69869204
+EPR:3970,EPR,FR,Lorraine,BATILLY,54980,"ZI, BP2",,49.17,5.96,latest_reported_point,reported_facility_id,0924f18596128381ef696123
+EPR:17853,EPR,FR,Rhne-Alpes,PONT-DE-CLAIX,38800,Rue Lavoisier,,45.12,5.7,latest_reported_point,reported_facility_id,
+EPR:3037,EPR,FR,Rhne-Alpes,SAINT-FONS,69192,Avenue ramboz BP 103,,45.7,4.85,latest_reported_point,reported_facility_id,b6ae78a276837d9ebfbb55e2
+EPR:3002,EPR,FR,Rhne-Alpes,ANDREZIEUX-BOUTHEON,42160,Adrienne Bolland ZAC de Milieux,,45.53,4.27,latest_reported_point,reported_facility_id,
+EPR:2958,EPR,FR,Rhne-Alpes,CHEYLAS,38570,"528, avenue de Savoie",,45.38,5.99,latest_reported_point,reported_facility_id,eacb1ca9c0d716b8807fdd4a
+EPR:2943,EPR,FR,Rhne-Alpes,PIERRELATTE,26701,26701 PIERRELATTE CEDEX,,44.36,4.68,latest_reported_point,reported_facility_id,62e13b8b96d19ea2223d6450
+EPR:293816,EPR,FR,Franche-Comt,TAVAUX,39501,"2, avenue de la Rpublique CS10001",,47.03,5.4,latest_reported_point,reported_facility_id,be925936f4efc1820a8a858e
+EPR:1265,EPR,FR,Franche-Comt,SOCHAUX,25600,"57, avenue du gnral Leclerc",,47.51,6.83,latest_reported_point,reported_facility_id,e4b2fa5ddb24510b04b93aff
+EPR:104594,EPR,FR,Haute-Normandie,NOTRE-DAME-DE-GRAVENCHON,76330,ZI de PORT JEROME AVENUE KENNEDY BLOC 70 - CD 110,,49.48,0.57,latest_reported_point,reported_facility_id,4bc2e61379699bff4590a2f8
+EPR:69366,EPR,FR,Haute-Normandie,CANTELEU,76380,Quai des roches,,49.43,1.01,latest_reported_point,reported_facility_id,
+EPR:1147,EPR,FR,Haute-Normandie,NOTRE-DAME-DE-GRAVENCHON,76330,B.P. 1,,49.48,0.57,latest_reported_point,reported_facility_id,f94b51021d6e49aff0c180f0
+EPR:1109,EPR,FR,Champagne-Ardenne,BUCHERES,10800,RD 671 3 route de DIJON,,48.23,4.11,latest_reported_point,reported_facility_id,e66ed173524a2bfc1265f6f7
+EPR:69344,EPR,FR,Champagne-Ardenne,ROUVROY-SUR-AUDRY,08150,*,,49.78,4.5,latest_reported_point,reported_facility_id,
+EPR:1053,EPR,FR,Champagne-Ardenne,CHARLEVILLE-MEZIERES,08001,"ZI des Ayvelles ,BP001 Charleville Mzires Cedex",,49.77,4.71,latest_reported_point,reported_facility_id,d05a589c166e6467b11bf6c5
+EPR:954,EPR,FR,Brittany,BREST,29200,Rue de Yokosuka - ZI Portuaire,,48.39,-4.5,latest_reported_point,reported_facility_id,
+EPR:845,EPR,FR,Aquitaine,PARDIES,64150,USINE DE PARDIES,,43.36,-0.58,latest_reported_point,reported_facility_id,
+EPR:674,EPR,FR,Picardie,CONDE-SUR-SUIPPE,02190,Usine de GUIGNICOURT,,49.41,3.94,latest_reported_point,reported_facility_id,
+EPR:300611,EPR,FR,Franche-Comt,TAVAUX,39501,"2, Avenue de la Rpublique CS 10001",,47.03,5.4,latest_reported_point,reported_facility_id,c9cda7d20d911feec7b2863a
+EPR:4739,EPR,FR,Nord-Pas-de-Calais,GRANDE-SYNTHE,59792,3242 Route de lEcluse de Mardyck BP 60181,,51.01,2.29,latest_reported_point,reported_facility_id,132dbc08265687777aa16f8c
+EPR:4749,EPR,FR,Nord-Pas-de-Calais,SAULTAIN,59990,Route dEstreux B.P.6,,50.33,3.57,latest_reported_point,reported_facility_id,bd8ac4634a081e1686c8ed22
+EPR:104727,EPR,FR,Nord-Pas-de-Calais,ESCAUDOEUVRES,59161,Rue dErre,,50.19,3.27,latest_reported_point,reported_facility_id,
+EPR:1141,EPR,FR,Haute-Normandie,NOTRE-DAME-DE-GRAVENCHON,76330,Avenue du Prsident Kennedy,,49.48,0.57,latest_reported_point,reported_facility_id,
+EPR:293837,EPR,FR,Loire Region,ISSE,44520,La GrandLande,,47.61,-1.45,latest_reported_point,reported_facility_id,
+EPR:17331,EPR,FR,Picardie,AMIENS,80000,408 RUE DABBEVILLE - BP 0922,,49.9,2.29,latest_reported_point,reported_facility_id,ae5e9169e1612afe61e4584d
+EPR:17438,EPR,FR,Aquitaine,MONT,64300,Rocade Sud dArance Plateforme Induslacq - Porte dAbidos Ple Economique 2 - 201 64300 Arance,,43.42,-0.65,latest_reported_point,reported_facility_id,a28ae6d0fdcff9181fc8b2ff
+EPR:158595,EPR,FR,Brittany,TREMOREL,22230,ZA des landes dIfflet,,48.19,-2.3,latest_reported_point,reported_facility_id,
+EPR:2983,EPR,FR,Rhne-Alpes,SAINT-MAURICE-LEXIL,38556,Rue gaston Monmousseau CS 50032 - Roussillon,,45.39,4.77,latest_reported_point,reported_facility_id,27dc9c9c97a3fb68237572e3
+EPR:3115,EPR,FR,Rhne-Alpes,SAINT-MAURICE-LEXIL,38556,Site de Roussillon (Salaise/Sanne) avenue Berthelot Saint Clair du Rhne,,45.39,4.77,latest_reported_point,reported_facility_id,
+EPR:3117,EPR,FR,Rhne-Alpes,SAINT-MAURICE-LEXIL,38556,Site des Roches avenue Berthelot Saint Clair du Rhne,,45.39,4.77,latest_reported_point,reported_facility_id,
+EPR:210052,EPR,FR,Rhne-Alpes,SAINT-MAURICE-LEXIL,38556,Rue Gaston Monmousseau CS 50032 - Roussillon,,45.39,4.77,latest_reported_point,reported_facility_id,27dc9c9c97a3fb68237572e3
+EPR:4432,EPR,FR,Languedoc-Roussillon,ARAMON,30390,route dAvignon,,43.9,4.68,latest_reported_point,reported_facility_id,
+EPR:4681,EPR,FR,Nord-Pas-de-Calais,GRANDE-SYNTHE,59760,rue du comte Jean (enceinte dARCELORMITTAL DK),,51.01,2.29,latest_reported_point,reported_facility_id,
+EPR:18468,EPR,FR,Auvergne,BRIOUDE,43100,Avenue dAuvergne,,45.29,3.38,latest_reported_point,reported_facility_id,
+EPR:298961,EPR,FR,Brittany,RIEC-SUR-BELON,29124,ZA de Kerandro,,47.84,-3.69,latest_reported_point,reported_facility_id,
+EPR:704,EPR,FR,Picardie,CHEVRIERES,60617,Hameau de la sucrerie BP 90484 Chevrires,,49.34,2.67,latest_reported_point,reported_facility_id,5635c773a315dddb299fe0db
+EPR:841,EPR,FR,Aquitaine,ORTHEZ,64301,Ple 1 122 route des Pyrnes,,43.49,-0.78,latest_reported_point,reported_facility_id,4dead27caabf9dc530806e32
+EPR:17619,EPR,FR,Auvergne,SAINT-GERMAIN-LAPRADE,43700,ZI de Blavozy,,45.03,3.97,latest_reported_point,reported_facility_id,
+EPR:3080,EPR,FR,Rhne-Alpes,SAINT-MARCEL,73600,Pomblire,,45.49,6.56,latest_reported_point,reported_facility_id,
+EPR:4262,EPR,FR,Provence-Alpes-COte d Azur,FOS-SUR-MER,13270,Carrefour du Caban RD 268 BP60111,,43.45,4.9,latest_reported_point,reported_facility_id,6df4cff2cfaa023216fd5215
+EPR:4256,EPR,FR,Provence-Alpes-COte d Azur,MARTIGUES,13117,BP 3 Zone Ecopolis Lavra Sud - Lavera,,43.38,5.04,latest_reported_point,reported_facility_id,b961809436a2e672703144c2
+EPR:4273,EPR,FR,Provence-Alpes-COte d Azur,FOS-SUR-MER,13776,*ZI AUDIENCE,,43.45,4.9,latest_reported_point,reported_facility_id,
+EPR:4485,EPR,FR,Alsace,THANN,68802,"95, rue du Gnral De Gaulle, BP 60090",,47.81,7.09,latest_reported_point,reported_facility_id,63e0bf1592ea7e55884de2b3
+EPR:4436,EPR,FR,Languedoc-Roussillon,CRUVIERS-LASCOURS,30360,Vessane,,44.01,4.19,latest_reported_point,reported_facility_id,
+EPR:18245,EPR,FR,French Guiana,KOUROU,97372,BP 73,,4.9407741,-52.7651209,latest_reported_point,reported_facility_id,797fc35734141a1e065197aa
+EPR:4619,EPR,FR,Midi-Pyrnes,MARIGNAC,31440,Rue des Usines,,42.89,0.66,latest_reported_point,reported_facility_id,
+EPR:7833,EPR,FR,Martinique,TRINITE,97220,Usine du Galion,,14.7367396,-60.954018,latest_reported_point,reported_facility_id,
+EPR:5306,EPR,FR,Centre,PITHIVIERS,45300,4 rue Marc Sangnier,,48.18,2.24,latest_reported_point,reported_facility_id,31c02736e15c32e07d9dfab6
+EPR:4811,EPR,FR,Nord-Pas-de-Calais,HAUBOURDIN,59320,7 rue du Marchal Joffre,,50.6,2.98,latest_reported_point,reported_facility_id,9466e59ca16a66d2b577c191
+EPR:4680,EPR,FR,Nord-Pas-de-Calais,MONS-EN-BAROEUL,59370,Zone Industrielle de la Pilaterie Rue du Houblon,,50.64,3.1,latest_reported_point,reported_facility_id,
+EPR:210154,EPR,FR,Midi-Pyrnes,CAPDENAC-GARE,12700,ZI les taillades AVENUE RAYNAL & ROQUELAURE BP 76,,44.55,2.06,latest_reported_point,reported_facility_id,6ee89b7606ef7936401adfa0
+EPR:4528,EPR,FR,Alsace,MARCKOLSHEIM,67390,ZI Portuaire,,48.14,7.56,latest_reported_point,reported_facility_id,
+EPR:4351,EPR,FR,le-de-France,POISSY,78307,45 rue Jean Pierre Timbaud,,48.92,2.02,latest_reported_point,reported_facility_id,a7b46dd554b84700b9c39518
+EPR:4334,EPR,FR,le-de-France,BONNIERES-SUR-SEINE,78270,Quai de Seine,,49.02,1.57,latest_reported_point,reported_facility_id,
+EPR:18046,EPR,FR,Provence-Alpes-COte d Azur,CHATEAUNEUF-DE-GADAGNE,84470,433 chemin des matouses,,43.92,4.94,latest_reported_point,reported_facility_id,8d1465eaf55bbb6c65264eb2
+EPR:4248,EPR,FR,Provence-Alpes-COte d Azur,CHATEAU-ARNOUX-SAINT-AUBAN,04600,Usine de Saint Auban,,44.08,5.99,latest_reported_point,reported_facility_id,
+EPR:4163,EPR,FR,Loire Region,SAINT-NAZAIRE,44600,Boulevard Leferme,,47.28,-2.25,latest_reported_point,reported_facility_id,
+EPR:210931,EPR,GB,West Yorkshire,Bradford,BD13 3SG,Erlings Works --,,53.7968,-1.87235,latest_reported_point,reported_facility_id,
+EPR:31661,EPR,GB,Cheshire,Merseyside,CH65 4HB,Ellesmere Port --,,53.2735,-2.84121,latest_reported_point,reported_facility_id,
+EPR:210893,EPR,GB,Tees Valley and Durham,Middlesbrough,TS2 1UH,Seal Sands --,,54.62,-1.17299,latest_reported_point,reported_facility_id,
+EPR:212038,EPR,GB,East Yorkshire and Northern Lincolnshire,Hull,HD12 8DS,Off Salt End Lane --,,53.7372,-0.235272,latest_reported_point,reported_facility_id,
+EPR:295584,EPR,GB,North Yorkshire,Thirsk,YO7 3HE,"Dalton Airfield, Thirsk --",,54.1717,-1.3618,latest_reported_point,reported_facility_id,
+EPR:239832,EPR,GB,Derbyshire and Nottinghamshire,Hope Valley Derbyshire,S33 6RP,Pindale Road --,,53.3387,-1.75381,latest_reported_point,reported_facility_id,
+EPR:31656,EPR,GB,Cheshire,Chester,CH1 6ER,"Capenhurst Works, Chester --",,53.2627,-2.95793,latest_reported_point,reported_facility_id,
+EPR:300918,EPR,GB,"Leicestershire, Rutland and Northamptonshire",Leicester,LE4 1EX,Madeline Road --,,52.6727,-1.15714,latest_reported_point,reported_facility_id,
+EPR:32933,EPR,GB,Northern Ireland,BALLYMENA,BT42 3HA,170 Larne Road --,,54.855,-6.2564,latest_reported_point,reported_facility_id,33e26fb2de50b082c23c4c0c
+EPR:32941,EPR,GB,Northern Ireland,DUNGANNON,BT70 1NJ,Granville Industrial Estate --,,54.4936,-6.8106,latest_reported_point,reported_facility_id,
+EPR:32934,EPR,GB,Northern Ireland,DUNGANNON,BT70 1NJ,Granville Industrial Estate --,,54.4886,-6.8061,latest_reported_point,reported_facility_id,
+EPR:14399,EPR,GB,Northern Ireland,Strabane,BT82 0HN,47 Berryhill Road Artigarvan --,,54.8558,-7.4022,latest_reported_point,reported_facility_id,9734e2585c4f41e0a5d50ebd
+EPR:31255,EPR,GB,East Wales,Deeside,CH5 2QP,"Glendale Avenue, Deeside --",,53.1994,-3.00727,latest_reported_point,reported_facility_id,
+EPR:211206,EPR,GB,East Wales,Barry,CF63 2YL,Cardiff Road --,,51.4081,-3.23929,latest_reported_point,reported_facility_id,
+EPR:31526,EPR,GB,West Wales and The Valleys,Pembroke,SA71 5SJ,Pembroke Refinery --,,51.6867,-5.02787,latest_reported_point,reported_facility_id,
+EPR:14429,EPR,GB,Eastern Scotland,Gorgie,EH11 2PX,Wheatfield Road 9,,55.9403,-3.23447,latest_reported_point,reported_facility_id,7d3fccef95b19f6afeaa77e7
+EPR:20175,EPR,PL,Lesser Poland,Trzebinia,32-540,Fabryczna 22,,50.162824,19.443054,latest_reported_point,reported_facility_id,2c695a12a588fca7dff864d2
+EPR:296528,EPR,PL,Greater Poland,Polanowo,89-300,Polanowo 27A,,53.14426,17.244634,latest_reported_point,reported_facility_id,c49be86cb6892ea366fc5438
+EPR:22322,EPR,PL,Subcarpathia,Jaros?aw,37-500,Przemys?owa 2,,50.010409,22.665946,latest_reported_point,reported_facility_id,556eb4e506bee5d13ce4e3e6
+EPR:300382,EPR,PL,Masovia,W?GRZYNOWO,06-211,W?GRZYNOWO 179,,52.918348,21.043822,latest_reported_point,reported_facility_id,1fac19222aae5c2cf6ad745b
+EPR:193122,EPR,PL,Silesia,Ruda ?l?ska,41-700,Magazynowa 45,,50.308988,18.86602,latest_reported_point,reported_facility_id,5962d22a03faed7f4171903c
+EPR:6979,EPR,PL,Greater Poland,?roda Wielkopolska,63-000,Niedzia?kowskiego 27,,52.215571,17.278481,latest_reported_point,reported_facility_id,098e1fa21bd336cf351136f2
+EPR:15143,EPR,BE,Antwerpen,Antwerpen,2040,Tijsmanstunnel-West 3,,51.298458,4.298348,latest_reported_point,reported_facility_id,d029d6ae4a5afd2cbad05ef3
+EPR:14603,EPR,BE,Antwerpen,Zwijndrecht,2070,Canadastraat 21,,51.238205,4.340823,latest_reported_point,reported_facility_id,2a95c005450c12f5ae69fe70
+EPR:6244,EPR,LV,Latvija,Liep?ja,LV-3401,Br?v?bas iela 93,,56.524362,21.027765,latest_reported_point,reported_facility_id,abcd57348e982e4e12f547c0
+EPR:6210,EPR,DK,Zealand,Nykbing F,4800,sterbrogade 2,,54.7422422,11.891383,latest_reported_point,reported_facility_id,f21100f91b2436fcc11878d6
+EPR:23426,EPR,ES,Aragon,CONCHEL,22400,PAULES S/N,,41.921713,0.178053,latest_reported_point,reported_facility_id,
+EPR:7065,EPR,ES,Aragon,FIGUERUELAS,50639,INDUSTRIAL ENTRERROS S/N,,41.754145,-1.179359,latest_reported_point,reported_facility_id,
+EPR:8243,EPR,ES,Aragon,MORATA DE JALON,50260,AFUERAS S/N,,41.475622,-1.488365,latest_reported_point,reported_facility_id,
+EPR:5203,EPR,SE,Smland and islands,Slite,624 22,Skolgatan 6,,57.7117234,18.8054078,latest_reported_point,reported_facility_id,ab9eec88fa105225addb2703
+EPR:7676,EPR,SE,NorthCentral Sweden,HOFORS,81382,Industriomrdet,,60.5535327,16.3063412,latest_reported_point,reported_facility_id,
+EPR:38351,EPR,PT,Centre,LEIRIA,2420-394,Apartado 214 Boavista ..,,39.783782,-8.749239,latest_reported_point,reported_facility_id,f08723d7002a945147488e7c
+EPR:5446,EPR,PT,Lisbon,Lavradio,2836-908,Parque empresarial da Quimiparque Lavradio Portugal ..,,38.6713093,-9.0522033,latest_reported_point,reported_facility_id,
+EPR:38602,EPR,PT,Centre,Caldas da Rainha,2504-910,Apartado 110 ..,,39.4035957,-9.1207872,latest_reported_point,reported_facility_id,61999f390c3e688591d30ed3
+EPR:5495,EPR,PT,North,S. PEDRO DE FINS,4425-000,S. Pedro de Fins ..,,41.2575473,-8.5544325,latest_reported_point,reported_facility_id,
+EPR:38552,EPR,PT,North,Arcozelo,4405-006,"Rua Heris da Ptria, EN 109, n. 1271 ..",,41.0567847,-8.6460982,latest_reported_point,reported_facility_id,2ea8da25f15ce0b189d0e22b
+EPR:38528,EPR,PT,North,Lousado,4761-904,Lugar de Mees ..,,41.3740214,-8.5374347,latest_reported_point,reported_facility_id,
+EPR:5619,EPR,PT,Alentejo,BENAVENTE,2130-103,Fonte das Sombras Benavente Portugal ..,,39.0007213,-8.7991716,latest_reported_point,reported_facility_id,
+EPR:5675,EPR,PT,Madeira,Santo Antonio da Serra,9100-264,"Estrada regional 202, n. 24 Santo Antonio da Serra Portugal ..",,32.715898,-16.833174,latest_reported_point,reported_facility_id,a137ca9dc23ab4580b450881
+EPR:38198,EPR,PT,Alentejo,VENDAS NOVAS,7080-909,ESTRADA NACIONAL 4 KM 60 APARTADO 9 Portugal ..,,38.6784568,-8.4580685,latest_reported_point,reported_facility_id,590866617e1bb848277e6484
+EPR:5448,EPR,PT,North,BARCELOS,4775-238,Boucinha - Silveiros - Barcelos Silveiros ..,,41.4719,-8.56536,latest_reported_point,reported_facility_id,
+EPR:38353,EPR,PT,Centre,LEIRIA,2415-746,"Pinheiros, Apartado 2910 Marrazes ..",,39.7757,-8.78331,latest_reported_point,reported_facility_id,4516a44fb87ec478a6790fbf
+EPR:133911,EPR,PT,Centre,FIGUEIRA DA FOZ,3090-711,"Parque Industrial da Figueira da Foz, Lote 103 S. Pedro ..",,40.1062,-8.84792,latest_reported_point,reported_facility_id,d7a837fe847ba7beda944e0d
+EPR:5371,EPR,PT,Centre,ESTARREJA,3864-752,Apartado 20 - Samouqueiro - Avanca ..,,40.78086,-8.57331,latest_reported_point,reported_facility_id,79f5619e7a5b49ba00f92032
+EPR:9968,EPR,CY,Kypros / Kibris,MONI,4525,Moni area,,34.710277,33.191388,latest_reported_point,reported_facility_id,
+EPR:9891,EPR,CY,Kypros / Kibris,ZYGI,7738,Vassilikos area,,34.721666,33.316388,latest_reported_point,reported_facility_id,
+EPR:13393,EPR,GB,Kent,Snodland,ME6 5AX,Mill Street --,,51.3279,0.449837,latest_reported_point,reported_facility_id,
+EPR:88567,EPR,GB,Northumberland and Tyne and Wear,Gateshead,NE21 4SP,"Path Head, Gateshead --",,54.9649,-1.73383,latest_reported_point,reported_facility_id,
+EPR:13825,EPR,GB,Cumbria,Penrith,CA10 3QG,"Corus Contruction And Industri, Penrith --",,54.513,-2.66491,latest_reported_point,reported_facility_id,
+EPR:13653,EPR,GB,"Surrey, East and West Sussex",Redhill,RH1 4ER,"Cormongers Lane, Redhill --",,51.2448,-0.144769,latest_reported_point,reported_facility_id,
+EPR:13559,EPR,GB,Devon,Cullompton,EX15 3EP,"Broadpath Landfill, Uffculme --",,50.9121,-3.32934,latest_reported_point,reported_facility_id,
+EPR:13169,EPR,GB,Tees Valley and Durham,Ferryhill,DL17 9EY,"Thrislington Works, Ferryhill --",,54.6893,-1.52373,latest_reported_point,reported_facility_id,
+EPR:13174,EPR,GB,Cumbria,Fleetwood,FY7 8TW,Jameson Road --,,54.2524,-3.02939,latest_reported_point,reported_facility_id,
+EPR:12979,EPR,GB,Merseyside,Bootle,L20 1ED,"Regent Road, Bootle --",,53.452,-3.00812,latest_reported_point,reported_facility_id,
+EPR:31283,EPR,GB,Lincoinshire,Lincoln,LN6 3QZ,"Whisby Road, Lincolon --",,53.1976,-0.608569,latest_reported_point,reported_facility_id,
+EPR:130515,EPR,GB,"Berkshire, Buckinghamshire and Oxfordshire",Newbury,RG18 9XZ,"Bradley Court Road, Newbury --",,51.466,-1.29432,latest_reported_point,reported_facility_id,
+EPR:13735,EPR,GB,East Wales,Buckley,CH7 3PL,"Pinfold Industrial Estate, Buckley --",,53.1801,-3.0806,latest_reported_point,reported_facility_id,
+EPR:13373,EPR,GB,Essex,Tilbury,RM18 8UJ,"Fort Road, Tilbury --",,51.4553,0.39015,latest_reported_point,reported_facility_id,
+EPR:32786,EPR,GB,Outer London,Dagenham,RM9 6PF,Chequers Lane --,,51.5214,0.147395,latest_reported_point,reported_facility_id,
+EPR:13219,EPR,GB,East Anglia,Kings Lynn,PE32 1SW,Mill Drove --,,52.7022,0.479042,latest_reported_point,reported_facility_id,
+EPR:32823,EPR,GB,"Berkshire, Buckinghamshire and Oxfordshire",Gerrards Cross,SL9 8TE,Oxford Road --,,51.5902,-0.594995,latest_reported_point,reported_facility_id,
+EPR:13170,EPR,GB,Essex,Chelmsford,CM1 4LT,Chignal St James --,,51.7575,0.416804,latest_reported_point,reported_facility_id,
+EPR:13676,EPR,GB,"Herefordshire, Worcestershire and Warwickshire",Tamworth,B77 1LT,Rush Lane --,,52.5888,-1.67906,latest_reported_point,reported_facility_id,
+EPR:176742,EPR,GB,Tees Valley and Durham,Durham,DH6 4RT,Front Street --,,54.7224,-1.48763,latest_reported_point,reported_facility_id,
+EPR:88519,EPR,GB,"Herefordshire, Worcestershire and Warwickshire",Wormington,WR12 7NL,"Wormington Compressor Station, Wormington --",,52.3282,-1.93803,latest_reported_point,reported_facility_id,
+EPR:32259,EPR,GB,South Yorkshire,Doncaster,DN6 8DE,"Askern Road, Doncaster --",,53.581,-1.16169,latest_reported_point,reported_facility_id,
+EPR:13071,EPR,GB,North Yorkshire,Knaresborough,HG5 0SD,"Allerton Park, Allerton Park --",,54.0319,-1.37249,latest_reported_point,reported_facility_id,
+EPR:13117,EPR,GB,Tees Valley and Durham,Middlesbrough,TS6 6UG,Teesport --,,54.5903,-1.16261,latest_reported_point,reported_facility_id,
+EPR:13697,EPR,GB,North Yorkshire,Scunthorpe,DN16 6UR,"Off Dawes Lane, Scunthorpe --",,53.8653,-1.2541,latest_reported_point,reported_facility_id,
+EPR:32262,EPR,GB,Hampshire and Isle of Wight,Southampton,SO40 4BD,Normandy Way --,,50.8989,-1.43683,latest_reported_point,reported_facility_id,
+EPR:32371,EPR,GB,Tees Valley and Durham,Chilton,DL17 0PB,Avenue 3 --,,54.6688,-1.5649,latest_reported_point,reported_facility_id,ab86399ae93c10e8b798c552
+EPR:32588,EPR,GB,Lincoinshire,Lincoln,LN8 5QE,"Horncastle Road, Hatton --",,53.2698,-0.239434,latest_reported_point,reported_facility_id,
+EPR:88400,EPR,GB,South Yorkshire,Rotherham,S66 7QW,Tickhill Road --,,53.4222,-1.177,latest_reported_point,reported_facility_id,
+EPR:13067,EPR,GB,East Anglia,Whittlesey Cambridgeshire,PE7 1PD,Peterborough Road --,,52.5583,-0.160511,latest_reported_point,reported_facility_id,
+EPR:13314,EPR,GB,Shropshire and Staffordshire,Cannock,WS11 8NQ,Lichfield Road --,,52.6832,-2.01179,latest_reported_point,reported_facility_id,
+EPR:160354,EPR,GB,Shropshire and Staffordshire,Telford,TF6 5AP,Huntington Lane --,,52.6693,-2.51273,latest_reported_point,reported_facility_id,
+EPR:13720,EPR,GB,Kent,Canterbury,CT2 0PU,Shalloak Road --,,51.2993,1.10426,latest_reported_point,reported_facility_id,
+EPR:32856,EPR,GB,Essex,Great Wakering Essex,SS3 0LL,Barling Marsh Barling Magna --,,51.5808,0.80005,latest_reported_point,reported_facility_id,
+EPR:296311,EPR,HU,North Hungaty,Miskolc,3526,Repl?tri u.1.,,48.129981,20.78634,latest_reported_point,reported_facility_id,bbdf148dd881e4ea93a736f7
+EPR:39844,EPR,HU,West Transdanubia,Rpcelak,9653,Carl von Linde t 1.,,47.416956,17.005997,latest_reported_point,reported_facility_id,137dcbe4ce2b3b7e88fad113
+EPR:11212,EPR,DK,Central Jutland,Harbore,7673,Thybornvej 78,,56.6556526,8.2026366,latest_reported_point,reported_facility_id,9dd4d40b88ebe71eaf50cc42
+EPR:6394,EPR,DK,South Denmark,Fredericia,7000,Egeskovvej 265,,55.5921158,9.751558,latest_reported_point,reported_facility_id,2e669434f80476015388a126
+EPR:7126,EPR,DK,Central Jutland,rhus C,8100,M.P. Bruunsgade 27,,56.148655,10.2036092,latest_reported_point,reported_facility_id,c586c0aeff6ac56a2a758bee
+EPR:9549,EPR,DK,Zealand,Kalundborg,4400,Hallas All 1,,55.6711894,11.1214459,latest_reported_point,reported_facility_id,81dceb2ffa2805aa469065bd
+EPR:138,EPR,HU,Central Transdanubia,Lbatlan,2541,Rkczi u. 60.,,47.7510882,18.5063592,latest_reported_point,reported_facility_id,3f426d7c4b0273fb83a8f96e
+EPR:137,EPR,HU,Central Transdanubia,Nyergesjfalu,2537,Varga Jzsef tr 1.,,47.760262,18.573961,latest_reported_point,reported_facility_id,4309d908edcab24561649b6f
+EPR:253922,EPR,HU,West Transdanubia,Gy?r,9027,Kardn 1.,,47.697497,17.701869,latest_reported_point,reported_facility_id,0fb67a25c49ecb7dd81eebd1
+EPR:7181,EPR,ES,Madrid,MORATA DE TAJUA,28530,"M311 KM 4,5",,40.24483,-3.47434,latest_reported_point,reported_facility_id,3f98f2525c51a6ab177e49ca
+EPR:8713,EPR,ES,Catalonia,TARRAGONA,43006,VILASECA-LA PINEDA,,41.100289,1.173344,latest_reported_point,reported_facility_id,
+EPR:8670,EPR,ES,Catalonia,Castellbisbal,08755,"SANT VICEN, C/ FERRALLA 12",,41.457531,1.979523,latest_reported_point,reported_facility_id,bb6247b494c10c0636393521
+EPR:8664,EPR,ES,Catalonia,Castellbisbal,08755,"DEL LLOBREGAT, C/ FERRO 1-5",,41.465733,1.967934,latest_reported_point,reported_facility_id,6d290f472025803096b42da0
+EPR:8336,EPR,ES,Catalonia,"Pobla de Mafumet, La",43140,AFORES S/N,,41.178667,1.220202,latest_reported_point,reported_facility_id,
+EPR:8227,EPR,ES,Catalonia,Alcanar,43530,LA MARTINENCA S/N,,40.578911,0.545266,latest_reported_point,reported_facility_id,
+EPR:6410,EPR,ES,Catalonia,Mollerussa,25230,DE PALAU KM. 1,,41.641266,0.889134,latest_reported_point,reported_facility_id,86605c30af92f38a49933c23
+EPR:6664,EPR,ES,Catalonia,Guissona,25210,AV. VERGE DEL CLAUSTRE 73,,41.793379,1.289419,latest_reported_point,reported_facility_id,af07686216d0ef25bd866154
+EPR:8620,EPR,ES,Catalonia,Olesa de Montserrat,08640,CAN VINYALS-CTRA. DE LA PUDA S/N,,41.555587,1.881898,latest_reported_point,reported_facility_id,
+EPR:24182,EPR,ES,Catalonia,Parets del Valls,08150,"LLEVANT, 7 (POLIGON LLEVAN INDUSTRIAL) 7",,41.575998,2.247324,latest_reported_point,reported_facility_id,f979711b76813b8f46c782c5
+EPR:6738,EPR,ES,Catalonia,Montcada i Reixac,08110,"CTRA. C-17 KM. 2,947",,41.477659,2.186544,latest_reported_point,reported_facility_id,853f4e2db2e0ad2521763a0f
+EPR:7041,EPR,ES,Catalonia,Vila-seca,43480,DE LA PINEDA KM 1,,41.104976,1.161068,latest_reported_point,reported_facility_id,afa9f89664d444d13311a80c
+EPR:7088,EPR,ES,Catalonia,"Pobla de Mafumet, La",43140,POL. IND. NORTE S/N,,41.186207,1.231349,latest_reported_point,reported_facility_id,
+EPR:8911,EPR,ES,Catalonia,Vila-seca,43480,C 31-B TARRAGONA-SALOU KM 6,,41.097323,1.179451,latest_reported_point,reported_facility_id,b885225bc5b6c229c28e6a73
+EPR:8551,EPR,ES,Catalonia,Sant Vicen dels Horts,08620,"N-340 KM 1242,3 N. 2-38",,41.408723,1.999262,latest_reported_point,reported_facility_id,e15f6383369d1ec6a12abbac
+EPR:8238,EPR,ES,Catalonia,Sant Feliu de Llobregat,08980,SANSN S/N,,41.403416,2.055273,latest_reported_point,reported_facility_id,
+EPR:6902,EPR,ES,Catalonia,Martorell,08760,AUTOVIA A-2 KM 585,,41.497077,1.90352,latest_reported_point,reported_facility_id,d2fac231ae4e2043be930056
+EPR:6922,EPR,ES,Catalonia,"Pobla de Mafumet, La",43080,CARRETERA EL MORELL S/N,,41.194305,1.226122,latest_reported_point,reported_facility_id,
+EPR:23194,EPR,ES,Catalonia,"Canonja, La",43110,N-340 KM.1157,,41.111576,1.200805,latest_reported_point,reported_facility_id,c0fbe5721cfd16fb37d67741
+EPR:24178,EPR,ES,Catalonia,"Canonja, La",43110,N-340 KM. 1156,,41.11091,1.178207,latest_reported_point,reported_facility_id,34a9973f50e37000b9970bef
+EPR:8618,EPR,ES,Catalonia,Sitges,08872,COMARCAL 31 (VALLCARCA) KM 168,,41.242654,1.861898,latest_reported_point,reported_facility_id,ad0900247fb3abff84ae7f4f
+EPR:8616,EPR,ES,Catalonia,Santa Margarida i els Monjos,08730,PLA DE ESTACI S/N,,41.314665,1.663019,latest_reported_point,reported_facility_id,
+EPR:23191,EPR,ES,Catalonia,Girona,17007,ANTIGA DAMER 3,,41.988189,2.791314,latest_reported_point,reported_facility_id,d9fef29ec6f6ff568b6e9089
+EPR:284734,EPR,ES,Catalonia,"Canonja, La",43110,VALENCIA KM 1157 SN,,41.111864,1.195056,latest_reported_point,reported_facility_id,cadab4b3eb1e2c7278d3c611
+EPR:10294,EPR,ES,Valencia,San Vicente del Raspeig/Sant Vicent del Raspeig,03690,CALLE INMEDIACIONES S/N,,38.379273,-0.541765,latest_reported_point,reported_facility_id,
+EPR:6955,EPR,ES,Valencia,Castelln de la Plana/Castell de la Plana,12100,POLIGONO INDUSTRIAL EL SERRALLO S/N,,39.952916,-0.005726,latest_reported_point,reported_facility_id,
+EPR:6948,EPR,ES,Valencia,PUERTO (EL),46520,AVENIDA DEL PUERTO.POLIGONO QUIMICO ZONA SUR S/N,,39.646763,-0.226788,latest_reported_point,reported_facility_id,
+EPR:10573,EPR,ES,Valencia,GRAO,12100,POLIGONO INDUSTRIAL EL SERRALLO. APARTADO 238 S/N,,39.976742,0.014574,latest_reported_point,reported_facility_id,392ea58eb60f61442e00e683
+EPR:7670,EPR,ES,Valencia,BENIFAIO,46450,JAIME I S/N,,39.286119,-0.424301,latest_reported_point,reported_facility_id,
+EPR:6712,EPR,ES,Valencia,PUERTO (EL),46500,CALLE ISAAC NEWTON S/N,,39.666318,-0.245249,latest_reported_point,reported_facility_id,
+EPR:122798,EPR,ES,Valencia,Benicarl,12580,PARTIDA POVET NO 37,,40.4226,0.431815,latest_reported_point,reported_facility_id,c82f3827de8ebffd20c6a759
+EPR:8244,EPR,ES,Valencia,ALICANTE/ALACANT,03313,PARTIDA FONT CALENT S/N,,38.378608,-0.541845,latest_reported_point,reported_facility_id,
+EPR:6793,EPR,ES,Canary Islands,SANTA CRUZ DE TENERIFE,38005,MANUEL HERMOSO ROJAS N3,,28.455185,-16.260967,latest_reported_point,reported_facility_id,ed92e70999d65a481d07e175
+EPR:7637,EPR,ES,Cantabria,MATAPORQUERA,39410,LA ESTACIN S/N S/N,,42.874835,-4.162595,latest_reported_point,reported_facility_id,
+EPR:8588,EPR,ES,Cantabria,REINOSA,39200,"ALEJANDRO CALONJE, 1 S/N",,42.998111,-4.139952,latest_reported_point,reported_facility_id,2efd405ad2af131845ffc417
+EPR:8917,EPR,ES,Cantabria,CAMARGO,39600,"DE CANTABRIA, 28 39600",,43.41228,-3.839765,latest_reported_point,reported_facility_id,d8a0ff6231e772f11287d396
+EPR:7711,EPR,ES,Cantabria,SANTANDER,39011,NUEVA MONTAA S/N,,43.440705,-3.843327,latest_reported_point,reported_facility_id,
+EPR:8929,EPR,ES,Cantabria,GAJANO,39792,PONTEJOS-GAJANO S/N,,43.413535,-3.780037,latest_reported_point,reported_facility_id,
+EPR:8727,EPR,ES,Cantabria,TORRELAVEGA,39300,ALBERTO I S/N S/N,,43.363203,-4.038539,latest_reported_point,reported_facility_id,
+EPR:8240,EPR,ES,Balearic Islands,LLOSETA,07360,"CTRA. DE LLOSETA (MA-2111) KM. 0,7 KM. 0,7",,39.702944,2.867968,latest_reported_point,reported_facility_id,a31b5da2999207d3c50eee7d
+EPR:23524,EPR,ES,Navarre,CASEDA,31490,AIBAR-CASEDA KM 5,,42.546488,-1.357477,latest_reported_point,reported_facility_id,f236c2731fefbfb9b5fe058d
+EPR:7182,EPR,ES,Navarre,OLAZTI/OLAZAGUTIA,31809,ESTACIN 37,,42.882946,-2.189981,latest_reported_point,reported_facility_id,117a131710c06bab1ac3c8b7
+EPR:23575,EPR,ES,Asturias,TRUBIA,33100,BARRIO DEL NALN S/N,,43.37001,-5.8407,latest_reported_point,reported_facility_id,
+EPR:7379,EPR,ES,Asturias,ABOO,33492,ABOO (CARREO) S/N,,43.560118,-5.723233,latest_reported_point,reported_facility_id,
+EPR:6943,EPR,ES,Asturias,SAN PELAYO,33468,KM.7 AVILS-GIJN S/N,,43.52378,-5.87049,latest_reported_point,reported_facility_id,3fb3575b8ffb367549e852f3
+EPR:8992,EPR,ES,Asturias,TABAZA,33469,TAMN-AVILES 33469,,43.536504,-5.834313,latest_reported_point,reported_facility_id,0147cd3215111636c3a28e68
+EPR:61982,EPR,ES,Basque Country,Idiazabal,20213,BARRIO KATEA S/N,,43.022463,-2.231062,latest_reported_point,reported_facility_id,
+EPR:9190,EPR,ES,Basque Country,Etxebarri,48450,EGETIAGA URIBARRI N 34 34,,43.244463,-2.895332,latest_reported_point,reported_facility_id,9bc55d5caf473f34cd7ddc2a
+EPR:9088,EPR,ES,Basque Country,Olaberria,20212,CARRETERA NACIONAL I MADRID-IRN KM 417,,43.041305,-2.214624,latest_reported_point,reported_facility_id,a1aeb08dedb904d84e078fde
+EPR:9090,EPR,ES,Basque Country,Azpeitia,20730,FORU IBILBIDEA 14,,43.186042,-2.261653,latest_reported_point,reported_facility_id,559d273c5d0801e24c8b282a
+EPR:9106,EPR,ES,Basque Country,Alonsotegi,48810,"CARRETERA BILBAO A BALMASEDA KM 10,5",,43.238391,-3.013785,latest_reported_point,reported_facility_id,7148e59d49548bf50449f407
+EPR:9104,EPR,ES,Basque Country,Donostia-San Sebastin,20018,"AORGA, 36",,43.286599,-1.999106,latest_reported_point,reported_facility_id,da7eecb8e8619770015f8a9e
+EPR:9103,EPR,ES,Basque Country,Arrigorriaga,48480,ARANE S/N,,43.205201,-2.884469,latest_reported_point,reported_facility_id,
+EPR:61665,EPR,ES,Basque Country,VIRGEN DE EL PUERTO,48508,PUNTA SOLLANA 11,,43.356358,-3.086221,latest_reported_point,reported_facility_id,8b828a23239b7377aa44faf0
+EPR:61625,EPR,ES,Basque Country,COMUNION,01213,"LANTARON, CALLE ANTEPARDO N/D",,42.732984,-3.0039,latest_reported_point,reported_facility_id,
+EPR:9185,EPR,ES,Basque Country,VALLE DE TRAPAGA,48510,BALLONTI S/N,,43.309876,-3.020769,latest_reported_point,reported_facility_id,
+EPR:9056,EPR,ES,Basque Country,ELEXALDE,48970,BARRIO DE UGARTE S/N,,43.268739,-3.153114,latest_reported_point,reported_facility_id,
+EPR:9118,EPR,ES,Basque Country,Muskiz,48550,"EDIFICIO MUATONES, SAN MARTIN N 5",,43.325743,-3.110944,latest_reported_point,reported_facility_id,600aa4e8d96148ed57e75d0a
+EPR:9176,EPR,ES,Basque Country,SESTAO,48910,CHAVARRI 6,,43.311945,-2.991646,latest_reported_point,reported_facility_id,424062c6f7fb5d55c2ef7b41
+EPR:9171,EPR,ES,Basque Country,ESTAZIOA,48330,ARRAIBI 40,,43.206875,-2.771422,latest_reported_point,reported_facility_id,1aeda70731797d084fca459f
+EPR:9652,EPR,ES,Basque Country,Barakaldo,48903,OBISPO OLAETXEA 49,,43.287117,-2.973361,latest_reported_point,reported_facility_id,96b0ab50466593c623a0b594
+EPR:7179,EPR,ES,Andalusia,Alcal de Guadara,41500,"SEVILLA - MLAGA, KM. 7,4 7",,37.353682,-6.204397,latest_reported_point,reported_facility_id,0154d9660a3c33974ad12f27
+EPR:7036,EPR,ES,Andalusia,San Roque,11360,GUADARRANQUE S/N,,36.20435,-5.409685,latest_reported_point,reported_facility_id,
+EPR:6953,EPR,ES,Andalusia,SAN ROQUE,11360,CEPSA QUMICA - FBRICA PUENTE MAYORGA S/N,,36.189644,-5.395147,latest_reported_point,reported_facility_id,
+EPR:6726,EPR,ES,Andalusia,Crdoba,14014,"AGRUPACIN CRDOBA, 15 15",,37.902838,-4.763037,latest_reported_point,reported_facility_id,fee862cc9d522e09c1665818
+EPR:6748,EPR,ES,Andalusia,Niebla,21840,DE BONARES S/N,,37.363554,-6.670802,latest_reported_point,reported_facility_id,
+EPR:6790,EPR,ES,Andalusia,San Roque,11360,PUENTE MAYORGA S/N,,36.185634,-5.39647,latest_reported_point,reported_facility_id,
+EPR:6880,EPR,ES,Andalusia,MALAGA,29080,MLAGA - ALMERA KM. 8,,36.716601,-4.326742,latest_reported_point,reported_facility_id,115687e728995e5dfa0f18cf
+EPR:6934,EPR,ES,Andalusia,CARBONERAS,04140,RAMBLA OLIVERA S/N,,36.968377,-1.901605,latest_reported_point,reported_facility_id,
+EPR:6933,EPR,ES,Andalusia,GADOR,04560,VENTA DE ARAOZ S/N,,36.93437,-2.476154,latest_reported_point,reported_facility_id,
+EPR:6931,EPR,ES,Andalusia,Jerez de la Frontera,11480,"JEREZ - MEDINA SIDONIA, KM. 9 9",,36.619502,-6.072171,latest_reported_point,reported_facility_id,d2c02c85512b9f673a0ca71d
+EPR:6947,EPR,ES,Andalusia,Palos de la Frontera,21810,NUEVO PUERTO. C/ GOBERNADOR ANGEL HORCAJADAS S/N,,37.184313,-6.887875,latest_reported_point,reported_facility_id,
+EPR:6932,EPR,ES,Andalusia,TORREDONJIMENO,23650,DE JAN S/N,,37.76356,-3.942331,latest_reported_point,reported_facility_id,
+EPR:7006,EPR,ES,Andalusia,"Barrios, Los",11370,"PALMONES, S/N - APTDO. 83 83",,36.183927,-5.421245,latest_reported_point,reported_facility_id,b6c0d4f45bf9c2a44f5b9c78
+EPR:6946,EPR,ES,Andalusia,Huelva,21001,PUNTA DEL SEBO - AVDA. FRANCISCO MONTENEGRO S/N,,37.226368,-6.949461,latest_reported_point,reported_facility_id,
+EPR:7039,EPR,ES,Andalusia,Palos de la Frontera,21810,NUEVO PUERTO S/N,,37.18396,-6.889568,latest_reported_point,reported_facility_id,
+EPR:6805,EPR,ES,Andalusia,Palos de la Frontera,21810,NUEVO PUERTO S/N,,37.184329,-6.894507,latest_reported_point,reported_facility_id,
+EPR:5705,EPR,ES,Andalusia,Granada,18004,"DE PURCHIL, 66 66",,37.179721,-3.637626,latest_reported_point,reported_facility_id,bebff220df4a7899966d15cf
+EPR:8735,EPR,ES,Andalusia,Palos de la Frontera,21810,GOBERNADOR ANGEL HORCAJADAS. NUEVO PUERTO S/N,,37.192909,-6.879285,latest_reported_point,reported_facility_id,
+EPR:23805,EPR,ES,Andalusia,Jerez de la Frontera,11408,"EL PORTAL, 150 150",,36.658576,-6.12817,latest_reported_point,reported_facility_id,f1dba5493ca9159aff60eae0
+EPR:189801,EPR,ES,Cestile-Leon,VALLADOLID,47012,SORIA KM 3.7,,41.63,-4.698611,latest_reported_point,reported_facility_id,8424bb8c0bd001fbcb3a659c
+EPR:5694,EPR,ES,Cestile-Leon,LEON,24192,"CTRA:TROBAJO DEL CERECEDO , S/N S/N",,42.570278,-5.571667,latest_reported_point,reported_facility_id,
+EPR:9012,EPR,ES,Cestile-Leon,MIRANDA DE EBRO,09200,"CARRETERA LOGROO, S/N S/N",,42.6825,-2.9233,latest_reported_point,reported_facility_id,
+EPR:6834,EPR,ES,Cestile-Leon,TORAL DE LOS VADOS,24560,SANTALLA DE OSCOS 176,,42.553611,-6.768889,latest_reported_point,reported_facility_id,50fdf1adc53011a8572250c4
+EPR:24549,EPR,ES,Cestile-Leon,BABILAFUENTE,37330,CTRA:ENCINAS A CANTALAPIEDRA KM. 4.9 S/N,,40.969722,-5.436111,latest_reported_point,reported_facility_id,4db496efcb391fad88906936
+EPR:8306,EPR,ES,Cestile-Leon,VALLADOLID,47008,DE MADRID 19,,41.610833,-4.727778,latest_reported_point,reported_facility_id,670b37cf540e9bdf98da2a6e
+EPR:8309,EPR,ES,Cestile-Leon,VILLAMURIEL DE CERRATO,34190,CMNO:CAMINO DE LA COSTANILLA S/N S/N,,41.961592,-4.488262,latest_reported_point,reported_facility_id,
+EPR:7180,EPR,ES,Cestile-Leon,VENTA DE BAOS,34200,"CTRA. N-620 KM 82,5 S/N",,41.941389,-4.466111,latest_reported_point,reported_facility_id,ae1c75c877872c9253331440
+EPR:7380,EPR,ES,Cestile-Leon,ROBLA (LA),24640,PELOSAS S/N,,42.799394,-5.619827,latest_reported_point,reported_facility_id,
+EPR:281188,EPR,ES,Cestile-Leon,OLVEGA,42110,GUIPUZCOA 1,,41.796111,-1.996111,latest_reported_point,reported_facility_id,de9bcf80fa31b27d323f695c
+EPR:6898,EPR,ES,Castile-La Mancha,Puertollano,13500,"CARRETERA DE CALZADA, S/N. PUERTOLLANO 13.500 (CIUDAD REAL) S/N",,38.672,-4.0497,latest_reported_point,reported_facility_id,2e174ba0f8b6ceb5a341d1c7
+EPR:6945,EPR,ES,Castile-La Mancha,PUERTOLLANO,13500,COMPLEJO INDUSTRIAL PUERTOLLANO. PUERTOLLANO 13.500 (CIUDAD REAL) N 26,,38.6659,-4.0586,latest_reported_point,reported_facility_id,26a92029893f5ace9545bb32
+EPR:6927,EPR,ES,Castile-La Mancha,PUERTOLLANO,13500,"CTRA. CALZADA DE CALATRAVA, KM.3,5. PUERTOLLANO 13.500 (CIUDAD REAL) N 280",,38.6804,-4.051,latest_reported_point,reported_facility_id,436bea909aeabfab687fdc15
+EPR:6733,EPR,ES,Castile-La Mancha,VILLALUENGA DE LA SAGRA,45520,"CERRO DEL GUILA, S/N. VILLALUENGA DE LA SAGRA 45.520 (TOLEDO) S/N",,40.011,-3.9,latest_reported_point,reported_facility_id,094a7e6aee2a4bb2698b8acb
+EPR:8239,EPR,ES,Castile-La Mancha,YEPES,45311,N-400. CASTILLEJO - YEPES (TOLEDO) KM.24,,39.9382,-3.7418,latest_reported_point,reported_facility_id,cf51c4dfa413263d36c1c065
+EPR:6825,EPR,ES,Castile-La Mancha,YELES,45220,"CTRA. SERRANILLOS, S/N. YELES 45.220 (TOLEDO) S/N",,40.1272,-3.7869,latest_reported_point,reported_facility_id,ac6f3a5584d02d97b56bc467
+EPR:10224,EPR,ES,Castile-La Mancha,PUERTOLLANO,13500,"CARRETERA DE PUERTOLLANO A EL VILLAR, KM 4,5. PUERTOLLANO 13.500 (CIUDAD REAL) KM. 4,5",,38.6673,-4.0571,latest_reported_point,reported_facility_id,00c7bcb4684bfff5dd8eb80b
+EPR:23176,EPR,ES,Extremadura,VILLAFRANCO DEL GUADIANA,06195,"CTRA N-5 MADRID LISBOA, KM 390 VILLAFRANCO DEL GUADIAN S/N",,38.88365,-6.856241,latest_reported_point,reported_facility_id,792bfac7b828ec25d50ea299
+EPR:23188,EPR,ES,Extremadura,ALCONERA,06393,"EX-101 KM 14,5",,38.378807,-6.483457,latest_reported_point,reported_facility_id,cbbab1f45b3c0bdf47053c32
+EPR:11222,EPR,ES,Extremadura,JEREZ DE LOS CABALLEROS,06380,CTRA. DE BADAJOZ 32,,38.324639,-6.714513,latest_reported_point,reported_facility_id,812a264c5bbbe720bd7ccbf4
+EPR:24665,EPR,ES,Murcia,ALGUAZAS,30560,"CARRETRA CEUT - ALGUAZAS, KM. 11.5 S/N",,38.05,-1.233333,latest_reported_point,reported_facility_id,cba831d1024081f15a55d9ff
+EPR:23483,EPR,ES,Murcia,ALHAMA DE MURCIA,30840,"ANTONIO FUERTES, N 1 1",,37.85,-1.41,latest_reported_point,reported_facility_id,00fc143ea8f669b21557e21e
+EPR:9238,EPR,ES,Murcia,CARTAGENA,30350,"NACIONAL 343 KM7,5",,37.65789,-0.924361,latest_reported_point,reported_facility_id,d9f0e8f7f0858149c89ddb5f
+EPR:6935,EPR,ES,Murcia,SAN CRISTOBAL,30800,CARAVACA 177,,37.697404,-1.706507,latest_reported_point,reported_facility_id,edfb104382e9c1b5a2e661ec
+EPR:6900,EPR,ES,Murcia,CARTAGENA,30350,"VALLE DE ESCOMBRERAS S/N, C.P. 30350, CARTAGENA, MURCIA VALL.ESCOMBRERAS S/N",,37.622214,-0.982184,latest_reported_point,reported_facility_id,6df4d3da6c3848ededa9dfb8
+EPR:7174,EPR,ES,Murcia,ALJORRA (LA),30390,"CARTAGENA-ALHAMA DE MURCIA, KM 13 30390",,37.706219,-1.099456,latest_reported_point,reported_facility_id,63db11b6bad2e761630f813a
+EPR:24520,EPR,ES,Galicia,ARTEIXO,15009,DE BUTANO 75,,43.31573,-8.47791,latest_reported_point,reported_facility_id,f231a793598f2cd128e55f72
+EPR:6896,EPR,ES,Galicia,GRELA (LA),15008,LA GRELA BENS S/N,,43.353129,-8.446743,latest_reported_point,reported_facility_id,
+EPR:6829,EPR,ES,Galicia,OURAL (O),27392,OURAL S/N,,42.719113,-7.448854,latest_reported_point,reported_facility_id,
+EPR:10912,EPR,ES,Galicia,MUGARDOS,15620,PUNTA PROMONTORIO S/N,,43.45918,-8.234449,latest_reported_point,reported_facility_id,
+EPR:8915,EPR,ES,Galicia,DUMBRIA,15151,DE HOSPITAL S/N,,42.983626,-9.08549,latest_reported_point,reported_facility_id,
+EPR:8914,EPR,ES,Galicia,CEE,15270,DE MUROS S/N,,42.948199,-9.17315,latest_reported_point,reported_facility_id,
+EPR:7606,EPR,ES,Galicia,CURTIS,15310,"CARRETERA N-634, KM. 664.3 S/N",,43.157278,-8.022836,latest_reported_point,reported_facility_id,131b6f7f6bdae1fcb772fab1
+EPR:7439,EPR,ES,Galicia,LIEIRO,27890,LIEIRO S/N,,43.697515,-7.454929,latest_reported_point,reported_facility_id,
+EPR:43348,EPR,DE,Lneburg,Stade,21683,Johann-Rathje-Kser-Str.,,53.6442939,9.4979364,latest_reported_point,reported_facility_id,
+EPR:73896,EPR,DE,Lneburg,Stade,21683,Btzflether Sand 9,,53.640358,9.5041219,latest_reported_point,reported_facility_id,e590fb719b67975d2af941e4
+EPR:43306,EPR,DE,Braunschweig,Peine,31226,Gerhard-Lucas-Meyer-Str. 10,,52.3163565,10.2381861,latest_reported_point,reported_facility_id,7f15991e6d721efe88d406d6
+EPR:43315,EPR,DE,Lneburg,Bomlitz,29699,August-Wolff-Str. 13,,52.9134967,9.6571885,latest_reported_point,reported_facility_id,d3f3847f9c845db307f5c556
+EPR:43104,EPR,DE,Schleswig-Holstein,Brunsbttel,25541,Fritz-Staiger-Str. 15,,53.9128775,9.1579629,latest_reported_point,reported_facility_id,b028ec9af752242e9c0bc789
+EPR:43106,EPR,DE,Schleswig-Holstein,Brunsbttel,25541,Fhrstr. 51,,53.9019609,9.186596,latest_reported_point,reported_facility_id,b19e1ef646652611ea6cbe12
+EPR:43110,EPR,DE,Schleswig-Holstein,Hemmingstedt,25770,Meldorfer Str. 43,,54.1608312,9.0797744,latest_reported_point,reported_facility_id,9c6ca3d8cca8f3320db31816
+EPR:43127,EPR,DE,Schleswig-Holstein,Lgerdorf,25566,Sandweg 10,,53.8741649,9.5832686,latest_reported_point,reported_facility_id,3f863c9a4537c4bcdbd57d6d
+EPR:43123,EPR,DE,Schleswig-Holstein,Bttel,25572,Holstendamm 2,,53.9106443,9.2078709,latest_reported_point,reported_facility_id,50844d4001ea0c9c89668a83
+EPR:43203,EPR,DE,Hamburg,Hamburg,21079,Moorburger Strae 16,,53.4770859,9.9515819,latest_reported_point,reported_facility_id,11839663d72a57c1f7c133d6
+EPR:43233,EPR,DE,Hamburg,Hamburg,21107,Nippoldstrae 117,,53.5186944,9.9529213,latest_reported_point,reported_facility_id,0d2b2a7e544f78c51db9e1f6
+EPR:220711,EPR,DE,Hamburg,Hamburg,21107,Nippoldstrae 117,,53.5186944,9.9529213,latest_reported_point,reported_facility_id,0d2b2a7e544f78c51db9e1f6
+EPR:43216,EPR,DE,Hamburg,Hamburg,21129,Dradenaustrae 33,,53.524785,9.9000511,latest_reported_point,reported_facility_id,857c77a07b97979729a5cd9e
+EPR:54392,EPR,DE,Hamburg,Hamburg,21107,Hohe-Schaar-Strae 34,,53.4865901,9.970242,latest_reported_point,reported_facility_id,e78438a40a2fd1baac0c12f3
+EPR:44211,EPR,DE,Cologne,Leverkusen,51368,"Gebude K10, CHEMPARK",,51.0229204,6.9859699,latest_reported_point,reported_facility_id,6e1ffe5edafd3dda8dff4cc4
+EPR:44184,EPR,DE,Cologne,Kln,50769,Emdener Str. 117,,51.0214596,6.9470046,latest_reported_point,reported_facility_id,a860a3f79b7e6461d3457038
+EPR:44138,EPR,DE,Cologne,Leverkusen,51371,Titanstr.,,51.0131869,6.9868764,latest_reported_point,reported_facility_id,
+EPR:44244,EPR,DE,Mnster,Ennigerloh,59320,Zur Anneliese 9,,51.858261,8.0305719,latest_reported_point,reported_facility_id,9419a5be261ff6dbab3cc10d
+EPR:44243,EPR,DE,Mnster,Beckum,59269,Am Kollenbach 27,,51.7651737,8.0540288,latest_reported_point,reported_facility_id,6e2ded465ece4284d25a8ef6
+EPR:71002,EPR,DE,Mnster,Beckum,59269,Stromberger Str. 201,,51.760246,8.0731712,latest_reported_point,reported_facility_id,ceacaf68e7741966de6593d6
+EPR:44248,EPR,DE,Mnster,Gladbeck,45966,Dechenstr. 3,,51.5964147,6.9669628,latest_reported_point,reported_facility_id,8c9f89ddd7905d1506f01365
+EPR:44246,EPR,DE,Mnster,Gelsenkirchen,45899,Johannastrasse 2-8,,51.539607,7.0372028,latest_reported_point,reported_facility_id,2312c5ab45cfb54465baf783
+EPR:44251,EPR,DE,Mnster,Lengerich,49525,Lienener Str. 89,,52.1749859,7.8878276,latest_reported_point,reported_facility_id,50932621e0d13cc3e6f8b0c3
+EPR:44323,EPR,DE,Mnster,Marl,45772,Paul-Baumann-Str. 1,,51.6783862,7.1030399,latest_reported_point,reported_facility_id,00ed7c1b8799618c30575e2e
+EPR:44321,EPR,DE,Mnster,Marl,45772,Paul-Baumann-Str. 1,,51.6783862,7.1030399,latest_reported_point,reported_facility_id,00ed7c1b8799618c30575e2e
+EPR:44322,EPR,DE,Mnster,Marl,45772,Paul-Baumann-Str. 1,,51.6783862,7.1030399,latest_reported_point,reported_facility_id,00ed7c1b8799618c30575e2e
+EPR:300711,EPR,DE,Mnster,Castrop-Rauxel,44579,Kekulstr. 30,,51.5744854,7.2983445,latest_reported_point,reported_facility_id,2d190393a4badfd65ef82ce3
+EPR:43981,EPR,DE,Dsseldorf,Dsseldorf,40589,Henkelstr. 67,,51.1755501,6.8393855,latest_reported_point,reported_facility_id,efb2791b38a4e2db6314af33
+EPR:296042,EPR,DE,Dsseldorf,Nettetal,41334,Am Bengerhof 1,,51.3017398,6.2796155,latest_reported_point,reported_facility_id,3e4b458266e2e13f663a3ca7
+EPR:43917,EPR,DE,Dsseldorf,Duisburg,47198,Dr.-Rudolf-Sachtleben-Str. 4,,51.4395285,6.705223,latest_reported_point,reported_facility_id,d9e95962c26dd32f6fa7fa58
+EPR:43934,EPR,DE,Dsseldorf,Rheinberg,47495,Xantener Strae 237,,51.5646647,6.5778891,latest_reported_point,reported_facility_id,29769b6126dbafe1e994ee5c
+EPR:43938,EPR,DE,Dsseldorf,Duisburg,47137,Vohwinkelstrae 107,,51.4608318,6.7491729,latest_reported_point,reported_facility_id,69a070081b6203a1fc27e504
+EPR:237284,EPR,DE,Dsseldorf,Duisburg,47137,Vohwinkelstrae 107,,51.4608318,6.7491729,latest_reported_point,reported_facility_id,69a070081b6203a1fc27e504
+EPR:44034,EPR,DE,Cologne,Euskirchen,53879,Bonner Strae 2,,50.6587718,6.810233,latest_reported_point,reported_facility_id,d1b9fe5037923186bacd0251
+EPR:44053,EPR,DE,Cologne,Bergheim,50127,Klner Str. 110,,50.9459336,6.6666521,latest_reported_point,reported_facility_id,40339e26af0e0e7aa5f2209d
+EPR:44060,EPR,DE,Cologne,Kln,50997,Godorfer Hauptstr. 150,,50.8549934,6.9768455,latest_reported_point,reported_facility_id,bd7100b02c9913fa33114f9c
+EPR:44061,EPR,DE,Cologne,Wesseling,50389,Ludwigshafener Str. 1,,50.8141104,7.0057563,latest_reported_point,reported_facility_id,ea799a56af20309474618792
+EPR:200990,EPR,DE,Cologne,Kln,50997,Harry-Kloepfer-Str. 1,,50.8735011,6.9184614,latest_reported_point,reported_facility_id,1bd0f4de555d6614a580882c
+EPR:44090,EPR,DE,Cologne,Wesseling,50389,Brhler Str. 2,,50.8340999,6.9762865,latest_reported_point,reported_facility_id,5efae3f4c5f8a08f2a2c5c5a
+EPR:44128,EPR,DE,Cologne,Jlich,52428,Drener Strae 20,,50.9166164,6.3731212,latest_reported_point,reported_facility_id,a3a551002c94d99d094a7fbe
+EPR:43942,EPR,DE,Dsseldorf,Oberhausen,46147,Otto-Roelen-Str. 3,,51.5255027,6.7984479,latest_reported_point,reported_facility_id,b25ea4b50ff9922965637548
+EPR:189170,EPR,DE,Dsseldorf,Oberhausen,46147,Otto-Roelen-Str. 3,,51.5217604,6.8103918,latest_reported_point,reported_facility_id,b25ea4b50ff9922965637548
+EPR:43781,EPR,DE,Dsseldorf,Oberhausen,46147,Otto-Roelen-Str. 3,,51.5255027,6.7984479,latest_reported_point,reported_facility_id,b25ea4b50ff9922965637548
+EPR:73970,EPR,DE,Dsseldorf,Dsseldorf,40472,Rather Kreuzweg 106,,51.2654664,6.8021415,latest_reported_point,reported_facility_id,6210a9372d16c7e3b2a8ce2a
+EPR:43819,EPR,DE,Dsseldorf,Duisburg,47166,Kaiser - Wilhelm - Strae 100,,51.4925124,6.7406107,latest_reported_point,reported_facility_id,3905c6c3c607b35efc7cda9a
+EPR:43820,EPR,DE,Dsseldorf,Duisburg,47166,Kaiser - Wilhelm - Strae 100,,51.485516,6.7091226,latest_reported_point,reported_facility_id,3905c6c3c607b35efc7cda9a
+EPR:43822,EPR,DE,Dsseldorf,Duisburg,47166,Kaiser - Wilhelm - Strae 100,,51.49125,6.7264828,latest_reported_point,reported_facility_id,3905c6c3c607b35efc7cda9a
+EPR:293058,EPR,DE,Dsseldorf,Duisburg,47166,Kaiser - Wilhelm - Strae 100,,51.49125,6.7264828,latest_reported_point,reported_facility_id,3905c6c3c607b35efc7cda9a
+EPR:43885,EPR,DE,Dsseldorf,Duisburg,47166,Kaiser - Wilhelm - Strae 100,,51.4603021,6.7310305,latest_reported_point,reported_facility_id,3905c6c3c607b35efc7cda9a
+EPR:43935,EPR,DE,Dsseldorf,Moers,47443,Rmerstr. 733,,51.469693,6.6467441,latest_reported_point,reported_facility_id,33699e58934c3c01f36335e4
+EPR:43871,EPR,DE,Dsseldorf,Moers,47443,Rmerstr. 733,,51.469693,6.6467441,latest_reported_point,reported_facility_id,33699e58934c3c01f36335e4
+EPR:73960,EPR,DE,Bremen,Bremen,28237,Carl-Benz-Strae 30,,53.1249394,8.6867285,latest_reported_point,reported_facility_id,342928dbaea2d0f4fe3b0e8b
+EPR:43721,EPR,DE,Bremen,Bremen,28237,Carl-Benz-Strae 30,,53.1249113,8.686718,latest_reported_point,reported_facility_id,342928dbaea2d0f4fe3b0e8b
+EPR:70502,EPR,DE,Dsseldorf,Krefeld,47809,Dsseldorfer Str. 191,,51.3375491,6.6610294,latest_reported_point,reported_facility_id,2a85bf03fe049a6ff2497519
+EPR:43937,EPR,DE,Dsseldorf,Duisburg,47166,Kaiser-Wilhelm-Strae 100,,51.4930685,6.7372696,latest_reported_point,reported_facility_id,3905c6c3c607b35efc7cda9a
+EPR:43748,EPR,DE,Dsseldorf,Krefeld,47807,Oberschlesienstr. 16,,51.301674,6.5558534,latest_reported_point,reported_facility_id,babf96c9d9609d172235d812
+EPR:237270,EPR,DE,Dsseldorf,Rheinberg,47495,Ludwigstrae 12,,51.5615662,6.57853,latest_reported_point,reported_facility_id,10c93e5c93e87f8d5b2cf71d
+EPR:43756,EPR,DE,Dsseldorf,Krefeld,47809,Ohlendorffstr. 29,,51.3369522,6.6712397,latest_reported_point,reported_facility_id,d93d43fcf36b6f8d52446dd7
+EPR:43763,EPR,DE,Dsseldorf,Dsseldorf,40589,Henkelstrae 67,,51.1755501,6.8393855,latest_reported_point,reported_facility_id,daece0cd3f089ef97093cd24
+EPR:43484,EPR,DE,Hannover,Nordstemmen,31171,Calenberger Str. 36,,52.1709049,9.7950633,latest_reported_point,reported_facility_id,ede60305ed790f0172f10ede
+EPR:43428,EPR,DE,Hannover,Sehnde,31319,Hannoversche Strae 28,,52.3498313,9.8859339,latest_reported_point,reported_facility_id,27ff319e750b28e5da9a8ba4
+EPR:43435,EPR,DE,Hannover,Lemfrde,49448,Elastogranstrae 60,,52.4593964,8.3839893,latest_reported_point,reported_facility_id,bacc276f79f053020c0cfcbd
+EPR:43505,EPR,DE,Lneburg,Uelzen,29525,An der Zuckerfabrik,,52.9783674,10.5595539,latest_reported_point,reported_facility_id,
+EPR:43561,EPR,DE,Weser-Ems,Nordenham,26954,Titanstr. 1,,53.5306844,8.546741,latest_reported_point,reported_facility_id,82839d4585e912a50a7a7bec
+EPR:70343,EPR,DE,Weser-Ems,Groenkneten,26197,Vor dem Esch 12,,52.9561964,8.2274968,latest_reported_point,reported_facility_id,1b353b8a1708063924072597
+EPR:43600,EPR,DE,Weser-Ems,Lingen,49808,Raffineriestrae,,52.5618543,7.3118146,latest_reported_point,reported_facility_id,
+EPR:70297,EPR,DE,Weser-Ems,Wilhelmshaven,26388,Inhausersieler Str. 25,,53.6263047,8.0704225,latest_reported_point,reported_facility_id,52137e9b1946183b6654cc0d
+EPR:43611,EPR,DE,Weser-Ems,Georgsmarienhtte,49124,Neue Httenstrae 1,,52.2091444,8.0495011,latest_reported_point,reported_facility_id,3df67ba993f90879ba7417ba
+EPR:46897,EPR,DE,Saxony-Anhalt,Karsdorf,06638,Strasse der Einheit 25,,51.2702196,11.6603378,latest_reported_point,reported_facility_id,8400b7666d2889ac0e962773
+EPR:43872,EPR,DE,Dsseldorf,Duisburg,47053,Werthauser Str. 182,,51.422283,6.7419913,latest_reported_point,reported_facility_id,ab6a40c930d8e01af6134afe
+EPR:43971,EPR,DE,Dsseldorf,Krefeld,47829,Rheinuferstrae 7-9,,51.3681904,6.6623845,latest_reported_point,reported_facility_id,b9e5ae6beb5891027fb5cfee
+EPR:46834,EPR,DE,Saxony-Anhalt,Schkopau,06258,Strasse B 13,,51.3955745,11.9443182,latest_reported_point,reported_facility_id,eb1cf85bc3afbcdf27fdb3c7
+EPR:44120,EPR,DE,Cologne,Kall,53925,Rinner Str. 27,,50.5206431,6.5570933,latest_reported_point,reported_facility_id,7889594f1a382d2078cc6bea
+EPR:44054,EPR,DE,Cologne,Brhl,50321,Klnstrae 262-266,,50.8419253,6.9145404,latest_reported_point,reported_facility_id,3ad7e687f4fc083471f047cc
+EPR:43817,EPR,DE,Dsseldorf,Duisburg,47259,Mannesmannstr 101,,51.364145,6.7130313,latest_reported_point,reported_facility_id,4da1de6d0810ec91457da9ce
+EPR:70345,EPR,DE,Hannover,Steyerberg,31595,Kreisstrae,,52.6233889,8.8868271,latest_reported_point,reported_facility_id,
+EPR:43584,EPR,DE,Weser-Ems,Wilhelmshaven,26388,Raffineriestrae 1,,53.6177599,8.1074983,latest_reported_point,reported_facility_id,8f0489b2769c3a1e789dc2c3
+EPR:43450,EPR,DE,Hannover,Hannover,30559,Lohweg 34,,52.3753847,9.8650416,latest_reported_point,reported_facility_id,330348c46c9f83f79c24534d
+EPR:2554,EPR,DE,Tbingen,Dotternhausen,72359,Dormettinger Strae 25,,48.2270412,8.7790961,latest_reported_point,reported_facility_id,c9365f8729b3476c440dc30f
+EPR:2539,EPR,DE,Stuttgart,Bad Wimpfen,74206,Carl-Ulrich-Stae 34,,49.2296563,9.1760166,latest_reported_point,reported_facility_id,13f2c821cfa7fe9857460372
+EPR:2500,EPR,DE,Freiburg,Grenzach-Wyhlen,79639,Koechlinstr. 1,,47.5499104,7.6543316,latest_reported_point,reported_facility_id,6bceb013006dd403d3ac2b18
+EPR:2483,EPR,DE,Karlsruhe,Leimen,69181,Rohrbacher Str. 95,,49.3576794,8.6858324,latest_reported_point,reported_facility_id,9feb6d57b1e19ab3dfe0a046
+EPR:2466,EPR,DE,Karlsruhe,Karlsruhe,76187,Nrdliche Raffineriestr. 1,,49.0578093,8.32905,latest_reported_point,reported_facility_id,8680cb8254df5cdbf4e548e8
+EPR:2456,EPR,DE,Stuttgart,Heidenheim a.d. Brenz,89522,Hainenbachstr. 30,,48.6536868,10.1624677,latest_reported_point,reported_facility_id,fd3d52cf4bc313272dbcb786
+EPR:45170,EPR,DE,Rheinhessen-Pfalz,Gllheim,67307,Dyckerhoff Strae 1,,49.602026,8.0370125,latest_reported_point,reported_facility_id,aacb8648ab2e758e44638059
+EPR:45143,EPR,DE,Rheinhessen-Pfalz,Ingelheim am Rhein,55218,Binger Str. 173,,49.9756034,8.0441373,latest_reported_point,reported_facility_id,d0c72930e075bbddac71c695
+EPR:44908,EPR,DE,Darmstadt,"Frankfurt am Main, St.",65929,Brningstrae 50,,50.0947047,8.5404064,latest_reported_point,reported_facility_id,24a9f2666561dfd39ba8a6d7
+EPR:44890,EPR,DE,Giessen,Wetzlar,35576,Hermannsteiner Str. 13,,50.5691193,8.4957056,latest_reported_point,reported_facility_id,f2ea8d4bb0585d963ca7d0f6
+EPR:44855,EPR,DE,Darmstadt,Kelsterbach,65444,Prof.-Staudinger-Str.,,50.028081,8.4856929,latest_reported_point,reported_facility_id,
+EPR:44746,EPR,DE,Arnsberg,Bochum,44793,Essener Strae 244,,51.4755201,7.1710013,latest_reported_point,reported_facility_id,f5297e7edc6165a7e1034508
+EPR:44689,EPR,DE,Arnsberg,Erwitte,59597,Bahnhofstrae 20,,51.6011207,8.3361264,latest_reported_point,reported_facility_id,560dc44d70a5b337a2b1dd1d
+EPR:44205,EPR,DE,Cologne,Leverkusen,51369,Gebude G 19,,51.0244805,6.9825653,latest_reported_point,reported_facility_id,166af90c5321a6c56b802d6d
+EPR:44180,EPR,DE,Cologne,Leverkusen,51368,CHEMPARK Leverkusen Gebude D 8,,51.0193077,6.9777992,latest_reported_point,reported_facility_id,a0f0c8853095fcd47970ec26
+EPR:46157,EPR,DE,Swabia,Harburg (Schwaben),86655,Oskar-Mrker-Strae 24,,48.7767325,10.7003168,latest_reported_point,reported_facility_id,4f3697643fb1f106ab4e7d4f
+EPR:3131,EPR,DE,Saarland,Dillingen/Saar,66763,Werkstrae 1-6,,49.3571722,6.754137,latest_reported_point,reported_facility_id,78193960845e9f6a57d82f0f
+EPR:3128,EPR,DE,Saarland,Vlklingen,66333,Bismarckstr. 57-59,,49.2520052,6.8470628,latest_reported_point,reported_facility_id,c88df8d3cbe6fcd71a7aec46
+EPR:46287,EPR,DE,North-East Brandenburg,Hennigsdorf,16761,Wolfgang-Kntscher-Strae 18,,52.6532678,13.211427,latest_reported_point,reported_facility_id,fa654ffcb21b88d64b2c5a48
+EPR:46317,EPR,DE,North-East Brandenburg,Rdersdorf bei Berlin,15562,Frankfurter Chaussee,,52.4890693,13.8369292,latest_reported_point,reported_facility_id,
+EPR:46328,EPR,DE,North-East Brandenburg,Eisenhttenstadt,15890,Werkstrae 1,,52.1661405,14.6176822,latest_reported_point,reported_facility_id,4e86d0f3cc99f40f78aaef9e
+EPR:74374,EPR,DE,South-West Brandenburg,Schwarzheide,01987,Schipkauer Strae 1,,51.4803391,13.8869788,latest_reported_point,reported_facility_id,4ee3e0b0e9c02a5439e51e52
+EPR:46415,EPR,DE,Mecklenburg-Western Pomerania,Poppendorf,18184,Werkstrae 1,,54.1370812,12.3110908,latest_reported_point,reported_facility_id,65292da62545f594a7f03c27
+EPR:158120,EPR,DE,Dresden,Wachau,01454,An den Breiten - 1,,51.1511599,13.9792047,latest_reported_point,reported_facility_id,0be20780bc50e440099cfc7a
+EPR:74679,EPR,DE,Dresden,Nnchritz,01612,Friedrich-von-Heyden-Platz 1,,51.2941788,13.4001114,latest_reported_point,reported_facility_id,77865c7c5e841760260e505b
+EPR:74681,EPR,DE,Dresden,Riesa,01591,Grbaer Strae 3,,51.3130646,13.27783,latest_reported_point,reported_facility_id,63eb9f60811b4ec3dcfa5fe7
+EPR:74742,EPR,DE,Leipzig,Bhlen,04564,Olefinstrae 1,,51.1914252,12.3560994,latest_reported_point,reported_facility_id,a1880b1a879f671c9768eb43
+EPR:46648,EPR,DE,Leipzig,Bhlen,04564,Olefinstrae 1,,51.1914135,12.3561308,latest_reported_point,reported_facility_id,a1880b1a879f671c9768eb43
+EPR:158125,EPR,DE,Leipzig,Bhlen,04564,Olefinstrae 1,,51.1878165,12.3587964,latest_reported_point,reported_facility_id,a1880b1a879f671c9768eb43
+EPR:46945,EPR,DE,Saxony-Anhalt,Lutherstadt Wittenberg,06886,Mllensdorfer Strae 13,,51.8785875,12.5751465,latest_reported_point,reported_facility_id,9a3e71f48b3d517e50be7a3d
+EPR:46830,EPR,DE,Saxony-Anhalt,Knnern,06420,An den Sieben Stcken,,51.6959574,11.7569548,latest_reported_point,reported_facility_id,
+EPR:46837,EPR,DE,Saxony-Anhalt,Bernburg (Saale),06406,Altenburger Chaussee 3,,51.8163752,11.7496466,latest_reported_point,reported_facility_id,a438720be445128b25f9fcb5
+EPR:46883,EPR,DE,Saxony-Anhalt,Ilsenburg (Harz),38871,Veckenstedter Weg 10,,51.8726185,10.6971408,latest_reported_point,reported_facility_id,d85c2d13413d3686efe252c4
+EPR:74855,EPR,DE,Saxony-Anhalt,Leuna,06237,Spergauer Strae 1a,,51.3225999,12.0020986,latest_reported_point,reported_facility_id,7133c67f51d97ceae0c9e911
+EPR:46915,EPR,DE,Saxony-Anhalt,Wanzleben-Brde,39164,Magdeburger Landstrae 1-5,,52.0742402,11.3851889,latest_reported_point,reported_facility_id,0a920a254d375c18fd622c64
+EPR:47048,EPR,DE,Thuringia,Deuna,37355,Industriestr. 7,,51.3627597,10.4835683,latest_reported_point,reported_facility_id,937c0919dbd4a843c871f8bb
+EPR:46947,EPR,DE,Saxony-Anhalt,Stafurt,39418,An der Lderburger Bahn 4a,,51.8897185,11.5645492,latest_reported_point,reported_facility_id,657835449b7bd6a099f46985
+EPR:46949,EPR,DE,Saxony-Anhalt,Bernburg (Saale),06406,Kthensche Str. 1 - 3,,51.8010999,11.7505879,latest_reported_point,reported_facility_id,b46fcfb847af7cd2ab9d94d8
+EPR:73808,EPR,DE,Thuringia,Unterwellenborn,07333,Kronacher Str. 6,,50.6534957,11.4342878,latest_reported_point,reported_facility_id,305892e3c5c0375254c7fc87
+EPR:46924,EPR,DE,Saxony-Anhalt,Elsteraue,06729,Dr.-Bergius-Strae 6,,51.0671041,12.1919448,latest_reported_point,reported_facility_id,9d53f11f30efcca32eebcd44
+EPR:46955,EPR,DE,Saxony-Anhalt,Zeitz,06712,Albrechtstrae 54,,51.0489946,12.1100119,latest_reported_point,reported_facility_id,6fcdf93505a0ec37d55554cc
+EPR:46956,EPR,DE,Saxony-Anhalt,Zeitz,06712,Albrechtstrae 54,,51.0538529,12.116389,latest_reported_point,reported_facility_id,6fcdf93505a0ec37d55554cc
+EPR:73639,EPR,DE,Saxony-Anhalt,Leuna,06237,Maienweg 1,,51.2876432,12.000118,latest_reported_point,reported_facility_id,dc7d0f545d1f4e8543cac19d
+EPR:73640,EPR,DE,Saxony-Anhalt,Spergau,06237,Maienweg 1,,51.2962933,12.014975,latest_reported_point,reported_facility_id,a23511c157abb27cdb5870bb
+EPR:110066,EPR,DE,Saxony-Anhalt,Leuna,06237,Maienweg 1,,51.29011,11.9958175,latest_reported_point,reported_facility_id,dc7d0f545d1f4e8543cac19d
+EPR:46982,EPR,DE,Saxony-Anhalt,Amsdorf,06137,Chausseestrae 1,,51.4616143,11.7179067,latest_reported_point,reported_facility_id,f4726b360664a97014a4ef19
+EPR:2467,EPR,DE,Karlsruhe,Karlsruhe,76187,ESSO-Str. 1,,49.0568383,8.3463916,latest_reported_point,reported_facility_id,2bc7159278b0451d17b36cc7
+EPR:2484,EPR,DE,Karlsruhe,Walzbachtal,75045,Wssinger Str. 2,,49.0170522,8.6144424,latest_reported_point,reported_facility_id,b5e2c53c92b15f14890c6c46
+EPR:45388,EPR,DE,Karlsruhe,Rheinmnster,77836,Industriestr. 1,,48.7529975,8.0152246,latest_reported_point,reported_facility_id,b4d1b995bea718b53ab08562
+EPR:2517,EPR,DE,Tbingen,Schelklingen,89601,Zementwerk 1/1,,48.3686031,9.7346784,latest_reported_point,reported_facility_id,1e567db0a215c30552ff572a
+EPR:2516,EPR,DE,Tbingen,Allmendingen,89604,Fabrikstrae 62,,48.3319863,9.7304687,latest_reported_point,reported_facility_id,44c25f6be9f0788b57585a13
+EPR:109546,EPR,DE,Upper Bavaria,Burghausen i.Lkr. Alttting,84489,Haiminger Str. 10,,48.1887089,12.8441661,latest_reported_point,reported_facility_id,cc89f56ed402b4fae0fde913
+EPR:45724,EPR,DE,Upper Bavaria,Burghausen,84489,Johannes-Hess-Str. 24,,48.1851467,12.8442079,latest_reported_point,reported_facility_id,d8a13a163b6096739357c6ef
+EPR:45731,EPR,DE,Upper Bavaria,Burghausen,84489,Haiminger Strae 1,,48.1930005,12.8364905,latest_reported_point,reported_facility_id,be6cb0146a7d9217d43095ad
+EPR:45738,EPR,DE,Upper Bavaria,Ksching,85092,Essostrae 1,,48.7893606,11.4729236,latest_reported_point,reported_facility_id,53e1cb517f616a86ca7a9e44
+EPR:45782,EPR,DE,Upper Bavaria,Mnchsmnster,85126,Berghauser Weg 50,,48.7585517,11.7086264,latest_reported_point,reported_facility_id,9c21f912ad07863d2ef60941
+EPR:56969,EPR,DE,Upper Bavaria,Vohburg a.d.Donau,85088,Irschinger Weg 1,,48.7657957,11.5988557,latest_reported_point,reported_facility_id,dd9257decfb6f204cf96ff67
+EPR:45788,EPR,DE,Upper Bavaria,Rohrdorf,83101,Sinning 1,,47.7908196,12.1815901,latest_reported_point,reported_facility_id,7d1585457853c688fed83ee4
+EPR:45821,EPR,DE,Lower Bavaria,Plattling,94447,Dr.-Ludwig-Kayser-Strae 1,,48.7876199,12.8827192,latest_reported_point,reported_facility_id,9a18be27e3b8e3a683f779b6
+EPR:57014,EPR,DE,Lower Bavaria,Neustadt a.d.Donau,93333,Raffineriestr. 100,,48.7849932,11.7579766,latest_reported_point,reported_facility_id,08f74dbe9f0aa508aa64baed
+EPR:45825,EPR,DE,Lower Bavaria,Kelheim,93309,Regensburger Strae 109,,48.9060988,11.9032822,latest_reported_point,reported_facility_id,73b3f54bcd329298d852f60c
+EPR:45836,EPR,DE,Lower Bavaria,Pocking,94060,Whlerstrae 30,,48.4187226,13.3302166,latest_reported_point,reported_facility_id,a2fc45a1e2e65cf4b76ed454
+EPR:45898,EPR,DE,Oberpfalz,Burglengenfeld,93133,Schmidmhlener Str. 30,,49.2128324,12.028257,latest_reported_point,reported_facility_id,cad53de25a4cd12652f8db21
+EPR:45997,EPR,DE,Mittelfranken,Solnhofen,91807,Frauenberger Weg 20,,48.8849125,10.9976973,latest_reported_point,reported_facility_id,05692c47cecd67c5bf78e909
+EPR:46049,EPR,DE,Unterfranken,Triefenstein,97855,Homburger Strae 41,,49.808461,9.6178913,latest_reported_point,reported_facility_id,4c30a9f19c4e06a3f6d11a92
+EPR:46050,EPR,DE,Unterfranken,Karlstadt,97753,Laudenbacher Weg 5,,49.9550049,9.7685105,latest_reported_point,reported_facility_id,8cd8fe175d8f20aa5eb93fe4
+EPR:46063,EPR,DE,Unterfranken,Ochsenfurt,97199,Marktbreiter Strae 74,,49.6666365,10.0801583,latest_reported_point,reported_facility_id,b378a2dcf1fb472e28387eb4
+EPR:46097,EPR,DE,Swabia,Meitingen,86405,Industriestr. 1,,48.510666,10.8601775,latest_reported_point,reported_facility_id,641e14df28f9b54c6aa5eb7c
+EPR:45034,EPR,DE,Kassel,Groenlder,36137,Georg-Otterbein-Strae 123,,50.5845244,9.5095189,latest_reported_point,reported_facility_id,fb8e78db82ca99db07380497
+EPR:44958,EPR,DE,Darmstadt,"Wiesbaden, Stadt",65203,Biebricher Str. 74,,50.0319096,8.2570018,latest_reported_point,reported_facility_id,f51bcde7843e4b17191f995c
+EPR:44988,EPR,DE,Kassel,Baunatal,34225,Dr. Rudolf Leiding Platz 1,,51.2543356,9.4387277,latest_reported_point,reported_facility_id,de3421a7a49579636c9c9667
+EPR:44882,EPR,DE,Giessen,Wetzlar,35576,Buderusstrae 25,,50.5749412,8.4892287,latest_reported_point,reported_facility_id,a9fe38c1607217f2f099341e
+EPR:44912,EPR,DE,Darmstadt,"Frankfurt am Main, St.",65933,Stroofstrae 27,,50.0929179,8.5889722,latest_reported_point,reported_facility_id,ee555e8566780eaed1920dd9
+EPR:45063,EPR,DE,Koblenz,Bad Hnningen,53557,Am Gterbahnhof,,50.5112102,7.3161485,latest_reported_point,reported_facility_id,
+EPR:45110,EPR,DE,Trier,xheim,54579,Unten im Hhnchen 1,,50.3339901,6.7668281,latest_reported_point,reported_facility_id,39e476632bbbc97410be4796
+EPR:45139,EPR,DE,Rheinhessen-Pfalz,Worms,67547,Im Pfaffenwinkel 6,,49.6546829,8.3658114,latest_reported_point,reported_facility_id,8c5875e951329ff63b254442
+EPR:45137,EPR,DE,Rheinhessen-Pfalz,Worms,67547,In der Hollerhecke 1,,49.6646115,8.3590031,latest_reported_point,reported_facility_id,fa270021eb9f8f85e48caa4a
+EPR:45168,EPR,DE,Rheinhessen-Pfalz,Obrigheim (Pfalz),67283,Wormser Str. 11,,49.6019689,8.2193107,latest_reported_point,reported_facility_id,1c8defff5af3ec8f72426aba
+EPR:44390,EPR,DE,Detmold,Rahden,32369,Auf der Welle 5-7,,52.4347208,8.6250558,latest_reported_point,reported_facility_id,523f87949e97a4b72c7a3d37
+EPR:44389,EPR,DE,Detmold,Paderborn,33106,Am Atlaswerk 16,,51.6989885,8.7470409,latest_reported_point,reported_facility_id,6214986cd1ce742834f469b3
+EPR:44522,EPR,DE,Arnsberg,Geseke,59590,Brener Strae 46,,51.6188373,8.5106589,latest_reported_point,reported_facility_id,0076b7068b225b2bcec61997
+EPR:44531,EPR,DE,Arnsberg,Erwitte,59597,Hchtchenweg 1,,51.5946847,8.3349065,latest_reported_point,reported_facility_id,24d84136821bd4bb2b720119
+EPR:44529,EPR,DE,Arnsberg,Erwitte,59597,Bahnhofstrae 40,,51.5972101,8.3346819,latest_reported_point,reported_facility_id,6ff7292aca2beb5c1f65e513
+EPR:44528,EPR,DE,Arnsberg,Erwitte,59597,Berger Strae 100,,51.5985497,8.3507029,latest_reported_point,reported_facility_id,b1307dc7ef7266de1da66491
+EPR:44523,EPR,DE,Arnsberg,Geseke,59590,Schneidweg 28-30,,51.6225605,8.5043929,latest_reported_point,reported_facility_id,dc141c01bcc4aa6904b83416
+EPR:44638,EPR,DE,Arnsberg,Siegen,57078,Obere Kaiserstrae,,50.9173709,8.0142467,latest_reported_point,reported_facility_id,
+EPR:44659,EPR,DE,Arnsberg,Herne,44623,Shamrockstrae 88,,51.5341817,7.2143154,latest_reported_point,reported_facility_id,e9759913e16479060e96c189
+EPR:44740,EPR,DE,Arnsberg,Witten,58453,Arthur-Imhausen-Str. 92,,51.4418975,7.3549655,latest_reported_point,reported_facility_id,2d1eee3f98e63a79ac0f3c65
+EPR:44820,EPR,DE,Giessen,Stadtallendorf,35260,Albert-Schweitzer Str. 15,,50.8189067,9.0111439,latest_reported_point,reported_facility_id,30ff3be4e4629113bfab024c
+EPR:46007,EPR,DE,Unterfranken,Aschaffenburg,63743,Hefner-Alteneck-Str. 11,,49.9665891,9.1519729,latest_reported_point,reported_facility_id,50e66f9d70ef3ea4b6988cab
+EPR:45700,EPR,DE,Upper Bavaria,Ingolstadt,85053,Eriagstr. 34,,48.7524965,11.4805964,latest_reported_point,reported_facility_id,876ed9ab9cfcfe276d45d1bc
+EPR:46386,EPR,DE,South-West Brandenburg,Brandenburg a.d. Havel,14770,Woltersdorfer Str. 40,,52.4019502,12.4988857,latest_reported_point,reported_facility_id,157d34caa1719879743ef5a8
+EPR:46579,EPR,DE,Dresden,Spreetal,02979,Sdstrae,,51.522579,14.3693727,latest_reported_point,reported_facility_id,
+EPR:46986,EPR,DE,Saxony-Anhalt,Zielitz,39326,Farsleber Str. 1,,52.298521,11.679217,latest_reported_point,reported_facility_id,94ae890aac0b309d60696193

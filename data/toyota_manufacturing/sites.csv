@@ -1,0 +1,12 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+TOY:japan:1,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:2,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:3,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:4,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:5,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:6,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:7,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:8,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:9,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:10,TOY,JP,,,,,,,,,named_production_plant,
+TOY:japan:11,TOY,JP,,,,,,,,,named_production_plant,

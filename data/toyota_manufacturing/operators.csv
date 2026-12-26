@@ -1,0 +1,65 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+TYO:JP,TOY,Toyota Motor Corporation,Toyota Motor Corporation,JP,published_manufacturer
+TYO:0f94de3b2bb3a28a44b73e31,TOY,TOY:japan:12,"Toyota Motor Kyushu, Inc.",JP,listed_manufacturing_company
+TYO:ef764d9cb5ad711a4c6fa000,TOY,TOY:japan:13,"Toyota Motor Hokkaido, Inc.",JP,listed_manufacturing_company
+TYO:0c6b4e2184cb9d708c42f734,TOY,TOY:japan:14,"Toyota Motor East Japan, Inc.",JP,listed_manufacturing_company
+TYO:2742b4ffca5e3ae030f0d7a3,TOY,TOY:japan:15,"Toyota Motor Hamura, Inc.",JP,listed_manufacturing_company
+TYO:f6a423906070250fd6f0c087,TOY,TOY:japan:16,"Toyota Auto Body Co., Ltd.",JP,listed_manufacturing_company
+TYO:e2439de8776216646d5b593b,TOY,TOY:japan:17,"Daihatsu Motor Co., Ltd.",JP,listed_manufacturing_company
+TYO:d18470252613124e5d36b362,TOY,TOY:north_america:1,Toyota Motor Manufacturing Canada Inc. (TMMC),CA,listed_manufacturing_company
+TYO:3e852d25c5a873dccd3f79fa,TOY,TOY:north_america:2,"TABC, Inc.",US,listed_manufacturing_company
+TYO:4034c3dbb2d08bcab1d30b73,TOY,TOY:north_america:3,"Toyota Motor Manufacturing, Kentucky, Inc. (TMMK)",US,listed_manufacturing_company
+TYO:39ae95bdd3eacc98292cf9db,TOY,TOY:north_america:5,"Toyota Motor Manufacturing, Missouri, Inc. (TMMMO) *1",US,listed_manufacturing_company
+TYO:5e40df2da7d1c1f61d91e26e,TOY,TOY:north_america:6,"Toyota Motor Manufacturing, Tennessee, Inc. (TMMTN) *1",US,listed_manufacturing_company
+TYO:9e384773dc711e2185090ba2,TOY,TOY:north_america:7,"Toyota Motor Manufacturing, West Virginia, Inc. (TMMWV)",US,listed_manufacturing_company
+TYO:c6b77f9d678f81c4d12ff463,TOY,TOY:north_america:8,"Toyota Motor Manufacturing, Indiana, Inc. (TMMI)",US,listed_manufacturing_company
+TYO:4cc6e25b2b22bd68439a5943,TOY,TOY:north_america:9,"Toyota Motor Manufacturing, Alabama, Inc. (TMMAL)",US,listed_manufacturing_company
+TYO:f4cf78508683221ae913bdbf,TOY,TOY:north_america:10,"Toyota Motor Manufacturing, Texas, Inc. (TMMTX)",US,listed_manufacturing_company
+TYO:359d7db291fb7405e4468a69,TOY,TOY:north_america:11,"Toyota Motor Manufacturing, Mississippi, Inc. (TMMMS)",US,listed_manufacturing_company
+TYO:a866cfe8a46c1937737f0c7e,TOY,TOY:north_america:12,"Mazda Toyota Manufacturing, U.S.A., Inc. (MTM)",US,listed_manufacturing_company
+TYO:bc7ac6d37078c83b5811a9c7,TOY,TOY:north_america:13,"Toyota Battery Manufacturing, North Carolina (TBMNC)",US,listed_manufacturing_company
+TYO:cd2468bf44cb0e3ae1ccacb9,TOY,TOY:north_america:14,"Toyota Motor Manufacturing de Baja California, S. de R.L. de C.V. (TMMBC)",MX,listed_manufacturing_company
+TYO:fd4560cb14c9dca1d15f77f5,TOY,TOY:north_america:15,Toyota Motor Manufacturing de Guanajuato (TMMGT),MX,listed_manufacturing_company
+TYO:3510332dab831c7495bff0b0,TOY,TOY:latin_america:1,Toyota Argentina S.A. (TASA),AR,listed_manufacturing_company
+TYO:ad7b08a1ffe29e6f0dcf1323,TOY,TOY:latin_america:2,Toyota do Brasil Ltda. (TDB),BR,listed_manufacturing_company
+TYO:63fc72c7a777fcd10503b653,TOY,TOY:latin_america:3,Toyota de Venezuela Compania Anonima (TDV),VE,listed_manufacturing_company
+TYO:086c0ba5d8da234c58349f1f,TOY,TOY:europe:1,"Toyota Motor Manufacturing Czech Republic, s.r.o. (TMMCZ)",CZ,listed_manufacturing_company
+TYO:3a593bffd0207178b370113e,TOY,TOY:europe:2,Toyota Motor Manufacturing France S.A.S. (TMMF),FR,listed_manufacturing_company
+TYO:4d2f6844d8102e5e8ef15110,TOY,TOY:europe:3,Toyota Motor Manufacturing Poland SP. z o.o. (TMMP),PL,listed_manufacturing_company
+TYO:281642240cbea3975605c143,TOY,TOY:europe:4,"Toyota Caetano Portugal, S.A. (TCAP)",PT,listed_manufacturing_company
+TYO:d99629c6104bc57a669491d9,TOY,TOY:europe:5,Toyota Motor Manufacturing Turkey Inc. (TMMT),TR,listed_manufacturing_company
+TYO:129346a9fa8a9e7af8153ae6,TOY,TOY:europe:6,Toyota Motor Manufacturing (UK) Ltd. (TMUK),GB,listed_manufacturing_company
+TYO:586d88e1e7720633ce78ee25,TOY,TOY:africa:1,Associated Vehicle Assemblers Ltd. (AVA),KE,listed_manufacturing_company
+TYO:23d5064c7f56a5c0c475294d,TOY,TOY:africa:2,Kenya Vehicle Manufacturers Ltd. (KVM),KE,listed_manufacturing_company
+TYO:996073183a9233e6d8ac76b7,TOY,TOY:africa:3,Toyota South Africa Motors (Pty) Ltd. (TSAM),ZA,listed_manufacturing_company
+TYO:2f0ed922f2980b3db3ebafda,TOY,TOY:africa:4,Arab American Vehicle Co. (AAV),EG,listed_manufacturing_company
+TYO:94a13a177068cf949472920e,TOY,TOY:africa:5,Toyota Tsusho Manufacturing Ghana Co. Limited,GH,listed_manufacturing_company
+TYO:caee25e1ff83aeb34df8353f,TOY,TOY:asia:1,"Toyota Tsusho Manufacturing (Cambodia) Co., Ltd. (TTMC)",KH,listed_manufacturing_company
+TYO:124dc861d9c29fa2ee0e401d,TOY,TOY:asia:2,"FAW Toyota Motor Co., Ltd. (FTMC)",CN,listed_manufacturing_company
+TYO:5cd4d8e625e529a340fe1b31,TOY,TOY:asia:3,"FAW Toyota Motor (Chengdu) Co., Ltd. (FTCC)",CN,listed_manufacturing_company
+TYO:649ff6a1fb6cc5c192d4cd7b,TOY,TOY:asia:4,"FAW Toyota Motor (Chengdu) Co., Ltd. Changchun Fengyue Branch (FTCF)",CN,listed_manufacturing_company
+TYO:dd561903eb9f9604e521591d,TOY,TOY:asia:5,"GAC Toyota Motor Co., Ltd. (GTMC)",CN,listed_manufacturing_company
+TYO:2dd31f783fb1efa24488c960,TOY,TOY:asia:6,"Tianjin Fengjin Auto Parts Co., Ltd. (TFAP)",CN,listed_manufacturing_company
+TYO:0b6490e9f2328e0b3f283fbf,TOY,TOY:asia:7,"FAW Toyota Engine (Tianjin) Co., Ltd. (FTET)",CN,listed_manufacturing_company
+TYO:fb35cf934bedf0401b69a94d,TOY,TOY:asia:8,"Tianjin Toyota Forging Co., Ltd. (TTFC)",CN,listed_manufacturing_company
+TYO:0df2dce001bbdfc202c9d5ec,TOY,TOY:asia:9,"FAW Toyota Engine (Changchun) Co., Ltd. (FTEC)",CN,listed_manufacturing_company
+TYO:abd53ef62feaf94b18b22c61,TOY,TOY:asia:10,"GAC Toyota Engine Co., Ltd. (GTE)",CN,listed_manufacturing_company
+TYO:459991e9ae04191b0b743df6,TOY,TOY:asia:11,"Toyota Motor (Changshu) Auto Parts Co., Ltd. (TMCAP)",CN,listed_manufacturing_company
+TYO:81fa8bfc38547d8625655eb1,TOY,TOY:asia:12,"Sinogy Toyota Automotive Energy System Co., Ltd. (STAES)",CN,listed_manufacturing_company
+TYO:56bbbb86343b151638d67a82,TOY,TOY:asia:13,"Corun Peve Automotive Battery Co., Ltd. (CPAB)",CN,listed_manufacturing_company
+TYO:7cfeec5beaca44275a2c15a0,TOY,TOY:asia:14,"Toyota SinoHytec Fuel Cell Co., Ltd. (FCTS)",CN,listed_manufacturing_company
+TYO:ad2c3060a966652c424f492d,TOY,TOY:asia:15,"Kuozui Motors, Ltd.",TW,listed_manufacturing_company
+TYO:0970e3f7468b005423ed887c,TOY,TOY:asia:17,Toyota Kirloskar Motor Private Ltd. (TKM),IN,listed_manufacturing_company
+TYO:15d772b75a9e949115d1e33b,TOY,TOY:asia:18,Toyota Kirloskar Auto Parts Private Ltd. (TKAP),IN,listed_manufacturing_company
+TYO:3bb66cdda9e4a7082b342009,TOY,TOY:asia:19,PT Toyota Motor Manufacturing Indonesia (TMMIN),ID,listed_manufacturing_company
+TYO:ac368f5d6c14c86acf0a1d86,TOY,TOY:asia:21,PT Astra Daihatsu Motor (ADM),ID,listed_manufacturing_company
+TYO:a6ea0e0e77c0178d47d147ae,TOY,TOY:asia:22,PT Hino Motors Manufacturing Indonesia (HMMI),ID,listed_manufacturing_company
+TYO:dc0f98fe0b19731c88e5e7c4,TOY,TOY:asia:23,Assembly Services Sdn. Bhd. (ASSB),MY,listed_manufacturing_company
+TYO:0e79bd4d0a3632a203d3bb13,TOY,TOY:asia:24,"Toyota Myanmar Co., Ltd. (TMY)",MM,listed_manufacturing_company
+TYO:e3d5aca7192d699841c2dedb,TOY,TOY:asia:25,Indus Motor Company Ltd. (IMC),PK,listed_manufacturing_company
+TYO:9714d2ab07e3bb2566dab43f,TOY,TOY:asia:27,Toyota Motor Philippines Corp. (TMP),PH,listed_manufacturing_company
+TYO:20f2a46f87fe5ac4899b7cb5,TOY,TOY:asia:28,"Toyota Aisin Philippines, Inc. (TAP)",PH,listed_manufacturing_company
+TYO:2cf3042ea780a9679ff10ceb,TOY,TOY:asia:29,"Toyota Motor Thailand Co., Ltd. (TMT)",TH,listed_manufacturing_company
+TYO:59ee1c63bc5b316be930bee2,TOY,TOY:asia:30,"Siam Toyota Manufacturing Co., Ltd. (STM)",TH,listed_manufacturing_company
+TYO:2964516044aed81ecfa09837,TOY,TOY:asia:31,"Toyota Auto Works Co., Ltd. (TAW)",TH,listed_manufacturing_company
+TYO:6355fa9f6cfaa94308aa3ea2,TOY,TOY:asia:32,"Toyota Motor Vietnam Co., Ltd. (TMV)",VN,listed_manufacturing_company

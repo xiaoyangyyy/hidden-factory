@@ -1,0 +1,11 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+DOC:nokia_jucu,DOC:jucu,DOC,nokia_jucu,DOCORG:91b111336b9a46906849355f,"Nokia mobile phone plant, Jucu",104,mobile phones,,,documented_production_activity
+DOC:dl_jucu,DOC:jucu,DOC,dl_jucu,DOCORG:5ed55b838996629d57d63a28,"De’Longhi plant, Jucu",111,automatic coffee machines,,,documented_production_activity
+DOC:nummi,DOC:fremont,DOC,nummi,DOCORG:35f4bab6312b870076cad2ec,NUMMI Fremont,103,Tacoma and Corolla vehicles,,,documented_production_activity
+DOC:tx,DOC:san_antonio,DOC,tx,DOCORG:8d8945b0fa83f72cb65d06f9,Toyota San Antonio,103,Tacoma pickup trucks,,,documented_production_activity
+DOC:tesla,DOC:fremont,DOC,tesla,DOCORG:4daebc3a35cc451a3b1ddc23,"Tesla Factory, Fremont",103,electric vehicles,,,documented_production_activity
+DOC:bmw_spartanburg,DOC:bmw_sc,DOC,bmw_spartanburg,DOCORG:5cbee5f48932c665e311695b,BMW Plant Spartanburg,103,motor vehicles,,,documented_production_activity
+DOC:fab_az,DOC:az,DOC,fab_az,DOCORG:64d0c7c646faef534bcc80ca,TSMC Arizona first fab,105,N4 semiconductor wafers,,,documented_production_activity
+DOC:redcar_bf,DOC:redcar,DOC,redcar_bf,,Redcar blast furnace,101,iron,,,documented_production_activity
+DOC:miyata,DOC:miyata,DOC,miyata,DOCORG:dafb9462bd89a28bb0237ccd,Miyata Plant,103,motor vehicles,,,documented_production_activity
+DOC:kyoto,DOC:kyoto,DOC,kyoto,DOCORG:a747231c80436fe6f40377d0,Kyoto Plant,103,motor vehicles,,,documented_production_activity

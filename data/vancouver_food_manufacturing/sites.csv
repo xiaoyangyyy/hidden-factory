@@ -1,0 +1,565 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+VAN:L:d93d0817dc47460b8787eae8,VAN,CA,BC,Vancouver,V6A 3N2,123 Rogers St,,49.2834798,-123.0817682,published_point,address_and_recorded_unit_candidate,d93d0817dc47460b8787eae8
+VAN:L:4329c3243717060277f58845,VAN,CA,BC,Vancouver,V6H 3R7,1339 RAILSPUR ALLEY,,49.2702258,-123.1333884,published_point,address_and_recorded_unit_candidate,4329c3243717060277f58845
+VAN:L:205b9b53c05c83b8b1ee3ec5,VAN,CA,BC,Vancouver,V6B 5C6,375 WATER ST,Unit 101,49.2849835,-123.1108431,published_point,address_and_recorded_unit_candidate,205b9b53c05c83b8b1ee3ec5
+VAN:L:7cce7cefc261d4bd39136fd7,VAN,CA,BC,Vancouver,V6A 1J9,1221 Franklin St,,49.2826318,-123.0785439,published_point,address_and_recorded_unit_candidate,7cce7cefc261d4bd39136fd7
+VAN:L:ba5c9d8019785fc36a2c08f8,VAN,CA,BC,Vancouver,V5L 3V6,310 COMMERCIAL DRIVE,,49.2819003,-123.0692997,published_point,address_and_recorded_unit_candidate,ba5c9d8019785fc36a2c08f8
+VAN:L:6af48683bd07d663100e6bf5,VAN,CA,BC,Vancouver,V6A 1L8,575 E CORDOVA ST,,49.2823878,-123.0917357,published_point,address_and_recorded_unit_candidate,6af48683bd07d663100e6bf5
+VAN:L:0bda8cf0450c902ac7d5b59b,VAN,CA,BC,Vancouver,V5X 2V9,1238 Se Marine Drive,,49.2106041,-123.081435,published_point,address_and_recorded_unit_candidate,0bda8cf0450c902ac7d5b59b
+VAN:L:775570132bd4c5a5011c31a7,VAN,CA,BC,Vancouver,V5T 3A3,88 E 7th Av,,49.2643831,-123.1036829,published_point,address_and_recorded_unit_candidate,775570132bd4c5a5011c31a7
+VAN:L:a2d8c3c8c4f7a5bd6abd7e85,VAN,CA,BC,Vancouver,V5Y 1H4,35 W 5TH AV,Unit 107,49.2667582,-123.1058011,published_point,address_and_recorded_unit_candidate,a2d8c3c8c4f7a5bd6abd7e85
+VAN:L:abd54abe4d267698948efffb,VAN,CA,BC,Vancouver,V6P 6R9,9059 SHAUGHNESSY ST,Unit 2,49.2028982,-123.1277698,published_point,address_and_recorded_unit_candidate,abd54abe4d267698948efffb
+VAN:L:37dab23a78339a651ff48adc,VAN,CA,BC,Vancouver,V5T 1C8,146 E 3rd,,,,,address_and_recorded_unit_candidate,37dab23a78339a651ff48adc
+VAN:L:b9a990a4ad56847af4986c70,VAN,CA,BC,Vancouver,V5X 4S6,8410 ONTARIO ST,Unit 105,49.2074747,-123.1062701,published_point,address_and_recorded_unit_candidate,b9a990a4ad56847af4986c70
+VAN:L:ea0657f8029cc3ed9950dd00,VAN,CA,BC,Vancouver,V6A 2P8,413 INDUSTRIAL AV,,49.2699871,-123.0958803,published_point,address_and_recorded_unit_candidate,ea0657f8029cc3ed9950dd00
+VAN:L:16adbd1b1d9417d2f5b893e4,VAN,CA,BC,Vancouver,V5L 2G1,1389 VENABLES ST,,49.2769935,-123.0760057,published_point,address_and_recorded_unit_candidate,16adbd1b1d9417d2f5b893e4
+VAN:L:d99bb42ae674a0d5dc49fd3c,VAN,CA,BC,Vancouver,V5L 1K5,1950 TRIUMPH ST,,49.2836608,-123.064488,published_point,address_and_recorded_unit_candidate,d99bb42ae674a0d5dc49fd3c
+VAN:L:122e5c2fcd30bdf337f5d4a4,VAN,CA,BC,Vancouver,V6Z 1W8,1451 HORNBY ST,,49.2758556,-123.1325957,published_point,address_and_recorded_unit_candidate,122e5c2fcd30bdf337f5d4a4
+VAN:L:5bbaa9d421bf5b73105dc420,VAN,CA,BC,Vancouver,V5L 1V8,1436 E PENDER ST,,49.2800819,-123.0751208,published_point,address_and_recorded_unit_candidate,5bbaa9d421bf5b73105dc420
+VAN:L:a00815662bdc73af211d229a,VAN,CA,BC,Vancouver,V6A 1A4,397 RAILWAY ST,,49.2850825,-123.095488,published_point,address_and_recorded_unit_candidate,a00815662bdc73af211d229a
+VAN:L:dc03fce6c64ee6793e59fe96,VAN,CA,BC,Vancouver,V5Y 1H5,28 W 5TH AV,,49.266226,-123.1054299,published_point,address_and_recorded_unit_candidate,dc03fce6c64ee6793e59fe96
+VAN:L:f2a02588b3ff2b698cd446a0,VAN,CA,BC,Vancouver,V5L 2G9,1530 VENABLES ST,,49.2764263,-123.072607,published_point,address_and_recorded_unit_candidate,f2a02588b3ff2b698cd446a0
+VAN:L:e92424d6411d0322fabf22ca,VAN,CA,BC,Vancouver,V5Y 1G9,310 W 4TH AV,,49.2672375,-123.1110348,published_point,address_and_recorded_unit_candidate,e92424d6411d0322fabf22ca
+VAN:L:70bb1c04e6846cfaede4563f,VAN,CA,BC,Vancouver,V5T 2X5,2301 ONTARIO ST,,49.2644102,-123.1050885,published_point,address_and_recorded_unit_candidate,70bb1c04e6846cfaede4563f
+VAN:L:3bb4d6e0acfab6382ed627fb,VAN,CA,BC,Vancouver,V6A 2E3,1123 VENABLES ST,,49.2770657,-123.080527,published_point,address_and_recorded_unit_candidate,3bb4d6e0acfab6382ed627fb
+VAN:L:a7db159f9c508ba74b9d9660,VAN,CA,BC,Vancouver,V5Y 1G4,163 W 4TH AV,Unit 4,49.2677091,-123.1089823,published_point,address_and_recorded_unit_candidate,a7db159f9c508ba74b9d9660
+VAN:L:af5e3d162eb1bd034c66fe12,VAN,CA,BC,Vancouver,V5L 3V4,105 N COMMERCIAL DRIVE,,49.2854108,-123.0679177,published_point,address_and_recorded_unit_candidate,af5e3d162eb1bd034c66fe12
+VAN:L:72a6a3c65150e3a92c9462f9,VAN,CA,BC,Vancouver,V5W 2V5,8551 MAIN ST,,49.2073341,-123.10373,published_point,address_and_recorded_unit_candidate,72a6a3c65150e3a92c9462f9
+VAN:L:8483da22859acd8a266c084f,VAN,CA,BC,Vancouver,V5T 1E8,20 E 4TH AV,,49.2670821,-123.1042271,published_point,address_and_recorded_unit_candidate,8483da22859acd8a266c084f
+VAN:L:ed6d2188a2b50d9ceecf3895,VAN,CA,BC,Vancouver,V6A 1R6,868 E HASTINGS ST,,49.2807608,-123.0856347,published_point,address_and_recorded_unit_candidate,ed6d2188a2b50d9ceecf3895
+VAN:L:8df21928a33bc9d5509552a7,VAN,CA,BC,Vancouver,V5X 0B1,618 E KENT AV SOUTH,Unit 119,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,8df21928a33bc9d5509552a7
+VAN:L:15d6036e12e288e0c79ef323,VAN,CA,BC,Vancouver,V5T 1A6,292 E 1ST AV,,49.2683026,-123.0977842,published_point,address_and_recorded_unit_candidate,15d6036e12e288e0c79ef323
+VAN:L:ae06b120bea4f01d7beddd8e,VAN,CA,BC,Vancouver,V5L 5C3,1507 POWELL ST,Unit 150,49.2836368,-123.0736157,published_point,address_and_recorded_unit_candidate,ae06b120bea4f01d7beddd8e
+VAN:L:be0ba5a78f379cc82876bd37,VAN,CA,BC,Vancouver,V5L 1H9,1830 POWELL ST,,49.2841859,-123.0672742,published_point,address_and_recorded_unit_candidate,be0ba5a78f379cc82876bd37
+VAN:L:8bb9c801b95cd5d216110f82,VAN,CA,BC,Vancouver,V6P 3V9,8811 LAUREL ST,Unit 107,49.2048844,-123.1258506,published_point,address_and_recorded_unit_candidate,8bb9c801b95cd5d216110f82
+VAN:L:b3892f5f05538b1a34de46bc,VAN,CA,BC,Vancouver,V6P 6R5,9247 SHAUGHNESSY ST,,49.2017903,-123.1266924,published_point,address_and_recorded_unit_candidate,b3892f5f05538b1a34de46bc
+VAN:L:e95063118d9cecedc9c56de0,VAN,CA,BC,Vancouver,V6A 1C4,395 ALEXANDER ST,Unit 100,49.2842688,-123.0957342,published_point,address_and_recorded_unit_candidate,e95063118d9cecedc9c56de0
+VAN:L:88e9188fec466594f23ab214,VAN,CA,BC,Vancouver,V5L 4C3,188 VICTORIA DRIVE,,49.2832696,-123.0650895,published_point,address_and_recorded_unit_candidate,88e9188fec466594f23ab214
+VAN:L:ca1382645bb33d4c592509e6,VAN,CA,BC,Vancouver,V5L 3H6,505 CLARK DRIVE,,49.280113,-123.0774116,published_point,address_and_recorded_unit_candidate,ca1382645bb33d4c592509e6
+VAN:L:73b6c0acbf335e49624de691,VAN,CA,BC,Vancouver,V5T 1M4,7 E 7TH AV,,49.2649202,-123.1045974,published_point,address_and_recorded_unit_candidate,73b6c0acbf335e49624de691
+VAN:L:0f24f42827188b61e832a3c3,VAN,CA,BC,Vancouver,V5L 2A8,1370 E GEORGIA ST,,49.2782771,-123.0756457,published_point,address_and_recorded_unit_candidate,0f24f42827188b61e832a3c3
+VAN:L:71e22f212ed24ab57b68f070,VAN,CA,BC,Vancouver,V5L 0B1,1623 PANDORA ST,,49.283304,-123.0720239,published_point,address_and_recorded_unit_candidate,71e22f212ed24ab57b68f070
+VAN:L:f5b41bb9ed6ef7521ae0a772,VAN,CA,BC,Vancouver,V5L 2C4,1375 ADANAC ST,,49.2778887,-123.0757885,published_point,address_and_recorded_unit_candidate,f5b41bb9ed6ef7521ae0a772
+VAN:L:0f22ad954d520f44e0530699,VAN,CA,BC,Vancouver,V5L 3H7,550 CLARK DRIVE,,49.2799757,-123.0764256,published_point,address_and_recorded_unit_candidate,0f22ad954d520f44e0530699
+VAN:L:4adae8eb2108803dd3fa470e,VAN,CA,BC,Vancouver,V6H 3X4,1529 FORESHORE WALK,Unit 6,49.2710723,-123.1365979,published_point,address_and_recorded_unit_candidate,4adae8eb2108803dd3fa470e
+VAN:L:327a8bacec9c7ab1e22180d0,VAN,CA,BC,Vancouver,V5X 4N6,358 E KENT AV SOUTH,Unit 104,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,327a8bacec9c7ab1e22180d0
+VAN:L:8ab48e6c72992a4c3eb49fdb,VAN,CA,BC,Vancouver,V6A 1B1,430 RAILWAY ST,Unit 100,49.2846155,-123.0945332,published_point,address_and_recorded_unit_candidate,8ab48e6c72992a4c3eb49fdb
+VAN:L:cc1261fb4cc9c03fed241cc2,VAN,CA,BC,Vancouver,V5Y 3K4,2109 ALBERTA ST,,49.2663622,-123.1112596,published_point,address_and_recorded_unit_candidate,cc1261fb4cc9c03fed241cc2
+VAN:L:f979c23a9a8c3c127a612499,VAN,CA,BC,Vancouver,V5X 0B1,618 E KENT AV SOUTH,Unit 115,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,f979c23a9a8c3c127a612499
+VAN:L:d4f220a2cefacad936bfa718,VAN,CA,BC,Vancouver,V6P 3V9,8889 LAUREL ST,Unit 109,49.2048844,-123.1258506,published_point,address_and_recorded_unit_candidate,d4f220a2cefacad936bfa718
+VAN:L:4ece0fa45362efa7dacbd6ca,VAN,CA,BC,Vancouver,V6A 1R8,895 E HASTINGS ST,,49.2813568,-123.0849805,published_point,address_and_recorded_unit_candidate,4ece0fa45362efa7dacbd6ca
+VAN:L:655817dcbacda4b1e9207360,VAN,CA,BC,Vancouver,V5L 1K3,1836 TRIUMPH ST,,49.2835277,-123.0669388,published_point,address_and_recorded_unit_candidate,655817dcbacda4b1e9207360
+VAN:L:bd0eb58505625ba7d04c36f2,VAN,CA,BC,Vancouver,V5M 3T7,2768 RUPERT ST,,49.259864,-123.0332323,published_point,address_and_recorded_unit_candidate,bd0eb58505625ba7d04c36f2
+VAN:L:a787b9c74902d4f79d967ef6,VAN,CA,BC,Vancouver,V6A 2P3,417 INDUSTRIAL AVENUE,,,,,address_and_recorded_unit_candidate,a787b9c74902d4f79d967ef6
+VAN:L:a5b7ecf7139f47d7c256decb,VAN,CA,BC,Vancouver,V5L 3V4,1623 PANDORA STREET,,,,,address_and_recorded_unit_candidate,a5b7ecf7139f47d7c256decb
+VAN:L:2bd26b868afd8ea7aaccfb36,VAN,CA,BC,Vancouver,V6A 2P8,401 INDUSTRIAL AVENUE,,,,,address_and_recorded_unit_candidate,2bd26b868afd8ea7aaccfb36
+VAN:L:3ae16fd01c7d353324bdb458,VAN,CA,BC,Vancouver,V6A 1W5,1116 E PENDER ST,,49.2798157,-123.0807941,published_point,address_and_recorded_unit_candidate,3ae16fd01c7d353324bdb458
+VAN:L:ff7d3cdc06dfdbb36d507323,VAN,CA,BC,Vancouver,V5L 2A8,1370 E GEORGIA STREET,,,,,address_and_recorded_unit_candidate,ff7d3cdc06dfdbb36d507323
+VAN:L:e1532547741335dac85888cf,VAN,CA,BC,Vancouver,V6P 3V9,8811 LAUREL STREET,Unit 107,,,,address_and_recorded_unit_candidate,e1532547741335dac85888cf
+VAN:L:8f85127b7fb0d5753509c929,VAN,CA,BC,Vancouver,V5L 1M5,1820 PANDORA STREET,Unit 200,,,,address_and_recorded_unit_candidate,8f85127b7fb0d5753509c929
+VAN:L:0a6601f14d8eea7abe7c1c57,VAN,CA,BC,Vancouver,V6A 1W5,1114 E PENDER STREET,,,,,address_and_recorded_unit_candidate,0a6601f14d8eea7abe7c1c57
+VAN:L:ee114ae3b1b7ae6b4a805442,VAN,CA,BC,Vancouver,V5X 0B1,618 E KENT AVENUE SOUTH,Unit 133,,,,address_and_recorded_unit_candidate,ee114ae3b1b7ae6b4a805442
+VAN:L:57d2762c1408afd41b7cb5fa,VAN,CA,BC,Vancouver,V5L 1N9,1338 FRANKLIN ST,,49.2819922,-123.0762587,published_point,address_and_recorded_unit_candidate,57d2762c1408afd41b7cb5fa
+VAN:L:bf57827f7081c550f31146b9,VAN,CA,BC,Vancouver,V5L 5C3,1507 POWELL STREET,Unit 150,,,,address_and_recorded_unit_candidate,bf57827f7081c550f31146b9
+VAN:L:17d989cd527b36680439d4a5,VAN,CA,BC,Vancouver,V6A 3K8,266 RAYMUR AVENUE,,,,,address_and_recorded_unit_candidate,17d989cd527b36680439d4a5
+VAN:L:35b15cdea7dfa68da392447c,VAN,CA,BC,Vancouver,V5Y 1P5,223 W BROADWAY,Unit 107,49.2632995,-123.1098759,published_point,address_and_recorded_unit_candidate,35b15cdea7dfa68da392447c
+VAN:L:0e0448deceb11afca4abb396,VAN,CA,BC,Vancouver,V5X 2R4,286 SW Marine Drive,,49.2108098,-123.1119248,published_point,address_and_recorded_unit_candidate,0e0448deceb11afca4abb396
+VAN:L:cdd7db722128d433ec1cb58f,VAN,CA,BC,Vancouver,V6A 1R8,843 E HASTINGS ST,,49.2813824,-123.0862519,published_point,address_and_recorded_unit_candidate,cdd7db722128d433ec1cb58f
+VAN:L:701c44b0ed07f007af8081bf,VAN,CA,BC,Vancouver,V5X 3A2,8274 MANITOBA ST,,49.2099312,-123.1095631,published_point,address_and_recorded_unit_candidate,701c44b0ed07f007af8081bf
+VAN:L:b3f3205bf147e897ecbdcf3b,VAN,CA,BC,Vancouver,V5X 4E8,8284 SHERBROOKE ST,,49.2098102,-123.0814597,published_point,address_and_recorded_unit_candidate,b3f3205bf147e897ecbdcf3b
+VAN:L:4391e048ff9a0c250ba61c79,VAN,CA,BC,Vancouver,V5T 1A7,295 E 1ST AV,,49.2687931,-123.0969981,published_point,address_and_recorded_unit_candidate,4391e048ff9a0c250ba61c79
+VAN:L:d97dbdf676a2a8f76a681709,VAN,CA,BC,Vancouver,V5T 1C3,10 E 3RD AV,,49.268012,-123.1042173,published_point,address_and_recorded_unit_candidate,d97dbdf676a2a8f76a681709
+VAN:L:e8742d72d622331494f434f6,VAN,CA,BC,Vancouver,V5L 1Z1,1485 FRANCES ST,,49.2796958,-123.0744136,published_point,address_and_recorded_unit_candidate,e8742d72d622331494f434f6
+VAN:L:bd082b4d12c87fc62e168172,VAN,CA,BC,Vancouver,V5L 3K8,1336 CLARK DRIVE,,49.2726653,-123.0769364,published_point,address_and_recorded_unit_candidate,bd082b4d12c87fc62e168172
+VAN:L:f0d26fbacb4786d425531948,VAN,CA,BC,Vancouver,V6H 3R8,1244 CARTWRIGHT ST,Unit 2,49.2690436,-123.1323266,published_point,address_and_recorded_unit_candidate,f0d26fbacb4786d425531948
+VAN:L:01bd9fe2b0fcc9bfa766427e,VAN,CA,BC,Vancouver,V6A 1G4,362 POWELL ST,,49.2828649,-123.0962595,published_point,address_and_recorded_unit_candidate,01bd9fe2b0fcc9bfa766427e
+VAN:L:3768c6b8f4cce9771c9abb47,VAN,CA,BC,Vancouver,V6A 2P8,417 INDUSTRIAL AV,,49.2699871,-123.0958803,published_point,address_and_recorded_unit_candidate,3768c6b8f4cce9771c9abb47
+VAN:L:847857757308a40857ffc207,VAN,CA,BC,Vancouver,V5T 1H3,260 E 5TH AV,Unit 120,49.2661134,-123.0994395,published_point,address_and_recorded_unit_candidate,847857757308a40857ffc207
+VAN:L:e2de33f99554ac46158500f5,VAN,CA,BC,Vancouver,V5P 3Y9,7053 VICTORIA DRIVE,,49.2197266,-123.0663036,published_point,address_and_recorded_unit_candidate,e2de33f99554ac46158500f5
+VAN:L:5992a73c91c833fb0f4aa664,VAN,CA,BC,Vancouver,V5Y 1K9,388 W 6TH AVENUE,,,,,address_and_recorded_unit_candidate,5992a73c91c833fb0f4aa664
+VAN:L:e193888ecfc356f978c2f79c,VAN,CA,BC,Vancouver,V6A 3M8,1233 GLEN DRIVE,,49.273804,-123.0818329,published_point,address_and_recorded_unit_candidate,e193888ecfc356f978c2f79c
+VAN:L:df701515fc1e87032e934811,VAN,CA,BC,Vancouver,V5L 2C3,1488 ADANAC ST,,49.2773582,-123.0746099,published_point,address_and_recorded_unit_candidate,df701515fc1e87032e934811
+VAN:L:97f141ddca5628996a40381a,VAN,CA,BC,Vancouver,V5L 5G1,1803 STEWART ST,,49.2854108,-123.0679177,published_point,address_and_recorded_unit_candidate,97f141ddca5628996a40381a
+VAN:L:d0f8d2e76e9df6ca34dc7326,VAN,CA,BC,Vancouver,V5L 1A4,2319 COMMISSIONER ST,,49.2917293,-123.0567565,published_point,address_and_recorded_unit_candidate,d0f8d2e76e9df6ca34dc7326
+VAN:L:29f9a61037dbc4d5c7073875,VAN,CA,BC,Vancouver,V5T 1A6,290 E 1ST AV,,49.2684005,-123.0979555,published_point,address_and_recorded_unit_candidate,29f9a61037dbc4d5c7073875
+VAN:L:8de31ec4e831250eb05162c1,VAN,CA,BC,Vancouver,V6A 0H1,383 RAYMUR AVENUE,,,,,address_and_recorded_unit_candidate,8de31ec4e831250eb05162c1
+VAN:L:856851dc7d7e66290f28e0d3,VAN,CA,BC,Vancouver,V6A 1H7,807 POWELL ST,Unit 120,49.2831844,-123.0867225,published_point,address_and_recorded_unit_candidate,856851dc7d7e66290f28e0d3
+VAN:L:d69c9fde86fa1d10219f390d,VAN,CA,BC,Vancouver,V5X 0A4,8420 FRASER ST,,49.207543,-123.0906046,published_point,address_and_recorded_unit_candidate,d69c9fde86fa1d10219f390d
+VAN:L:06a7f7933119d5979b5636d2,VAN,CA,BC,Vancouver,V6A 0H1,383 RAYMUR AV,,49.2813276,-123.0834549,published_point,address_and_recorded_unit_candidate,06a7f7933119d5979b5636d2
+VAN:L:9a2eb5ad7f458b36c2e2abc9,VAN,CA,BC,Vancouver,V6A 2P8,407 INDUSTRIAL AV,,49.2699871,-123.0958803,published_point,address_and_recorded_unit_candidate,9a2eb5ad7f458b36c2e2abc9
+VAN:L:c0df8e3599d67ddf025ca09c,VAN,CA,BC,Vancouver,V6A 2K2,618 Malkin Av,,49.2750004,-123.0912429,published_point,address_and_recorded_unit_candidate,c0df8e3599d67ddf025ca09c
+VAN:L:a1ae9f1e1a1307deaff494cc,VAN,CA,BC,Vancouver,V6A 1C3,360 ALEXANDER ST,,49.2837599,-123.095802,published_point,address_and_recorded_unit_candidate,a1ae9f1e1a1307deaff494cc
+VAN:L:5321b7277bd1dffc13816bcb,VAN,CA,BC,Vancouver,V6B 5P2,1111 MAINLAND ST,,49.2755951,-123.1211028,published_point,address_and_recorded_unit_candidate,5321b7277bd1dffc13816bcb
+VAN:L:5b2d71a98645bba4c739598f,VAN,CA,BC,Vancouver,V5Y 1M4,368 W 7TH AV,,49.2645412,-123.1124451,published_point,address_and_recorded_unit_candidate,5b2d71a98645bba4c739598f
+VAN:L:e4db81113e18e650b3308d13,VAN,CA,BC,Vancouver,V5R 5H7,2777 KINGSWAY,,49.2379202,-123.0477199,published_point,address_and_recorded_unit_candidate,e4db81113e18e650b3308d13
+VAN:L:65027bad299903b1b092c123,VAN,CA,BC,Vancouver,V6A 2K9,656 EVANS AV,,49.2719639,-123.0901723,published_point,address_and_recorded_unit_candidate,65027bad299903b1b092c123
+VAN:L:c0c20b9ca96f60e525bc1e25,VAN,CA,BC,Vancouver,V5L 4X7,1410 ODLUM DRIVE,,49.2719964,-123.0754439,published_point,address_and_recorded_unit_candidate,c0c20b9ca96f60e525bc1e25
+VAN:L:bbaf67257144b4eb55f13bf8,VAN,CA,BC,Vancouver,V5K 1Y8,2449 E HASTINGS ST,,49.2814181,-123.0555132,published_point,address_and_recorded_unit_candidate,bbaf67257144b4eb55f13bf8
+VAN:L:940bb3ddb5361b6e4268de6e,VAN,CA,BC,Vancouver,V6A 3R9,1033 VENABLES ST,,49.2770652,-123.0816371,published_point,address_and_recorded_unit_candidate,940bb3ddb5361b6e4268de6e
+VAN:L:2f38b2cb2ee9f243dd2caa71,VAN,CA,BC,Vancouver,V6A 1G5,355 POWELL ST,,49.2833767,-123.0963458,published_point,address_and_recorded_unit_candidate,2f38b2cb2ee9f243dd2caa71
+VAN:L:f48caf5272cae52187c1618e,VAN,CA,BC,Vancouver,V5T 1E8,54 E 4th Av,Unit 100,49.2670975,-123.103561,published_point,address_and_recorded_unit_candidate,f48caf5272cae52187c1618e
+VAN:L:9c2a6faaab9a997b778b8031,VAN,CA,BC,Vancouver,V5M 2A4,3436 Lougheed Hwy,,,,,address_and_recorded_unit_candidate,9c2a6faaab9a997b778b8031
+VAN:L:7e34d5b3534850b3bcecd609,VAN,CA,BC,Vancouver,V6P 6R9,9011 SHAUGHNESSY ST,,49.2029486,-123.1293854,published_point,address_and_recorded_unit_candidate,7e34d5b3534850b3bcecd609
+VAN:L:8d14fd4d166db47277741a56,VAN,CA,BC,Vancouver,V5M 4P1,2800 E 1st Av,Unit 217,49.2689404,-123.0456483,published_point,address_and_recorded_unit_candidate,8d14fd4d166db47277741a56
+VAN:L:15176d315c8d9362fbc2efa0,VAN,CA,BC,Vancouver,V5X 2X5,79 E KENT AV NORTH,,49.2074936,-123.1052926,published_point,address_and_recorded_unit_candidate,15176d315c8d9362fbc2efa0
+VAN:L:f79c6eba5977dcca967b7b57,VAN,CA,BC,Vancouver,V5X 4H8,8295 CROMPTON ST,,49.2092515,-123.0810409,published_point,address_and_recorded_unit_candidate,f79c6eba5977dcca967b7b57
+VAN:L:a2a8cc872d23f68f1ef8d246,VAN,CA,BC,Vancouver,V5L 3H8,642 CLARK DRIVE,,49.2787859,-123.0768168,published_point,address_and_recorded_unit_candidate,a2a8cc872d23f68f1ef8d246
+VAN:L:081ffc2253c9ca0188b31e11,VAN,CA,BC,Vancouver,V6A 1M2,771 E CORDOVA ST,,49.2823188,-123.0879523,published_point,address_and_recorded_unit_candidate,081ffc2253c9ca0188b31e11
+VAN:L:1372efe9b304805e63922eff,VAN,CA,BC,Vancouver,V5L 1H6,1725 POWELL ST,,49.2842943,-123.0693914,published_point,address_and_recorded_unit_candidate,1372efe9b304805e63922eff
+VAN:L:9b92931ead3711ae149b0b13,VAN,CA,BC,Vancouver,V5L 4H9,323 SEMLIN DRIVE,,49.2816988,-123.0639827,published_point,address_and_recorded_unit_candidate,9b92931ead3711ae149b0b13
+VAN:L:d85235eba83caa603541ca0b,VAN,CA,BC,Vancouver,V5L 3K9,1345 CLARK DRIVE,,49.2725054,-123.0779316,published_point,address_and_recorded_unit_candidate,d85235eba83caa603541ca0b
+VAN:L:ae50d65f6de177eeab2df85d,VAN,CA,BC,Vancouver,V5X 0B2,628 E KENT AV SOUTH,Unit 175,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,ae50d65f6de177eeab2df85d
+VAN:L:123c2e15691372d76eb1256c,VAN,CA,BC,Vancouver,V5T 1A1,88 E 1ST AV,,49.2699149,-123.1031178,published_point,address_and_recorded_unit_candidate,123c2e15691372d76eb1256c
+VAN:L:9cf6aca826144aee9d8a212f,VAN,CA,BC,Vancouver,V6P 6R4,9267 SHAUGHNESSY ST,Unit 100,49.2017903,-123.1266924,published_point,address_and_recorded_unit_candidate,9cf6aca826144aee9d8a212f
+VAN:L:d88371661b5971dc89376fed,VAN,CA,BC,Vancouver,V5X 0B1,618 E KENT AV SOUTH,Unit 104,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,d88371661b5971dc89376fed
+VAN:L:a630b4e8a597eebd98f84c5c,VAN,CA,BC,Vancouver,V6B 2T5,1020 MAINLAND ST,Unit B20,49.2760868,-123.1192872,published_point,address_and_recorded_unit_candidate,a630b4e8a597eebd98f84c5c
+VAN:L:ce4e243ad81a01e203a7ea94,VAN,CA,BC,Vancouver,V5T 1B3,97 E 2ND AV,,49.2695135,-123.1033144,published_point,address_and_recorded_unit_candidate,ce4e243ad81a01e203a7ea94
+VAN:L:e335918b6250496639e6694e,VAN,CA,BC,Vancouver,V5Y 1M8,25 W 8TH AV,,49.264027,-123.1055182,published_point,address_and_recorded_unit_candidate,e335918b6250496639e6694e
+VAN:L:04e8e64754908557a6c84764,VAN,CA,BC,Vancouver,V5X 4N6,350 E KENT AV SOUTH,Unit 104,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,04e8e64754908557a6c84764
+VAN:L:4b8dc7866953dc5f34c65177,VAN,CA,BC,Vancouver,V6P 6R9,9015 SHAUGHNESSY ST,,49.2029486,-123.1293854,published_point,address_and_recorded_unit_candidate,4b8dc7866953dc5f34c65177
+VAN:L:fdfbff94e1d9d2e1974d573f,VAN,CA,BC,Vancouver,V5X 0B2,628 E KENT AV SOUTH,Unit 159,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,fdfbff94e1d9d2e1974d573f
+VAN:L:407f481d649d372805cf5ff8,VAN,CA,BC,Vancouver,V5L 2G9,1518 VENABLES ST,,49.2764289,-123.0728117,published_point,address_and_recorded_unit_candidate,407f481d649d372805cf5ff8
+VAN:L:939f9ab1559d9f581576d470,VAN,CA,BC,Vancouver,V5T 1C3,64 E 3RD AV,,49.2679954,-123.1032564,published_point,address_and_recorded_unit_candidate,939f9ab1559d9f581576d470
+VAN:L:023ccba8a07e4588eb6b75a9,VAN,CA,BC,Vancouver,V5T 0C9,1863 ONTARIO ST,,49.2686196,-123.1049378,published_point,address_and_recorded_unit_candidate,023ccba8a07e4588eb6b75a9
+VAN:L:6810687694e3cfa67fe795f4,VAN,CA,BC,Vancouver,V6A 4K5,970 GEORGE ST,,49.2761392,-123.0796638,published_point,address_and_recorded_unit_candidate,6810687694e3cfa67fe795f4
+VAN:L:51eb01c570d20c85d3a0b3fc,VAN,CA,BC,Vancouver,V6A 1S4,1205 E HASTINGS ST,,49.2816387,-123.0788447,published_point,address_and_recorded_unit_candidate,51eb01c570d20c85d3a0b3fc
+VAN:L:43c697419e617b6101f28f91,VAN,CA,BC,Vancouver,V5X 3H1,6549 MAIN ST,,49.2253097,-123.1020602,published_point,address_and_recorded_unit_candidate,43c697419e617b6101f28f91
+VAN:L:fcef46dae5781e505a3defc3,VAN,CA,BC,Vancouver,V6B 2N7,536 CAMBIE STREET,,,,,address_and_recorded_unit_candidate,fcef46dae5781e505a3defc3
+VAN:L:091922c89ae4eeba16a991bf,VAN,CA,BC,Vancouver,V6J 1K4,1780 W 3RD AV,,49.2686257,-123.1450873,published_point,address_and_recorded_unit_candidate,091922c89ae4eeba16a991bf
+VAN:L:9bac79b60d63b488a4a41f75,VAN,CA,BC,Vancouver,V6A 3K8,266 RAYMUR AV,,49.2822011,-123.0817825,published_point,address_and_recorded_unit_candidate,9bac79b60d63b488a4a41f75
+VAN:L:e61e3dcddbd1354a50f80822,VAN,CA,BC,Vancouver,V6A 2P8,419 INDUSTRIAL AV,,49.2699871,-123.0958803,published_point,address_and_recorded_unit_candidate,e61e3dcddbd1354a50f80822
+VAN:L:6635cabef645bebbb850b4cd,VAN,CA,BC,Vancouver,V6A 2P8,401 INDUSTRIAL AV,,49.2699871,-123.0958803,published_point,address_and_recorded_unit_candidate,6635cabef645bebbb850b4cd
+VAN:L:e08bb2679273f765d2aed966,VAN,CA,BC,Vancouver,V6G 3L1,1616 BAYSHORE DRIVE,Unit 2501,49.2915031,-123.1301345,published_point,address_and_recorded_unit_candidate,e08bb2679273f765d2aed966
+VAN:L:6229ad03c622ae68ad9e9cd4,VAN,CA,BC,Vancouver,V6A 1X3,139 KEEFER STREET,Unit 110,,,,address_and_recorded_unit_candidate,6229ad03c622ae68ad9e9cd4
+VAN:L:5f41d148bea2c7ba024317cd,VAN,CA,BC,Vancouver,V6A 1W5,1114 E PENDER ST,,49.2798157,-123.0807941,published_point,address_and_recorded_unit_candidate,5f41d148bea2c7ba024317cd
+VAN:L:e973ab89e98cbb45b5bf7ba9,VAN,CA,BC,Vancouver,V5X 3E5,8360 ONTARIO ST,Unit 109,49.2082142,-123.1056289,published_point,address_and_recorded_unit_candidate,e973ab89e98cbb45b5bf7ba9
+VAN:L:715420d0bb1f5fcba504d193,VAN,CA,BC,Vancouver,V5N 0E5,2269 KINGSWAY,,49.2427204,-123.0592627,published_point,address_and_recorded_unit_candidate,715420d0bb1f5fcba504d193
+VAN:L:590d0b8239814f4e81802eee,VAN,CA,BC,Vancouver,V6B 1G4,43 W HASTINGS ST,Unit 101,49.2820242,-123.1060137,published_point,address_and_recorded_unit_candidate,590d0b8239814f4e81802eee
+VAN:L:75f8d821aba146bed9fa3e13,VAN,CA,BC,Vancouver,V5L 1M5,1820 PANDORA ST,Unit 200,49.2827964,-123.0676072,published_point,address_and_recorded_unit_candidate,75f8d821aba146bed9fa3e13
+VAN:L:80dd9db50661730564ed8bdc,VAN,CA,BC,Vancouver,V5L 1Z1,1305 FRANCES ST,Unit 103,49.2799757,-123.0764256,published_point,address_and_recorded_unit_candidate,80dd9db50661730564ed8bdc
+VAN:L:279021b2fd51a8db81f50dcc,VAN,CA,BC,Vancouver,V5L 1P5,1695 FRANKLIN ST,,49.2824465,-123.0709943,published_point,address_and_recorded_unit_candidate,279021b2fd51a8db81f50dcc
+VAN:L:48318fb90a17af0554efd4bd,VAN,CA,BC,Vancouver,V6N 1G8,628 E KENT AV SOUTH,Unit 174,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,48318fb90a17af0554efd4bd
+VAN:L:129c7e200533cd719eab0254,VAN,CA,BC,Vancouver,V5Y 1G1,250 W 3RD AV,,49.2681274,-123.1098783,published_point,address_and_recorded_unit_candidate,129c7e200533cd719eab0254
+VAN:L:6181097219306432df45ddf6,VAN,CA,BC,Vancouver,V6A 3M8,1245 GLEN DRIVE,Unit 120,49.2735244,-123.0818564,published_point,address_and_recorded_unit_candidate,6181097219306432df45ddf6
+VAN:L:6fd3ce9fc0a8909788b4e81f,VAN,CA,BC,Vancouver,V5X 4J1,8383 CROMPTON ST,,49.2078943,-123.0813241,published_point,address_and_recorded_unit_candidate,6fd3ce9fc0a8909788b4e81f
+VAN:L:0026bfc876eae7bab9df40aa,VAN,CA,BC,Vancouver,V5X 3S7,8354 ST. GEORGE ST,,49.208777,-123.0936251,published_point,address_and_recorded_unit_candidate,0026bfc876eae7bab9df40aa
+VAN:L:a0fed9e77ecf2d895f0e382a,VAN,CA,BC,Vancouver,V5L 3K6,1215 CLARK DRIVE,,49.2737948,-123.0778854,published_point,address_and_recorded_unit_candidate,a0fed9e77ecf2d895f0e382a
+VAN:L:51952c28275a2b03641fbc18,VAN,CA,BC,Vancouver,V4B 3A1,1205 E HASTINGS STREET,,,,,address_and_recorded_unit_candidate,51952c28275a2b03641fbc18
+VAN:L:ecffbb687fef4505aadb7958,VAN,CA,BC,Vancouver,V5Y 1G4,159 W 4TH AV,,49.267705,-123.1085472,published_point,address_and_recorded_unit_candidate,ecffbb687fef4505aadb7958
+VAN:L:6a93b929078695b509abbff7,VAN,CA,BC,Vancouver,V6A 1M8,1007 E CORDOVA ST,,49.2822011,-123.0817825,published_point,address_and_recorded_unit_candidate,6a93b929078695b509abbff7
+VAN:L:267e8b4ac922d5a93a22c113,VAN,CA,BC,Vancouver,V5X 4N6,358 E KENT AV SOUTH,Unit 105,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,267e8b4ac922d5a93a22c113
+VAN:L:3ac30fc351715e5023417038,VAN,CA,BC,Vancouver,V5L 5C3,1507 POWELL ST,,49.2836368,-123.0736157,published_point,address_and_recorded_unit_candidate,3ac30fc351715e5023417038
+VAN:L:b4f4992a627ac1e6c8c4af7d,VAN,CA,BC,Vancouver,V5Y 1L9,223 W 7th Av,,49.26502,-123.1103391,published_point,address_and_recorded_unit_candidate,b4f4992a627ac1e6c8c4af7d
+VAN:L:4d6153552d736cc83030c6e1,VAN,CA,BC,Vancouver,V5X 3A2,8262 MANITOBA ST,,49.2099312,-123.1095631,published_point,address_and_recorded_unit_candidate,4d6153552d736cc83030c6e1
+VAN:L:fb042e6b0c3fde91a743ed44,VAN,CA,BC,Vancouver,V6K 3E6,1631 YEW ST,,49.2711374,-123.1554354,published_point,address_and_recorded_unit_candidate,fb042e6b0c3fde91a743ed44
+VAN:L:89aa5367d47fffa73c43a1cb,VAN,CA,BC,Vancouver,V5P 4Y7,1589 E KENT AV NORTH,,49.2097912,-123.0747379,published_point,address_and_recorded_unit_candidate,89aa5367d47fffa73c43a1cb
+VAN:L:0a9f644b4a3453318a845ad1,VAN,CA,BC,Vancouver,V5P 2S7,1670 E KENT AV SOUTH,,49.2085061,-123.0719357,published_point,address_and_recorded_unit_candidate,0a9f644b4a3453318a845ad1
+VAN:L:985c6a35cca84948f7bed66e,VAN,CA,BC,Vancouver,V6A 0B3,301 E WATERFRONT ROAD,,49.2858545,-123.0970597,published_point,address_and_recorded_unit_candidate,985c6a35cca84948f7bed66e
+VAN:L:56c5e55bc50be92b8286e709,VAN,CA,BC,Vancouver,V5Y 1N2,156 W 8TH AV,,49.2635949,-123.1087202,published_point,address_and_recorded_unit_candidate,56c5e55bc50be92b8286e709
+VAN:L:230ae99b4f75ae5927f85965,VAN,CA,BC,Vancouver,V5L 1R2,1944 FRANKLIN ST,,49.2818506,-123.0644243,published_point,address_and_recorded_unit_candidate,230ae99b4f75ae5927f85965
+VAN:L:33dd25023c48e3eedd495273,VAN,CA,BC,Vancouver,V6A 1H5,729 POWELL ST,,49.2832441,-123.0884353,published_point,address_and_recorded_unit_candidate,33dd25023c48e3eedd495273
+VAN:L:4bfb5b8a7a3eb05118748f1b,VAN,CA,BC,Vancouver,V5L 1V9,1529 E PENDER ST,,49.2805773,-123.0734323,published_point,address_and_recorded_unit_candidate,4bfb5b8a7a3eb05118748f1b
+VAN:L:29604a21d373bd34b5bf21b0,VAN,CA,BC,Vancouver,V5W 2Z6,5991 FRASER ST,,49.2302674,-123.0910085,published_point,address_and_recorded_unit_candidate,29604a21d373bd34b5bf21b0
+VAN:L:2dc9bd2372cb34649da3b887,VAN,CA,BC,Vancouver,V6A 3Y6,1988 VERNON DRIVE,,49.2680228,-123.0780253,published_point,address_and_recorded_unit_candidate,2dc9bd2372cb34649da3b887
+VAN:L:66dae93a5836271c659aa813,VAN,CA,BC,Vancouver,V6P 6R4,9265 SHAUGHNESSY ST,,49.2017903,-123.1266924,published_point,address_and_recorded_unit_candidate,66dae93a5836271c659aa813
+VAN:L:8e80ccd962945362338802b9,VAN,CA,BC,Vancouver,V5L 2H1,1675 VENABLES ST,,49.2769353,-123.0710762,published_point,address_and_recorded_unit_candidate,8e80ccd962945362338802b9
+VAN:L:7248c459293928b194ce39b9,VAN,CA,BC,Vancouver,V5X 2X7,418 E KENT AV SOUTH,Unit 119,49.2064396,-123.0981087,published_point,address_and_recorded_unit_candidate,7248c459293928b194ce39b9
+VAN:L:c882bb7214853960714dcd11,VAN,CA,BC,Vancouver,V6G 3E2,8901 STANLEY PARK DRIVE,,49.2980555,-123.1267704,published_point,address_and_recorded_unit_candidate,c882bb7214853960714dcd11
+VAN:L:f8b8b621592819523194444e,VAN,CA,BC,Vancouver,V5L 2G1,1461 VENABLES ST,,49.2769818,-123.0750268,published_point,address_and_recorded_unit_candidate,f8b8b621592819523194444e
+VAN:L:296989bbb4c21572bb63a53a,VAN,CA,BC,Vancouver,V5K 4Y3,1315 KOOTENAY ST,,49.2728286,-123.028333,published_point,address_and_recorded_unit_candidate,296989bbb4c21572bb63a53a
+VAN:L:e25c1ae8e06695e3c5fe7a82,VAN,CA,BC,Vancouver,V6P 3V9,8811 LAUREL ST,Unit 101,49.2048844,-123.1258506,published_point,address_and_recorded_unit_candidate,e25c1ae8e06695e3c5fe7a82
+VAN:L:ae12b99f0b0d7ea6a3f6a6d0,VAN,CA,BC,Vancouver,V6A 1P4,388 E HASTINGS ST,,49.2809629,-123.0957957,published_point,address_and_recorded_unit_candidate,ae12b99f0b0d7ea6a3f6a6d0
+VAN:L:b67b7355be968d04b16de81a,VAN,CA,BC,Vancouver,V5X 3M3,8425 MAIN ST,,49.2082475,-123.1036384,published_point,address_and_recorded_unit_candidate,b67b7355be968d04b16de81a
+VAN:L:19c4175d3939da4ee6821d3d,VAN,CA,BC,Vancouver,V5T 2Z3,1829 QUEBEC ST,,49.2689023,-123.1029704,published_point,address_and_recorded_unit_candidate,19c4175d3939da4ee6821d3d
+VAN:L:45e1889acbaca54e0e616b08,VAN,CA,BC,Vancouver,V6P 4A9,8335 OAK ST,,49.2104945,-123.130587,published_point,address_and_recorded_unit_candidate,45e1889acbaca54e0e616b08
+VAN:L:a4a51692b3c094f2b8c3c972,VAN,CA,BC,Vancouver,V6J 1Z2,1978 W BROADWAY,,49.2634654,-123.1499611,published_point,address_and_recorded_unit_candidate,a4a51692b3c094f2b8c3c972
+VAN:L:33534ce1dd5cf7434a797fdf,VAN,CA,BC,Vancouver,V5L 5C3,1507 POWELL STREET,Unit 110,,,,address_and_recorded_unit_candidate,33534ce1dd5cf7434a797fdf
+VAN:L:d4bfbf514fb381f0b5484f81,VAN,CA,BC,Vancouver,V5L 3K8,1428 VERNON DRIVE,,49.2720917,-123.0779041,published_point,address_and_recorded_unit_candidate,d4bfbf514fb381f0b5484f81
+VAN:L:b72a954edecd993fdc3b4ce3,VAN,CA,BC,Vancouver,V5P 3W6,5728 VICTORIA DRIVE,,49.2323816,-123.0651557,published_point,address_and_recorded_unit_candidate,b72a954edecd993fdc3b4ce3
+VAN:L:1fcda637d4f9c13b1982c0c0,VAN,CA,BC,Vancouver,V6J 1N5,1605 W 5TH AV,,49.2673589,-123.1412788,published_point,address_and_recorded_unit_candidate,1fcda637d4f9c13b1982c0c0
+VAN:L:0fbd0e9890170bbc73613fb6,VAN,CA,BC,Vancouver,V5X 3A2,8188 MANITOBA ST,Unit 324,49.2110449,-123.1090179,published_point,address_and_recorded_unit_candidate,0fbd0e9890170bbc73613fb6
+VAN:L:3fa4cd02b1d87cd6609121b1,VAN,CA,BC,Vancouver,V5L 1H6,1737 POWELL ST,,49.2842943,-123.0693914,published_point,address_and_recorded_unit_candidate,3fa4cd02b1d87cd6609121b1
+VAN:L:4534bd56c8f5bdfb687c27b9,VAN,CA,BC,Vancouver,V6H 3J6,2975 GRANVILLE ST,,49.2591801,-123.1391536,published_point,address_and_recorded_unit_candidate,4534bd56c8f5bdfb687c27b9
+VAN:L:b0bce4f01a9f0aff840405a8,VAN,CA,BC,Vancouver,V5T 1A6,290 E 1ST AV,100,49.2684005,-123.0979555,published_point,address_and_recorded_unit_candidate,b0bce4f01a9f0aff840405a8
+VAN:L:0edcaf5e05d1e7150d004305,VAN,CA,BC,Vancouver,V5X 4V9,1083 E KENT AV NORTH,Unit 116,49.2093087,-123.0852986,published_point,address_and_recorded_unit_candidate,0edcaf5e05d1e7150d004305
+VAN:L:25fca15a8ad2dc1486ffae18,VAN,CA,BC,Vancouver,V6P 3S8,8828 HEATHER ST,Unit 102,49.2059633,-123.1225485,published_point,address_and_recorded_unit_candidate,25fca15a8ad2dc1486ffae18
+VAN:L:c9b9566479199967b322bbad,VAN,CA,BC,Vancouver,V5T 1A6,252 E 1ST AV,Unit 100,49.2689394,-123.0988765,published_point,address_and_recorded_unit_candidate,c9b9566479199967b322bbad
+VAN:L:57baf23efa5504c5c1d9f6ed,VAN,CA,BC,Vancouver,V5V 4G3,4384 FRASER ST,,49.2456393,-123.0898416,published_point,address_and_recorded_unit_candidate,57baf23efa5504c5c1d9f6ed
+VAN:L:da06585def7be0e143d8ab8b,VAN,CA,BC,Vancouver,V6B 1Z3,410 W GEORGIA ST,Unit 120,49.2805116,-123.1158816,published_point,address_and_recorded_unit_candidate,da06585def7be0e143d8ab8b
+VAN:L:90de91aef4c7b3bbec6e0df6,VAN,CA,BC,Vancouver,V5T 1E9,45 E 4TH AV,,49.2675828,-123.1035616,published_point,address_and_recorded_unit_candidate,90de91aef4c7b3bbec6e0df6
+VAN:L:436d4a19d7a9bd0d2e220d69,VAN,CA,BC,Vancouver,V5X 4N6,366 E KENT AV SOUTH,Unit 101,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,436d4a19d7a9bd0d2e220d69
+VAN:L:710d45acff7ff2aee64c7918,VAN,CA,BC,Vancouver,V5X 3X6,8246 FRASER ST,,49.2097369,-123.0902708,published_point,address_and_recorded_unit_candidate,710d45acff7ff2aee64c7918
+VAN:L:4377cd61e295b5b3bade84af,VAN,CA,BC,Vancouver,V5X 0B2,628 E KENT AV SOUTH,Unit 156,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,4377cd61e295b5b3bade84af
+VAN:L:ca8641315e2aecb95a36a564,VAN,CA,BC,Vancouver,V5V 4E8,4160 FRASER STREET,,,,,address_and_recorded_unit_candidate,ca8641315e2aecb95a36a564
+VAN:L:9b4a043a1883beea355f53b1,VAN,CA,BC,Vancouver,V5Y 1J4,222 W 5TH AV,,49.2663089,-123.1099675,published_point,address_and_recorded_unit_candidate,9b4a043a1883beea355f53b1
+VAN:L:5ba31a03f60337908bd8a1de,VAN,CA,BC,Vancouver,V5T 3E5,2525 MAIN ST,,49.2623553,-123.101422,published_point,address_and_recorded_unit_candidate,5ba31a03f60337908bd8a1de
+VAN:L:1f355d5f4484519ea4b67611,VAN,CA,BC,Vancouver,V6A 2M9,845 TERMINAL AV,,49.2708344,-123.0861029,published_point,address_and_recorded_unit_candidate,1f355d5f4484519ea4b67611
+VAN:L:d3876e7da6bc1cb9f176a2b1,VAN,CA,BC,Vancouver,V5T 1G8,18 E 5TH AV,,49.2662134,-123.1043054,published_point,address_and_recorded_unit_candidate,d3876e7da6bc1cb9f176a2b1
+VAN:L:dcc23d47ee6a7425f071c84e,VAN,CA,BC,Vancouver,V6A 1Z5,1222 FRANCES ST,,49.2792345,-123.078588,published_point,address_and_recorded_unit_candidate,dcc23d47ee6a7425f071c84e
+VAN:L:1531d93c5666048f61c17fc1,VAN,CA,BC,Vancouver,V5L 1Z1,1249 ADANAC ST,,49.2779385,-123.0783549,published_point,address_and_recorded_unit_candidate,1531d93c5666048f61c17fc1
+VAN:L:a21614258eaff5da8993f7ee,VAN,CA,BC,Vancouver,V6H 4E5,1833 ANDERSON ST,Unit 103,49.2695268,-123.1389597,published_point,address_and_recorded_unit_candidate,a21614258eaff5da8993f7ee
+VAN:L:248dbb7f6187c58363bafa2a,VAN,CA,BC,Vancouver,V5X 4P3,8385 ST. GEORGE ST,Unit 12,49.2085855,-123.0945552,published_point,address_and_recorded_unit_candidate,248dbb7f6187c58363bafa2a
+VAN:L:61e7320ae92f6c34ce7bde12,VAN,CA,BC,Vancouver,V6P 6Z7,1568 W 75TH AV,Unit 109,49.2042501,-123.1438173,published_point,address_and_recorded_unit_candidate,61e7320ae92f6c34ce7bde12
+VAN:L:2c87cbf57e917a0904a1562d,VAN,CA,BC,Vancouver,V6P 3V9,8855 LAUREL ST,Unit 110,49.2048844,-123.1258506,published_point,address_and_recorded_unit_candidate,2c87cbf57e917a0904a1562d
+VAN:L:39753547e8c13622c546ed8e,VAN,CA,BC,Vancouver,V5T 1B1,78 E 2ND AV,,49.2689023,-123.1029704,published_point,address_and_recorded_unit_candidate,39753547e8c13622c546ed8e
+VAN:L:e4033ebfc20b4867bb8d53c1,VAN,CA,BC,Vancouver,V5T 3C5,2148 MAIN ST,,49.2657605,-123.1003713,published_point,address_and_recorded_unit_candidate,e4033ebfc20b4867bb8d53c1
+VAN:L:7dfe830e90e1eff7508718a5,VAN,CA,BC,Vancouver,V6A 3M8,1245 GLEN DRIVE,,49.2735244,-123.0818564,published_point,address_and_recorded_unit_candidate,7dfe830e90e1eff7508718a5
+VAN:L:c85d7bb1c0e95291bb1d5ad2,VAN,CA,BC,Vancouver,V5X 0K5,8370 ONTARIO ST,Unit 123,49.2082142,-123.1056289,published_point,address_and_recorded_unit_candidate,c85d7bb1c0e95291bb1d5ad2
+VAN:L:c25dd5a085eab85ca2db340e,VAN,CA,BC,Vancouver,V5X 2X5,125 E KENT AV NORTH,,49.2073341,-123.10373,published_point,address_and_recorded_unit_candidate,c25dd5a085eab85ca2db340e
+VAN:L:a675ade7178fc82a28ca1776,VAN,CA,BC,Vancouver,V6A 1M8,1085 E Cordova St,,49.2821968,-123.081511,published_point,address_and_recorded_unit_candidate,a675ade7178fc82a28ca1776
+VAN:L:476b88c29bf4490cb629e6f8,VAN,CA,BC,Vancouver,V6J 1C6,1883 CORNWALL AV,,49.2727484,-123.1474013,published_point,address_and_recorded_unit_candidate,476b88c29bf4490cb629e6f8
+VAN:L:17fb69b608d8ed4af7ed22f7,VAN,CA,BC,Vancouver,V6A 1J6,1102 Franklin St,,49.2820721,-123.0810157,published_point,address_and_recorded_unit_candidate,17fb69b608d8ed4af7ed22f7
+VAN:L:468849dbd202d68018c0acd6,VAN,CA,BC,Vancouver,V5X 2R5,268 Sw Marine Drive,,49.2108098,-123.1119248,published_point,address_and_recorded_unit_candidate,468849dbd202d68018c0acd6
+VAN:L:da00693a2d0ce8cf3bdcbeac,VAN,CA,BC,Vancouver,V5T 1C7,143 E 3RD AV,,49.2684936,-123.1016984,published_point,address_and_recorded_unit_candidate,da00693a2d0ce8cf3bdcbeac
+VAN:L:bd907ef3ccfb7b71c6253a16,VAN,CA,BC,Vancouver,V5Y 1M8,15 W 8TH AV,,49.2640227,-123.1053149,published_point,address_and_recorded_unit_candidate,bd907ef3ccfb7b71c6253a16
+VAN:L:f88bf5a749c2f589e6cd3756,VAN,CA,BC,Vancouver,V5L 2C4,1351 ADANAC ST,,49.2778922,-123.076003,published_point,address_and_recorded_unit_candidate,f88bf5a749c2f589e6cd3756
+VAN:L:35dc9516ec0524c9a036a799,VAN,CA,BC,Vancouver,V6P 6R5,9211 SHAUGHNESSY ST,,49.2017903,-123.1266924,published_point,address_and_recorded_unit_candidate,35dc9516ec0524c9a036a799
+VAN:L:60a45cbda45496c7f859fabb,VAN,CA,BC,Vancouver,V5T 2W6,1830 ONTARIO ST,,49.2686266,-123.1044202,published_point,address_and_recorded_unit_candidate,60a45cbda45496c7f859fabb
+VAN:L:712351ce0edcffe0e0d3772a,VAN,CA,BC,Vancouver,V5T 1G7,5 E 5TH AV,,49.2667219,-123.1044551,published_point,address_and_recorded_unit_candidate,712351ce0edcffe0e0d3772a
+VAN:L:9e11c5d4ef24620dceff2080,VAN,CA,BC,Vancouver,V5X 4N6,350 E KENT AV SOUTH,Unit 106,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,9e11c5d4ef24620dceff2080
+VAN:L:a21d8a0b15dbc43d24d581bc,VAN,CA,BC,Vancouver,V5L 1P4,1672 FRANKLIN ST,,49.2819357,-123.0709768,published_point,address_and_recorded_unit_candidate,a21d8a0b15dbc43d24d581bc
+VAN:L:134b9ddda87ebd5461558ac0,VAN,CA,BC,Vancouver,V5L 3K8,1334 CLARK DRIVE,,49.2727337,-123.076935,published_point,address_and_recorded_unit_candidate,134b9ddda87ebd5461558ac0
+VAN:L:94eb4de0d5a06c5fc75eff11,VAN,CA,BC,Vancouver,V6J 1K2,1614 W 3RD AV,,49.2685558,-123.1412346,published_point,address_and_recorded_unit_candidate,94eb4de0d5a06c5fc75eff11
+VAN:L:0bd79c07a1f71315f34461ba,VAN,CA,BC,Vancouver,V5Y 1K3,117 W 6TH AV,,49.2658819,-123.1073179,published_point,address_and_recorded_unit_candidate,0bd79c07a1f71315f34461ba
+VAN:L:3fcd8be2997eb002e98d4849,VAN,CA,BC,Vancouver,V6J 1G5,1876 W 1ST AV,,49.2704299,-123.1473855,published_point,address_and_recorded_unit_candidate,3fcd8be2997eb002e98d4849
+VAN:L:f335adfd066a068005198c96,VAN,CA,BC,Vancouver,V6A 1R9,901 E HASTINGS ST,,49.281349,-123.0846114,published_point,address_and_recorded_unit_candidate,f335adfd066a068005198c96
+VAN:L:461867752bd57aa6108d729a,VAN,CA,BC,Vancouver,V6B 2S2,1128 HAMILTON ST,,49.2753266,-123.1215132,published_point,address_and_recorded_unit_candidate,461867752bd57aa6108d729a
+VAN:L:b3b3ff0dbdcd2de5e493ddb3,VAN,CA,BC,Vancouver,V6H 4B7,1245 CARTWRIGHT ST,,49.2698443,-123.1327119,published_point,address_and_recorded_unit_candidate,b3b3ff0dbdcd2de5e493ddb3
+VAN:L:3c15fbfa5b94cfeb3fe81b13,VAN,CA,BC,Vancouver,V6H 3S6,1494 OLD BRIDGE ST,Unit 1,49.2702457,-123.134679,published_point,address_and_recorded_unit_candidate,3c15fbfa5b94cfeb3fe81b13
+VAN:L:441b77efb94cb476f0b85ae6,VAN,CA,BC,Vancouver,V5L 1G8,1359 POWELL ST,,49.2834676,-123.0752651,published_point,address_and_recorded_unit_candidate,441b77efb94cb476f0b85ae6
+VAN:L:5dc86795f54cb5e6b29592d9,VAN,CA,BC,Vancouver,V5M 4X3,2955 VIRTUAL WAY,Unit 110,49.2606031,-123.0424248,published_point,address_and_recorded_unit_candidate,5dc86795f54cb5e6b29592d9
+VAN:L:f50a948e4920df15b58cf7e6,VAN,CA,BC,Vancouver,V6A 1G7,461 POWELL ST,,49.2833336,-123.0939711,published_point,address_and_recorded_unit_candidate,f50a948e4920df15b58cf7e6
+VAN:L:1991c1571456d3cd6f7eb031,VAN,CA,BC,Vancouver,V6J 1K4,1780 W 3RD AVENUE,,,,,address_and_recorded_unit_candidate,1991c1571456d3cd6f7eb031
+VAN:L:9fae6fc84b60afd0b5879bf7,VAN,CA,BC,Vancouver,V6P 6R9,9079 SHAUGHNESSY ST,Unit 6,49.2028982,-123.1277698,published_point,address_and_recorded_unit_candidate,9fae6fc84b60afd0b5879bf7
+VAN:L:b6d8d25d92589daad15e2ee4,VAN,CA,BC,Vancouver,V5L 4C7,310 VICTORIA DRIVE,,49.2818562,-123.0652002,published_point,address_and_recorded_unit_candidate,b6d8d25d92589daad15e2ee4
+VAN:L:50e8f19ec880ef4b4e36c065,VAN,CA,BC,Vancouver,V6A 1S3,1149 E HASTINGS ST,,49.2812542,-123.0800348,published_point,address_and_recorded_unit_candidate,50e8f19ec880ef4b4e36c065
+VAN:L:1b55c0d234068d034961b5b8,VAN,CA,BC,Vancouver,V6H 3Y5,1441 CARTWRIGHT ST,,49.270778,-123.135642,published_point,address_and_recorded_unit_candidate,1b55c0d234068d034961b5b8
+VAN:L:4ff1eedc284b0c34b80a1a1d,VAN,CA,BC,Vancouver,V5L 1L8,1795 PANDORA ST,,49.2833544,-123.0685286,published_point,address_and_recorded_unit_candidate,4ff1eedc284b0c34b80a1a1d
+VAN:L:1150197e8cbb04c9dcd04258,VAN,CA,BC,Vancouver,V6A 1H9,950 POWELL ST,Unit 103 + 104,49.2823363,-123.0836475,published_point,address_and_recorded_unit_candidate,1150197e8cbb04c9dcd04258
+VAN:L:5aedd8f6d6fff6d6d16e5ba5,VAN,CA,BC,Vancouver,V6P 3S8,8828 HEATHER ST,Unit 107,49.2059633,-123.1225485,published_point,address_and_recorded_unit_candidate,5aedd8f6d6fff6d6d16e5ba5
+VAN:L:161d7333d8dbce41b9a752c6,VAN,CA,BC,Vancouver,V5X 3Y1,8475 FRASER ST,,49.2074953,-123.0919373,published_point,address_and_recorded_unit_candidate,161d7333d8dbce41b9a752c6
+VAN:L:0901508c2e53236d49db4911,VAN,CA,BC,Vancouver,V6P 6R9,9003 SHAUGHNESSY ST,,49.2029486,-123.1293854,published_point,address_and_recorded_unit_candidate,0901508c2e53236d49db4911
+VAN:L:73ae47af6c3f8aa52fe1ec16,VAN,CA,BC,Vancouver,V6A 1M3,780 E CORDOVA ST,,49.2818014,-123.087695,published_point,address_and_recorded_unit_candidate,73ae47af6c3f8aa52fe1ec16
+VAN:L:5e574249ddb6dc74e2bb8e01,VAN,CA,BC,Vancouver,V6A 1K1,1216 FRANKLIN ST,,49.2820289,-123.0787901,published_point,address_and_recorded_unit_candidate,5e574249ddb6dc74e2bb8e01
+VAN:L:76a774dffaaa903f1565ee80,VAN,CA,BC,Vancouver,V5T 0B9,261 E 7TH AV,,49.2648107,-123.0992963,published_point,address_and_recorded_unit_candidate,76a774dffaaa903f1565ee80
+VAN:L:a4d9cf2152edac6d03b86bc5,VAN,CA,BC,Vancouver,V5X 4N6,342 E KENT AV SOUTH,Unit 101,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,a4d9cf2152edac6d03b86bc5
+VAN:L:546d9c3e3d25d3de1ae2b8c0,VAN,CA,BC,Vancouver,V6P 6R4,9253 SHAUGHNESSY ST,,49.2017903,-123.1266924,published_point,address_and_recorded_unit_candidate,546d9c3e3d25d3de1ae2b8c0
+VAN:L:5b46a4e727b0d9dda877335d,VAN,CA,BC,Vancouver,V6P 3V9,8811 LAUREL ST,,49.2048844,-123.1258506,published_point,address_and_recorded_unit_candidate,5b46a4e727b0d9dda877335d
+VAN:L:a4696e417962fe3fe0aeaa71,VAN,CA,BC,Vancouver,V5Y 1H9,127 W 5TH AVENUE,,,,,address_and_recorded_unit_candidate,a4696e417962fe3fe0aeaa71
+VAN:L:8f100cfb5f7d54308bf26697,VAN,CA,BC,Vancouver,V5Y 3X2,350 W 8TH AV,Unit 110 & 120,49.2636309,-123.1120265,published_point,address_and_recorded_unit_candidate,8f100cfb5f7d54308bf26697
+VAN:L:6b199d2eb5039e4ba101bfed,VAN,CA,BC,Vancouver,V6A 1H9,950 POWELL ST,Unit 105,49.2823363,-123.0836475,published_point,address_and_recorded_unit_candidate,6b199d2eb5039e4ba101bfed
+VAN:L:9827d8d97174004275a452a7,VAN,CA,BC,Vancouver,V5K 5J7,3333 NEW BRIGHTON ROAD,,49.2894471,-123.032984,published_point,address_and_recorded_unit_candidate,9827d8d97174004275a452a7
+VAN:L:ee477f4dddc59a0d347ada6b,VAN,CA,BC,Vancouver,V5L 1J3,1990 POWELL ST,,49.2845374,-123.0638167,published_point,address_and_recorded_unit_candidate,ee477f4dddc59a0d347ada6b
+VAN:L:aef7d80610f91663ff2ed6b1,VAN,CA,BC,Vancouver,V5N 4E9,3596 COMMERCIAL ST,,49.2524508,-123.0676455,published_point,address_and_recorded_unit_candidate,aef7d80610f91663ff2ed6b1
+VAN:L:b77b41f731056e4b2263a319,VAN,CA,BC,Vancouver,V5L 1P3,1591 FRANKLIN ST,,49.2824922,-123.0729627,published_point,address_and_recorded_unit_candidate,b77b41f731056e4b2263a319
+VAN:L:075ab37ca48f534f0e0ef312,VAN,CA,BC,Vancouver,V5X 0A8,628 E KENT AV SOUTH,Unit 164,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,075ab37ca48f534f0e0ef312
+VAN:L:5bbf7dfb70a51242734fba05,VAN,CA,BC,Vancouver,V6A 1T1,18 E PENDER ST,,49.2797561,-123.1032823,published_point,address_and_recorded_unit_candidate,5bbf7dfb70a51242734fba05
+VAN:L:e7a545ea3085a138a22be3a4,VAN,CA,BC,Vancouver,V6H 3J6,2977 GRANVILLE ST,,49.2591801,-123.1391536,published_point,address_and_recorded_unit_candidate,e7a545ea3085a138a22be3a4
+VAN:L:97ae64a5c53bf3e8ea368b13,VAN,CA,BC,Vancouver,V5L 1G8,1357 POWELL ST,,49.2834676,-123.0752651,published_point,address_and_recorded_unit_candidate,97ae64a5c53bf3e8ea368b13
+VAN:L:dd2a7b5b50cb511bc19a96f1,VAN,CA,BC,Vancouver,V5M 4V8,2323 BOUNDARY ROAD,Unit 122,49.2635274,-123.024625,published_point,address_and_recorded_unit_candidate,dd2a7b5b50cb511bc19a96f1
+VAN:L:02206ec51c992a325bd4c9ce,VAN,CA,BC,Vancouver,V6H 3R8,1244 CARTWRIGHT ST,Unit 4,49.2690436,-123.1323266,published_point,address_and_recorded_unit_candidate,02206ec51c992a325bd4c9ce
+VAN:L:ec59f7940b3dd0698c64f933,VAN,CA,BC,Vancouver,V6A 4A3,1020 E CORDOVA ST,,49.2817013,-123.0820953,published_point,address_and_recorded_unit_candidate,ec59f7940b3dd0698c64f933
+VAN:L:441cf4e6090e44d82eee59d8,VAN,CA,BC,Vancouver,V6A 2Z7,630 GORE AV,Unit 31,49.2784953,-123.0953008,published_point,address_and_recorded_unit_candidate,441cf4e6090e44d82eee59d8
+VAN:L:50ac619440f67f1279932f78,VAN,CA,BC,Vancouver,V6P 6A6,8495 ONTARIO STREET,Unit 307,,,,address_and_recorded_unit_candidate,50ac619440f67f1279932f78
+VAN:L:d70493cbe5559cdefc505873,VAN,CA,BC,Vancouver,V5Y 3X2,338 W 8TH AV,Unit 104,49.2636373,-123.1116952,published_point,address_and_recorded_unit_candidate,d70493cbe5559cdefc505873
+VAN:L:5dcf32dc73f68ca1a8915829,VAN,CA,BC,Vancouver,V5L 1K6,1967 TRIUMPH ST,,49.2841832,-123.0638229,published_point,address_and_recorded_unit_candidate,5dcf32dc73f68ca1a8915829
+VAN:L:b9445fc8151dd7210bd51d73,VAN,CA,BC,Vancouver,V5R 5K2,3167 KINGSWAY,,49.2354734,-123.0381514,published_point,address_and_recorded_unit_candidate,b9445fc8151dd7210bd51d73
+VAN:L:cc43389eb7260d9d1e9087ef,VAN,CA,BC,Vancouver,V6A 3M8,1245 GLEN DRIVE,Unit 200,49.2735244,-123.0818564,published_point,address_and_recorded_unit_candidate,cc43389eb7260d9d1e9087ef
+VAN:L:5eedfc3d5ee38f5709ffc328,VAN,CA,BC,Vancouver,V5L 1H5,1631 POWELL ST,,49.2839648,-123.0714435,published_point,address_and_recorded_unit_candidate,5eedfc3d5ee38f5709ffc328
+VAN:L:7274857f3defd15319db7b1b,VAN,CA,BC,Vancouver,V5X 4S6,8410 ONTARIO ST,Unit 111,49.2074747,-123.1062701,published_point,address_and_recorded_unit_candidate,7274857f3defd15319db7b1b
+VAN:L:f246dc9b477a2b881e230292,VAN,CA,BC,Vancouver,V5X 2X7,408 E KENT AV SOUTH,Unit 122,49.2064396,-123.0981087,published_point,address_and_recorded_unit_candidate,f246dc9b477a2b881e230292
+VAN:L:0c273367adaa6e1075ded981,VAN,CA,BC,Vancouver,V5S 4W2,7180 KERR ST,Unit 130,49.2190881,-123.0401832,published_point,address_and_recorded_unit_candidate,0c273367adaa6e1075ded981
+VAN:L:efd513f545dd589cbaba1137,VAN,CA,BC,Vancouver,V5T 1W5,327 E BROADWAY,,49.2630478,-123.0981529,published_point,address_and_recorded_unit_candidate,efd513f545dd589cbaba1137
+VAN:L:ad08dc56173699cca135f9fc,VAN,CA,BC,Vancouver,V6A 1R8,855 E HASTINGS ST,,49.2813785,-123.0860366,published_point,address_and_recorded_unit_candidate,ad08dc56173699cca135f9fc
+VAN:L:227bd5b53278519fc81b8073,VAN,CA,BC,Vancouver,V5X 3A2,8188 MANITOBA ST,Unit 426,49.2110449,-123.1090179,published_point,address_and_recorded_unit_candidate,227bd5b53278519fc81b8073
+VAN:L:fd62b8e154c8c6e63ad39f35,VAN,CA,BC,Vancouver,V6J 3Y5,2729 ARBUTUS ST,,49.2613546,-123.1534316,published_point,address_and_recorded_unit_candidate,fd62b8e154c8c6e63ad39f35
+VAN:L:5bb0caa9aa8f2f1cf6faaac3,VAN,CA,BC,Vancouver,V6J 1K4,1780 W 3RD AV,612,49.2686257,-123.1450873,published_point,address_and_recorded_unit_candidate,5bb0caa9aa8f2f1cf6faaac3
+VAN:L:24e519af839345773acf354d,VAN,CA,BC,Vancouver,V6K 3E5,1555 YEW ST,,49.2719911,-123.1552117,published_point,address_and_recorded_unit_candidate,24e519af839345773acf354d
+VAN:L:e11431abe37eaf56cf1808e1,VAN,CA,BC,Vancouver,V5L 5C3,1507 POWELL ST,Unit 110,49.2836368,-123.0736157,published_point,address_and_recorded_unit_candidate,e11431abe37eaf56cf1808e1
+VAN:L:6735b647cd5a70387f786b38,VAN,CA,BC,Vancouver,V6A 1H9,950 POWELL ST,Unit 103,49.2823363,-123.0836475,published_point,address_and_recorded_unit_candidate,6735b647cd5a70387f786b38
+VAN:L:711901ae73493d691c617291,VAN,CA,BC,Vancouver,V5L 1M2,1829 PANDORA ST,,49.2832418,-123.067051,published_point,address_and_recorded_unit_candidate,711901ae73493d691c617291
+VAN:L:1698ad5cdc59b0d97e2b50b0,VAN,CA,BC,Vancouver,V5L 2P7,1410 WILLIAM ST,,49.2737925,-123.0754439,published_point,address_and_recorded_unit_candidate,1698ad5cdc59b0d97e2b50b0
+VAN:L:77845e7b71be844e05c7d161,VAN,CA,BC,Vancouver,V6A 1G7,477 POWELL ST,,49.2833254,-123.0935517,published_point,address_and_recorded_unit_candidate,77845e7b71be844e05c7d161
+VAN:L:72a5d4c2cd37d75b40c6e9a4,VAN,CA,BC,Vancouver,V6A 1C5,476 ALEXANDER ST,,49.283718,-123.0936411,published_point,address_and_recorded_unit_candidate,72a5d4c2cd37d75b40c6e9a4
+VAN:L:30cb4f8f382775e7d6be71ca,VAN,CA,BC,Vancouver,V6A 1C5,450 ALEXANDER ST,,49.2837215,-123.0938535,published_point,address_and_recorded_unit_candidate,30cb4f8f382775e7d6be71ca
+VAN:L:5845fb570d63be30c8b320ac,VAN,CA,BC,Vancouver,V6A 1C5,418 Alexander St,,49.283727,-123.0941628,published_point,address_and_recorded_unit_candidate,5845fb570d63be30c8b320ac
+VAN:L:48f95dbe2a7411e15f26cf35,VAN,CA,BC,Vancouver,V6B 2M6,871 BEATTY ST,,49.2769502,-123.1153659,published_point,address_and_recorded_unit_candidate,48f95dbe2a7411e15f26cf35
+VAN:L:66cd5b60723c80f4c49c5ba5,VAN,CA,BC,Vancouver,V5Y 1K6,118 W 6TH AV,,49.2653728,-123.1076985,published_point,address_and_recorded_unit_candidate,66cd5b60723c80f4c49c5ba5
+VAN:L:565b333758bf441167a1bb2d,VAN,CA,BC,Vancouver,V5X 3A2,8272 MANITOBA ST,,49.2099312,-123.1095631,published_point,address_and_recorded_unit_candidate,565b333758bf441167a1bb2d
+VAN:L:427c59c86785182676c5a9c7,VAN,CA,BC,Vancouver,V6A 2P8,401 INDUSTRIAL AV,Unit 401,49.2699871,-123.0958803,published_point,address_and_recorded_unit_candidate,427c59c86785182676c5a9c7
+VAN:L:932f66ddc00bd2ba947e9240,VAN,CA,BC,Vancouver,V6A 2M9,855 TERMINAL AV,,49.2707337,-123.0855928,published_point,address_and_recorded_unit_candidate,932f66ddc00bd2ba947e9240
+VAN:L:aa05a100216ba1b9819c2b28,VAN,CA,BC,Vancouver,V5L 4T6,1360 NANAIMO ST,,49.2726727,-123.0561508,published_point,address_and_recorded_unit_candidate,aa05a100216ba1b9819c2b28
+VAN:L:1cbdaa781aae0cc4bb6ba47f,VAN,CA,BC,Vancouver,V5X 2T4,648 SE MARINE DRIVE,,49.2105987,-123.092406,published_point,address_and_recorded_unit_candidate,1cbdaa781aae0cc4bb6ba47f
+VAN:L:16b89385ca5472ad7d515867,VAN,CA,BC,Vancouver,V6A 1P9,547 E HASTINGS ST,,49.2814916,-123.0920983,published_point,address_and_recorded_unit_candidate,16b89385ca5472ad7d515867
+VAN:L:2e4730e1d3941858e02a0862,VAN,CA,BC,Vancouver,V6A 3P8,1565 VERNON DRIVE,,49.270129,-123.0793614,published_point,address_and_recorded_unit_candidate,2e4730e1d3941858e02a0862
+VAN:L:3c2ea6b3d82a5df61a9df5c6,VAN,CA,BC,Vancouver,V5L 5C3,1507 POWELL ST,Unti 150,49.2836368,-123.0736157,published_point,address_and_recorded_unit_candidate,3c2ea6b3d82a5df61a9df5c6
+VAN:L:40cef68905399d5856292fb7,VAN,CA,BC,Vancouver,V6A 2P3,400 INDUSTRIAL AV,Unit 400,49.2692297,-123.0956837,published_point,address_and_recorded_unit_candidate,40cef68905399d5856292fb7
+VAN:L:780f7826995ad7f70e52b46a,VAN,CA,BC,Vancouver,V5N 1B3,1751 W 3RD AV,,49.2691232,-123.1444451,published_point,address_and_recorded_unit_candidate,780f7826995ad7f70e52b46a
+VAN:L:2fb636dc5ebcefba1776af82,VAN,CA,BC,Vancouver,V6A 1Z5,1222 FRANCES ST,Unit 200,49.2792345,-123.078588,published_point,address_and_recorded_unit_candidate,2fb636dc5ebcefba1776af82
+VAN:L:a1d891f98bb687bef443f996,VAN,CA,BC,Vancouver,V6A1G4,338 Powell St,,49.2828739,-123.0967718,published_point,address_and_recorded_unit_candidate,a1d891f98bb687bef443f996
+VAN:L:99a160ee02cb0e7f81d2600f,VAN,CA,BC,Vancouver,V5V 3N4,3585 MAIN ST,,49.2528927,-123.1012776,published_point,address_and_recorded_unit_candidate,99a160ee02cb0e7f81d2600f
+VAN:L:d36a1d26a9cedf96c773dcac,VAN,CA,BC,Vancouver,V6P 5X2,954 SW MARINE DRIVE,Unit 20,49.2050692,-123.1281226,published_point,address_and_recorded_unit_candidate,d36a1d26a9cedf96c773dcac
+VAN:L:0267dc456f0a6121136c7db9,VAN,CA,BC,Vancouver,V5X 0B1,618 E KENT AV SOUTH,Unit 106,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,0267dc456f0a6121136c7db9
+VAN:L:199cb98613374577e97bdee0,VAN,CA,BC,Vancouver,V5X 4R2,54 E 69TH AV,,49.2087875,-123.1057085,published_point,address_and_recorded_unit_candidate,199cb98613374577e97bdee0
+VAN:L:eb5f2797ccc29e145d184e15,VAN,CA,BC,Vancouver,V5L 3K3,1140 CLARK DRIVE,,49.2742826,-123.0770298,published_point,address_and_recorded_unit_candidate,eb5f2797ccc29e145d184e15
+VAN:L:0e6a216d7738739cab0cb1d7,VAN,CA,BC,Vancouver,V5X 3X8,8385 FRASER ST,,49.2088123,-123.092267,published_point,address_and_recorded_unit_candidate,0e6a216d7738739cab0cb1d7
+VAN:L:6c0583f539894a67a564987a,VAN,CA,BC,Vancouver,V5Y 1J5,316 W 5TH AV,Unit 3,49.2663622,-123.1112596,published_point,address_and_recorded_unit_candidate,6c0583f539894a67a564987a
+VAN:L:39507763ee30c6a08670ee96,VAN,CA,BC,Vancouver,V6A 1G4,374 POWELL ST,,49.2828589,-123.0959453,published_point,address_and_recorded_unit_candidate,39507763ee30c6a08670ee96
+VAN:L:3c87aec3bfb29995f5a83cc8,VAN,CA,BC,Vancouver,V6A 1C3,55 DUNLEVY AV,,49.2842688,-123.0957342,published_point,address_and_recorded_unit_candidate,3c87aec3bfb29995f5a83cc8
+VAN:L:37d2756c330ebdee2b1d6934,VAN,CA,BC,Vancouver,V5Y 1L6,4 W 7TH AV,,,,,address_and_recorded_unit_candidate,37d2756c330ebdee2b1d6934
+VAN:L:e3dd6baa88b8eaee55cc07bd,VAN,CA,BC,Vancouver,V6J 1K2,1620 W 3RD AV,,49.2685398,-123.1414806,published_point,address_and_recorded_unit_candidate,e3dd6baa88b8eaee55cc07bd
+VAN:L:0366cdbbb8523096a624a9ec,VAN,CA,BC,Vancouver,V6J 3G5,1550 BURRARD ST,,49.2720588,-123.1435773,published_point,address_and_recorded_unit_candidate,0366cdbbb8523096a624a9ec
+VAN:L:7e06590adbb69870a32a4a38,VAN,CA,BC,Vancouver,V5L 3V8,485 COMMERCIAL DRIVE,,49.2805365,-123.0709722,published_point,address_and_recorded_unit_candidate,7e06590adbb69870a32a4a38
+VAN:L:60fcbde07ee6a16c65285d1a,VAN,CA,BC,Vancouver,V5L 4C1,25 VICTORIA DRIVE,,49.2842578,-123.0658876,published_point,address_and_recorded_unit_candidate,60fcbde07ee6a16c65285d1a
+VAN:L:18ee1d03fafbe2e8a0de8166,VAN,CA,BC,Vancouver,V6A 1B1,460 RAILWAY ST,,49.2846061,-123.0939817,published_point,address_and_recorded_unit_candidate,18ee1d03fafbe2e8a0de8166
+VAN:L:da83fef94e8e08e32bafa06b,VAN,CA,BC,Vancouver,V6A 1P7,460 E Hastings St,,49.2809245,-123.0938473,published_point,address_and_recorded_unit_candidate,da83fef94e8e08e32bafa06b
+VAN:L:2889d71d3a693845dde4165d,VAN,CA,BC,Vancouver,V6A 2E2,1100 VENABLES ST,,49.2765625,-123.0802092,published_point,address_and_recorded_unit_candidate,2889d71d3a693845dde4165d
+VAN:L:1fd04e62f52e60f32d05c70c,VAN,CA,BC,Vancouver,V5T 3A3,2323 QUEBEC ST,Unit 218,49.2643831,-123.1036829,published_point,address_and_recorded_unit_candidate,1fd04e62f52e60f32d05c70c
+VAN:L:54c87add08b6c691fc821176,VAN,CA,BC,Vancouver,V5Y 1C8,340 W 2ND AV,,49.2680597,-123.1112221,published_point,address_and_recorded_unit_candidate,54c87add08b6c691fc821176
+VAN:L:45d3ae7387396fc24e89b45b,VAN,CA,BC,Vancouver,V6B 1L1,426 W HASTINGS ST,,49.2834962,-123.1116847,published_point,address_and_recorded_unit_candidate,45d3ae7387396fc24e89b45b
+VAN:L:316631aaefbceb086e5a8de2,VAN,CA,BC,Vancouver,V5L 1Y9,1480 FRANCES ST,,49.2791474,-123.0743513,published_point,address_and_recorded_unit_candidate,316631aaefbceb086e5a8de2
+VAN:L:32033a70200b6c9cd9161bc7,VAN,CA,BC,Vancouver,V5L 3K9,1336 Clark Dr,,,,,address_and_recorded_unit_candidate,32033a70200b6c9cd9161bc7
+VAN:L:6700b9bbc2fe6fc6e912c833,VAN,CA,BC,Vancouver,V5X 3Y1,8591 Fraser St,,49.2062441,-123.0919867,published_point,address_and_recorded_unit_candidate,6700b9bbc2fe6fc6e912c833
+VAN:L:3c48c315e394c7a4fb7c06f7,VAN,CA,BC,Vancouver,V6A 1M8,1007 E CORDOVA ST,Unit 110,49.2822011,-123.0817825,published_point,address_and_recorded_unit_candidate,3c48c315e394c7a4fb7c06f7
+VAN:L:2d43e9731dc77a731e6023e7,VAN,CA,BC,Vancouver,V6A 2P3,400 INDUSTRIAL AV,,49.2692297,-123.0956837,published_point,address_and_recorded_unit_candidate,2d43e9731dc77a731e6023e7
+VAN:L:5486342b408d1e9e443d18ea,VAN,CA,BC,Vancouver,V6A 0H1,941 E HASTINGS ST,Unit 16,49.2813276,-123.0834549,published_point,address_and_recorded_unit_candidate,5486342b408d1e9e443d18ea
+VAN:L:38f11bec9aacd38d2f3cf39c,VAN,CA,BC,Vancouver,V6A 3P8,1575 VERNON DRIVE,,49.270129,-123.0793614,published_point,address_and_recorded_unit_candidate,38f11bec9aacd38d2f3cf39c
+VAN:L:769502cda07627d377946676,VAN,CA,BC,Vancouver,V5M 3E4,3075 SLOCAN ST,,49.2569378,-123.0503919,published_point,address_and_recorded_unit_candidate,769502cda07627d377946676
+VAN:L:651aecf360fe15afbf0adaba,VAN,CA,BC,Vancouver,V5V 4E9,4197 FRASER ST,,49.2477839,-123.0906653,published_point,address_and_recorded_unit_candidate,651aecf360fe15afbf0adaba
+VAN:L:6e8dad34c6fc9aed1880ce6a,VAN,CA,BC,Vancouver,V5P 3T8,5036 Victoria Dr,,,,,address_and_recorded_unit_candidate,6e8dad34c6fc9aed1880ce6a
+VAN:L:f15ec61ef509d7e534ac9580,VAN,CA,BC,Vancouver,V5X 3Y3,8596 Fraser St,,49.2065792,-123.0903128,published_point,address_and_recorded_unit_candidate,f15ec61ef509d7e534ac9580
+VAN:L:9254868e776911414e5960e4,VAN,CA,BC,Vancouver,V5L 4W4,57 LAKEWOOD DRIVE,,49.2845378,-123.0621993,published_point,address_and_recorded_unit_candidate,9254868e776911414e5960e4
+VAN:L:4a583bae66e1f933d4f3e16d,VAN,CA,BC,Vancouver,V5L 3H8,620 CLARK DRIVE,,49.2790535,-123.076786,published_point,address_and_recorded_unit_candidate,4a583bae66e1f933d4f3e16d
+VAN:L:6084e5d3baca79e00f241079,VAN,CA,BC,Vancouver,V5L 2P7,1438 WILLIAM ST,,49.2735491,-123.0748881,published_point,address_and_recorded_unit_candidate,6084e5d3baca79e00f241079
+VAN:L:2c5df9b316010e8b1b7e5208,VAN,CA,BC,Vancouver,V5Y 1C8,328 W 2ND AV,,,,,address_and_recorded_unit_candidate,2c5df9b316010e8b1b7e5208
+VAN:L:b429d26aa2e515bbbf527853,VAN,CA,BC,Vancouver,V5L 1W2,1647 E Pender St,,49.2805442,-123.0715789,published_point,address_and_recorded_unit_candidate,b429d26aa2e515bbbf527853
+VAN:L:ba8ab24c2e4602177f8c265d,VAN,CA,BC,Vancouver,V6E 0B1,1028 BARCLAY ST,Unit 1603,49.2820521,-123.1257602,published_point,address_and_recorded_unit_candidate,ba8ab24c2e4602177f8c265d
+VAN:L:27bc2444fbe85842615988d9,VAN,CA,BC,Vancouver,V5T 1G7,43 E 5TH AV,,49.2667115,-123.1036913,published_point,address_and_recorded_unit_candidate,27bc2444fbe85842615988d9
+VAN:L:1f2d3c8aaeb9a725703e71c1,VAN,CA,BC,Vancouver,,3586 FRASER ST,,49.2531216,-123.0894968,published_point,address_and_recorded_unit_candidate,1f2d3c8aaeb9a725703e71c1
+VAN:L:5872cd7cf42487ed936b4035,VAN,CA,BC,Vancouver,V6E 2R9,1102 W PENDER ST,,49.287547,-123.121126,published_point,address_and_recorded_unit_candidate,5872cd7cf42487ed936b4035
+VAN:L:4b6c0b52b5570813ce3f53ca,VAN,CA,BC,Vancouver,V6A 1H4,686 POWELL ST,,49.2827254,-123.0896737,published_point,address_and_recorded_unit_candidate,4b6c0b52b5570813ce3f53ca
+VAN:L:35ac06e75638aff26d8bc6ea,VAN,CA,BC,Vancouver,V6B 2J2,217 CARRALL ST,,49.2833417,-123.1046013,published_point,address_and_recorded_unit_candidate,35ac06e75638aff26d8bc6ea
+VAN:L:8d935bfbdb387e10b51732c4,VAN,CA,BC,Vancouver,V5X 4N6,358 E KENT AV SOUTH,Unit 106,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,8d935bfbdb387e10b51732c4
+VAN:L:5a4ed8a3c940fd2fb7ba6ff1,VAN,CA,BC,Vancouver,V6J 1N3,2017 W 4TH AV,,49.2683534,-123.1509154,published_point,address_and_recorded_unit_candidate,5a4ed8a3c940fd2fb7ba6ff1
+VAN:L:624659de1172d23175e3032e,VAN,CA,BC,Vancouver,V6E 4E6,1185 W GEORGIA STREET,Unit 100,,,,address_and_recorded_unit_candidate,624659de1172d23175e3032e
+VAN:L:537820cd41d4ea8a1c8a4502,VAN,CA,BC,Vancouver,V5P 2S7,1640 E KENT AV SOUTH,Unit 7,49.2090139,-123.0743912,published_point,address_and_recorded_unit_candidate,537820cd41d4ea8a1c8a4502
+VAN:L:2aa60b4fc245037dc2a7949d,VAN,CA,BC,Vancouver,V5M 4T1,2741 SKEENA ST,Unit 4,,,,address_and_recorded_unit_candidate,2aa60b4fc245037dc2a7949d
+VAN:L:42d3d23d27d8edb3a8bb2f91,VAN,CA,BC,Vancouver,V5Y 1L8,153 W 7TH AV,,49.2649811,-123.1082586,published_point,address_and_recorded_unit_candidate,42d3d23d27d8edb3a8bb2f91
+VAN:L:cbd23e62ae1090ba6312ae76,VAN,CA,BC,Vancouver,V5L 1A4,2165 COMMISSIONER ST,,,,,address_and_recorded_unit_candidate,cbd23e62ae1090ba6312ae76
+VAN:L:a198d01ecd83a94847120103,VAN,CA,BC,Vancouver,V6P 3V9,8811 LAUREL ST,Unit 108,49.2048844,-123.1258506,published_point,address_and_recorded_unit_candidate,a198d01ecd83a94847120103
+VAN:L:5c484d5c7d5ea28a9810b5ed,VAN,CA,BC,Vancouver,V5N 3L8,3913 KNIGHT ST,,49.2496577,-123.0765343,published_point,address_and_recorded_unit_candidate,5c484d5c7d5ea28a9810b5ed
+VAN:L:0e25722b05c61cde5a0a667d,VAN,CA,BC,Vancouver,V5R 5L7,3488 KINGSWAY,,49.2317127,-123.0301612,published_point,address_and_recorded_unit_candidate,0e25722b05c61cde5a0a667d
+VAN:L:a06a1bc975c310dd999ef8f5,VAN,CA,BC,Vancouver,V5X 0B2,628 E KENT AV SOUTH,Unit 115 & 175,49.2068091,-123.0929115,published_point,address_and_recorded_unit_candidate,a06a1bc975c310dd999ef8f5
+VAN:L:dfa8ee21869cd487771a2478,VAN,CA,BC,Vancouver,V6A 1Z8,501 E GEORGIA ST,,49.2787047,-123.0933828,published_point,address_and_recorded_unit_candidate,dfa8ee21869cd487771a2478
+VAN:L:9b66f7466af3525e474eefe6,VAN,CA,BC,Vancouver,V5X 3E8,8475 ONTARIO ST,Unit 209,49.2074958,-123.1076972,published_point,address_and_recorded_unit_candidate,9b66f7466af3525e474eefe6
+VAN:L:186163f271edc7e90721dad7,VAN,CA,BC,Vancouver,V5Y 1L6,24 W 7TH AV,,49.2644174,-123.1055016,published_point,address_and_recorded_unit_candidate,186163f271edc7e90721dad7
+VAN:L:39ceb312874e47ebf163c21b,VAN,CA,BC,Vancouver,V6A 2P3,302 INDUSTRIAL AV,,49.2697188,-123.0984272,published_point,address_and_recorded_unit_candidate,39ceb312874e47ebf163c21b
+VAN:L:9db310d0b3a9711fd1ddcf5a,VAN,CA,BC,Vancouver,V6M 1Z1,2184 W 41ST AV,,49.2343316,-123.1580583,published_point,address_and_recorded_unit_candidate,9db310d0b3a9711fd1ddcf5a
+VAN:L:e7dfefe0d54543e95640b8a6,VAN,CA,BC,Vancouver,V5Y 1J5,316 W 5TH AV,,49.2663622,-123.1112596,published_point,address_and_recorded_unit_candidate,e7dfefe0d54543e95640b8a6
+VAN:L:07181a8e346a4544bb018c8e,VAN,CA,BC,Vancouver,V6B 3J5,552 SEYMOUR ST,,49.2833163,-123.1143843,published_point,address_and_recorded_unit_candidate,07181a8e346a4544bb018c8e
+VAN:L:f968f87e920511d0152c7223,VAN,CA,BC,Vancouver,V6G 1H7,1906 HARO ST,,49.2917154,-123.1385659,published_point,address_and_recorded_unit_candidate,f968f87e920511d0152c7223
+VAN:L:30219c0b8d346e8316f4177d,VAN,CA,BC,Vancouver,V5Z 1C6,521 W 8TH AV,,,,,address_and_recorded_unit_candidate,30219c0b8d346e8316f4177d
+VAN:L:e030c04ff6653dab3bfd44b1,VAN,CA,BC,Vancouver,V5Y 1C8,302 W 2ND AV,Unit 1,49.2680597,-123.1112221,published_point,address_and_recorded_unit_candidate,e030c04ff6653dab3bfd44b1
+VAN:L:bc645e48808fbb26f408a30b,VAN,CA,BC,Vancouver,V6P 4J6,8815 Selkirk St,Unit B,49.2053247,-123.1337976,published_point,address_and_recorded_unit_candidate,bc645e48808fbb26f408a30b
+VAN:L:25c045b6513d0154b2cfb4c2,VAN,CA,BC,Vancouver,V5R 5L5,3477 KINGSWAY,,49.2322402,-123.0303967,published_point,address_and_recorded_unit_candidate,25c045b6513d0154b2cfb4c2
+VAN:L:7720886937e92d0e90a01f4a,VAN,CA,BC,Vancouver,V5L 2M4,1380 NAPIER ST,,49.2746688,-123.0763491,published_point,address_and_recorded_unit_candidate,7720886937e92d0e90a01f4a
+VAN:L:9547483d7e623cde3fcad1d0,VAN,CA,BC,Vancouver,V5Y 1R5,11 W 10TH AV,,49.2623383,-123.1058605,published_point,address_and_recorded_unit_candidate,9547483d7e623cde3fcad1d0
+VAN:L:7e01c8122b826a480d65a383,VAN,CA,BC,Vancouver,V6P 6R9,9079 SHAUGHNESSY ST,Unit 5,49.2028982,-123.1277698,published_point,address_and_recorded_unit_candidate,7e01c8122b826a480d65a383
+VAN:L:1e76236a5a37dc05a1a64b3b,VAN,CA,BC,Vancouver,V5Y 1L8,149 W 7TH AV,,49.2649811,-123.1082586,published_point,address_and_recorded_unit_candidate,1e76236a5a37dc05a1a64b3b
+VAN:L:ef5b02f62e680d6de5965b17,VAN,CA,BC,Vancouver,V5K 4B6,826 RENFREW ST,,49.2770157,-123.0436413,published_point,address_and_recorded_unit_candidate,ef5b02f62e680d6de5965b17
+VAN:L:a7520b83db6995319f3dc6d4,VAN,CA,BC,Vancouver,V6J 4R1,4255 ARBUTUS ST,Unit 110,,,,address_and_recorded_unit_candidate,a7520b83db6995319f3dc6d4
+VAN:L:f41507a69cf118052fa11485,VAN,CA,BC,Vancouver,V5L 1V7,1353 E Pender St,,49.2806093,-123.0759289,published_point,address_and_recorded_unit_candidate,f41507a69cf118052fa11485
+VAN:L:c40403b09d69f5fc5507087f,VAN,CA,BC,Vancouver,V5L 2M4,1330 NAPIER ST,,49.2745708,-123.0769138,published_point,address_and_recorded_unit_candidate,c40403b09d69f5fc5507087f
+VAN:L:785d1fee9a4e5a1bc319113e,VAN,CA,BC,Vancouver,V5K 1V8,1426 E PENDER ST,,,,,address_and_recorded_unit_candidate,785d1fee9a4e5a1bc319113e
+VAN:L:5f2371be38b822e82f5382ea,VAN,CA,BC,Vancouver,V5X 4P3,8385 ST. GEORGE ST,Unit 13,49.2085855,-123.0945552,published_point,address_and_recorded_unit_candidate,5f2371be38b822e82f5382ea
+VAN:L:8c5336766ba31e18c7e12b77,VAN,CA,BC,Vancouver,V6A 1E3,730 Alexander,,,,,address_and_recorded_unit_candidate,8c5336766ba31e18c7e12b77
+VAN:L:2d60385c48f95bdf5dd0eb39,VAN,CA,BC,Vancouver,V5L 3K6,1273 CLARK DRIVE,,49.2734212,-123.0779968,published_point,address_and_recorded_unit_candidate,2d60385c48f95bdf5dd0eb39
+VAN:L:dc370c022e87ee9565914bed,VAN,CA,BC,Vancouver,V6A 1T3,156 E PENDER ST,,49.280155,-123.1010729,published_point,address_and_recorded_unit_candidate,dc370c022e87ee9565914bed
+VAN:L:376d6fcd068dae95fd3682f1,VAN,CA,BC,Vancouver,V5T 3E6,2616 MAIN ST,,49.2616972,-123.1006182,published_point,address_and_recorded_unit_candidate,376d6fcd068dae95fd3682f1
+VAN:L:a166c71259bd4059b4d60c66,VAN,CA,BC,Vancouver,V6Z 2Y3,1177 MARINASIDE CRESCENT,,49.2739466,-123.1202838,published_point,address_and_recorded_unit_candidate,a166c71259bd4059b4d60c66
+VAN:L:4dc9363ecadb8b6cb5026970,VAN,CA,BC,Vancouver,V5P 3Y7,6947 VICTORIA DRIVE,,49.2209419,-123.0662599,published_point,address_and_recorded_unit_candidate,4dc9363ecadb8b6cb5026970
+VAN:L:bac70e9caba64da54d86eec1,VAN,CA,BC,Vancouver,V6H 1C1,1450 W 7TH AV,,49.2650564,-123.1370221,published_point,address_and_recorded_unit_candidate,bac70e9caba64da54d86eec1
+VAN:L:dd75262aa113ba59b1613222,VAN,CA,BC,Vancouver,V5V 3P7,4124 MAIN ST,,49.2484245,-123.1006874,published_point,address_and_recorded_unit_candidate,dd75262aa113ba59b1613222
+VAN:L:212a75e4a8d7e7e364d0a026,VAN,CA,BC,Vancouver,V6Z 1Z1,1262 BURRARD ST,,,,,address_and_recorded_unit_candidate,212a75e4a8d7e7e364d0a026
+VAN:L:39b4798e1bd53d4ead715f83,VAN,CA,BC,Vancouver,V5M 4T1,2741 SKEENA ST,Unit 2,,,,address_and_recorded_unit_candidate,39b4798e1bd53d4ead715f83
+VAN:L:41537dca6575077b1deb091e,VAN,CA,BC,Vancouver,V6P 6R9,9141 SHAUGHNESSY ST,,49.2025136,-123.1273639,published_point,address_and_recorded_unit_candidate,41537dca6575077b1deb091e
+VAN:L:aa6b9c2267defa3798271fd0,VAN,CA,BC,Vancouver,V5T 1Y1,800 E BROADWAY,,49.2621446,-123.0867735,published_point,address_and_recorded_unit_candidate,aa6b9c2267defa3798271fd0
+VAN:L:d585828a94c0b55ca93e6ff8,VAN,CA,BC,Vancouver,V5L 1K3,1836 TRIUMPH STREET,,,,,address_and_recorded_unit_candidate,d585828a94c0b55ca93e6ff8
+VAN:L:2cb596d84ce2a7172224955a,VAN,CA,BC,Vancouver,V5L 3T2,915 COTTON DRIVE,,49.2764189,-123.0717818,published_point,address_and_recorded_unit_candidate,2cb596d84ce2a7172224955a
+VAN:L:fc7aa46867c345e28952b8a8,VAN,CA,BC,Vancouver,V6B 1V3,536 W PENDER ST,,49.2835913,-123.1137682,published_point,address_and_recorded_unit_candidate,fc7aa46867c345e28952b8a8
+VAN:L:87a70942e80db2a5829320f4,VAN,CA,BC,Vancouver,V5V 3E3,1333 KINGSWAY,,49.2511833,-123.0772991,published_point,address_and_recorded_unit_candidate,87a70942e80db2a5829320f4
+VAN:L:443d6f0c5b2abd443925c0ce,VAN,CA,BC,Vancouver,V6A 1R8,841 E HASTINGS ST,,49.2813824,-123.0862519,published_point,address_and_recorded_unit_candidate,443d6f0c5b2abd443925c0ce
+VAN:L:067300b2240753683f8347c3,VAN,CA,BC,Vancouver,V6A 2M5,750 Terminal Av,Unit 118,49.2700432,-123.0872039,published_point,address_and_recorded_unit_candidate,067300b2240753683f8347c3
+VAN:L:b93291efb334a91314d43ad9,VAN,CA,BC,Vancouver,V6A 2M5,750 TERMINAL AV,Unit 208,49.2700432,-123.0872039,published_point,address_and_recorded_unit_candidate,b93291efb334a91314d43ad9
+VAN:L:4c6e06e33b7d5c82db541317,VAN,CA,BC,Vancouver,V5L 3W8,935 COMMERCIAL DRIVE,,49.2760941,-123.0698664,published_point,address_and_recorded_unit_candidate,4c6e06e33b7d5c82db541317
+VAN:L:fce301b36d401ffc17d732cf,VAN,CA,BC,Vancouver,V5T 1C8,146 E 3RD AV,,49.2679671,-123.1017065,published_point,address_and_recorded_unit_candidate,fce301b36d401ffc17d732cf
+VAN:L:fcbaf6ba46ef910a210df9b2,VAN,CA,BC,Vancouver,V5M 3T7,2768 Rupert,,,,,address_and_recorded_unit_candidate,fcbaf6ba46ef910a210df9b2
+VAN:L:62c94ce39dc6d62fb19489c7,VAN,CA,BC,Vancouver,V5N 4H3,3522 Porter St,,,,,address_and_recorded_unit_candidate,62c94ce39dc6d62fb19489c7
+VAN:L:a3fcb53138f0cc8d6b6547fe,VAN,CA,BC,Vancouver,V5L 2J9,1355 PARKER ST,,49.2760929,-123.0765559,published_point,address_and_recorded_unit_candidate,a3fcb53138f0cc8d6b6547fe
+VAN:L:1030e12cabb517f9a38ae876,VAN,CA,BC,Vancouver,V6P 6P2,1781 W 75th Av,,49.2071657,-123.147746,published_point,address_and_recorded_unit_candidate,1030e12cabb517f9a38ae876
+VAN:L:48a5dffa2e13a0fe634d6a5b,VAN,CA,BC,Vancouver,,6470 Main St,,,,,address_and_recorded_unit_candidate,48a5dffa2e13a0fe634d6a5b
+VAN:L:0a5f8d309918b5f0802a75fc,VAN,CA,BC,Vancouver,V6A1R1,25 Victoria Dr,,,,,address_and_recorded_unit_candidate,0a5f8d309918b5f0802a75fc
+VAN:L:ff0a8d3a269f1fbb357403f9,VAN,CA,BC,Vancouver,V5T 3A3,2323 Quebec St,Unit 216,49.2643831,-123.1036829,published_point,address_and_recorded_unit_candidate,ff0a8d3a269f1fbb357403f9
+VAN:L:cb51dd384c94984b07d42e64,VAN,CA,BC,Vancouver,V6A 1P7,440 E Hastings St,,49.2809342,-123.0943708,published_point,address_and_recorded_unit_candidate,cb51dd384c94984b07d42e64
+VAN:L:a301666583f39b95128459b4,VAN,CA,BC,Vancouver,V6A 1X5,268 Keefer St,Unit 108,49.2791767,-123.0980226,published_point,address_and_recorded_unit_candidate,a301666583f39b95128459b4
+VAN:L:15949809bf4112e39db32db7,VAN,CA,BC,Vancouver,V6P 5Z2,930 SW Marine Dr,Unit 30,,,,address_and_recorded_unit_candidate,15949809bf4112e39db32db7
+VAN:L:eda168238620ff1452cf93f7,VAN,CA,BC,Vancouver,V6A 3M6,1170 Glen Dr,,,,,address_and_recorded_unit_candidate,eda168238620ff1452cf93f7
+VAN:L:cbe0201d9c09a2323be0aa21,VAN,CA,BC,Vancouver,V5L1P9,1839 Franklin St,,49.282409,-123.066946,published_point,address_and_recorded_unit_candidate,cbe0201d9c09a2323be0aa21
+VAN:L:05c20fc66f01ff50539ce01a,VAN,CA,BC,Vancouver,V6A 2M2,755 Terminal Av,,,,,address_and_recorded_unit_candidate,05c20fc66f01ff50539ce01a
+VAN:L:3cb69fac57489b11a4c4163c,VAN,CA,BC,Vancouver,V6A 3Y6,1988 Vernon Dr,,,,,address_and_recorded_unit_candidate,3cb69fac57489b11a4c4163c
+VAN:L:46ae4e1e7d00c83690c4344e,VAN,CA,BC,Vancouver,V5X 3E8,8475 Ontario,Unit 207,,,,address_and_recorded_unit_candidate,46ae4e1e7d00c83690c4344e
+VAN:L:7635321f7102a1b8e0a227b7,VAN,CA,BC,Vancouver,V6E 1N2,1181 Davie St,,49.281804,-123.1328581,published_point,address_and_recorded_unit_candidate,7635321f7102a1b8e0a227b7
+VAN:L:edf84aef83688bc0803a9c17,VAN,CA,BC,Vancouver,V6P 4B9,9016 Oak St,,49.2029486,-123.1293854,published_point,address_and_recorded_unit_candidate,edf84aef83688bc0803a9c17
+VAN:L:b2032f6b81e630cd779c32da,VAN,CA,BC,Vancouver,VL2S9,1772 E hastings,,,,,address_and_recorded_unit_candidate,b2032f6b81e630cd779c32da
+VAN:L:535d6a6937ca721f12d625b1,VAN,CA,BC,Vancouver,V5N 3X2,4091 Perry St,,,,,address_and_recorded_unit_candidate,535d6a6937ca721f12d625b1
+VAN:L:df27893a06c65b76b710d53f,VAN,CA,BC,Vancouver,V6A 3A7,408 Dunlevy Av,,49.2809497,-123.0952092,published_point,address_and_recorded_unit_candidate,df27893a06c65b76b710d53f
+VAN:L:1a8d642e84c283a2d0025c77,VAN,CA,BC,Vancouver,V6T 5Z2,954 SW Marine Drive,Unit 50,49.2050692,-123.1281226,published_point,address_and_recorded_unit_candidate,1a8d642e84c283a2d0025c77
+VAN:L:01b4e5229479ede9d0e5e024,VAN,CA,BC,Vancouver,V5M 2N1,260 Raymur Av,Unit 204,49.2822011,-123.0817825,published_point,address_and_recorded_unit_candidate,01b4e5229479ede9d0e5e024
+VAN:L:569eee3ee4af68b3863ee178,VAN,CA,BC,Vancouver,V6A3S9,1020 Malkin,,,,,address_and_recorded_unit_candidate,569eee3ee4af68b3863ee178
+VAN:L:e34642a1bc09921de4e7daa9,VAN,CA,BC,Vancouver,V5N4A5,1806 Commercial Dr,,,,,address_and_recorded_unit_candidate,e34642a1bc09921de4e7daa9
+VAN:L:166a701c0d363e2f2d880e0a,VAN,CA,BC,Vancouver,V5X 3E8,8475 ONTARIO ST,Unit 204,49.2074958,-123.1076972,published_point,address_and_recorded_unit_candidate,166a701c0d363e2f2d880e0a
+VAN:L:d16fa1f1ee050b0eef65def5,VAN,CA,BC,Vancouver,V5P 3W5,5807 VICTORIA DRIVE,,49.2316214,-123.0659799,published_point,address_and_recorded_unit_candidate,d16fa1f1ee050b0eef65def5
+VAN:L:c08a0b64afa043cf8fc22b48,VAN,CA,BC,Vancouver,V5L 1G8,1449 POWELL ST,,49.2833706,-123.0742625,published_point,address_and_recorded_unit_candidate,c08a0b64afa043cf8fc22b48
+VAN:L:6f91fdbfa0d60f9394ddbf3c,VAN,CA,BC,Vancouver,V6E 1N2,1165 Davie St,,,,,address_and_recorded_unit_candidate,6f91fdbfa0d60f9394ddbf3c
+VAN:L:1f5008c2eb00e1f3c36bbe5e,VAN,CA,BC,Vancouver,V5N 4C5,2767 Commercial Dr,,,,,address_and_recorded_unit_candidate,1f5008c2eb00e1f3c36bbe5e
+VAN:L:a1239872a1d4f69f946082b9,VAN,CA,BC,Vancouver,V5X 2S3,100 SE Marine Dr,,,,,address_and_recorded_unit_candidate,a1239872a1d4f69f946082b9
+VAN:L:3162bedbd98555b7979715ca,VAN,CA,BC,Vancouver,V5T 1H3,260 E 5th Av,,49.2661134,-123.0994395,published_point,address_and_recorded_unit_candidate,3162bedbd98555b7979715ca
+VAN:L:d0405fbb6fe83538f0e63b47,VAN,CA,BC,Vancouver,V5L 1K3,1816 Triumph,,,,,address_and_recorded_unit_candidate,d0405fbb6fe83538f0e63b47
+VAN:L:6928620bbd71de973fcb87b8,VAN,CA,BC,Vancouver,V5X 4N6,326 E Kent South,Unit 103,,,,address_and_recorded_unit_candidate,6928620bbd71de973fcb87b8
+VAN:L:752926783a067187c90bded1,VAN,CA,BC,Vancouver,V5L4W4,57 Lakewood Dr,,,,,address_and_recorded_unit_candidate,752926783a067187c90bded1
+VAN:L:e521347b2ccfc6f74efedb0b,VAN,CA,BC,Vancouver,V6A 2B2,221 Union St,,49.2778556,-123.0986381,published_point,address_and_recorded_unit_candidate,e521347b2ccfc6f74efedb0b
+VAN:L:f4434234934a5b5ef47510f6,VAN,CA,BC,Vancouver,V5L 1P7,1756 Franklin St,,49.2819196,-123.0691373,published_point,address_and_recorded_unit_candidate,f4434234934a5b5ef47510f6
+VAN:L:487660719c0d059f3d7bf3f9,VAN,CA,BC,Vancouver,V5T 3A3,2323 Quebec St,Unit 211,49.2643831,-123.1036829,published_point,address_and_recorded_unit_candidate,487660719c0d059f3d7bf3f9
+VAN:L:cdef5216e99bca8c5f2f58d0,VAN,CA,BC,Vancouver,V5Y 1L8,169 W 7th Av,Floor Bsmt,49.2649836,-123.1084297,published_point,address_and_recorded_unit_candidate,cdef5216e99bca8c5f2f58d0
+VAN:L:fe42eaffd1deba223f8e2543,VAN,CA,BC,Vancouver,V6J 1N3,2037 W 4TH AV,,,,,address_and_recorded_unit_candidate,fe42eaffd1deba223f8e2543
+VAN:L:68b021f8affb3d593b39125f,VAN,CA,BC,Vancouver,V5L3B3,1860 Graveley,,,,,address_and_recorded_unit_candidate,68b021f8affb3d593b39125f
+VAN:L:ff81a1f975348e79f9e85fb3,VAN,CA,BC,Vancouver,V5X 4N6,334 E Kent Av South,,49.2062792,-123.1000359,published_point,address_and_recorded_unit_candidate,ff81a1f975348e79f9e85fb3
+VAN:L:d69771257e00401b46d823b1,VAN,CA,BC,Vancouver,V6H 1B4,1176 W 7th Av,,49.2649645,-123.130645,published_point,address_and_recorded_unit_candidate,d69771257e00401b46d823b1
+VAN:L:f61e002b561b9ccca42612a1,VAN,CA,BC,Vancouver,V5V 4G3,4324 FRASER ST,,49.2462689,-123.0898135,published_point,address_and_recorded_unit_candidate,f61e002b561b9ccca42612a1
+VAN:L:a1b9d4e471dd1fd3213a6cbf,VAN,CA,BC,Vancouver,V5L 1P9,1861 FRANKLIN ST,,49.2823987,-123.0664143,published_point,address_and_recorded_unit_candidate,a1b9d4e471dd1fd3213a6cbf
+VAN:L:aa139b88c70d0dda0234bc15,VAN,CA,BC,Vancouver,V6P 4Z3,7999 GRANVILLE ST,,49.2132762,-123.1407532,published_point,address_and_recorded_unit_candidate,aa139b88c70d0dda0234bc15
+VAN:L:281a9c5c0ceeef49f377c8bc,VAN,CA,BC,Vancouver,V5T 1W4,235 E BROADWAY,,49.2631576,-123.1001807,published_point,address_and_recorded_unit_candidate,281a9c5c0ceeef49f377c8bc
+VAN:L:c54ff73e1107ac3425f9e57b,VAN,CA,BC,Vancouver,V5V 3E4,1364 KINGSWAY,,49.2502304,-123.0770069,published_point,address_and_recorded_unit_candidate,c54ff73e1107ac3425f9e57b
+VAN:L:15ca7e3ca6d9b4a0f84c4645,VAN,CA,BC,Vancouver,V5L 1V9,1573 E Pender St,,49.2805747,-123.0732927,published_point,address_and_recorded_unit_candidate,15ca7e3ca6d9b4a0f84c4645
+VAN:L:02684ccb3451660f39428012,VAN,CA,BC,Vancouver,V6A 1H6,762 Powell St,,49.2827042,-123.0880361,published_point,address_and_recorded_unit_candidate,02684ccb3451660f39428012
+VAN:L:36df509b5e0eeb95896c391c,VAN,CA,BC,Vancouver,V5L 2A8,1326 E GEORGIA ST,,49.2782885,-123.0765009,published_point,address_and_recorded_unit_candidate,36df509b5e0eeb95896c391c
+VAN:L:f7c9aed018ba57f27df871a6,VAN,CA,BC,Vancouver,V5T 3E4,2532 Main St,,,,,address_and_recorded_unit_candidate,f7c9aed018ba57f27df871a6
+VAN:L:36c2486f2c288afe659c35e8,VAN,CA,BC,Vancouver,,663 Terminal,,,,,address_and_recorded_unit_candidate,36c2486f2c288afe659c35e8
+VAN:L:e01748dd98d5e4da9dbd9169,VAN,CA,BC,Vancouver,V5K 2A8,3515 E Hastings,,,,,address_and_recorded_unit_candidate,e01748dd98d5e4da9dbd9169
+VAN:L:3b7f25164cbf953fe18f7313,VAN,CA,BC,Vancouver,V6A 1X5,268 KEEFER ST,Unit 104,49.2791767,-123.0980226,published_point,address_and_recorded_unit_candidate,3b7f25164cbf953fe18f7313
+VAN:L:5ee0364ba1f60ccc1c809bc7,VAN,CA,BC,Vancouver,V5L 4C7,304 Victoria,Unit 1,,,,address_and_recorded_unit_candidate,5ee0364ba1f60ccc1c809bc7
+VAN:L:c256d833c1f1aad62cd6182c,VAN,CA,BC,Vancouver,V5Y 1E9,124 W 3RD AV,,49.2680684,-123.1070834,published_point,address_and_recorded_unit_candidate,c256d833c1f1aad62cd6182c
+VAN:L:77e60db4b77faf20e1f8b539,VAN,CA,BC,Vancouver,,1169 PARKER ST,,,,,address_and_recorded_unit_candidate,77e60db4b77faf20e1f8b539
+VAN:L:673767f43ac7f3b82d78dd66,VAN,CA,BC,Vancouver,V6A 1P7,428 E Hastings St,,49.28094,-123.0946853,published_point,address_and_recorded_unit_candidate,673767f43ac7f3b82d78dd66
+VAN:L:f42ca2a2609a117a13372fee,VAN,CA,BC,Vancouver,V5L 1J4,2020 Dundas St,,49.2845357,-123.0627669,published_point,address_and_recorded_unit_candidate,f42ca2a2609a117a13372fee
+VAN:L:026721f3a971ceac43b53803,VAN,CA,BC,Vancouver,V5L 1H9,1860 Powell St,,49.2842578,-123.0658876,published_point,address_and_recorded_unit_candidate,026721f3a971ceac43b53803
+VAN:L:48d6481487ff8e5d2fdd78d5,VAN,CA,BC,Vancouver,V5M 4Y2,2925 HEBB AV,,49.2606031,-123.0424248,published_point,address_and_recorded_unit_candidate,48d6481487ff8e5d2fdd78d5
+VAN:L:273612d67bed9ca8935deb9c,VAN,CA,BC,Vancouver,V5P 4N2,8886 HUDSON ST,,49.2044492,-123.1343865,published_point,address_and_recorded_unit_candidate,273612d67bed9ca8935deb9c
+VAN:L:471c58431336d69bb027304e,VAN,CA,BC,Vancouver,V6P 6R5,9239 SHAUGHNESSY ST,,49.2017903,-123.1266924,published_point,address_and_recorded_unit_candidate,471c58431336d69bb027304e
+VAN:L:03b62ba362c4be93043be5e2,VAN,CA,BC,Vancouver,V6A 2C7,888 Malkin Av,,49.273256,-123.0849734,published_point,address_and_recorded_unit_candidate,03b62ba362c4be93043be5e2
+VAN:L:616b53a45f87339795168b53,VAN,CA,BC,Vancouver,V6A 3P8,1575 Vernon Dr,,,,,address_and_recorded_unit_candidate,616b53a45f87339795168b53
+VAN:L:074bf562f59dda46015b2a83,VAN,CA,BC,Vancouver,V5L 1P9,1831 FRANKLIN ST,,49.2824127,-123.0675454,published_point,address_and_recorded_unit_candidate,074bf562f59dda46015b2a83
+VAN:L:487d4caafe8a06cf09fd0308,VAN,CA,BC,Vancouver,V6A 1H9,950 Powell St,Unit 104,49.2823363,-123.0836475,published_point,address_and_recorded_unit_candidate,487d4caafe8a06cf09fd0308
+VAN:L:f3960b2404d25bc9c2949144,VAN,CA,BC,Vancouver,V6A 3K8,258 Raymur Av,,49.2822011,-123.0817825,published_point,address_and_recorded_unit_candidate,f3960b2404d25bc9c2949144
+VAN:L:879b4b047525ba77d517ff2f,VAN,CA,BC,Vancouver,V6A 3T2,1150 Raymur,,,,,address_and_recorded_unit_candidate,879b4b047525ba77d517ff2f
+VAN:L:61b4a95bdd6c8b5cfe2d1f2a,VAN,CA,BC,Vancouver,V5Y 1L8,169 W 7th Av,,49.2649836,-123.1084297,published_point,address_and_recorded_unit_candidate,61b4a95bdd6c8b5cfe2d1f2a
+VAN:L:21d416eea2d5b1335e1d3eb0,VAN,CA,BC,Vancouver,V6J 3B1,1830 Fir St,,49.2694356,-123.1405184,published_point,address_and_recorded_unit_candidate,21d416eea2d5b1335e1d3eb0
+VAN:L:47875bd3926acac06ca7ef93,VAN,CA,BC,Vancouver,V6J 1H7,1744 W 2nd Av,,,,,address_and_recorded_unit_candidate,47875bd3926acac06ca7ef93
+VAN:L:0a80373dc85734d4c12331e8,VAN,CA,BC,Vancouver,V5L 1R2,1924 FRANKLIN ST,,49.2818512,-123.0649083,published_point,address_and_recorded_unit_candidate,0a80373dc85734d4c12331e8
+VAN:L:c59ede5dd1b67371d44766fd,VAN,CA,BC,Vancouver,V6C 4B5,375 Water St,Unit 270,49.2849835,-123.1108431,published_point,address_and_recorded_unit_candidate,c59ede5dd1b67371d44766fd
+VAN:L:2717563bb13056408640d3e5,VAN,CA,BC,Vancouver,V6B 1G4,43 W HASTINGS ST,Floor 4th,49.2820242,-123.1060137,published_point,address_and_recorded_unit_candidate,2717563bb13056408640d3e5
+VAN:L:705396dc904a4a76bc05ff1c,VAN,CA,BC,Vancouver,V6P 4B9,9005 SHAUGHNESSY ST,,49.2029486,-123.1293854,published_point,address_and_recorded_unit_candidate,705396dc904a4a76bc05ff1c
+VAN:L:5dec8876206a50a1fc49f9db,VAN,CA,BC,Vancouver,V6J 1G1,1650 W 1ST AV,,49.2703423,-123.1420713,published_point,address_and_recorded_unit_candidate,5dec8876206a50a1fc49f9db
+VAN:L:b1f2befa4057f3d9cec9ab9b,VAN,CA,BC,Vancouver,V5P 2R6,1630 SE Marine Dr,,,,,address_and_recorded_unit_candidate,b1f2befa4057f3d9cec9ab9b
+VAN:L:f5d2ad28e2d36069f82985aa,VAN,CA,BC,Vancouver,V5Y1G4,159 W 4th,,,,,address_and_recorded_unit_candidate,f5d2ad28e2d36069f82985aa
+VAN:L:c1928e964d318fd2937afcaf,VAN,CA,BC,Vancouver,V5L 1A6,2115 Commissioner St,Unit A,,,,address_and_recorded_unit_candidate,c1928e964d318fd2937afcaf
+VAN:L:77e9fb29cb61a54efc98cec2,VAN,CA,BC,Vancouver,,260 Raymur,Unit 101,,,,address_and_recorded_unit_candidate,77e9fb29cb61a54efc98cec2
+VAN:L:0e7cd62ac620299a70df9c9e,VAN,CA,BC,Vancouver,,3515 E Hastings St,,,,,address_and_recorded_unit_candidate,0e7cd62ac620299a70df9c9e
+VAN:L:a1e251eb375f8501f82f7093,VAN,CA,BC,Vancouver,V6J 1N8,1637 W 5th Av,,49.2673488,-123.1418313,published_point,address_and_recorded_unit_candidate,a1e251eb375f8501f82f7093
+VAN:L:22b22717dd1624e76409f16e,VAN,CA,BC,Vancouver,V5L 2G1,1469 Venables St,,49.2769818,-123.0750268,published_point,address_and_recorded_unit_candidate,22b22717dd1624e76409f16e
+VAN:L:ce77029fb70e1a5cb54e3ff0,VAN,CA,BC,Vancouver,V5L 1K3,1864 Triumph St,,49.2835834,-123.0667472,published_point,address_and_recorded_unit_candidate,ce77029fb70e1a5cb54e3ff0
+VAN:L:9501b552194d37cdffc86218,VAN,CA,BC,Vancouver,V6T 1X7,677 E Broadway,,,,,address_and_recorded_unit_candidate,9501b552194d37cdffc86218
+VAN:L:aaacc018bba1116197043fbd,VAN,CA,BC,Vancouver,V5L 1P4,1632 FRANKLIN ST,,49.2819428,-123.0715901,published_point,address_and_recorded_unit_candidate,aaacc018bba1116197043fbd
+VAN:L:5ffd34f872bb0717c1f90e75,VAN,CA,BC,Vancouver,V5T 1A1,78 E 1st Av,,49.2699149,-123.1031178,published_point,address_and_recorded_unit_candidate,5ffd34f872bb0717c1f90e75
+VAN:L:ee8da171fbd458a09490c67e,VAN,CA,BC,Vancouver,V6P 4B9,9028 Oak St,,49.2029486,-123.1293854,published_point,address_and_recorded_unit_candidate,ee8da171fbd458a09490c67e
+VAN:L:6fe61204b587590d080694e5,VAN,CA,BC,Vancouver,V6A 2C7,1175 Union St,,49.2775744,-123.0797243,published_point,address_and_recorded_unit_candidate,6fe61204b587590d080694e5
+VAN:L:4067e14b4dcf0f17ff18aaf8,VAN,CA,BC,Vancouver,V5L 1P2,1339 Franklin St,,49.2825154,-123.0760548,published_point,address_and_recorded_unit_candidate,4067e14b4dcf0f17ff18aaf8
+VAN:L:80f1ea9a58b37898a18709a7,VAN,CA,BC,Vancouver,V5X 3M3,8559 MAIN ST,,49.2082475,-123.1036384,published_point,address_and_recorded_unit_candidate,80f1ea9a58b37898a18709a7
+VAN:L:58c155311395a91211ef5d31,VAN,CA,BC,Vancouver,,756 Powell St,,49.2827064,-123.0881406,published_point,address_and_recorded_unit_candidate,58c155311395a91211ef5d31
+VAN:L:fc93a650530d3838482936dd,VAN,CA,BC,Vancouver,V6P 6G2,1624 W 75th Av,,49.20503,-123.1454544,published_point,address_and_recorded_unit_candidate,fc93a650530d3838482936dd
+VAN:L:ba5f4ea4b599ba046ab04918,VAN,CA,BC,Vancouver,V6P 4N2,8866 Hudson St,,49.2048572,-123.1343684,published_point,address_and_recorded_unit_candidate,ba5f4ea4b599ba046ab04918
+VAN:L:029db542fca214628dc15af1,VAN,CA,BC,Vancouver,V5X 4N6,350 E Kent Av South,Unit 101,49.206352,-123.0990702,published_point,address_and_recorded_unit_candidate,029db542fca214628dc15af1
+VAN:L:180dac048a63b168911e3a48,VAN,CA,BC,Vancouver,V5Y 1J 4,238 W 5th Av,,49.2663162,-123.1103578,published_point,address_and_recorded_unit_candidate,180dac048a63b168911e3a48
+VAN:L:a006c1245a709cc0c26ca2dd,VAN,CA,BC,Vancouver,V5T 1R8,151 E 8th,,,,,address_and_recorded_unit_candidate,a006c1245a709cc0c26ca2dd
+VAN:L:30a325fa4198b799dee4c1d1,VAN,CA,BC,Vancouver,V5V 4G1,4243 Fraser St,,,,,address_and_recorded_unit_candidate,30a325fa4198b799dee4c1d1
+VAN:L:90a6a28ae2af6810eb11337d,VAN,CA,BC,Vancouver,V6P 3G2,1576 Rand Av,,49.2057486,-123.1438283,published_point,address_and_recorded_unit_candidate,90a6a28ae2af6810eb11337d
+VAN:L:2a3806453d8219c9a675cb09,VAN,CA,BC,Vancouver,V6R 2H6,4361 W 10TH AV,,,,,address_and_recorded_unit_candidate,2a3806453d8219c9a675cb09
+VAN:L:8aeda9027da914bb3f407ac9,VAN,CA,BC,Vancouver,V6E 1N3,1220 Davie St,,49.2818301,-123.1340476,published_point,address_and_recorded_unit_candidate,8aeda9027da914bb3f407ac9
+VAN:L:55e67b9c21199b0ccbecd493,VAN,CA,BC,Vancouver,V6K 2H3,3144 W BROADWAY,,49.263895,-123.1750589,published_point,address_and_recorded_unit_candidate,55e67b9c21199b0ccbecd493
+VAN:L:a1d590d7067b245a7006bc69,VAN,CA,BC,Vancouver,V6B 1G4,43 W Hastings St,Floor 3rd,49.2820242,-123.1060137,published_point,address_and_recorded_unit_candidate,a1d590d7067b245a7006bc69
+VAN:L:6ff1ef23d16397b4156e7a78,VAN,CA,BC,Vancouver,V6A 2V7,700 Main St,,49.2783954,-123.0993215,published_point,address_and_recorded_unit_candidate,6ff1ef23d16397b4156e7a78
+VAN:L:93dcfad84cce704742bb7f28,VAN,CA,BC,Vancouver,V5L 1P3,1591 Franklin,,,,,address_and_recorded_unit_candidate,93dcfad84cce704742bb7f28
+VAN:L:dd8ba5c5f745944170c4250c,VAN,CA,BC,Vancouver,V5T 2R7,740 E Hastings St,,49.2808182,-123.088635,published_point,address_and_recorded_unit_candidate,dd8ba5c5f745944170c4250c
+VAN:L:909f174cd720b68bb5d298f0,VAN,CA,BC,Vancouver,V5X 3X6,8246 Fraser Street,,,,,address_and_recorded_unit_candidate,909f174cd720b68bb5d298f0
+VAN:L:b64b3f18497068085589be76,VAN,CA,BC,Vancouver,V5L 3X1,1025 COMMERCIAL DRIVE,,49.275379,-123.0698972,published_point,address_and_recorded_unit_candidate,b64b3f18497068085589be76
+VAN:L:1de436674444a13278f2ef34,VAN,CA,BC,Vancouver,V5T 1A1,88 E 1st,,,,,address_and_recorded_unit_candidate,1de436674444a13278f2ef34
+VAN:L:e4202f2b7a3f7b3947038407,VAN,CA,BC,Vancouver,V5M 3K3,2545 Renfrew St,,,,,address_and_recorded_unit_candidate,e4202f2b7a3f7b3947038407
+VAN:L:4bcdcca5f749f901c20109ff,VAN,CA,BC,Vancouver,V5L 2A8,1350 E Georgia St,,49.2782786,-123.0759578,published_point,address_and_recorded_unit_candidate,4bcdcca5f749f901c20109ff
+VAN:L:e499902a6b01a437619fa0ad,VAN,CA,BC,Vancouver,V5L 1W2,1647 E Pender Street,,,,,address_and_recorded_unit_candidate,e499902a6b01a437619fa0ad
+VAN:L:0f493d1d9857f22dcee6672c,VAN,CA,BC,Vancouver,V6P 4B9,9005 Shaughness,,,,,address_and_recorded_unit_candidate,0f493d1d9857f22dcee6672c
+VAN:L:0141024d8f08c9a60c08ee75,VAN,CA,BC,Vancouver,V6A 3A7,408 Dunlevy St,,,,,address_and_recorded_unit_candidate,0141024d8f08c9a60c08ee75
+VAN:L:e81834203db22b29fc5f173f,VAN,CA,BC,Vancouver,V6A 1T7,288 E Pender St,,49.2800808,-123.0975803,published_point,address_and_recorded_unit_candidate,e81834203db22b29fc5f173f
+VAN:L:f6baf101baaed1fba4a70e8b,VAN,CA,BC,Vancouver,V6A 3S9,1020 Malkin Av,,49.2726127,-123.0823389,published_point,address_and_recorded_unit_candidate,f6baf101baaed1fba4a70e8b
+VAN:L:a33813cf52ecb69172084434,VAN,CA,BC,Vancouver,V6K 1B4,2184 CORNWALL AV,,49.2724082,-123.1546382,published_point,address_and_recorded_unit_candidate,a33813cf52ecb69172084434
+VAN:L:280e61184f9e47e215faaf67,VAN,CA,BC,Vancouver,V6S 2G7,4593 Dunbar St,,49.2453506,-123.1856189,published_point,address_and_recorded_unit_candidate,280e61184f9e47e215faaf67
+VAN:L:d44a358bd92a16cdb6a921b2,VAN,CA,BC,Vancouver,V6B 6G1,800 Griffiths Way,Unit 400,49.2776429,-123.1090588,published_point,address_and_recorded_unit_candidate,d44a358bd92a16cdb6a921b2
+VAN:L:95b98f2dc21708c34ab50862,VAN,CA,BC,Vancouver,V5R 5L5,3499 KINGSWAY,,49.232291,-123.0298227,published_point,address_and_recorded_unit_candidate,95b98f2dc21708c34ab50862
+VAN:L:22234d659b88792def5fb902,VAN,CA,BC,Vancouver,V5X 3Y3,8596 Fraser Street,,,,,address_and_recorded_unit_candidate,22234d659b88792def5fb902
+VAN:L:a43143d4ecaa997ba0866eb1,VAN,CA,BC,Vancouver,V6P 6G2,1610 W 75th Av,,49.20503,-123.1454544,published_point,address_and_recorded_unit_candidate,a43143d4ecaa997ba0866eb1
+VAN:L:32b5eff19347095e2bb57355,VAN,CA,BC,Vancouver,V6A1H6,762 Powell,,,,,address_and_recorded_unit_candidate,32b5eff19347095e2bb57355
+VAN:L:cd849bab11899c7bdc17edbc,VAN,CA,BC,Vancouver,V5X 3E8,8475 Ontario St,Unit 111,49.2074958,-123.1076972,published_point,address_and_recorded_unit_candidate,cd849bab11899c7bdc17edbc
+VAN:L:0fa71e5782a8e28624015511,VAN,CA,BC,Vancouver,V5R 3R3,4610 Earles St,,49.2428328,-123.0434441,published_point,address_and_recorded_unit_candidate,0fa71e5782a8e28624015511
+VAN:L:76e8678bd78cd17557fabab3,VAN,CA,BC,Vancouver,V6A 1H9,950 POWELL ST,Unit 203,49.2823363,-123.0836475,published_point,address_and_recorded_unit_candidate,76e8678bd78cd17557fabab3
+VAN:L:bcc21475e337f9843f960bc3,VAN,CA,BC,Vancouver,V6A 1P2,239 E Hastings,,,,,address_and_recorded_unit_candidate,bcc21475e337f9843f960bc3
+VAN:L:5d2df20ff517eb8cc9d4b4db,VAN,CA,BC,Vancouver,V6P 3E4,954 SW Marine Dr,,,,,address_and_recorded_unit_candidate,5d2df20ff517eb8cc9d4b4db
+VAN:L:706f56e2747eae1ff7b2497d,VAN,CA,BC,Vancouver,V5M 4T6,2626 Skeena St,,49.2606566,-123.0260793,published_point,address_and_recorded_unit_candidate,706f56e2747eae1ff7b2497d
+VAN:L:fc45afb9f0d9c7d8b403585d,VAN,CA,BC,Vancouver,V5Y 1E9,2868 W BROADWAY,,49.2638104,-123.1694657,published_point,address_and_recorded_unit_candidate,fc45afb9f0d9c7d8b403585d
+VAN:L:b38bb922e35b9bb8b6e587f5,VAN,CA,BC,Vancouver,V6A 1M6,920 E Cordova St,,49.2817285,-123.0840448,published_point,address_and_recorded_unit_candidate,b38bb922e35b9bb8b6e587f5
+VAN:L:b22d3160ef0c0c05b5c3af03,VAN,CA,BC,Vancouver,V5V 3P6,4191 MAIN ST,,,,,address_and_recorded_unit_candidate,b22d3160ef0c0c05b5c3af03
+VAN:L:92244f203d94062654f19e48,VAN,CA,BC,Vancouver,V6P 6R9,9141 SHAUGHNESSY ST,Unit 100,49.2025136,-123.1273639,published_point,address_and_recorded_unit_candidate,92244f203d94062654f19e48
+VAN:L:7212f5841bec6b44b5db8926,VAN,CA,BC,Vancouver,V6K 1R2,2822 W 4TH AV,,49.2681124,-123.1687882,published_point,address_and_recorded_unit_candidate,7212f5841bec6b44b5db8926
+VAN:L:1e81b494870c3a667852c213,VAN,CA,BC,Vancouver,V5X 3Y1,8595 Fraser St,,49.2062441,-123.0919867,published_point,address_and_recorded_unit_candidate,1e81b494870c3a667852c213
+VAN:L:c2be17f2ff7e4ce896f01824,VAN,CA,BC,Vancouver,V5Y1N7,395 W 8th Av,,49.2641435,-123.1120949,published_point,address_and_recorded_unit_candidate,c2be17f2ff7e4ce896f01824
+VAN:L:e5b713745b61a3ddc0df86e8,VAN,CA,BC,Vancouver,V5Y 3V6,2015 COLUMBIA ST,,49.2672317,-123.110133,published_point,address_and_recorded_unit_candidate,e5b713745b61a3ddc0df86e8
+VAN:L:b9586c594032159183a0b273,VAN,CA,BC,Vancouver,V6A 1C9,614 ALEXANDER ST,,49.2836676,-123.0908794,published_point,address_and_recorded_unit_candidate,b9586c594032159183a0b273
+VAN:L:0ad3cfe9ebf6beb23a9dcd60,VAN,CA,BC,Vancouver,V5N 4E8,3473 COMMERCIAL ST,,49.2536526,-123.0683738,published_point,address_and_recorded_unit_candidate,0ad3cfe9ebf6beb23a9dcd60
+VAN:L:b8d1c1f9e3fa90db0ba6a94a,VAN,CA,BC,Vancouver,V6J 1J8,1545 W 3rd Av,,49.2690621,-123.1400536,published_point,address_and_recorded_unit_candidate,b8d1c1f9e3fa90db0ba6a94a
+VAN:L:3e26c8017cb2a4a73e74f79b,VAN,CA,BC,Vancouver,,1523 E Pender St,,,,,address_and_recorded_unit_candidate,3e26c8017cb2a4a73e74f79b
+VAN:L:3fc6b399556029ab7d1b18b8,VAN,CA,BC,Vancouver,V5L 1P5,1615 Franklin St,,49.2824599,-123.0719051,published_point,address_and_recorded_unit_candidate,3fc6b399556029ab7d1b18b8
+VAN:L:fc0048f2aef61c3601bb8a0d,VAN,CA,BC,Vancouver,V6B 2Z5,555 Richards St,,49.2828715,-123.11423,published_point,address_and_recorded_unit_candidate,fc0048f2aef61c3601bb8a0d
+VAN:L:27e04a0638adfe7fd3224e3a,VAN,CA,BC,Vancouver,V5L 3W8,935 Commercial dr,,,,,address_and_recorded_unit_candidate,27e04a0638adfe7fd3224e3a
+VAN:L:8ae7d989607e32d9a326f6db,VAN,CA,BC,Vancouver,V6A 1Z7,212 E GEORGIA ST,,49.2783954,-123.0993215,published_point,address_and_recorded_unit_candidate,8ae7d989607e32d9a326f6db
+VAN:L:62ee3e225ce599472d79610d,VAN,CA,BC,Vancouver,V5L 1V2,2141 E HASTINGS ST,,49.281442,-123.0607455,published_point,address_and_recorded_unit_candidate,62ee3e225ce599472d79610d
+VAN:L:9b7abe3f34ba095b845fafd3,VAN,CA,BC,Vancouver,V5L 3Y4,1608 COMMERCIAL DRIVE,,49.2702685,-123.0692867,published_point,address_and_recorded_unit_candidate,9b7abe3f34ba095b845fafd3
+VAN:L:303a4f55825f0bd6a3f33343,VAN,CA,BC,Vancouver,V5X 2X5,133 E Kent Av North,,49.2082475,-123.1036384,published_point,address_and_recorded_unit_candidate,303a4f55825f0bd6a3f33343
+VAN:L:a2eda21d1ad0a7b5cdfb143a,VAN,CA,BC,Vancouver,V6A 2M5,750 Terminal Av,Unit 300A,49.2700432,-123.0872039,published_point,address_and_recorded_unit_candidate,a2eda21d1ad0a7b5cdfb143a
+VAN:L:e14320cdd8b6e344ae0f3844,VAN,CA,BC,Vancouver,V6H 2A1,1351 W KING EDWARD AV,,49.2498096,-123.1354887,published_point,address_and_recorded_unit_candidate,e14320cdd8b6e344ae0f3844
+VAN:L:277f6ab10be684bfd48fc4e8,VAN,CA,BC,Vancouver,V5Z 2V7,2961 CAMBIE ST,,49.2590063,-123.1153802,published_point,address_and_recorded_unit_candidate,277f6ab10be684bfd48fc4e8
+VAN:L:96d9dbb32f3e8bdd257eb9ad,VAN,CA,BC,Vancouver,V5L 1R2,1924 FRANKLIN ST,Unit b,49.2818512,-123.0649083,published_point,address_and_recorded_unit_candidate,96d9dbb32f3e8bdd257eb9ad
+VAN:L:52f6e0f4d89eef4cbf03a78d,VAN,CA,BC,Vancouver,V5M 2E4,3083 GRANDVIEW HIGHWAY,Unit 100,49.2585215,-123.0392873,published_point,address_and_recorded_unit_candidate,52f6e0f4d89eef4cbf03a78d
+VAN:L:77d098f1ea94702ea03a2d82,VAN,CA,BC,Vancouver,V5Y 1J5,316 W 5TH AV,Unit 1,49.2663622,-123.1112596,published_point,address_and_recorded_unit_candidate,77d098f1ea94702ea03a2d82
+VAN:L:12ad66e09cd8a63c872d5519,VAN,CA,BC,Vancouver,V5K 1Z5,2615 E HASTINGS ST,,,,,address_and_recorded_unit_candidate,12ad66e09cd8a63c872d5519
+VAN:L:a858cd3d8e1f398872fe6473,VAN,CA,BC,Vancouver,V6P 5Z2,954 S W Marine Dr,Unit 20,,,,address_and_recorded_unit_candidate,a858cd3d8e1f398872fe6473
+VAN:L:5482a533d4185584889a4b9b,VAN,CA,BC,Vancouver,V6A 1S3,1143 E HASTINGS ST,,,,,address_and_recorded_unit_candidate,5482a533d4185584889a4b9b
+VAN:L:e56c41c18d6201ac3785f5f6,VAN,CA,BC,Vancouver,V5X 3J3,7247 Main St,Unit 1,49.2188866,-123.1022863,published_point,address_and_recorded_unit_candidate,e56c41c18d6201ac3785f5f6
+VAN:L:7bcd0ddd2d0b2e36fcf77214,VAN,CA,BC,Vancouver,V6G 1J6,1459 BARCLAY ST,,49.2872964,-123.1328028,published_point,address_and_recorded_unit_candidate,7bcd0ddd2d0b2e36fcf77214
+VAN:L:60c9f10c86231fff0c55b099,VAN,CA,BC,Vancouver,V6B 4Z8,111 SMITHE ST,,49.277093,-123.1160835,published_point,address_and_recorded_unit_candidate,60c9f10c86231fff0c55b099
+VAN:L:4e4928c5ff0e579764e80ebb,VAN,CA,BC,Vancouver,V5K 4X6,3300 Bridgeway St,,,,,address_and_recorded_unit_candidate,4e4928c5ff0e579764e80ebb
+VAN:L:de637729e6aff668403c046f,VAN,CA,BC,Vancouver,V6B 2S2,1168 Hamilton St,Unit 505,49.2750076,-123.121997,published_point,address_and_recorded_unit_candidate,de637729e6aff668403c046f
+VAN:L:774cdaa2a70842047611feb1,VAN,CA,BC,Vancouver,V5G 4G2,4228 FRASER ST,,,,,address_and_recorded_unit_candidate,774cdaa2a70842047611feb1
+VAN:L:7691cb926fbdf64fc0e131f1,VAN,CA,BC,Vancouver,,2026 Wall St,,,,,address_and_recorded_unit_candidate,7691cb926fbdf64fc0e131f1
+VAN:L:c5cb4dc9b32931fd775a9db5,VAN,CA,BC,Vancouver,V5X 1G8,659 E 52ND AV,,49.222941,-123.091703,published_point,address_and_recorded_unit_candidate,c5cb4dc9b32931fd775a9db5
+VAN:L:90ca9bd7ab1aa230471c75db,VAN,CA,BC,Vancouver,V5T 1A6,294 E 1ST AV,,49.2683026,-123.0977842,published_point,address_and_recorded_unit_candidate,90ca9bd7ab1aa230471c75db
+VAN:L:ee7d91ea1bfb0b4fbce86b05,VAN,CA,BC,Vancouver,V5P 3W9,5870 Victoria Dr,,,,,address_and_recorded_unit_candidate,ee7d91ea1bfb0b4fbce86b05
+VAN:L:593de4f7ff4687ab01855b18,VAN,CA,BC,Vancouver,V5M 4L3,1890 SKEENA ST,,49.2674989,-123.0278553,published_point,address_and_recorded_unit_candidate,593de4f7ff4687ab01855b18
+VAN:L:c245be11a49ef2f06717a3bb,VAN,CA,BC,Vancouver,V6H 1G5,1128 W BROADWAY,Unit 6,49.2631378,-123.1296705,published_point,address_and_recorded_unit_candidate,c245be11a49ef2f06717a3bb

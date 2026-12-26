@@ -1,0 +1,9 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+DOC:jucu,DOC,RO,Cluj,Jucu,Tetarom III Industrial Park,,,,,,identified_in_primary_documents,
+DOC:fremont,DOC,US,California,Fremont,,,,,,,identified_in_primary_documents,
+DOC:san_antonio,DOC,US,Texas,San Antonio,,,,,,,identified_in_primary_documents,
+DOC:bmw_sc,DOC,US,South Carolina,Spartanburg,,,,,,,identified_in_primary_documents,
+DOC:az,DOC,US,Arizona,Phoenix,5088 W. Innovation Circle,,,,,,identified_in_primary_documents,
+DOC:redcar,DOC,GB,England,Redcar,,,,,,,identified_in_primary_documents,
+DOC:miyata,DOC,JP,,,,,,,,,identified_in_primary_documents,
+DOC:kyoto,DOC,JP,,,,,,,,,identified_in_primary_documents,

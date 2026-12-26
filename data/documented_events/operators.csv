@@ -1,0 +1,10 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+DOCORG:91b111336b9a46906849355f,DOC,nokia_jucu,Nokia,,named_operating_organization
+DOCORG:5ed55b838996629d57d63a28,DOC,dl_jucu,De’Longhi Romania S.R.L.,RO,named_operating_organization
+DOCORG:35f4bab6312b870076cad2ec,DOC,nummi,"New United Motor Manufacturing, Inc.",US,named_operating_organization
+DOCORG:8d8945b0fa83f72cb65d06f9,DOC,tx,"Toyota Motor Manufacturing, Texas, Inc.",US,named_operating_organization
+DOCORG:4daebc3a35cc451a3b1ddc23,DOC,tesla,Tesla Motors,US,named_operating_organization
+DOCORG:5cbee5f48932c665e311695b,DOC,bmw_spartanburg,BMW Manufacturing,US,named_operating_organization
+DOCORG:64d0c7c646faef534bcc80ca,DOC,fab_az,TSMC Arizona Corporation,US,named_operating_organization
+DOCORG:dafb9462bd89a28bb0237ccd,DOC,miyata,Toyota Motor Kyushu,JP,named_operating_organization
+DOCORG:a747231c80436fe6f40377d0,DOC,kyoto,Daihatsu,JP,named_operating_organization

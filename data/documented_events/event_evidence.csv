@@ -1,0 +1,36 @@
+event_id,document_id,scope,date_lower,date_upper,evidence_summary
+DOC:nokia_jucu:closed,nokia11,mobile_phone_production,2011-11-01,2011-11-30,Nokia ended phone production. The buildings remained available for reuse.
+DOC:nokia_jucu:closed,nokiaform,mobile_phone_production,2011-11-01,2011-11-30,Nokia ended phone production. The buildings remained available for reuse.
+DOC:dl_jucu:acquisition_announced,dl11,existing_plant,2012-01-01,2012-01-31,The parties agreed acquisition terms subject to required approvals.
+DOC:dl_jucu:acquisition_announced,nokiaform,existing_plant,2012-01-01,2012-01-31,The parties agreed acquisition terms subject to required approvals.
+DOC:dl_jucu:approved,jucu,industrial_park_investment_agreements,2012-03-27,2012-03-27,County decision 79 concerns agreements at Tetarom III. It is not a title transfer date.
+DOC:dl_jucu:site_agreement_signed,jucu,industrial_park_land_rights,2012-03-28,2012-03-28,"County, industrial park and manufacturer signed site and administration agreements."
+DOC:dl_jucu:ownership_changed,dl12,former_nokia_plant,2012-01-01,2012-12-31,The annual report records purchase of the former Nokia plant in 2012.
+DOC:dl_jucu:equipment_installed,dl12,assembly_equipment,2012-10-01,2012-12-31,Assembly equipment was installed for automatic coffee machines.
+DOC:dl_jucu:repurposed,dl12,factory_site,2013-01-01,2013-03-31,Quarter in which the new use is documented by output.
+DOC:dl_jucu:repurposed,dl13,factory_site,2013-01-01,2013-03-31,Quarter in which the new use is documented by output.
+DOC:dl_jucu:production_changed,dl12,site_product,2013-01-01,2013-03-31,The product at the same site changed across operators.
+DOC:dl_jucu:production_changed,dl13,site_product,2013-01-01,2013-03-31,The product at the same site changed across operators.
+DOC:dl_jucu:production_started,dl12,new_operator,2013-01-01,2013-03-31,First coffee machines were produced in the first quarter of 2013.
+DOC:dl_jucu:production_started,dl13,new_operator,2013-01-01,2013-03-31,First coffee machines were produced in the first quarter of 2013.
+DOC:nummi:closed,toy20,manufacturing_operation,2010-04-01,2010-04-30,NUMMI stopped manufacturing in April 2010.
+DOC:nummi:closed,teslanummi,manufacturing_operation,2010-04-01,2010-04-30,NUMMI stopped manufacturing in April 2010.
+DOC:nummi:relocated,toy20,production_equipment,2010-01-01,2010-12-31,Toyota identifies transfer of Tacoma production equipment from NUMMI to the Texas plant. Exact transfer date unpublished.
+DOC:tx:production_started,toy20,model_line,2010-07-01,2010-07-31,Tacoma production started in July. The launch ceremony followed in August.
+DOC:tx:production_started,toytx,model_line,2010-07-01,2010-07-31,Tacoma production started in July. The launch ceremony followed in August.
+DOC:tesla:repurposed,teslaconv,factory_unveiling,2010-10-27,2010-10-27,Tesla unveiled the former NUMMI factory for electric vehicle production. This is the unveiling date.
+DOC:tesla:repurposed,teslanummi,factory_unveiling,2010-10-27,2010-10-27,Tesla unveiled the former NUMMI factory for electric vehicle production. This is the unveiling date.
+DOC:bmw_spartanburg:automation_upgrade,bmwr,body_shop,2024-01-01,2024-12-31,More than 300 additional robots were installed during the reported expansion.
+DOC:bmw_spartanburg:capacity_expanded,bmwr,body_shop,2024-01-01,2024-12-31,Physical expansion of the main body shop completed. No numeric output increase is inferred.
+DOC:fab_az:investment_announced,tsmc20,first_fab,2020-05-15,2020-05-15,TSMC announced plans for an Arizona semiconductor facility.
+DOC:fab_az:construction_started,tsmc23,first_fab,2021-04-01,2021-04-30,TSMC retrospectively dated construction to April 2021.
+DOC:fab_az:environmental_assessment_draft,tsmcea,campus_equipment,2024-06-01,2024-06-30,Draft review of equipment installation at the Phoenix campus.
+DOC:fab_az:approved,tsmcaward,campus_funding,2024-11-15,2024-11-15,"Final CHIPS incentives award covering the Arizona campus, distinct from a building permit."
+DOC:fab_az:production_started,tsmc24,first_fab,2024-10-01,2024-12-31,N4 high-volume production began in the fourth quarter.
+DOC:redcar_bf:demolished,redcar,blast_furnace,2022-11-23,2022-11-23,The blast furnace and adjacent structures were brought down on this date.
+DOC:miyata:suspended,toyss,assembly_lines,2023-08-29,2023-08-29,All 14 domestic assembly sites were suspended by the evening shift.
+DOC:miyata:resumed,toyres,assembly_lines,2023-08-30,2023-08-30,Retrospective confirmation of resumption the following day. No exact time assigned.
+DOC:miyata:resumed,toyss,assembly_lines,2023-08-30,2023-08-30,Retrospective confirmation of resumption the following day. No exact time assigned.
+DOC:kyoto:suspended,toyss,assembly_lines,2023-08-29,2023-08-29,All 14 domestic assembly sites were suspended by the evening shift.
+DOC:kyoto:resumed,toyres,assembly_lines,2023-08-30,2023-08-30,Retrospective confirmation of resumption the following day. No exact time assigned.
+DOC:kyoto:resumed,toyss,assembly_lines,2023-08-30,2023-08-30,Retrospective confirmation of resumption the following day. No exact time assigned.

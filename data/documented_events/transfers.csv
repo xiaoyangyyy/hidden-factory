@@ -1,0 +1,2 @@
+event_id,origin_site_id,destination_site_id,origin_operation_id,destination_operation_id,transfer_scope,transferred_item,date_min,date_max,proof_type,document_id
+DOC:nummi:relocated,DOC:fremont,DOC:san_antonio,DOC:nummi,DOC:tx,equipment_for_model_line,Tacoma production equipment,2010-01-01,2010-12-31,explicit_equipment_transfer_in_filing,toy20

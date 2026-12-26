@@ -1,0 +1,11 @@
+product_id,operation_id,product,product_basis,source_id
+DOC:nokia_jucu:p,DOC:nokia_jucu,mobile phones,identified_in_primary_documents,nokia_jucu
+DOC:dl_jucu:p,DOC:dl_jucu,automatic coffee machines,identified_in_primary_documents,dl_jucu
+DOC:nummi:p,DOC:nummi,Tacoma and Corolla vehicles,identified_in_primary_documents,nummi
+DOC:tx:p,DOC:tx,Tacoma pickup trucks,identified_in_primary_documents,tx
+DOC:tesla:p,DOC:tesla,electric vehicles,identified_in_primary_documents,tesla
+DOC:bmw_spartanburg:p,DOC:bmw_spartanburg,motor vehicles,identified_in_primary_documents,bmw_spartanburg
+DOC:fab_az:p,DOC:fab_az,N4 semiconductor wafers,identified_in_primary_documents,fab_az
+DOC:redcar_bf:p,DOC:redcar_bf,iron,identified_in_primary_documents,redcar_bf
+DOC:miyata:p,DOC:miyata,motor vehicles,identified_in_primary_documents,miyata
+DOC:kyoto:p,DOC:kyoto,motor vehicles,identified_in_primary_documents,kyoto

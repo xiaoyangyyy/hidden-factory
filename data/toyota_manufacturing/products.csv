@@ -1,0 +1,48 @@
+product_id,operation_id,product,product_basis,source_id
+TOY:japan:1:p:1,TOY:japan:1,Forged-metal parts,current_directory,TOY:japan:1
+TOY:japan:1:p:2,TOY:japan:1,hybrid-system parts,current_directory,TOY:japan:1
+TOY:japan:1:p:3,TOY:japan:1,fuel-cell system parts,current_directory,TOY:japan:1
+TOY:japan:1:p:4,TOY:japan:1,chassis parts,current_directory,TOY:japan:1
+TOY:japan:2:p:1,TOY:japan:2,Crown Sedan,current_directory,TOY:japan:2
+TOY:japan:2:p:2,TOY:japan:2,Crown Crossover,current_directory,TOY:japan:2
+TOY:japan:2:p:3,TOY:japan:2,Mirai,current_directory,TOY:japan:2
+TOY:japan:2:p:4,TOY:japan:2,Century (sedan),current_directory,TOY:japan:2
+TOY:japan:2:p:5,TOY:japan:2,bZ4X,current_directory,TOY:japan:2
+TOY:japan:2:p:6,TOY:japan:2,GR Yaris,current_directory,TOY:japan:2
+TOY:japan:2:p:7,TOY:japan:2,GR Corolla,current_directory,TOY:japan:2
+TOY:japan:2:p:8,TOY:japan:2,RZ,current_directory,TOY:japan:2
+TOY:japan:2:p:9,TOY:japan:2,LBX,current_directory,TOY:japan:2
+TOY:japan:3:p:1,TOY:japan:3,Engines,current_directory,TOY:japan:3
+TOY:japan:4:p:1,TOY:japan:4,RAV4,current_directory,TOY:japan:4
+TOY:japan:4:p:2,TOY:japan:4,Harrier,current_directory,TOY:japan:4
+TOY:japan:4:p:3,TOY:japan:4,bZ4X,current_directory,TOY:japan:4
+TOY:japan:4:p:4,TOY:japan:4,TOYOTA C-HR+,current_directory,TOY:japan:4
+TOY:japan:5:p:1,TOY:japan:5,Powertrain-related parts,current_directory,TOY:japan:5
+TOY:japan:5:p:2,TOY:japan:5,forged-metal parts,current_directory,TOY:japan:5
+TOY:japan:5:p:3,TOY:japan:5,engine-related parts,current_directory,TOY:japan:5
+TOY:japan:6:p:1,TOY:japan:6,Crown Crossover,current_directory,TOY:japan:6
+TOY:japan:6:p:2,TOY:japan:6,Crown Sport,current_directory,TOY:japan:6
+TOY:japan:6:p:3,TOY:japan:6,Crown Estate,current_directory,TOY:japan:6
+TOY:japan:6:p:4,TOY:japan:6,Crown (patrol car),current_directory,TOY:japan:6
+TOY:japan:6:p:5,TOY:japan:6,Corolla,current_directory,TOY:japan:6
+TOY:japan:6:p:6,TOY:japan:6,Corolla Touring,current_directory,TOY:japan:6
+TOY:japan:6:p:7,TOY:japan:6,Training vehicles,current_directory,TOY:japan:6
+TOY:japan:6:p:8,TOY:japan:6,Corolla Sport,current_directory,TOY:japan:6
+TOY:japan:6:p:9,TOY:japan:6,Prius,current_directory,TOY:japan:6
+TOY:japan:6:p:10,TOY:japan:6,Camry,current_directory,TOY:japan:6
+TOY:japan:7:p:1,TOY:japan:7,Powertrain-related parts,current_directory,TOY:japan:7
+TOY:japan:7:p:2,TOY:japan:7,resin parts,current_directory,TOY:japan:7
+TOY:japan:7:p:3,TOY:japan:7,battery,current_directory,TOY:japan:7
+TOY:japan:8:p:1,TOY:japan:8,Engines,current_directory,TOY:japan:8
+TOY:japan:8:p:2,TOY:japan:8,fuel-cell tanks,current_directory,TOY:japan:8
+TOY:japan:9:p:1,TOY:japan:9,Powertrain-related parts,current_directory,TOY:japan:9
+TOY:japan:10:p:1,TOY:japan:10,Land Cruiser 250,current_directory,TOY:japan:10
+TOY:japan:10:p:2,TOY:japan:10,4Runner,current_directory,TOY:japan:10
+TOY:japan:10:p:3,TOY:japan:10,GX,current_directory,TOY:japan:10
+TOY:japan:10:p:4,TOY:japan:10,LS,current_directory,TOY:japan:10
+TOY:japan:10:p:5,TOY:japan:10,IS,current_directory,TOY:japan:10
+TOY:japan:10:p:6,TOY:japan:10,LM,current_directory,TOY:japan:10
+TOY:japan:10:p:7,TOY:japan:10,Century,current_directory,TOY:japan:10
+TOY:japan:10:p:8,TOY:japan:10,engines,current_directory,TOY:japan:10
+TOY:japan:11:p:1,TOY:japan:11,Mechanical equipment,current_directory,TOY:japan:11
+TOY:japan:11:p:2,TOY:japan:11,moldings for resin and casting and forging,current_directory,TOY:japan:11

@@ -1,0 +1,12 @@
+event_id,operation_id,site_id,event_type,event_date,date_precision,date_basis,previous_value,new_value,evidence_id,related_site_id
+TOY:japan:1:start,TOY:japan:1,TOY:japan:1,production_started,1938-11,month,manufacturer_reported_plant_start,,,TOY:japan:1:dir,
+TOY:japan:2:start,TOY:japan:2,TOY:japan:2,production_started,1959-08,month,manufacturer_reported_plant_start,,,TOY:japan:2:dir,
+TOY:japan:3:start,TOY:japan:3,TOY:japan:3,production_started,1965-11,month,manufacturer_reported_plant_start,,,TOY:japan:3:dir,
+TOY:japan:4:start,TOY:japan:4,TOY:japan:4,production_started,1966-09,month,manufacturer_reported_plant_start,,,TOY:japan:4:dir,
+TOY:japan:5:start,TOY:japan:5,TOY:japan:5,production_started,1968-07,month,manufacturer_reported_plant_start,,,TOY:japan:5:dir,
+TOY:japan:6:start,TOY:japan:6,TOY:japan:6,production_started,1970-12,month,manufacturer_reported_plant_start,,,TOY:japan:6:dir,
+TOY:japan:7:start,TOY:japan:7,TOY:japan:7,production_started,1973-06,month,manufacturer_reported_plant_start,,,TOY:japan:7:dir,
+TOY:japan:8:start,TOY:japan:8,TOY:japan:8,production_started,1975-03,month,manufacturer_reported_plant_start,,,TOY:japan:8:dir,
+TOY:japan:9:start,TOY:japan:9,TOY:japan:9,production_started,1978-08,month,manufacturer_reported_plant_start,,,TOY:japan:9:dir,
+TOY:japan:10:start,TOY:japan:10,TOY:japan:10,production_started,1979-01,month,manufacturer_reported_plant_start,,,TOY:japan:10:dir,
+TOY:japan:11:start,TOY:japan:11,TOY:japan:11,production_started,1986-02,month,manufacturer_reported_plant_start,,,TOY:japan:11:dir,

@@ -1,0 +1,12 @@
+observation_id,operation_id,site_id,observed_at,observation_type,status,industry_code,name_at_observation,source_id,evidence
+TOY:japan:1:dir,TOY:japan:1,TOY:japan:1,2026-11-05,manufacturer_directory,listed,103,Honsha Plant,TOY:japan:1,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:2:dir,TOY:japan:2,TOY:japan:2,2026-11-05,manufacturer_directory,listed,103,Motomachi Plant,TOY:japan:2,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:3:dir,TOY:japan:3,TOY:japan:3,2026-11-05,manufacturer_directory,listed,103,Kamigo Plant,TOY:japan:3,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:4:dir,TOY:japan:4,TOY:japan:4,2026-11-05,manufacturer_directory,listed,103,Takaoka Plant,TOY:japan:4,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:5:dir,TOY:japan:5,TOY:japan:5,2026-11-05,manufacturer_directory,listed,103,Miyoshi Plant,TOY:japan:5,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:6:dir,TOY:japan:6,TOY:japan:6,2026-11-05,manufacturer_directory,listed,103,Tsutsumi Plant,TOY:japan:6,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:7:dir,TOY:japan:7,TOY:japan:7,2026-11-05,manufacturer_directory,listed,103,Myochi Plant,TOY:japan:7,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:8:dir,TOY:japan:8,TOY:japan:8,2026-11-05,manufacturer_directory,listed,103,Shimoyama Plant,TOY:japan:8,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:9:dir,TOY:japan:9,TOY:japan:9,2026-11-05,manufacturer_directory,listed,103,Kinu-ura Plant,TOY:japan:9,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:10:dir,TOY:japan:10,TOY:japan:10,2026-11-05,manufacturer_directory,listed,103,Tahara Plant,TOY:japan:10,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html
+TOY:japan:11:dir,TOY:japan:11,TOY:japan:11,2026-11-05,manufacturer_directory,listed,103,Teiho Plant,TOY:japan:11,https://global.toyota/en/company/profile/facilities/manufacturing-worldwide/japan.html

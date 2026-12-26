@@ -1,0 +1,1105 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+EPR:26602,EPR:26602,EPR,26602,,elkem sland ehf,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2014,eprtr_facility_id
+EPR:8482,EPR:8482,EPR,8482,,ekava putnu fabrika as,108,Processing and preserving of poultry meat,2007,2017,eprtr_facility_id
+EPR:6687,EPR:6687,EPR,6687,,cemex sia cementa raotne,102,Manufacture of cement,2007,2009,eprtr_facility_id
+EPR:18,EPR:18,EPR,18,,akcin bendrov orlen lietuva,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:14212,EPR:14212,EPR,14212,,sovel sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:14239,EPR:14239,EPR,14239,,new karvali fertilizers sa,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14290,EPR:14290,EPR,14290,,hellenic petroleum sa industrial division of aspropyrgos,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:8254,EPR:8254,EPR,8254,,lielzelti i latvijas izra las kopuz mums sia,108,Processing and preserving of poultry meat,2008,2017,eprtr_facility_id
+EPR:14369,EPR:14369,EPR,14369,,arcelormittal belval differdange site de differdange,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:14370,EPR:14370,EPR,14370,,arcelormittal belval differdange site de belval,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:14371,EPR:14371,EPR,14371,,cimalux,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5787,EPR:5787,EPR,5787,,nitrofert as mineraalvetisetehas nitrofert,109,Manufacture of fertilisers and nitrogen compounds,2007,2013,eprtr_facility_id
+EPR:9276,EPR:9276,EPR,9276,,cement hranice as,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:14158,EPR:14158,EPR,14158,,deza as valask mezi,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:11390,EPR:11390,EPR,11390,,vtkovice steel as,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2015,eprtr_facility_id
+EPR:10344,EPR:10344,EPR,10344,,hs pardubice,110,Manufacture of refined petroleum products,2007,2011,eprtr_facility_id
+EPR:12856,EPR:12856,EPR,12856,,lafarge cement as,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:10954,EPR:10954,EPR,10954,,lovochemie as lovosice,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:11123,EPR:11123,EPR,11123,,rafinrie kralupy nad vltavou,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:11124,EPR:11124,EPR,11124,,rafinrie litvnov,110,Manufacture of refined petroleum products,2007,2015,eprtr_facility_id
+EPR:10556,EPR:10556,EPR,10556,,spolana neratovice,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:12860,EPR:12860,EPR,12860,,synthesia a s,109,Manufacture of dyes and pigments,2007,2017,eprtr_facility_id
+EPR:12964,EPR:12964,EPR,12964,,synthos kralupy as,109,Manufacture of synthetic rubber in primary forms,2007,2010,eprtr_facility_id
+EPR:10554,EPR:10554,EPR,10554,,zvod radotn,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:10555,EPR:10555,EPR,10555,,zvod mokr,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:10362,EPR:10362,EPR,10362,,cemex cement ks,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:8344,EPR:8344,EPR,8344,,as as,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2013,eprtr_facility_id
+EPR:5784,EPR:5784,EPR,5784,,kunda nordic tsement as kunda tsemenditehas,102,Manufacture of cement,2009,2017,eprtr_facility_id
+EPR:2,EPR:2,EPR,2,,ab achema,109,Manufacture of fertilisers and nitrogen compounds,2009,2013,eprtr_facility_id
+EPR:15,EPR:15,EPR,15,,ab akmen s cementas,102,Manufacture of cement,2008,2017,eprtr_facility_id
+EPR:6041,EPR:6041,EPR,6041,,salonit anhovo gradbeni materiali dd cementarna skale,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7450,EPR:7450,EPR,7450,,lafarge cement dd,102,Manufacture of cement,2007,2014,eprtr_facility_id
+EPR:9119,EPR:9119,EPR,9119,,slovnaft as,110,Manufacture of refined petroleum products,2009,2017,eprtr_facility_id
+EPR:22982,EPR:22982,EPR,22982,,slovnaft petrochemicals sro,109,Manufacture of plastics in primary forms,2007,2012,eprtr_facility_id
+EPR:9121,EPR:9121,EPR,9121,,duslo as,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:9139,EPR:9139,EPR,9139,,crh slovensko as vroba cementu,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:10660,EPR:10660,EPR,10660,,crh slovensko as cementre tur a nad bodvou,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:10918,EPR:10918,EPR,10918,,cemmac as vroba cementu,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:10929,EPR:10929,EPR,10929,,povask cementre as vroba cementu,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:8944,EPR:8944,EPR,8944,,borealis polymers oy olefiinituotanto,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6144,EPR:6144,EPR,6144,,fnsteel oy ab n konkurssipes koverharin terstehdas,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2012,eprtr_facility_id
+EPR:8369,EPR:8369,EPR,8369,,finnsementti oy parainen sementtitehdas,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7150,EPR:7150,EPR,7150,,neste oyj naantalin jalostamo,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:7705,EPR:7705,EPR,7705,,yara suomi oy uudenkaupungin tehtaat,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:8226,EPR:8226,EPR,8226,,finnsementti oy lappeenrannan sementtitehdas,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7437,EPR:7437,EPR,7437,,yara suomi oy siilinjrvi,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:7681,EPR:7681,EPR,7681,,outokumpu chrome oy outokumpu stainless oy tornion tehtaat,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:167296,EPR:167296,EPR,167296,,sc amurco srl bacau,109,Manufacture of fertilisers and nitrogen compounds,2007,2014,eprtr_facility_id
+EPR:167317,EPR:167317,EPR,167317,,sc arcelormittal tubular products roman sa,101,"Manufacture of tubes, pipes, hollow profiles and related fittings, of steel",2007,2008,eprtr_facility_id
+EPR:22731,EPR:22731,EPR,22731,,heidelbergcement romania sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:82806,EPR:82806,EPR,82806,,sc ga pro co chemicals sa,109,Manufacture of fertilisers and nitrogen compounds,2008,2014,eprtr_facility_id
+EPR:167336,EPR:167336,EPR,167336,,sc rompetrol rafinare sa punct de lucru rompetrol rafinare navodari,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:167344,EPR:167344,EPR,167344,,sc carniprod srl tulcea,108,Production of meat and poultry meat products,2007,2014,eprtr_facility_id
+EPR:167345,EPR:167345,EPR,167345,,arpechim,110,Manufacture of refined petroleum products,2007,2010,eprtr_facility_id
+EPR:167348,EPR:167348,EPR,167348,,sc holcim romania sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:241658,EPR:241658,EPR,241658,,sc carmeuse holding srl punct de lucru valea mare pravat,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:22776,EPR:22776,EPR,22776,,arpechim,109,Manufacture of other organic basic chemicals,2007,2008,eprtr_facility_id
+EPR:167354,EPR:167354,EPR,167354,,sc mechel targoviste sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:167355,EPR:167355,EPR,167355,,heidelbergcement romania sa sucursala fieni,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:167363,EPR:167363,EPR,167363,,sc chemgas holding corporation srl combinat chimic slobozia,109,Manufacture of fertilisers and nitrogen compounds,2008,2017,eprtr_facility_id
+EPR:167374,EPR:167374,EPR,167374,,sc petrotel lukoil sa,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:167375,EPR:167375,EPR,167375,,omv petrom sa petrobrazi,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:167380,EPR:167380,EPR,167380,,sc donau chem srl,109,Manufacture of fertilisers and nitrogen compounds,2007,2015,eprtr_facility_id
+EPR:167388,EPR:167388,EPR,167388,,sc petrom sa bucuresti combinatul doljchim craiova,109,Manufacture of fertilisers and nitrogen compounds,2007,2010,eprtr_facility_id
+EPR:167400,EPR:167400,EPR,167400,,sc oltchim sa,109,Manufacture of other inorganic basic chemicals,2007,2011,eprtr_facility_id
+EPR:167414,EPR:167414,EPR,167414,,fabrica de ciment chiscadaga,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:167428,EPR:167428,EPR,167428,,holcim romania sa ciment alesd,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:167442,EPR:167442,EPR,167442,,sc ghcl upsom romania sa,109,Manufacture of other inorganic basic chemicals,2007,2009,eprtr_facility_id
+EPR:167449,EPR:167449,EPR,167449,,sc crh ciment romania sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:167462,EPR:167462,EPR,167462,,sc azomures sa,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:167337,EPR:167337,EPR,167337,,crh ciment romaniasa punct de lucru medgidia,102,Manufacture of cement,2009,2017,eprtr_facility_id
+EPR:167401,EPR:167401,EPR,167401,,uzinele sodice govora ciech chemical group sa,109,Manufacture of other inorganic basic chemicals,2009,2017,eprtr_facility_id
+EPR:14390,EPR:14390,EPR,14390,,lafarge tarmac cement lime ltd,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:32921,EPR:32921,EPR,32921,,quinn manufacturing,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:14396,EPR:14396,EPR,14396,,moy park ltd,108,Processing and preserving of poultry meat,2007,2008,eprtr_facility_id
+EPR:14391,EPR:14391,EPR,14391,,invista textiles uk ltd,109,Manufacture of man-made fibres,2007,2016,eprtr_facility_id
+EPR:14465,EPR:14465,EPR,14465,,flotta terminal orkney,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:14485,EPR:14485,EPR,14485,,larkfield electronics works,104,Manufacture of electronic components,2007,2017,eprtr_facility_id
+EPR:14488,EPR:14488,EPR,14488,,dsm @ drakemyre chemical works,112,Manufacture of pharmaceutical preparations,2007,2017,eprtr_facility_id
+EPR:14510,EPR:14510,EPR,14510,,raytheon chemical plant,104,Manufacture of electronic components,2007,2008,eprtr_facility_id
+EPR:14531,EPR:14531,EPR,14531,,fife ethylene plant,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14542,EPR:14542,EPR,14542,,dunbar works east lothian,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:13016,EPR:13016,EPR,13016,,vynova runcorn ltd,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:13019,EPR:13019,EPR,13019,,f chemicals ltd f chemicals ltd,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:32137,EPR:32137,EPR,32137,,granox ltd granox ltd,108,Manufacture of oils and fats,2007,2008,eprtr_facility_id
+EPR:13095,EPR:13095,EPR,13095,,north tees aromatics,110,Manufacture of refined petroleum products,2007,2012,eprtr_facility_id
+EPR:13096,EPR:13096,EPR,13096,,teeside polyethylene plant,109,Manufacture of other organic basic chemicals,2007,2011,eprtr_facility_id
+EPR:13122,EPR:13122,EPR,13122,,runcorn halochemicals,109,Manufacture of other inorganic basic chemicals,2007,2013,eprtr_facility_id
+EPR:13123,EPR:13123,EPR,13123,,ineos fluor ltd runcorn halochemicals,109,Manufacture of other organic basic chemicals,2007,2010,eprtr_facility_id
+EPR:13132,EPR:13132,EPR,13132,,invista textiles uk ltd wilton nylon works,109,Manufacture of other organic basic chemicals,2007,2009,eprtr_facility_id
+EPR:13144,EPR:13144,EPR,13144,,johnson matthey plc clitheroe catalyst factory,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:13145,EPR:13145,EPR,13145,,alphasteel ltd newport steelworks eaeprbliwt,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2007,eprtr_facility_id
+EPR:13154,EPR:13154,EPR,13154,,ince fertiliser manufacturing site,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:13200,EPR:13200,EPR,13200,,lucite international uk ltd billingham acrylics production,109,Manufacture of other chemical products n.e.c.,2007,2017,eprtr_facility_id
+EPR:13205,EPR:13205,EPR,13205,,magnesium elektron,109,Manufacture of industrial gases,2007,2012,eprtr_facility_id
+EPR:13232,EPR:13232,EPR,13232,,stallingborough titanium dioxide site,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:13256,EPR:13256,EPR,13256,,novartis grimsby ltd novartis grimsby,112,Manufacture of basic pharmaceutical products,2007,2011,eprtr_facility_id
+EPR:13298,EPR:13298,EPR,13298,,petroplus refining teesside ltd north tees oil refinery roadrail terminal,110,Manufacture of refined petroleum products,2007,2008,eprtr_facility_id
+EPR:13362,EPR:13362,EPR,13362,,cemex uk cement ltd rugby works,102,Manufacture of cement,2007,2009,eprtr_facility_id
+EPR:13363,EPR:13363,EPR,13363,,cemex uk cement ltd south ferriby cement plant,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:13364,EPR:13364,EPR,13364,,cemex uk cement ltd barrington cement works,102,Manufacture of cement,2007,2007,eprtr_facility_id
+EPR:13486,EPR:13486,EPR,13486,,tate and lyle plc tate lyle,108,Manufacture of sugar,2007,2013,eprtr_facility_id
+EPR:13490,EPR:13490,EPR,13490,,growhow uk east ltd billingham fertiliser works,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:13491,EPR:13491,EPR,13491,,growhow uk eastltd severnside fertilizer works,109,Manufacture of fertilisers and nitrogen compounds,2007,2008,eprtr_facility_id
+EPR:13503,EPR:13503,EPR,13503,,tioxide europe ltd greatham titanium dioxide,109,Manufacture of dyes and pigments,2007,2017,eprtr_facility_id
+EPR:13540,EPR:13540,EPR,13540,,ineos nitriles uk ltd seal sands hexamethylenediamine production,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:31181,EPR:31181,EPR,31181,,bournville chocolate works,108,"Manufacture of cocoa, chocolate and sugar confectionery",2007,2017,eprtr_facility_id
+EPR:31245,EPR:31245,EPR,31245,,philips electronics uk ltd,104,Manufacture of electronic components,2007,2017,eprtr_facility_id
+EPR:13686,EPR:13686,EPR,13686,,lafarge cement uk plc lafarge cement uk hope works,102,Manufacture of cement,2007,2011,eprtr_facility_id
+EPR:13687,EPR:13687,EPR,13687,,tarmac cement and lime ltd aberthaw cement works,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:31401,EPR:31401,EPR,31401,,boc ltd worsley nitrous oxide plant,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:13691,EPR:13691,EPR,13691,,lafarge cauldon ltd,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:13694,EPR:13694,EPR,13694,,lafarge cement uk plc northfleet works blue circle industries plc,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:13695,EPR:13695,EPR,13695,,lafarge cement uk plc westbury cement works,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:13696,EPR:13696,EPR,13696,,boc ltd seal sands boc hydrogen plant,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:13708,EPR:13708,EPR,13708,,bp chemicals ltd hull chemical industry,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:63582,EPR:63582,EPR,63582,,tate lyle uk ltd the refinery greenwich,108,Manufacture of starches and starch products,2007,2008,eprtr_facility_id
+EPR:13717,EPR:13717,EPR,13717,,coryton refinery essex,110,Manufacture of refined petroleum products,2007,2012,eprtr_facility_id
+EPR:31630,EPR:31630,EPR,31630,,british nuclear fuels ltd sellafield site,109,Manufacture of other chemical products n.e.c.,2007,2017,eprtr_facility_id
+EPR:13739,EPR:13739,EPR,13739,,british sugar plc cantley sugar factory,108,Manufacture of sugar,2007,2015,eprtr_facility_id
+EPR:13740,EPR:13740,EPR,13740,,british sugar plc wissington sugar factory,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:13741,EPR:13741,EPR,13741,,british sugar plc bury st edmunds sugar factory,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:13743,EPR:13743,EPR,13743,,british sugar plc newark sugar factory,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:13747,EPR:13747,EPR,13747,,brunner mond uk ltd lostock sodium carbonate manufacturing site,109,Manufacture of other inorganic basic chemicals,2007,2009,eprtr_facility_id
+EPR:13748,EPR:13748,EPR,13748,,winnington sodium carbonate manufacturing site,109,Manufacture of other inorganic basic chemicals,2007,2013,eprtr_facility_id
+EPR:32473,EPR:32473,EPR,32473,,bp exploration operating co ltd dimlington gas terminal,110,Manufacture of refined petroleum products,2007,2011,eprtr_facility_id
+EPR:13756,EPR:13756,EPR,13756,,cabot carbon ltd cabot carbon ltd stanlow,109,Manufacture of other inorganic basic chemicals,2007,2008,eprtr_facility_id
+EPR:13772,EPR:13772,EPR,13772,,castle cement ltd ketton works,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:13773,EPR:13773,EPR,13773,,padeswood cement works,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:13774,EPR:13774,EPR,13774,,ribblesdale works,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:13784,EPR:13784,EPR,13784,,cargill plc trafford park wheat milling plant,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:32810,EPR:32810,EPR,32810,,murco petroleum ltd milford haven refinery,110,Manufacture of refined petroleum products,2007,2014,eprtr_facility_id
+EPR:32820,EPR:32820,EPR,32820,,tunstead quarry,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:13816,EPR:13816,EPR,13816,,conocophillips ltd humber oil refinery,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:13819,EPR:13819,EPR,13819,,teesside crude oil stabalisation terminal,110,Manufacture of refined petroleum products,2007,2013,eprtr_facility_id
+EPR:13828,EPR:13828,EPR,13828,,tata steel uk ltd llanwern steelworks eprbsip,101,Cold rolling of narrow strip,2007,2015,eprtr_facility_id
+EPR:13832,EPR:13832,EPR,13832,,iron and steel rotherham,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2015,eprtr_facility_id
+EPR:13881,EPR:13881,EPR,13881,,air products plc wilton hydrogen plant,109,Manufacture of industrial gases,2007,2009,eprtr_facility_id
+EPR:13894,EPR:13894,EPR,13894,,artenius uk ltd wilton teraphalic acidmelinar plant,109,Manufacture of other organic basic chemicals,2007,2013,eprtr_facility_id
+EPR:7040,EPR:7040,EPR,7040,,aalborg portland as,102,Manufacture of cement,2009,2016,eprtr_facility_id
+EPR:6208,EPR:6208,EPR,6208,,nordic sugar nakskov,108,Manufacture of sugar,2007,2013,eprtr_facility_id
+EPR:10286,EPR:10286,EPR,10286,,equinor refining denmark as,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:6220,EPR:6220,EPR,6220,,grupa lotos sa,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:6668,EPR:6668,EPR,6668,,celsa huta ostrowiec sp zoo,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:6453,EPR:6453,EPR,6453,,cmc poland sp z o o,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:6470,EPR:6470,EPR,6470,,huta aziska saw upad o ci uk adowej,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:20707,EPR:20707,EPR,20707,,lafarge cement sa cementownia kujawy w bielawach,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6451,EPR:6451,EPR,6451,,cemex polska sp zoo zak ad cementownia rudniki,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:496,EPR:496,EPR,496,,grupa o arw sa zak ad cementownia rejowiec,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:495,EPR:495,EPR,495,,cemex polska sp zoozak ad cementownia che m,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5103,EPR:5103,EPR,5103,,cementownia odra sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:79695,EPR:79695,EPR,79695,,polska energetyka holding sa cementownia w krakowie oddzia w krakowie,102,Manufacture of cement,2007,2007,eprtr_facility_id
+EPR:1299,EPR:1299,EPR,1299,,cementownia warta sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6670,EPR:6670,EPR,6670,,dyckerhoff polska sp zoo,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6669,EPR:6669,EPR,6669,,grupa o arw sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5119,EPR:5119,EPR,5119,,grupa azoty zak ady azotowe k dzierzyn sp ka akcyjna,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:7118,EPR:7118,EPR,7118,,zak ady chemiczne police sa,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:21119,EPR:21119,EPR,21119,,zak ad produkcyjny janikosoda w janikowie,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:21118,EPR:21118,EPR,21118,,zak ad produkcyjny soda m twy w inowroc awiu,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:21133,EPR:21133,EPR,21133,,anwil sa,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:4949,EPR:4949,EPR,4949,,pfeifer langen polska sa zak ad glinojeck,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:4675,EPR:4675,EPR,4675,,grupa azoty sa,109,Manufacture of other organic basic chemicals,2008,2017,eprtr_facility_id
+EPR:22323,EPR:22323,EPR,22323,,polski koncern mi sny duda s a oddzia gr bkowo,108,Processing and preserving of meat,2008,2014,eprtr_facility_id
+EPR:21091,EPR:21091,EPR,21091,,synthos dwory sp zoo odpowiedzialno ci sp ka jawna,109,Manufacture of synthetic rubber in primary forms,2009,2017,eprtr_facility_id
+EPR:509,EPR:509,EPR,509,,zak ady azotowe pu awy sa,109,Manufacture of fertilisers and nitrogen compounds,2009,2017,eprtr_facility_id
+EPR:218,EPR:218,EPR,218,,pcc rokita sa,109,Manufacture of other organic basic chemicals,2009,2017,eprtr_facility_id
+EPR:4659,EPR:4659,EPR,4659,,arcelormittal poland sa oddzia w krakowie,101,Manufacture of basic iron and steel and of ferro-alloys,2010,2017,eprtr_facility_id
+EPR:167215,EPR:167215,EPR,167215,,bioagra sa zak ad produkcji etanolu go winowice,109,Manufacture of other organic basic chemicals,2010,2017,eprtr_facility_id
+EPR:175198,EPR:175198,EPR,175198,,vkg oil as kohtla jrve petroter plevkivilitehas,110,Manufacture of refined petroleum products,2011,2017,eprtr_facility_id
+EPR:5953,EPR:5953,EPR,5953,,eesti energia litstus as auvere plevkivilitehas,110,Manufacture of refined petroleum products,2011,2017,eprtr_facility_id
+EPR:4945,EPR:4945,EPR,4945,,arcelormittal warszawa sp zoo,101,Manufacture of basic iron and steel and of ferro-alloys,2011,2011,eprtr_facility_id
+EPR:22391,EPR:22391,EPR,22391,,zak ad przetwrstwa mi snego jbb import eksport jzef ba dyga,108,Production of meat and poultry meat products,2011,2016,eprtr_facility_id
+EPR:167338,EPR:167338,EPR,167338,,sc rompetrol petrochemicals srl,109,Manufacture of plastics in primary forms,2011,2011,eprtr_facility_id
+EPR:15788,EPR:15788,EPR,15788,,agropolihim ad,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:15805,EPR:15805,EPR,15805,,vulkan,102,Manufacture of cement,2007,2011,eprtr_facility_id
+EPR:15823,EPR:15823,EPR,15823,,zlatna panega tsiment ad,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:15833,EPR:15833,EPR,15833,,lukoyl neftohim burgas ad gr burgas,110,Manufacture of refined petroleum products,2009,2017,eprtr_facility_id
+EPR:15841,EPR:15841,EPR,15841,,neohim ad,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:15868,EPR:15868,EPR,15868,,solvey sodi ad,109,Manufacture of other inorganic basic chemicals,2007,2015,eprtr_facility_id
+EPR:15871,EPR:15871,EPR,15871,,stomana indastri ad,101,Casting of steel,2007,2017,eprtr_facility_id
+EPR:15892,EPR:15892,EPR,15892,,ploshtadka beli izvor,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:15811,EPR:15811,EPR,15811,,devnya tsiment,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:668,EPR:668,EPR,668,,etablissement de bucy le long,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:688,EPR:688,EPR,688,,tereos france,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:744,EPR:744,EPR,744,,saint louis sucre,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:751,EPR:751,EPR,751,,tereos starch sweeteners europe sas,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:17359,EPR:17359,EPR,17359,,weylchem lamotte sas,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:783,EPR:783,EPR,783,,yara france usine dambes,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:785,EPR:785,EPR,785,,orion engeneered carbons sas,109,Manufacture of other inorganic basic chemicals,2007,2016,eprtr_facility_id
+EPR:787,EPR:787,EPR,787,,simorep et compagnie,109,Manufacture of synthetic rubber in primary forms,2007,2017,eprtr_facility_id
+EPR:846,EPR:846,EPR,846,,yara france usine de pardies,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:863,EPR:863,EPR,863,,ciments calcia usine de ranville,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:926,EPR:926,EPR,926,,usine de frangey,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:17524,EPR:17524,EPR,17524,,rhodia operations uisne de clamecy,109,Manufacture of other inorganic basic chemicals,2007,2012,eprtr_facility_id
+EPR:1014,EPR:1014,EPR,1014,,adisseo,109,Manufacture of other organic basic chemicals,2007,2008,eprtr_facility_id
+EPR:1016,EPR:1016,EPR,1016,,vicat usine de crchy,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:1074,EPR:1074,EPR,1074,,cristal union,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:1089,EPR:1089,EPR,1089,,tereos sucrerie de connantre,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:1099,EPR:1099,EPR,1099,,ciments calcia usine de couvrot,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:1119,EPR:1119,EPR,1119,,cristal union site darcis sur aube,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:69353,EPR:69353,EPR,69353,,cristanol,109,Manufacture of other organic basic chemicals,2008,2010,eprtr_facility_id
+EPR:1132,EPR:1132,EPR,1132,,cabot carbone sas,109,Manufacture of other inorganic basic chemicals,2007,2012,eprtr_facility_id
+EPR:1137,EPR:1137,EPR,1137,,air liquide hydrogene,109,Manufacture of industrial gases,2008,2008,eprtr_facility_id
+EPR:1142,EPR:1142,EPR,1142,,yara france,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:1146,EPR:1146,EPR,1146,,exxonmobil chemical france,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:1151,EPR:1151,EPR,1151,,usine de gonfreville,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:1153,EPR:1153,EPR,1153,,petroplus raffinage petit couronne sas,110,Manufacture of refined petroleum products,2007,2012,eprtr_facility_id
+EPR:1173,EPR:1173,EPR,1173,,lafarge ciments usine du havre saint vigor,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:1189,EPR:1189,EPR,1189,,nestle france sas,108,Processing of tea and cofee,2007,2009,eprtr_facility_id
+EPR:1197,EPR:1197,EPR,1197,,lubrizol france,109,Manufacture of other chemical products n.e.c.,2007,2010,eprtr_facility_id
+EPR:1201,EPR:1201,EPR,1201,,societe chimique de oissel,109,Manufacture of fertilisers and nitrogen compounds,2007,2008,eprtr_facility_id
+EPR:1202,EPR:1202,EPR,1202,,borealis chimie usine de grand quevilly,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:1203,EPR:1203,EPR,1203,,sucrerie detrepagny,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:17722,EPR:17722,EPR,17722,,tereos starch sweeteners lbn,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:1272,EPR:1272,EPR,1272,,eqiom,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:1294,EPR:1294,EPR,1294,,inovyn france,109,Manufacture of other inorganic basic chemicals,2007,2016,eprtr_facility_id
+EPR:2903,EPR:2903,EPR,2903,,ferropem usine danglefort,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:2930,EPR:2930,EPR,2930,,ciments calcia usine de cruas,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:2934,EPR:2934,EPR,2934,,lafargeholcim ciments usine du teil,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:2937,EPR:2937,EPR,2937,,fabrication chimique ardechoise,109,"Manufacture of soap and detergents, cleaning and polishing preparations",2007,2011,eprtr_facility_id
+EPR:2953,EPR:2953,EPR,2953,,usine de montalieu,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:2960,EPR:2960,EPR,2960,,stmicroelectronics,104,Manufacture of electronic components,2007,2017,eprtr_facility_id
+EPR:2970,EPR:2970,EPR,2970,,usine des clavaux,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:2976,EPR:2976,EPR,2976,,rhodia energy services pont de claix,109,Manufacture of industrial gases,2007,2010,eprtr_facility_id
+EPR:2986,EPR:2986,EPR,2986,,vicat saint egrve,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:3020,EPR:3020,EPR,3020,,lafarge usine du val dazergues,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:3022,EPR:3022,EPR,3022,,rhodia operations etablissement secondaire de collonges,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:3030,EPR:3030,EPR,3030,,arkema pierre bnite,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:3032,EPR:3032,EPR,3032,,air liquide france industrie belle etoile,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:3040,EPR:3040,EPR,3040,,rhodia saint fons chimie,109,Manufacture of other organic basic chemicals,2007,2011,eprtr_facility_id
+EPR:3057,EPR:3057,EPR,3057,,raffinerie de feyzin,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:3074,EPR:3074,EPR,3074,,ferropem,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:3075,EPR:3075,EPR,3075,,ferropem,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:3114,EPR:3114,EPR,3114,,elkem silicones france sas etablissement de roussillon,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:3989,EPR:3989,EPR,3989,,sam neuves maisons,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2015,eprtr_facility_id
+EPR:3991,EPR:3991,EPR,3991,,saint gobain pam usine et fonderie,101,Casting of iron,2007,2017,eprtr_facility_id
+EPR:3996,EPR:3996,EPR,3996,,usine de xeuilley,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4026,EPR:4026,EPR,4026,,arcelormittal gandrange,101,Casting of steel,2007,2008,eprtr_facility_id
+EPR:4031,EPR:4031,EPR,4031,,eqiom usine de hming,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4040,EPR:4040,EPR,4040,,arcelor atlantique et lorraine,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2011,eprtr_facility_id
+EPR:17890,EPR:17890,EPR,17890,,arkema,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4051,EPR:4051,EPR,4051,,arcelormittal atlantique lorraine,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2017,eprtr_facility_id
+EPR:17914,EPR:17914,EPR,17914,,total petrochemicals france,109,Manufacture of plastics in primary forms,2007,2015,eprtr_facility_id
+EPR:17916,EPR:17916,EPR,17916,,ineos polymers sarralbe sas,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:4104,EPR:4104,EPR,4104,,lafarge ciments,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4109,EPR:4109,EPR,4109,,yara france montoir,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:4145,EPR:4145,EPR,4145,,plateforme de donges,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:17964,EPR:17964,EPR,17964,,arrive s a s st fulgent,108,Processing and preserving of poultry meat,2008,2013,eprtr_facility_id
+EPR:4214,EPR:4214,EPR,4214,,usine de contes,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4217,EPR:4217,EPR,4217,,vicat usine de peille,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4243,EPR:4243,EPR,4243,,arkema,109,Manufacture of other organic basic chemicals,2007,2016,eprtr_facility_id
+EPR:4257,EPR:4257,EPR,4257,,naphtachimie,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4259,EPR:4259,EPR,4259,,cabot france,109,Manufacture of other inorganic basic chemicals,2008,2009,eprtr_facility_id
+EPR:4260,EPR:4260,EPR,4260,,kem one fos ex vinylfos,109,Manufacture of other organic basic chemicals,2007,2015,eprtr_facility_id
+EPR:4263,EPR:4263,EPR,4263,,lyondell chimie france sas,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4264,EPR:4264,EPR,4264,,ucb usine chimique de berre,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4265,EPR:4265,EPR,4265,,usine chimique de laubette,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4267,EPR:4267,EPR,4267,,raffinerie de berre,110,Manufacture of refined petroleum products,2007,2012,eprtr_facility_id
+EPR:4271,EPR:4271,EPR,4271,,raffinerie esso,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:4272,EPR:4272,EPR,4272,,kerneos fos sur mer,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4274,EPR:4274,EPR,4274,,plateforme de la mde,110,Manufacture of refined petroleum products,2007,2016,eprtr_facility_id
+EPR:4283,EPR:4283,EPR,4283,,lafarge ciments usine de la malle,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4290,EPR:4290,EPR,4290,,petroineos manufacturing france sas,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:4291,EPR:4291,EPR,4291,,albemarle,109,Manufacture of plastics in primary forms,2007,2008,eprtr_facility_id
+EPR:104458,EPR:104458,EPR,104458,,air liquide hydrogene smr lavra,109,Manufacture of industrial gases,2008,2017,eprtr_facility_id
+EPR:4311,EPR:4311,EPR,4311,,borealis grandpuits,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:4312,EPR:4312,EPR,4312,,raffinerie de grandpuits,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:18069,EPR:18069,EPR,18069,,basf france sas division performance materials,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:4317,EPR:4317,EPR,4317,,air liquide france industrie etablissement de mitry mory gpm europe,109,Manufacture of industrial gases,2007,2012,eprtr_facility_id
+EPR:4320,EPR:4320,EPR,4320,,sam montereau,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:4339,EPR:4339,EPR,4339,,usine de flins,103,Manufacture of motor vehicles,2007,2008,eprtr_facility_id
+EPR:4341,EPR:4341,EPR,4341,,ciments calcia usine de gargenville,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4359,EPR:4359,EPR,4359,,x fab france,104,Manufacture of electronic components,2007,2017,eprtr_facility_id
+EPR:4426,EPR:4426,EPR,4426,,etablissement de malvesi,109,Manufacture of other inorganic basic chemicals,2007,2016,eprtr_facility_id
+EPR:4428,EPR:4428,EPR,4428,,lafargeholcim ciments,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4433,EPR:4433,EPR,4433,,ciments calcia,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4439,EPR:4439,EPR,4439,,ferropem,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2017,eprtr_facility_id
+EPR:4462,EPR:4462,EPR,4462,,rhodia operations,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4476,EPR:4476,EPR,4476,,roquette frres,108,Manufacture of starches and starch products,2007,2015,eprtr_facility_id
+EPR:4492,EPR:4492,EPR,4492,,borealis pec rhin sas,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:4494,EPR:4494,EPR,4494,,petroplus raffinage reichstett,110,Manufacture of refined petroleum products,2007,2011,eprtr_facility_id
+EPR:4501,EPR:4501,EPR,4501,,butachimie,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4507,EPR:4507,EPR,4507,,arlanxeo emulsion rubber france sas,109,Manufacture of synthetic rubber in primary forms,2007,2017,eprtr_facility_id
+EPR:4511,EPR:4511,EPR,4511,,rhodia operations chalampe,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4548,EPR:4548,EPR,4548,,holcim haut rhin usine daltkirch,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4576,EPR:4576,EPR,4576,,linde france usine de chalamp,109,Manufacture of industrial gases,2008,2017,eprtr_facility_id
+EPR:4621,EPR:4621,EPR,4621,,lafarge ciments usine de martres,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4679,EPR:4679,EPR,4679,,holcim france sas usine de dannes,102,Manufacture of cement,2007,2013,eprtr_facility_id
+EPR:4698,EPR:4698,EPR,4698,,comilog dunkerque,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2015,eprtr_facility_id
+EPR:4711,EPR:4711,EPR,4711,,srd socit de la raffinerie de dunkerque,110,Manufacture of refined petroleum products,2007,2015,eprtr_facility_id
+EPR:4713,EPR:4713,EPR,4713,,air liquide france industrie,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:4727,EPR:4727,EPR,4727,,tereos sucrerie descaudoeuvres,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:4751,EPR:4751,EPR,4751,,maxam tan,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:4752,EPR:4752,EPR,4752,,eqiom sas cimenterie de lumbres,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4755,EPR:4755,EPR,4755,,versalis france sas route des dunes,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4786,EPR:4786,EPR,4786,,raffinerie des flandres,110,Manufacture of refined petroleum products,2007,2010,eprtr_facility_id
+EPR:4789,EPR:4789,EPR,4789,,tereos france,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:4798,EPR:4798,EPR,4798,,kerneos usine de dunkerque,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4848,EPR:4848,EPR,4848,,roquette frres,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:18317,EPR:18317,EPR,18317,,autoliv isodelta,103,Manufacture of other parts and accessories for motor vehicles,2008,2011,eprtr_facility_id
+EPR:4906,EPR:4906,EPR,4906,,lafarge ciments usine de la couronne,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:4907,EPR:4907,EPR,4907,,ciments calcia site dairvault,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4925,EPR:4925,EPR,4925,,ciments calcia,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5295,EPR:5295,EPR,5295,,ciments calcia,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5310,EPR:5310,EPR,5310,,tereos france,108,Manufacture of sugar,2008,2017,eprtr_facility_id
+EPR:5333,EPR:5333,EPR,5333,,ciments calcia,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7834,EPR:7834,EPR,7834,,sara raffinerie,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:86181,EPR:86181,EPR,86181,,lindsey oil refinery,110,Manufacture of refined petroleum products,2008,2017,eprtr_facility_id
+EPR:13018,EPR:13018,EPR,13018,,exxonmobil chemical ltd cadland road,109,Manufacture of other organic basic chemicals,2008,2010,eprtr_facility_id
+EPR:200448,EPR:200448,EPR,200448,,runcorn halochemicals manufacturing,109,Manufacture of other organic basic chemicals,2008,2017,eprtr_facility_id
+EPR:32238,EPR:32238,EPR,32238,,national grid gas plc partington lng facility,110,Manufacture of refined petroleum products,2008,2010,eprtr_facility_id
+EPR:13457,EPR:13457,EPR,13457,,kepak group ltd dowlais slaughterhouse,108,Processing and preserving of meat,2008,2017,eprtr_facility_id
+EPR:31222,EPR:31222,EPR,31222,,pas grantham ltd easton food processors,108,Processing and preserving of potatoes,2008,2009,eprtr_facility_id
+EPR:32908,EPR:32908,EPR,32908,,bp exploration operating co ltd bp cats terminal,110,Manufacture of refined petroleum products,2008,2011,eprtr_facility_id
+EPR:31838,EPR:31838,EPR,31838,,coors brewers ltd burton brewery station street,108,Manufacture of beer,2008,2008,eprtr_facility_id
+EPR:32071,EPR:32071,EPR,32071,,weir minerals europe ltd,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2008,eprtr_facility_id
+EPR:192073,EPR:192073,EPR,192073,,esso norge slagentangen,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:192117,EPR:192117,EPR,192117,,eramet norway kvinesdal,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:192135,EPR:192135,EPR,192135,,eramet norway as sauda,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:192197,EPR:192197,EPR,192197,,tizir titanium iron as,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:192083,EPR:192083,EPR,192083,,norcem brevik,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:192093,EPR:192093,EPR,192093,,inovyn norge as klorvcm fabrikken rafnes,109,Manufacture of other inorganic basic chemicals,2007,2015,eprtr_facility_id
+EPR:192094,EPR:192094,EPR,192094,,noretyl as,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:192390,EPR:192390,EPR,192390,,norcem kjpsvik,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:192383,EPR:192383,EPR,192383,,elkem salten,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:192417,EPR:192417,EPR,192417,,finnfjord,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:192380,EPR:192380,EPR,192380,,yara norge yara glomfjord,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:192365,EPR:192365,EPR,192365,,ferroglobe mangan norge as,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:192369,EPR:192369,EPR,192369,,elkem rana as,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:192295,EPR:192295,EPR,192295,,wacker chemicals norway,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:192199,EPR:192199,EPR,192199,,elkem asa avd bjlvefossen,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:192287,EPR:192287,EPR,192287,,equinor asa avdtjeldbergodden metanolfabrikk,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:192262,EPR:192262,EPR,192262,,elkem bremanger,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:192086,EPR:192086,EPR,192086,,yara norge yara porsgrunn,109,Manufacture of fertilisers and nitrogen compounds,2008,2017,eprtr_facility_id
+EPR:192328,EPR:192328,EPR,192328,,elkem thamshavn,109,Manufacture of other inorganic basic chemicals,2008,2017,eprtr_facility_id
+EPR:192368,EPR:192368,EPR,192368,,celsa armeringsstl as,101,Manufacture of basic iron and steel and of ferro-alloys,2012,2012,eprtr_facility_id
+EPR:159598,EPR:159598,EPR,159598,,carnex doo farmacoop farma svinja,108,Processing and preserving of meat,2013,2014,eprtr_facility_id
+EPR:159599,EPR:159599,EPR,159599,,carnex doo farmacoop farma svinja,108,Processing and preserving of meat,2013,2014,eprtr_facility_id
+EPR:213290,EPR:213290,EPR,213290,,neoplanta farma svinja enej,108,Processing and preserving of meat,2013,2014,eprtr_facility_id
+EPR:13271,EPR:13271,EPR,13271,,agc chemicals europe ltd ag fluoropolymers hillhouse,109,Manufacture of other organic basic chemicals,2011,2017,eprtr_facility_id
+EPR:167631,EPR:167631,EPR,167631,,rugby works,102,Manufacture of cement,2011,2017,eprtr_facility_id
+EPR:31214,EPR:31214,EPR,31214,,grampian country pork ltd malton bacon factory,108,Processing and preserving of meat,2011,2011,eprtr_facility_id
+EPR:31372,EPR:31372,EPR,31372,,sisters food products ltd,108,Processing and preserving of poultry meat,2011,2011,eprtr_facility_id
+EPR:13836,EPR:13836,EPR,13836,,teesside integrated iron and steelworks,101,Manufacture of basic iron and steel and of ferro-alloys,2010,2011,eprtr_facility_id
+EPR:130159,EPR:130159,EPR,130159,,cranswick plc,108,Production of meat and poultry meat products,2009,2015,eprtr_facility_id
+EPR:159789,EPR:159789,EPR,159789,,runcorn halochemicals manufacturing,109,Manufacture of other organic basic chemicals,2010,2011,eprtr_facility_id
+EPR:14490,EPR:14490,EPR,14490,,glaxosmithkline site,112,Manufacture of basic pharmaceutical products,2011,2013,eprtr_facility_id
+EPR:14493,EPR:14493,EPR,14493,,the girvan distillery grangeston,108,"Distilling, rectifying and blending of spirits",2009,2017,eprtr_facility_id
+EPR:14524,EPR:14524,EPR,14524,,ineos manufacturing scotland ltd,110,Manufacture of refined petroleum products,2011,2017,eprtr_facility_id
+EPR:190780,EPR:190780,EPR,190780,,meridian lightweight technologies uk,103,Manufacture of other parts and accessories for motor vehicles,2011,2011,eprtr_facility_id
+EPR:12854,EPR:12854,EPR,12854,,borsodchem mchz sro,109,Manufacture of other organic basic chemicals,2009,2017,eprtr_facility_id
+EPR:66316,EPR:66316,EPR,66316,,tpca,103,Manufacture of motor vehicles,2009,2009,eprtr_facility_id
+EPR:177369,EPR:177369,EPR,177369,,zak ad pta we w oc awku,109,Manufacture of other organic basic chemicals,2012,2014,eprtr_facility_id
+EPR:649,EPR:649,EPR,649,,stabilimento di monselice,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7370,EPR:7370,EPR,7370,,sasol italy spa stabilimento di augusta,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:135,EPR:135,EPR,135,,roquette italia spa,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:7368,EPR:7368,EPR,7368,,cementeria di augusta,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7013,EPR:7013,EPR,7013,,cementeria di barletta,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:610,EPR:610,EPR,610,,cementeria di cadola,102,Manufacture of cement,2007,2013,eprtr_facility_id
+EPR:6268,EPR:6268,EPR,6268,,cementeria di guidonia,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:111,EPR:111,EPR,111,,cementeria di robilante,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5090,EPR:5090,EPR,5090,,cementeria di santarcangelo di romagna,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:7496,EPR:7496,EPR,7496,,cementeria di siniscola,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:2720,EPR:2720,EPR,2720,,cementeria di travesio,102,Manufacture of cement,2007,2013,eprtr_facility_id
+EPR:4992,EPR:4992,EPR,4992,,cementeria di vernasca,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6056,EPR:6056,EPR,6056,,api raffineria di ancona spa,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:127,EPR:127,EPR,127,,elastogran italia spa sito di villanova d asti,109,Manufacture of plastics in primary forms,2007,2007,eprtr_facility_id
+EPR:357,EPR:357,EPR,357,,stabilimento di scanzorosciate,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:110,EPR:110,EPR,110,,cementeria di borgo san dalmazzo,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:410,EPR:410,EPR,410,,cementeria di broni,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:354,EPR:354,EPR,354,,italcementi calusco dadda,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7236,EPR:7236,EPR,7236,,cementeria di castrovillari,102,Manufacture of cement,2007,2014,eprtr_facility_id
+EPR:6264,EPR:6264,EPR,6264,,italcementi di colleferro,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7343,EPR:7343,EPR,7343,,italcementi di isola delle femmine,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7137,EPR:7137,EPR,7137,,italcementi di matera,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:650,EPR:650,EPR,650,,italcementi di monselice,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:7352,EPR:7352,EPR,7352,,cementeria di porto empedocle,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:387,EPR:387,EPR,387,,italcementi di rezzato,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6871,EPR:6871,EPR,6871,,cementeria di salerno,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:7508,EPR:7508,EPR,7508,,italcementi di samatzai,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:517,EPR:517,EPR,517,,cementeria di sarche di calavino,102,Manufacture of cement,2007,2014,eprtr_facility_id
+EPR:6548,EPR:6548,EPR,6548,,cementeria di scafa,102,Manufacture of cement,2007,2011,eprtr_facility_id
+EPR:1518,EPR:1518,EPR,1518,,cementeria di trieste,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:7245,EPR:7245,EPR,7245,,cementeria di vibo valentia,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:398,EPR:398,EPR,398,,alfa acciai spa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:392,EPR:392,EPR,392,,feralpi siderurgica spa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:6856,EPR:6856,EPR,6856,,cementir italia spa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6858,EPR:6858,EPR,6858,,cementeria di caserta,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:7354,EPR:7354,EPR,7354,,polimerieuropa spa stabilimento di gela,109,Manufacture of other organic basic chemicals,2007,2007,eprtr_facility_id
+EPR:307,EPR:307,EPR,307,,ferrero industriale italia srl con stabilimento di pozzuolo martesana,108,Manufacture of rusks and biscuits; manufacture of preserved pastry goods and cakes,2007,2017,eprtr_facility_id
+EPR:108,EPR:108,EPR,108,,ferrero industriale italia srl con stabilimento di alba,108,"Manufacture of cocoa, chocolate and sugar confectionery",2007,2017,eprtr_facility_id
+EPR:300,EPR:300,EPR,300,,holcim italia spa unit produttiva di merone,102,Manufacture of cement,2007,2013,eprtr_facility_id
+EPR:429,EPR:429,EPR,429,,raffineria di cremona,110,Manufacture of refined petroleum products,2007,2011,eprtr_facility_id
+EPR:4866,EPR:4866,EPR,4866,,iplom spa raffineria di busalla,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:5157,EPR:5157,EPR,5157,,eni spa raffineria di livorno,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:5150,EPR:5150,EPR,5150,,solvay chimica italia spa rosignano,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:7350,EPR:7350,EPR,7350,,raffineria di milazzo scpa,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:5042,EPR:5042,EPR,5042,,orion engineered carbons srl,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:453,EPR:453,EPR,453,,ies italiana energia e servizi spa,110,Manufacture of refined petroleum products,2007,2013,eprtr_facility_id
+EPR:99,EPR:99,EPR,99,,columbian carbon europa srl,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:101,EPR:101,EPR,101,,radici chimica spa,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:576,EPR:576,EPR,576,,industria cementi giovanni rossi spa cementeria di fumane,102,Manufacture of cement,2007,2013,eprtr_facility_id
+EPR:5000,EPR:5000,EPR,5000,,cementeria di piacenza,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:652,EPR:652,EPR,652,,cementeria di este,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:2723,EPR:2723,EPR,2723,,stabilimento di fanna,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5174,EPR:5174,EPR,5174,,colacem spa cementeria di rassina,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:292,EPR:292,EPR,292,,colacem spa cementeria di caravate,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6711,EPR:6711,EPR,6711,,colacem spa cementeria di sesto campano,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5715,EPR:5715,EPR,5715,,colacem spa cementeria di ghigiano,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7360,EPR:7360,EPR,7360,,colacem spa cementeria di modica,102,Manufacture of cement,2007,2015,eprtr_facility_id
+EPR:7361,EPR:7361,EPR,7361,,colacem spa cementeria di ragusa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7034,EPR:7034,EPR,7034,,colacem spa cementeria di galatina,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6550,EPR:6550,EPR,6550,,sacci spa stabilimento di pescara,102,Manufacture of cement,2007,2011,eprtr_facility_id
+EPR:5714,EPR:5714,EPR,5714,,stabilimento di gubbio cementerie aldo barbetti spa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:412,EPR:412,EPR,412,,raffineria di sannazzaro de burgondi,110,Manufacture of refined petroleum products,2007,2012,eprtr_facility_id
+EPR:5044,EPR:5044,EPR,5044,,polynt spa stabilimento di ravenna,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:5049,EPR:5049,EPR,5049,,cabot italiana spa,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6267,EPR:6267,EPR,6267,,raffineria di roma,110,Manufacture of refined petroleum products,2007,2012,eprtr_facility_id
+EPR:5142,EPR:5142,EPR,5142,,stabilimento di testi,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:27790,EPR:27790,EPR,27790,,cementeria di castelraimondo,102,Manufacture of cement,2007,2014,eprtr_facility_id
+EPR:27791,EPR:27791,EPR,27791,,cementeria di cagnano amiterno,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7363,EPR:7363,EPR,7363,,raffineria isab impianti sud,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:7364,EPR:7364,EPR,7364,,isab srl,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:7365,EPR:7365,EPR,7365,,esso italiana raffineria di augusta,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:7018,EPR:7018,EPR,7018,,raffineria di taranto,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:7024,EPR:7024,EPR,7024,,stabilimento di taranto,102,Manufacture of cement,2007,2013,eprtr_facility_id
+EPR:5722,EPR:5722,EPR,5722,,nuova terni industrie chimiche spa,109,Manufacture of other inorganic basic chemicals,2007,2008,eprtr_facility_id
+EPR:5720,EPR:5720,EPR,5720,,acciai speciali terni spa stabilimento di terni,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:622,EPR:622,EPR,622,,cementeria di pederobba,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:1422,EPR:1422,EPR,1422,,stabilimento di torviscosa,109,Manufacture of other inorganic basic chemicals,2007,2007,eprtr_facility_id
+EPR:293,EPR:293,EPR,293,,holcim italia spa unit produttiva di ternate,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:625,EPR:625,EPR,625,,stabilimento di porto marghera,109,Manufacture of other inorganic basic chemicals,2007,2010,eprtr_facility_id
+EPR:637,EPR:637,EPR,637,,vinyls italia stabilimento di porto marghera,109,Manufacture of plastics in primary forms,2007,2009,eprtr_facility_id
+EPR:626,EPR:626,EPR,626,,raffineria di venezia,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:568,EPR:568,EPR,568,,riva acciaio spa stabilimento di verona,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2011,eprtr_facility_id
+EPR:131,EPR:131,EPR,131,,solvay specialty polymers italy spa stabilimento di spinetta marengo,109,Manufacture of other chemical products n.e.c.,2007,2017,eprtr_facility_id
+EPR:642,EPR:642,EPR,642,,stabilimento di porto marghera,109,Manufacture of other inorganic basic chemicals,2007,2016,eprtr_facility_id
+EPR:261992,EPR:261992,EPR,261992,,lucchini spa in as stabilimento di piombino,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2014,eprtr_facility_id
+EPR:1429,EPR:1429,EPR,1429,,ferriere nord stabilimento di osoppo,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:5032,EPR:5032,EPR,5032,,yara italia spa stabilimento di ferrara,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:28242,EPR:28242,EPR,28242,,impianto calme di marcellinara,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:6545,EPR:6545,EPR,6545,,lfoundry srl,104,Manufacture of electronic components,2007,2014,eprtr_facility_id
+EPR:1522,EPR:1522,EPR,1522,,stabilimento di trieste,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:191485,EPR:191485,EPR,191485,,linde gas italia srl sito di milazzo,109,Manufacture of industrial gases,2007,2014,eprtr_facility_id
+EPR:191505,EPR:191505,EPR,191505,,air liquide italia produzione impianto produzione idrogeno melilli,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:26647,EPR:26647,EPR,26647,,stabilimento di arquata scrivia,102,Manufacture of cement,2008,2012,eprtr_facility_id
+EPR:5144,EPR:5144,EPR,5144,,cementeria di settimello,102,Manufacture of cement,2008,2009,eprtr_facility_id
+EPR:27332,EPR:27332,EPR,27332,,acsd stabilimento n,112,Manufacture of basic pharmaceutical products,2008,2011,eprtr_facility_id
+EPR:117399,EPR:117399,EPR,117399,,stabilimento di scanzorosciate,109,Manufacture of other organic basic chemicals,2008,2014,eprtr_facility_id
+EPR:117636,EPR:117636,EPR,117636,,cementeria costantinopoli srl,102,Manufacture of cement,2008,2017,eprtr_facility_id
+EPR:27331,EPR:27331,EPR,27331,,acs dobfar spa stabilimento n,112,Manufacture of basic pharmaceutical products,2010,2010,eprtr_facility_id
+EPR:1437,EPR:1437,EPR,1437,,acciaierie bertoli safau spa,101,Manufacture of basic iron and steel and of ferro-alloys,2010,2016,eprtr_facility_id
+EPR:394,EPR:394,EPR,394,,ori matin spa stabilimento di brescia,101,Manufacture of basic iron and steel and of ferro-alloys,2011,2017,eprtr_facility_id
+EPR:120295,EPR:120295,EPR,120295,,latteria sociale san lazzaro soc agr coop,108,Operation of dairies and cheese making,2011,2011,eprtr_facility_id
+EPR:7353,EPR:7353,EPR,7353,,raffineria di gela,110,Manufacture of refined petroleum products,2012,2014,eprtr_facility_id
+EPR:120407,EPR:120407,EPR,120407,,arkema srl stabilimento di porto marghera venezia,109,Manufacture of other organic basic chemicals,2012,2014,eprtr_facility_id
+EPR:261979,EPR:261979,EPR,261979,,comprensorio di pedrignano,108,"Manufacture of macaroni, noodles, couscous and similar farinaceous products",2013,2013,eprtr_facility_id
+EPR:28011,EPR:28011,EPR,28011,,stabilimento di lonigo,112,Manufacture of basic pharmaceutical products,2013,2015,eprtr_facility_id
+EPR:238,EPR:238,EPR,238,,cogne acciai speciali spa,101,Manufacture of basic iron and steel and of ferro-alloys,2014,2017,eprtr_facility_id
+EPR:241038,EPR:241038,EPR,241038,,servizi milazzo srl,109,Manufacture of industrial gases,2014,2017,eprtr_facility_id
+EPR:192087,EPR:192087,EPR,192087,,eramet norway as porsgrunn,101,Manufacture of basic iron and steel and of ferro-alloys,2013,2017,eprtr_facility_id
+EPR:192082,EPR:192082,EPR,192082,,rhi normag as,109,Manufacture of other inorganic basic chemicals,2013,2015,eprtr_facility_id
+EPR:85714,EPR:85714,EPR,85714,,varo refining cressier sa raffinerie de cressier,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:85760,EPR:85760,EPR,85760,,holcim suisse sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:85761,EPR:85761,EPR,85761,,holcim schweiz ag,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:85762,EPR:85762,EPR,85762,,holcim schweiz ag,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:85763,EPR:85763,EPR,85763,,jura cement fabriken,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:85764,EPR:85764,EPR,85764,,juracime sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:85765,EPR:85765,EPR,85765,,vigier cement ag,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:85824,EPR:85824,EPR,85824,,lonza ag,112,Manufacture of basic pharmaceutical products,2007,2017,eprtr_facility_id
+EPR:85873,EPR:85873,EPR,85873,,tamoil sa raffinerie de collombey,110,Manufacture of refined petroleum products,2007,2015,eprtr_facility_id
+EPR:85750,EPR:85750,EPR,85750,,dsm nutritional products ag werk sisseln zweigniederlassung werk sisseln,112,Manufacture of basic pharmaceutical products,2012,2017,eprtr_facility_id
+EPR:85861,EPR:85861,EPR,85861,,stahl gerlafingen ag,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2012,eprtr_facility_id
+EPR:10163,EPR:10163,EPR,10163,,cs cabot,109,Manufacture of other inorganic basic chemicals,2011,2012,eprtr_facility_id
+EPR:13813,EPR:13813,EPR,13813,,charleston industrial estate,109,Manufacture of other organic basic chemicals,2009,2013,eprtr_facility_id
+EPR:31387,EPR:31387,EPR,31387,,archer daniels midland erith ltd erith oil works,108,Manufacture of oils and fats,2009,2009,eprtr_facility_id
+EPR:13240,EPR:13240,EPR,13240,,thamesteel ltd sheerness steel works,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2010,eprtr_facility_id
+EPR:21055,EPR:21055,EPR,21055,,linde gaz polska sp zoo oddzia w ko cianie,109,Manufacture of industrial gases,2013,2013,eprtr_facility_id
+EPR:22388,EPR:22388,EPR,22388,,morpol sa oddzia duninowo,108,"Processing and preserving of ish, crustaceans and molluscs",2013,2015,eprtr_facility_id
+EPR:10916,EPR:10916,EPR,10916,,ofz as istebn prevdzka irok,101,Manufacture of basic iron and steel and of ferro-alloys,2015,2017,eprtr_facility_id
+EPR:212082,EPR:212082,EPR,212082,,wilton olefins cracker,109,Manufacture of other organic basic chemicals,2013,2017,eprtr_facility_id
+EPR:13259,EPR:13259,EPR,13259,,seal sands hexamethylenediamine production,109,Manufacture of other organic basic chemicals,2013,2017,eprtr_facility_id
+EPR:13262,EPR:13262,EPR,13262,,esso petroleum ltd fawley refinery cogen plant,110,Manufacture of refined petroleum products,2013,2017,eprtr_facility_id
+EPR:31189,EPR:31189,EPR,31189,,cranswick country foods plc preston abattoir,108,Processing and preserving of meat,2013,2017,eprtr_facility_id
+EPR:31413,EPR:31413,EPR,31413,,united biscuits uk ltd harlesden biscuit factory,108,Manufacture of rusks and biscuits; manufacture of preserved pastry goods and cakes,2013,2013,eprtr_facility_id
+EPR:14448,EPR:14448,EPR,14448,,cameronbridge distillery windygates,108,"Distilling, rectifying and blending of spirits",2012,2014,eprtr_facility_id
+EPR:200487,EPR:200487,EPR,200487,,ineos chemicals grangemouth ltd,110,Manufacture of refined petroleum products,2012,2017,eprtr_facility_id
+EPR:200488,EPR:200488,EPR,200488,,ineos infrastructure grangemouth ltd,110,Manufacture of refined petroleum products,2012,2017,eprtr_facility_id
+EPR:167649,EPR:167649,EPR,167649,,elg carrs stainless steels,101,Manufacture of basic iron and steel and of ferro-alloys,2010,2010,eprtr_facility_id
+EPR:181994,EPR:181994,EPR,181994,,cemex uk cement ltd rugby works,102,Manufacture of cement,2010,2010,eprtr_facility_id
+EPR:160474,EPR:160474,EPR,160474,,wilton bioethanol plant,109,Manufacture of other organic basic chemicals,2010,2010,eprtr_facility_id
+EPR:8591,EPR:8591,EPR,8591,,krka dd novo mesto,112,Manufacture of pharmaceutical preparations,2017,2017,eprtr_facility_id
+EPR:15893,EPR:15893,EPR,15893,,zavod pleven,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:301411,EPR:301411,EPR,301411,,aga oy ab kilpilahden vedyntuotantolaitos,109,Manufacture of industrial gases,2017,2017,eprtr_facility_id
+EPR:484,EPR:484,EPR,484,,isd dunaferr zrt,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:471,EPR:471,EPR,471,,hungrana kemnyt s izocukorgyrt s forgalmaz kft,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:253878,EPR:253878,EPR,253878,,pannonia ethanol zrt,109,Manufacture of other organic basic chemicals,2015,2016,eprtr_facility_id
+EPR:298,EPR:298,EPR,298,,nitrognm vek zrt,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:533,EPR:533,EPR,533,,duna drva cement kft,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:253857,EPR:253857,EPR,253857,,lafarge cement magyarorszg kft,102,Manufacture of cement,2012,2017,eprtr_facility_id
+EPR:561,EPR:561,EPR,561,,mol magyar olaj s gzipari nyrt,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:854,EPR:854,EPR,854,,duna drva cement kft,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:4986,EPR:4986,EPR,4986,,bunge zrt,108,Manufacture of oils and fats,2010,2017,eprtr_facility_id
+EPR:5678,EPR:5678,EPR,5678,,mol petrolkmia zrt,109,Manufacture of plastics in primary forms,2008,2017,eprtr_facility_id
+EPR:5936,EPR:5936,EPR,5936,,columbian tiszai koromgyrt kft,109,Manufacture of other inorganic basic chemicals,2008,2017,eprtr_facility_id
+EPR:254003,EPR:254003,EPR,254003,,linde gz magyarorszg zrt,109,Manufacture of industrial gases,2013,2017,eprtr_facility_id
+EPR:5695,EPR:5695,EPR,5695,,borsodchem zrt,109,Manufacture of plastics in primary forms,2013,2017,eprtr_facility_id
+EPR:5698,EPR:5698,EPR,5698,,holcim hungria zrt,102,Manufacture of cement,2007,2010,eprtr_facility_id
+EPR:7377,EPR:7377,EPR,7377,,ssab europe oy ent ruukki metals oy raahen terstehdas,101,Manufacture of basic iron and steel and of ferro-alloys,2017,2017,eprtr_facility_id
+EPR:240458,EPR:240458,EPR,240458,,proizvodnja aluminatnog cementa,102,Manufacture of cement,2014,2016,eprtr_facility_id
+EPR:240417,EPR:240417,EPR,240417,,rafinerija nafte rijeka,110,Manufacture of refined petroleum products,2014,2017,eprtr_facility_id
+EPR:240387,EPR:240387,EPR,240387,,proizvodnja gnojiva,109,Manufacture of fertilisers and nitrogen compounds,2014,2017,eprtr_facility_id
+EPR:240452,EPR:240452,EPR,240452,,tvornica cementa sveti kajo,102,Manufacture of cement,2014,2017,eprtr_facility_id
+EPR:294118,EPR:294118,EPR,294118,,naicecement dd,102,Manufacture of cement,2015,2017,eprtr_facility_id
+EPR:294093,EPR:294093,EPR,294093,,naicecement dd,102,Manufacture of cement,2014,2014,eprtr_facility_id
+EPR:240384,EPR:240384,EPR,240384,,rafinerija nafte sisak,110,Manufacture of refined petroleum products,2014,2017,eprtr_facility_id
+EPR:240453,EPR:240453,EPR,240453,,tvornica cementa sveti juraj,102,Manufacture of cement,2014,2017,eprtr_facility_id
+EPR:240465,EPR:240465,EPR,240465,,proizvodnja cementa koroma no,102,Manufacture of cement,2014,2017,eprtr_facility_id
+EPR:159576,EPR:159576,EPR,159576,,sc nitroporos srl,109,Manufacture of fertilisers and nitrogen compounds,2012,2013,eprtr_facility_id
+EPR:167459,EPR:167459,EPR,167459,,sc abofarm sa sf gheorghe,108,Processing and preserving of poultry meat,2007,2007,eprtr_facility_id
+EPR:167293,EPR:167293,EPR,167293,,sc rafo sa,110,Manufacture of refined petroleum products,2007,2007,eprtr_facility_id
+EPR:22798,EPR:22798,EPR,22798,,sc carmeuse holding srl,104,Manufacture of watches and clocks,2015,2017,eprtr_facility_id
+EPR:5741,EPR:5741,EPR,5741,,chemours netherlands bv,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:7684,EPR:7684,EPR,7684,,dsm agro bv,109,Manufacture of fertilisers and nitrogen compounds,2007,2009,eprtr_facility_id
+EPR:5933,EPR:5933,EPR,5933,,brunner mond bv inrichting bestaat niet meer,109,Manufacture of other inorganic basic chemicals,2007,2007,eprtr_facility_id
+EPR:5677,EPR:5677,EPR,5677,,lyondell chemical nederland ltd,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:5979,EPR:5979,EPR,5979,,air products nederland bv botlek,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:37170,EPR:37170,EPR,37170,,cabot bv,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6128,EPR:6128,EPR,6128,,emerald kalama chemical rotterdam bv,109,Manufacture of other chemical products n.e.c.,2007,2010,eprtr_facility_id
+EPR:6322,EPR:6322,EPR,6322,,air products nederland bv pernis,109,Manufacture of industrial gases,2007,2011,eprtr_facility_id
+EPR:19678,EPR:19678,EPR,19678,,t boer zn,108,Processing and preserving of meat,2014,2017,eprtr_facility_id
+EPR:9399,EPR:9399,EPR,9399,,frieslandcampina dmv bv,108,Operation of dairies and cheese making,2007,2017,eprtr_facility_id
+EPR:9420,EPR:9420,EPR,9420,,suiker unie dinteloord,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:121303,EPR:121303,EPR,121303,,frieslandcampina oud gastel,108,Operation of dairies and cheese making,2009,2009,eprtr_facility_id
+EPR:177145,EPR:177145,EPR,177145,,alco energy rotterdam,109,Manufacture of other organic basic chemicals,2010,2016,eprtr_facility_id
+EPR:191942,EPR:191942,EPR,191942,,air products hyco botlekweg,109,Manufacture of industrial gases,2012,2017,eprtr_facility_id
+EPR:11010,EPR:11010,EPR,11010,,cabot norit activated carbon klazienaveen plant,109,Manufacture of other chemical products n.e.c.,2014,2016,eprtr_facility_id
+EPR:37176,EPR:37176,EPR,37176,,evonik carbon black nederland bv,109,Manufacture of other inorganic basic chemicals,2007,2008,eprtr_facility_id
+EPR:5733,EPR:5733,EPR,5733,,exxonmobil chemical holland bv rap,109,Manufacture of other organic basic chemicals,2007,2015,eprtr_facility_id
+EPR:5732,EPR:5732,EPR,5732,,esso nederland bv raffinaderij rotterdam,110,Manufacture of refined petroleum products,2007,2010,eprtr_facility_id
+EPR:5751,EPR:5751,EPR,5751,,biomethanol chemie nederland bv biomcn,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:5816,EPR:5816,EPR,5816,,suiker unie vierverlaten,108,Manufacture of sugar,2008,2017,eprtr_facility_id
+EPR:5831,EPR:5831,EPR,5831,,avebe ua ter apelkanaal,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:5730,EPR:5730,EPR,5730,,gunvor petroleum rotterdam bv gpr,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:5919,EPR:5919,EPR,5919,,esd sic bv,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6083,EPR:6083,EPR,6083,,heineken nederland bv zoeterwoude,108,Manufacture of beer,2007,2008,eprtr_facility_id
+EPR:121220,EPR:121220,EPR,121220,,air liquide industrie bv,109,Manufacture of industrial gases,2011,2017,eprtr_facility_id
+EPR:5693,EPR:5693,EPR,5693,,huntsman holland bv,109,Manufacture of other chemical products n.e.c.,2007,2017,eprtr_facility_id
+EPR:6151,EPR:6151,EPR,6151,,lyondellbasell covestro manufacturing maasvlakte vof,109,Manufacture of other organic basic chemicals,2007,2016,eprtr_facility_id
+EPR:6300,EPR:6300,EPR,6300,,archer daniels midland europoort bv adm,108,Manufacture of oils and fats,2007,2017,eprtr_facility_id
+EPR:121221,EPR:121221,EPR,121221,,vpr energy bv,110,Manufacture of refined petroleum products,2010,2015,eprtr_facility_id
+EPR:6792,EPR:6792,EPR,6792,,enci bv maastricht,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7335,EPR:7335,EPR,7335,,indorama ventures europe bv,109,Manufacture of plastics in primary forms,2010,2016,eprtr_facility_id
+EPR:19734,EPR:19734,EPR,19734,,air products nederland bv europoort,109,Manufacture of industrial gases,2007,2009,eprtr_facility_id
+EPR:7336,EPR:7336,EPR,7336,,shin etsu pvc bv vcm botlek,109,Manufacture of plastics in primary forms,2010,2017,eprtr_facility_id
+EPR:5676,EPR:5676,EPR,5676,,akzo nobel chemicals bv botlek,109,Manufacture of other inorganic basic chemicals,2007,2016,eprtr_facility_id
+EPR:7887,EPR:7887,EPR,7887,,tate lyle netherlands bv,108,Manufacture of starches and starch products,2007,2014,eprtr_facility_id
+EPR:9340,EPR:9340,EPR,9340,,shell nederland chemie bv moerdijk,109,Manufacture of other organic basic chemicals,2014,2014,eprtr_facility_id
+EPR:9346,EPR:9346,EPR,9346,,sabic innovative plastics bv,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:10003,EPR:10003,EPR,10003,,zeeland refinery nv,110,Manufacture of refined petroleum products,2007,2015,eprtr_facility_id
+EPR:10070,EPR:10070,EPR,10070,,cargill benelux bv,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:10218,EPR:10218,EPR,10218,,thermphos international bv,109,Manufacture of other inorganic basic chemicals,2007,2012,eprtr_facility_id
+EPR:10586,EPR:10586,EPR,10586,,akzo nobel chemicals bv hengelo,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:48982,EPR:48982,EPR,48982,,irish cement ltd limerick,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:48983,EPR:48983,EPR,48983,,irish cement ltd platin,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7964,EPR:7964,EPR,7964,,irving oil whitegate refinery ltd,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:9373,EPR:9373,EPR,9373,,quinn cement ltd,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:9496,EPR:9496,EPR,9496,,breedon cement ireland ltd,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:19131,EPR:19131,EPR,19131,,swords laboratories trading as bristol myers squibb cruiserath,112,Manufacture of pharmaceutical preparations,2011,2015,eprtr_facility_id
+EPR:19159,EPR:19159,EPR,19159,,pfizer ireland pharmaceuticals grange castle,112,Manufacture of pharmaceutical preparations,2014,2014,eprtr_facility_id
+EPR:158852,EPR:158852,EPR,158852,,dawn meats ireland unltd,108,Processing and preserving of meat,2014,2014,eprtr_facility_id
+EPR:8676,EPR:8676,EPR,8676,,msd international gmbh,112,Manufacture of pharmaceutical preparations,2007,2017,eprtr_facility_id
+EPR:182305,EPR:182305,EPR,182305,,eurochem antwerpen,109,Manufacture of fertilisers and nitrogen compounds,2012,2017,eprtr_facility_id
+EPR:202070,EPR:202070,EPR,202070,,styrolution belgium,109,Manufacture of plastics in primary forms,2011,2017,eprtr_facility_id
+EPR:14594,EPR:14594,EPR,14594,,agfa gevaert mortsel g,109,Manufacture of other chemical products n.e.c.,2010,2010,eprtr_facility_id
+EPR:14685,EPR:14685,EPR,14685,,kronos europe,109,Manufacture of dyes and pigments,2007,2017,eprtr_facility_id
+EPR:14758,EPR:14758,EPR,14758,,independent belgian refinery,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:15620,EPR:15620,EPR,15620,,lanxess,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14798,EPR:14798,EPR,14798,,on semiconductor belgium,104,Manufacture of electronic components,2007,2016,eprtr_facility_id
+EPR:14848,EPR:14848,EPR,14848,,ineos phenol belgium,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14726,EPR:14726,EPR,14726,,tessenderlo chemie ham,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14805,EPR:14805,EPR,14805,,m belgium,109,Manufacture of glues,2007,2017,eprtr_facility_id
+EPR:14746,EPR:14746,EPR,14746,,ineos,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14721,EPR:14721,EPR,14721,,janssen pharmaceutica,112,Manufacture of pharmaceutical preparations,2011,2011,eprtr_facility_id
+EPR:15543,EPR:15543,EPR,15543,,air liquide large industry,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:14760,EPR:14760,EPR,14760,,covestro,109,Manufacture of other organic basic chemicals,2015,2017,eprtr_facility_id
+EPR:202030,EPR:202030,EPR,202030,,basf dow hppo production,109,Manufacture of other organic basic chemicals,2012,2012,eprtr_facility_id
+EPR:15624,EPR:15624,EPR,15624,,kingspan tarec industrial insulation,109,Manufacture of plastics in primary forms,2007,2012,eprtr_facility_id
+EPR:14631,EPR:14631,EPR,14631,,ineos chlorvinyls belgium,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:14597,EPR:14597,EPR,14597,,bp chembel,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14620,EPR:14620,EPR,14620,,evonik degussa antwerpen,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14850,EPR:14850,EPR,14850,,borealis kallo,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:14573,EPR:14573,EPR,14573,,aperam stainless belgium,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2017,eprtr_facility_id
+EPR:177670,EPR:177670,EPR,177670,,alco bio fuel,109,Manufacture of other organic basic chemicals,2009,2017,eprtr_facility_id
+EPR:182135,EPR:182135,EPR,182135,,volcke aerosol,109,Manufacture of other chemical products n.e.c.,2010,2016,eprtr_facility_id
+EPR:65744,EPR:65744,EPR,65744,,praxair,109,Manufacture of industrial gases,2008,2016,eprtr_facility_id
+EPR:14692,EPR:14692,EPR,14692,,monsanto europe,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:14589,EPR:14589,EPR,14589,,solvic,109,Manufacture of other inorganic basic chemicals,2012,2012,eprtr_facility_id
+EPR:14740,EPR:14740,EPR,14740,,fina antwerp olefins,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:15101,EPR:15101,EPR,15101,,arcelormittal liege sa centrale dnergies,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2011,eprtr_facility_id
+EPR:15022,EPR:15022,EPR,15022,,carsid sa coke fonte acirie cc,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:15102,EPR:15102,EPR,15102,,carsid centrale dnergie,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:15104,EPR:15104,EPR,15104,,arcelormittal liege chertal acirie cc laminoir chaud,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2012,eprtr_facility_id
+EPR:15034,EPR:15034,EPR,15034,,cbr sa site dharmignies,102,Manufacture of cement,2007,2013,eprtr_facility_id
+EPR:15067,EPR:15067,EPR,15067,,glaxosmithkline biologicals sa rixensart,112,Manufacture of pharmaceutical preparations,2008,2015,eprtr_facility_id
+EPR:15036,EPR:15036,EPR,15036,,ccb sa site de gaurain ramecroix,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:15028,EPR:15028,EPR,15028,,thy marcinelle sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2011,eprtr_facility_id
+EPR:15038,EPR:15038,EPR,15038,,cbr sa site dantoing,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:15058,EPR:15058,EPR,15058,,yara tertre sa nv cetprobel sa,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:15054,EPR:15054,EPR,15054,,total petrochemicals feluy sa,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:15063,EPR:15063,EPR,15063,,prayon sa,109,Manufacture of other inorganic basic chemicals,2007,2007,eprtr_facility_id
+EPR:98623,EPR:98623,EPR,98623,,biowanze,109,Manufacture of other organic basic chemicals,2009,2017,eprtr_facility_id
+EPR:15061,EPR:15061,EPR,15061,,ineos feluy sprl,109,Manufacture of other organic basic chemicals,2007,2016,eprtr_facility_id
+EPR:15107,EPR:15107,EPR,15107,,basf site feluy neochim,109,Manufacture of other organic basic chemicals,2008,2008,eprtr_facility_id
+EPR:15082,EPR:15082,EPR,15082,,beneo orafti,108,Manufacture of sugar,2007,2009,eprtr_facility_id
+EPR:15035,EPR:15035,EPR,15035,,cbr sa site de lixhe,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:15027,EPR:15027,EPR,15027,,nlmk la louviere sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:15647,EPR:15647,EPR,15647,,aperam stainless belgium sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:15024,EPR:15024,EPR,15024,,industeel belgium sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:15021,EPR:15021,EPR,15021,,arcelormittal liege sa coke fonte,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2014,eprtr_facility_id
+EPR:202230,EPR:202230,EPR,202230,,chs epi,109,Manufacture of other chemical products n.e.c.,2016,2016,eprtr_facility_id
+EPR:101926,EPR:101926,EPR,101926,,momentive specialty chemicals as,109,Manufacture of other organic basic chemicals,2013,2017,eprtr_facility_id
+EPR:66389,EPR:66389,EPR,66389,,cukrovar dobrovice,108,Manufacture of sugar,2017,2017,eprtr_facility_id
+EPR:120,EPR:120,EPR,120,,sedamyl spa,108,Manufacture of starches and starch products,2015,2017,eprtr_facility_id
+EPR:308,EPR:308,EPR,308,,arkema srl,109,Manufacture of plastics in primary forms,2016,2016,eprtr_facility_id
+EPR:191796,EPR:191796,EPR,191796,,cesare fiorucci spa,108,Production of meat and poultry meat products,2015,2017,eprtr_facility_id
+EPR:27195,EPR:27195,EPR,27195,,acciaieria arvedi spa,101,Casting of steel,2017,2017,eprtr_facility_id
+EPR:229271,EPR:229271,EPR,229271,,sandoz gmbh,112,Manufacture of basic pharmaceutical products,2007,2013,eprtr_facility_id
+EPR:229265,EPR:229265,EPR,229265,,sandoz gmbh,112,Manufacture of basic pharmaceutical products,2008,2017,eprtr_facility_id
+EPR:229213,EPR:229213,EPR,229213,,kirchdorfer zementwerk hofmann gmbh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5854,EPR:5854,EPR,5854,,jungbunzlauer austria ag,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:5824,EPR:5824,EPR,5824,,w p zement gmbh,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:301655,EPR:301655,EPR,301655,,w p zement gmbh,102,Manufacture of cement,2017,2017,eprtr_facility_id
+EPR:5763,EPR:5763,EPR,5763,,lenzing ag,109,Manufacture of man-made fibres,2007,2017,eprtr_facility_id
+EPR:5851,EPR:5851,EPR,5851,,patheon austria gmbh co kg,109,Manufacture of other organic basic chemicals,2007,2010,eprtr_facility_id
+EPR:229177,EPR:229177,EPR,229177,,schretter cie gmbh co kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5746,EPR:5746,EPR,5746,,borealis agrolinz melamine gmbh,109,Manufacture of fertilisers and nitrogen compounds,2007,2016,eprtr_facility_id
+EPR:5823,EPR:5823,EPR,5823,,w p zement gmbh,102,Manufacture of cement,2007,2011,eprtr_facility_id
+EPR:159546,EPR:159546,EPR,159546,,adp fertilizantes sa unidade fabril do lavradio,109,Manufacture of fertilisers and nitrogen compounds,2010,2017,eprtr_facility_id
+EPR:5445,EPR:5445,EPR,5445,,adp fertilizantes sa,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:5505,EPR:5505,EPR,5505,,sn seixal siderurgia nacional sa,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2015,eprtr_facility_id
+EPR:5356,EPR:5356,EPR,5356,,repsol polimeros lda,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:193138,EPR:193138,EPR,193138,,raes pro ave lda,108,Manufacture of prepared feeds for farm animals,2013,2015,eprtr_facility_id
+EPR:5360,EPR:5360,EPR,5360,,fbrica cibra pataias,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5361,EPR:5361,EPR,5361,,fbrica maceira liz,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5394,EPR:5394,EPR,5394,,cuf quimicos industriais,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:5363,EPR:5363,EPR,5363,,centro de produo de loul,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5367,EPR:5367,EPR,5367,,cimpor indstria de cimentos sa cpsouselas,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5362,EPR:5362,EPR,5362,,centro de produo de alhandra,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5408,EPR:5408,EPR,5408,,fbrica secil outo,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7424,EPR:7424,EPR,7424,,yara ab kpingsfabriken,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:7646,EPR:7646,EPR,7646,,ssab emea ab,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:7651,EPR:7651,EPR,7651,,outokumpu stainless ab avesta,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2017,eprtr_facility_id
+EPR:5098,EPR:5098,EPR,5098,,cementa degerhamn,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:8232,EPR:8232,EPR,8232,,ssab emea ab i lule,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2015,eprtr_facility_id
+EPR:6421,EPR:6421,EPR,6421,,hgans sweden ab,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:42071,EPR:42071,EPR,42071,,ngcentralen,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:196,EPR:196,EPR,196,,nynas ab oljeraffinaderiet i nynshamn,110,Manufacture of refined petroleum products,2010,2017,eprtr_facility_id
+EPR:539,EPR:539,EPR,539,,ssab oxelsund ab,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2009,eprtr_facility_id
+EPR:6797,EPR:6797,EPR,6797,,preem ab preemraff gteborg,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:6831,EPR:6831,EPR,6831,,cementa ab skvdefabriken,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6800,EPR:6800,EPR,6800,,st refinery ab,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:6724,EPR:6724,EPR,6724,,borealis krackeranl,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:6723,EPR:6723,EPR,6723,,ineos sverige ab,109,Manufacture of plastics in primary forms,2010,2010,eprtr_facility_id
+EPR:6720,EPR:6720,EPR,6720,,perstorp oxo ab stenungsund,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6811,EPR:6811,EPR,6811,,vargn alloys ab,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:7323,EPR:7323,EPR,7323,,cambrex karlskoga ab,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:157329,EPR:157329,EPR,157329,,lantmnnen agroetanol ab,109,Manufacture of other organic basic chemicals,2010,2017,eprtr_facility_id
+EPR:847,EPR:847,EPR,847,,arkema lacqmourenx,109,Manufacture of other organic basic chemicals,2012,2017,eprtr_facility_id
+EPR:17387,EPR:17387,EPR,17387,,seretram,108,Other processing and preserving of fruit and vegetables,2009,2017,eprtr_facility_id
+EPR:735,EPR:735,EPR,735,,ajinomoto eurolysine sas,112,Manufacture of basic pharmaceutical products,2011,2012,eprtr_facility_id
+EPR:298865,EPR:298865,EPR,298865,,total petrochemicals france pe,109,Manufacture of plastics in primary forms,2016,2016,eprtr_facility_id
+EPR:4030,EPR:4030,EPR,4030,,arcelormittal atlantique lorraine,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2017,eprtr_facility_id
+EPR:3982,EPR:3982,EPR,3982,,novacarb usine de la madeleine,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:3979,EPR:3979,EPR,3979,,solvay operations france usine de dombasle,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:3970,EPR:3970,EPR,3970,,sovab,103,Manufacture of motor vehicles,2007,2007,eprtr_facility_id
+EPR:17853,EPR:17853,EPR,17853,,vencorex,109,Manufacture of other inorganic basic chemicals,2012,2014,eprtr_facility_id
+EPR:3037,EPR:3037,EPR,3037,,rhodia operations pi belle etoile,109,Manufacture of other organic basic chemicals,2016,2016,eprtr_facility_id
+EPR:3002,EPR:3002,EPR,3002,,snf sas,109,Manufacture of plastics in primary forms,2009,2017,eprtr_facility_id
+EPR:2958,EPR:2958,EPR,2958,,winoa,101,Manufacture of basic iron and steel and of ferro-alloys,2016,2016,eprtr_facility_id
+EPR:2943,EPR:2943,EPR,2943,,comurhex pierrelatte,109,Manufacture of other inorganic basic chemicals,2007,2007,eprtr_facility_id
+EPR:293816,EPR:293816,EPR,293816,,solvay tavaux sas,109,Manufacture of other inorganic basic chemicals,2015,2016,eprtr_facility_id
+EPR:1265,EPR:1265,EPR,1265,,peugeot citroen automobiles sa sochaux,103,Manufacture of motor vehicles,2012,2012,eprtr_facility_id
+EPR:104594,EPR:104594,EPR,104594,,air liquide hydrogene,109,Manufacture of industrial gases,2009,2017,eprtr_facility_id
+EPR:69366,EPR:69366,EPR,69366,,malterie soufflet,108,Manufacture of malt,2011,2017,eprtr_facility_id
+EPR:1147,EPR:1147,EPR,1147,,raffinerie de port jrme gravenchon,110,Manufacture of refined petroleum products,2009,2017,eprtr_facility_id
+EPR:1109,EPR:1109,EPR,1109,,dislaub,109,Manufacture of other organic basic chemicals,2017,2017,eprtr_facility_id
+EPR:69344,EPR:69344,EPR,69344,,snc canelia rouvroy poudre,108,Operation of dairies and cheese making,2011,2011,eprtr_facility_id
+EPR:1053,EPR:1053,EPR,1053,,psa charleville,101,Casting of iron,2010,2017,eprtr_facility_id
+EPR:954,EPR:954,EPR,954,,cargill france usine de brest,108,Manufacture of oils and fats,2011,2012,eprtr_facility_id
+EPR:845,EPR:845,EPR,845,,acetex chimie,109,Manufacture of other organic basic chemicals,2009,2009,eprtr_facility_id
+EPR:674,EPR:674,EPR,674,,saint louis sucre tablissement nord est,108,Manufacture of sugar,2007,2007,eprtr_facility_id
+EPR:300611,EPR:300611,EPR,300611,,solvay operations france tavaux,109,Manufacture of other organic basic chemicals,2017,2017,eprtr_facility_id
+EPR:4739,EPR:4739,EPR,4739,,ferroglobe manganse france,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:4749,EPR:4749,EPR,4749,,ppg france manufacturing sas,109,"Manufacture of paints, varnishes and similar coatings, printing ink and mastics",2009,2012,eprtr_facility_id
+EPR:104727,EPR:104727,EPR,104727,,sodeca,108,Manufacture of prepared feeds for farm animals,2009,2009,eprtr_facility_id
+EPR:1141,EPR:1141,EPR,1141,,socabu,109,Manufacture of synthetic rubber in primary forms,2007,2007,eprtr_facility_id
+EPR:293837,EPR:293837,EPR,293837,,sarval usine disse,108,Manufacture of oils and fats,2015,2015,eprtr_facility_id
+EPR:17331,EPR:17331,EPR,17331,,whirlpool,111,Manufacture of electric domestic appliances,2015,2015,eprtr_facility_id
+EPR:17438,EPR:17438,EPR,17438,,abengoa bioenergy france sa,109,Manufacture of other organic basic chemicals,2009,2011,eprtr_facility_id
+EPR:158595,EPR:158595,EPR,158595,,valab,108,Production of meat and poultry meat products,2010,2012,eprtr_facility_id
+EPR:2983,EPR:2983,EPR,2983,,rhodia oprations tablissement de roussillon,109,Manufacture of other organic basic chemicals,2009,2012,eprtr_facility_id
+EPR:3115,EPR:3115,EPR,3115,,adisseo roussillon,109,Manufacture of other organic basic chemicals,2011,2011,eprtr_facility_id
+EPR:3117,EPR:3117,EPR,3117,,adisseo les roches,109,Manufacture of other organic basic chemicals,2013,2017,eprtr_facility_id
+EPR:210052,EPR:210052,EPR,210052,,rhodia acetow france,109,Manufacture of other chemical products n.e.c.,2013,2017,eprtr_facility_id
+EPR:4432,EPR:4432,EPR,4432,,sanofi chimie,112,Manufacture of basic pharmaceutical products,2013,2013,eprtr_facility_id
+EPR:4681,EPR:4681,EPR,4681,,gts industries,101,Manufacture of basic iron and steel and of ferro-alloys,2010,2010,eprtr_facility_id
+EPR:18468,EPR:18468,EPR,18468,,cf r,108,Operation of dairies and cheese making,2014,2014,eprtr_facility_id
+EPR:298961,EPR:298961,EPR,298961,,duc,108,Processing and preserving of poultry meat,2016,2016,eprtr_facility_id
+EPR:704,EPR:704,EPR,704,,tereos,108,Manufacture of sugar,2011,2011,eprtr_facility_id
+EPR:841,EPR:841,EPR,841,,arkema usine de mont,109,Manufacture of plastics in primary forms,2011,2012,eprtr_facility_id
+EPR:17619,EPR:17619,EPR,17619,,laboratoires msd chibret usine la valle,112,Manufacture of pharmaceutical preparations,2010,2011,eprtr_facility_id
+EPR:3080,EPR:3080,EPR,3080,,mssa,109,Manufacture of other inorganic basic chemicals,2012,2012,eprtr_facility_id
+EPR:4262,EPR:4262,EPR,4262,,kem one fos sur mer,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:4256,EPR:4256,EPR,4256,,kem one lavera,109,Manufacture of other inorganic basic chemicals,2010,2017,eprtr_facility_id
+EPR:4273,EPR:4273,EPR,4273,,arcelormittal fos,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2009,eprtr_facility_id
+EPR:4485,EPR:4485,EPR,4485,,potasse et produits chimiques,109,Manufacture of other inorganic basic chemicals,2007,2007,eprtr_facility_id
+EPR:4436,EPR:4436,EPR,4436,,la gardonnenque,108,"Distilling, rectifying and blending of spirits",2009,2009,eprtr_facility_id
+EPR:18245,EPR:18245,EPR,18245,,regulus,109,Manufacture of explosives,2011,2011,eprtr_facility_id
+EPR:4619,EPR:4619,EPR,4619,,usine de marignac,109,Manufacture of other organic basic chemicals,2009,2009,eprtr_facility_id
+EPR:7833,EPR:7833,EPR,7833,,saem le galion,108,Manufacture of sugar,2009,2010,eprtr_facility_id
+EPR:5306,EPR:5306,EPR,5306,,isochem,109,Manufacture of other organic basic chemicals,2016,2016,eprtr_facility_id
+EPR:4811,EPR:4811,EPR,4811,,cargill haubourdin sas,108,Manufacture of starches and starch products,2013,2017,eprtr_facility_id
+EPR:4680,EPR:4680,EPR,4680,,brasserie heineken de mons,108,Manufacture of beer,2009,2009,eprtr_facility_id
+EPR:210154,EPR:210154,EPR,210154,,raynal roquelaure,108,Manufacture of prepared meals and dishes,2015,2015,eprtr_facility_id
+EPR:4528,EPR:4528,EPR,4528,,tereos syral,108,Manufacture of starches and starch products,2007,2017,eprtr_facility_id
+EPR:4351,EPR:4351,EPR,4351,,psa peugeot citron site de poissy,103,Manufacture of motor vehicles,2012,2016,eprtr_facility_id
+EPR:4334,EPR:4334,EPR,4334,,iton seine,101,Manufacture of basic iron and steel and of ferro-alloys,2011,2011,eprtr_facility_id
+EPR:18046,EPR:18046,EPR,18046,,orangina suntory france production,108,Manufacture of soft drinks; production of mineral waters and other bottled waters,2017,2017,eprtr_facility_id
+EPR:4248,EPR:4248,EPR,4248,,arkema france site de st auban,109,Manufacture of other organic basic chemicals,2007,2015,eprtr_facility_id
+EPR:4163,EPR:4163,EPR,4163,,cargill france,108,Manufacture of oils and fats,2017,2017,eprtr_facility_id
+EPR:210931,EPR:210931,EPR,210931,,omega proteins ltd,108,Production of meat and poultry meat products,2014,2014,eprtr_facility_id
+EPR:31661,EPR:31661,EPR,31661,,stanlow manufacturing complex,110,Manufacture of refined petroleum products,2016,2017,eprtr_facility_id
+EPR:210893,EPR:210893,EPR,210893,,teesside crude oil stabalisation terminal,110,Manufacture of refined petroleum products,2014,2017,eprtr_facility_id
+EPR:212038,EPR:212038,EPR,212038,,saltend chemical site,109,Manufacture of other organic basic chemicals,2014,2017,eprtr_facility_id
+EPR:295584,EPR:295584,EPR,295584,,wagg foods ltd dalton petfoods manufacturer,108,Manufacture of prepared pet foods,2014,2015,eprtr_facility_id
+EPR:239832,EPR:239832,EPR,239832,,hope works,102,Manufacture of cement,2016,2017,eprtr_facility_id
+EPR:31656,EPR:31656,EPR,31656,,urenco capenhurst works,109,Manufacture of other chemical products n.e.c.,2017,2017,eprtr_facility_id
+EPR:300918,EPR:300918,EPR,300918,,samworth brothers ltdwalkers and son,108,Manufacture of other food products n.e.c.,2017,2017,eprtr_facility_id
+EPR:32933,EPR:32933,EPR,32933,,okane poultry ltd,108,Processing and preserving of poultry meat,2012,2012,eprtr_facility_id
+EPR:32941,EPR:32941,EPR,32941,,linergy ltd,108,Manufacture of oils and fats,2017,2017,eprtr_facility_id
+EPR:32934,EPR:32934,EPR,32934,,dunbia dungannon,108,Processing and preserving of meat,2016,2016,eprtr_facility_id
+EPR:14399,EPR:14399,EPR,14399,,tmc dairies ni ltd,108,Operation of dairies and cheese making,2017,2017,eprtr_facility_id
+EPR:31255,EPR:31255,EPR,31255,,sfg sandycroft,108,Processing and preserving of poultry meat,2016,2016,eprtr_facility_id
+EPR:211206,EPR:211206,EPR,211206,,dow silicones uk ltd barry silicon based manufacturing installation,109,Manufacture of other chemical products n.e.c.,2017,2017,eprtr_facility_id
+EPR:31526,EPR:31526,EPR,31526,,pembroke refinery,110,Manufacture of refined petroleum products,2012,2014,eprtr_facility_id
+EPR:14429,EPR:14429,EPR,14429,,wheatfield road grain mill,108,"Distilling, rectifying and blending of spirits",2015,2015,eprtr_facility_id
+EPR:20175,EPR:20175,EPR,20175,,orlen po udnie sa,109,Manufacture of other chemical products n.e.c.,2015,2017,eprtr_facility_id
+EPR:296528,EPR:296528,EPR,296528,,zak ad produkcji karmy dolina noteci,108,Manufacture of prepared pet foods,2016,2016,eprtr_facility_id
+EPR:22322,EPR:22322,EPR,22322,,soko w sa oddzia w jaros awiu,108,Processing and preserving of meat,2016,2017,eprtr_facility_id
+EPR:300382,EPR:300382,EPR,300382,,eco beef ubojnia sp ka zoo,108,Processing and preserving of meat,2017,2017,eprtr_facility_id
+EPR:193122,EPR:193122,EPR,193122,,madej wrbel sp zoo,108,Production of meat and poultry meat products,2016,2017,eprtr_facility_id
+EPR:6979,EPR:6979,EPR,6979,,pfeifer langen polska sa cukrownia roda,108,Manufacture of sugar,2016,2016,eprtr_facility_id
+EPR:15143,EPR:15143,EPR,15143,,vertellus specialties belgium,109,Manufacture of other organic basic chemicals,2008,2009,eprtr_facility_id
+EPR:14603,EPR:14603,EPR,14603,,lanxess rubber,109,Manufacture of synthetic rubber in primary forms,2007,2008,eprtr_facility_id
+EPR:6244,EPR:6244,EPR,6244,,liep jas metalurgs as,101,Manufacture of basic iron and steel and of ferro-alloys,2012,2012,eprtr_facility_id
+EPR:6210,EPR:6210,EPR,6210,,nordic sugar as nykbing,108,Manufacture of sugar,2007,2014,eprtr_facility_id
+EPR:23426,EPR:23426,EPR,23426,,ferroatlantica del cinca sl,101,Manufacture of basic iron and steel and of ferro-alloys,2010,2014,eprtr_facility_id
+EPR:7065,EPR:7065,EPR,7065,,opel espaa,103,Manufacture of motor vehicles,2007,2007,eprtr_facility_id
+EPR:8243,EPR:8243,EPR,8243,,cemex espaa operaciones slu planta de morata,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:5203,EPR:5203,EPR,5203,,cementa ab slitefabriken,102,Manufacture of cement,2007,2009,eprtr_facility_id
+EPR:7676,EPR:7676,EPR,7676,,ovako hofors ab,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:38351,EPR:38351,EPR,38351,,promor abastecedora de produtos agro pecurios sa,108,Manufacture of prepared feeds for farm animals,2010,2010,eprtr_facility_id
+EPR:5446,EPR:5446,EPR,5446,,ap amonaco de portugal sa,109,Manufacture of fertilisers and nitrogen compounds,2007,2009,eprtr_facility_id
+EPR:38602,EPR:38602,EPR,38602,,raes avenal sa,108,Manufacture of prepared feeds for farm animals,2007,2007,eprtr_facility_id
+EPR:5495,EPR:5495,EPR,5495,,sn maia siderurgia nacional sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2007,eprtr_facility_id
+EPR:38552,EPR:38552,EPR,38552,,progado sociedade produtora de raes sa,108,Manufacture of prepared feeds for farm animals,2007,2007,eprtr_facility_id
+EPR:38528,EPR:38528,EPR,38528,,matadouro central de entre douro e minho lda,108,Processing and preserving of meat,2007,2007,eprtr_facility_id
+EPR:5619,EPR:5619,EPR,5619,,indstrias de alimentao idal lda sombras,108,Other processing and preserving of fruit and vegetables,2009,2009,eprtr_facility_id
+EPR:5675,EPR:5675,EPR,5675,,santagro empresa agro pecuria do santo da serra lda,108,Production of meat and poultry meat products,2009,2009,eprtr_facility_id
+EPR:38198,EPR:38198,EPR,38198,,vnautomveis sa,103,Manufacture of motor vehicles,2008,2008,eprtr_facility_id
+EPR:5448,EPR:5448,EPR,5448,,carnes landeiro sa,108,Processing and preserving of meat,2017,2017,eprtr_facility_id
+EPR:38353,EPR:38353,EPR,38353,,respol resinas sa,109,Manufacture of plastics in primary forms,2017,2017,eprtr_facility_id
+EPR:133911,EPR:133911,EPR,133911,,campoaves unidade de transformao de subprodutos,108,Processing and preserving of poultry meat,2017,2017,eprtr_facility_id
+EPR:5371,EPR:5371,EPR,5371,,companhia industrial de resinas sintticas cires lda,109,Manufacture of plastics in primary forms,2012,2012,eprtr_facility_id
+EPR:9968,EPR:9968,EPR,9968,,vassiliko cement works public ltd moni plant,102,Manufacture of cement,2007,2010,eprtr_facility_id
+EPR:9891,EPR:9891,EPR,9891,,vassiliko cement works public ltd vassilikos plant,102,Manufacture of cement,2009,2012,eprtr_facility_id
+EPR:13393,EPR:13393,EPR,13393,,scottish and southern energy plc smurfit townsend hook paper mill,108,Manufacture of sugar,2012,2012,eprtr_facility_id
+EPR:88567,EPR:88567,EPR,88567,,sita environment ltd path head landfill site,106,Preparation and spinning of textile fibres,2012,2012,eprtr_facility_id
+EPR:13825,EPR:13825,EPR,13825,,corus uk ltd shapfell works,108,Processing and preserving of poultry meat,2012,2012,eprtr_facility_id
+EPR:13653,EPR:13653,EPR,13653,,biffa waste services ltd redhill landfill north east quadrant,108,Processing and preserving of meat,2012,2012,eprtr_facility_id
+EPR:13559,EPR:13559,EPR,13559,,viridor waste management ltd broadpath,109,Manufacture of other chemical products n.e.c.,2012,2012,eprtr_facility_id
+EPR:13169,EPR:13169,EPR,13169,,thrislington works and quarry,108,Manufacture of soft drinks; production of mineral waters and other bottled waters,2012,2012,eprtr_facility_id
+EPR:13174,EPR:13174,EPR,13174,,jameson road phase landfill site,103,Manufacture of motor vehicles,2012,2012,eprtr_facility_id
+EPR:12979,EPR:12979,EPR,12979,,eon uk chp ltd port of liverpool chp plant,108,Processing and preserving of poultry meat,2012,2012,eprtr_facility_id
+EPR:31283,EPR:31283,EPR,31283,,lincwaste ltd north hykeham landfill site,108,Processing and preserving of potatoes,2012,2012,eprtr_facility_id
+EPR:130515,EPR:130515,EPR,130515,,waste recycling group central ltd hermitage landfill,108,"Manufacture of cocoa, chocolate and sugar confectionery",2012,2012,eprtr_facility_id
+EPR:13735,EPR:13735,EPR,13735,,ad waste ltd brookhill landfill site,109,Manufacture of other chemical products n.e.c.,2012,2012,eprtr_facility_id
+EPR:13373,EPR:13373,EPR,13373,,rwe npower plc tilbury power station,109,Manufacture of pesticides and other agrochemical products,2012,2012,eprtr_facility_id
+EPR:32786,EPR:32786,EPR,32786,,thames power services ltd barking power,103,Manufacture of motor vehicles,2012,2012,eprtr_facility_id
+EPR:13219,EPR:13219,EPR,13219,,blue canyon land,108,Processing and preserving of meat,2012,2012,eprtr_facility_id
+EPR:32823,EPR:32823,EPR,32823,,infinis re gen ltd wapsey wood landfill gas utilisation plant,108,Processing and preserving of meat,2012,2012,eprtr_facility_id
+EPR:13170,EPR:13170,EPR,13170,,brittons hall farm landfill site,109,Manufacture of other chemical products n.e.c.,2012,2012,eprtr_facility_id
+EPR:13676,EPR:13676,EPR,13676,,biffa waste services ltd kingsbury landfill,112,Manufacture of pharmaceutical preparations,2012,2012,eprtr_facility_id
+EPR:176742,EPR:176742,EPR,176742,,joint stocks landfill phase,106,Manufacture of other technical and industrial textiles,2012,2012,eprtr_facility_id
+EPR:88519,EPR:88519,EPR,88519,,national grid gas plc wormington compressor station,109,Manufacture of synthetic rubber in primary forms,2012,2012,eprtr_facility_id
+EPR:32259,EPR:32259,EPR,32259,,croft farm landfill site,108,Manufacture of prepared meals and dishes,2012,2012,eprtr_facility_id
+EPR:13071,EPR:13071,EPR,13071,,waste recycling group yorkshire ltd allerton park landfill site,109,Manufacture of explosives,2012,2012,eprtr_facility_id
+EPR:13117,EPR:13117,EPR,13117,,impetus waste management ltd ici no teesport,108,Processing and preserving of meat,2012,2012,eprtr_facility_id
+EPR:13697,EPR:13697,EPR,13697,,sita uk ltd new crosby landfill,109,Manufacture of pesticides and other agrochemical products,2012,2012,eprtr_facility_id
+EPR:32262,EPR:32262,EPR,32262,,marchwood treatment works,101,Manufacture of basic iron and steel and of ferro-alloys,2012,2012,eprtr_facility_id
+EPR:32371,EPR:32371,EPR,32371,,national grid gas plc bishop auckland compressor station,108,Manufacture of ice cream,2012,2012,eprtr_facility_id
+EPR:32588,EPR:32588,EPR,32588,,national grid gas plc hatton compressor station,109,Manufacture of other organic basic chemicals,2012,2012,eprtr_facility_id
+EPR:88400,EPR:88400,EPR,88400,,maltby colliery ltd maltby colliery,109,Manufacture of other organic basic chemicals,2012,2012,eprtr_facility_id
+EPR:13067,EPR:13067,EPR,13067,,hanson building products ltd whittlesey brickworks,109,Manufacture of other inorganic basic chemicals,2012,2012,eprtr_facility_id
+EPR:13314,EPR:13314,EPR,13314,,biffa waste services ltd poplars landfill site,109,Manufacture of other inorganic basic chemicals,2012,2012,eprtr_facility_id
+EPR:160354,EPR:160354,EPR,160354,,huntington lane surface mine,109,Manufacture of other chemical products n.e.c.,2012,2012,eprtr_facility_id
+EPR:13720,EPR:13720,EPR,13720,,viridor waste kent ltd shelford landfill site,108,Processing and preserving of poultry meat,2012,2012,eprtr_facility_id
+EPR:32856,EPR:32856,EPR,32856,,cory environmental ltd barling marsh landfill,108,Processing and preserving of meat,2012,2012,eprtr_facility_id
+EPR:296311,EPR:296311,EPR,296311,,robert bosch power tool kft,113,Manufacture of power-driven hand tools,2016,2016,eprtr_facility_id
+EPR:39844,EPR:39844,EPR,39844,,linde gz magyarorszg zrt,109,Manufacture of industrial gases,2008,2017,eprtr_facility_id
+EPR:11212,EPR:11212,EPR,11212,,cheminova as,109,Manufacture of pesticides and other agrochemical products,2008,2008,eprtr_facility_id
+EPR:6394,EPR:6394,EPR,6394,,as dansk shell raffinaderiet,110,Manufacture of refined petroleum products,2007,2008,eprtr_facility_id
+EPR:7126,EPR:7126,EPR,7126,,aarhuskarlshamn denmark as,108,Manufacture of oils and fats,2007,2007,eprtr_facility_id
+EPR:9549,EPR:9549,EPR,9549,,novo nordisk as kalundborg,112,Manufacture of pharmaceutical preparations,2007,2007,eprtr_facility_id
+EPR:138,EPR:138,EPR,138,,holcim hungria cementipari zrt,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:137,EPR:137,EPR,137,,zoltek zrt,109,Manufacture of other organic basic chemicals,2012,2015,eprtr_facility_id
+EPR:253922,EPR:253922,EPR,253922,,audi hungaria motor kft,103,Manufacture of other parts and accessories for motor vehicles,2014,2015,eprtr_facility_id
+EPR:7181,EPR:7181,EPR,7181,,cementos portland valderrivas fbrica el alto,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:8713,EPR:8713,EPR,8713,,solvay flor ibrica,109,Manufacture of other organic basic chemicals,2007,2008,eprtr_facility_id
+EPR:8670,EPR:8670,EPR,8670,,compaia espaola de laminacion celsa,101,Casting of steel,2007,2017,eprtr_facility_id
+EPR:8664,EPR:8664,EPR,8664,,compaia espaola de laminacion celsa,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2009,eprtr_facility_id
+EPR:8336,EPR:8336,EPR,8336,,dow chemical iberica dow nord,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:8227,EPR:8227,EPR,8227,,cemex espaa operaciones alcanar,102,Manufacture of cement,2008,2017,eprtr_facility_id
+EPR:6410,EPR:6410,EPR,6410,,sat nufri,108,Manufacture of fruit and vegetable juice,2007,2017,eprtr_facility_id
+EPR:6664,EPR:6664,EPR,6664,,complex carni la closa,108,Processing and preserving of meat,2016,2016,eprtr_facility_id
+EPR:8620,EPR:8620,EPR,8620,,kao corporation olesa de montserrat,109,"Manufacture of soap and detergents, cleaning and polishing preparations",2013,2013,eprtr_facility_id
+EPR:24182,EPR:24182,EPR,24182,,stahl iberica,109,Manufacture of plastics in primary forms,2017,2017,eprtr_facility_id
+EPR:6738,EPR:6738,EPR,6738,,lafarge cementos,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7041,EPR:7041,EPR,7041,,ercros fbrica de vila seca ii,109,Manufacture of plastics in primary forms,2010,2015,eprtr_facility_id
+EPR:7088,EPR:7088,EPR,7088,,hyco la pobla de mafument,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:8911,EPR:8911,EPR,8911,,ercros fbrica de vila seca i,109,Manufacture of other inorganic basic chemicals,2007,2007,eprtr_facility_id
+EPR:8551,EPR:8551,EPR,8551,,cementos molins industrial sant vicen dels horts,102,Manufacture of cement,2008,2017,eprtr_facility_id
+EPR:8238,EPR:8238,EPR,8238,,cementos molins industrial sant feliu de llobregat,102,Manufacture of cement,2008,2009,eprtr_facility_id
+EPR:6902,EPR:6902,EPR,6902,,seat,103,Manufacture of motor vehicles,2015,2017,eprtr_facility_id
+EPR:6922,EPR:6922,EPR,6922,,repsol quimica,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:23194,EPR:23194,EPR,23194,,industrias quimicas del oxido de etileno la canonja,109,Manufacture of other organic basic chemicals,2017,2017,eprtr_facility_id
+EPR:24178,EPR:24178,EPR,24178,,basf sonatrach propanchem,109,Manufacture of other chemical products n.e.c.,2010,2014,eprtr_facility_id
+EPR:8618,EPR:8618,EPR,8618,,cementos portland valderrivas vallcarca,102,Manufacture of cement,2007,2014,eprtr_facility_id
+EPR:8616,EPR:8616,EPR,8616,,cementos portland valderrivas santa margarida i els monjos,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:23191,EPR:23191,EPR,23191,,nestle espaa fbrica de girona,108,Processing of tea and cofee,2007,2012,eprtr_facility_id
+EPR:284734,EPR:284734,EPR,284734,,nitricomax,109,Manufacture of other inorganic basic chemicals,2013,2017,eprtr_facility_id
+EPR:10294,EPR:10294,EPR,10294,,cemex espaa san vicente fabrica cemento gris,102,Manufacture of cement,2007,2007,eprtr_facility_id
+EPR:6955,EPR:6955,EPR,6955,,ube corporation europe sa unipersonal,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6948,EPR:6948,EPR,6948,,fertiberia fbrica de sagunto,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:10573,EPR:10573,EPR,10573,,bp oil espaa sau refineria de castelln,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:7670,EPR:7670,EPR,7670,,roquette laisa espaa,108,Manufacture of starches and starch products,2015,2017,eprtr_facility_id
+EPR:6712,EPR:6712,EPR,6712,,lafargeholcim espaa sau sagunto fabrica de cemento,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:122798,EPR:122798,EPR,122798,,ashland chemical hispania,109,Manufacture of plastics in primary forms,2016,2016,eprtr_facility_id
+EPR:8244,EPR:8244,EPR,8244,,cemex espaa alicante cemento blanco,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6793,EPR:6793,EPR,6793,,refinera tenerife,110,Manufacture of refined petroleum products,2007,2014,eprtr_facility_id
+EPR:7637,EPR:7637,EPR,7637,,fabrica de mataporquera cementos alfa,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:8588,EPR:8588,EPR,8588,,sidenor forgings y castings y sidenor aceros especiales slu,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:8917,EPR:8917,EPR,8917,,ferroatlantica fbrica de boo,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:7711,EPR:7711,EPR,7711,,global steel wire sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2014,eprtr_facility_id
+EPR:8929,EPR:8929,EPR,8929,,columbian carbon spain sl,109,Manufacture of other inorganic basic chemicals,2008,2017,eprtr_facility_id
+EPR:8727,EPR:8727,EPR,8727,,solvay quimica fbrica de torrelavega,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:8240,EPR:8240,EPR,8240,,cemex espaa operaciones slu fbrica de lloseta,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:23524,EPR:23524,EPR,23524,,viscofan sa,108,Manufacture of other food products n.e.c.,2008,2017,eprtr_facility_id
+EPR:7182,EPR:7182,EPR,7182,,cementos portland valderrivas sa fabrica cemento,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:23575,EPR:23575,EPR,23575,,iqn planta carboqumica,109,Manufacture of other organic basic chemicals,2015,2016,eprtr_facility_id
+EPR:7379,EPR:7379,EPR,7379,,tudela vegun fbrica de cementos de aboo,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6943,EPR:6943,EPR,6943,,fertiberia fbrica de avils,109,Manufacture of fertilisers and nitrogen compounds,2009,2017,eprtr_facility_id
+EPR:8992,EPR:8992,EPR,8992,,dupont complejo industrial,109,Manufacture of man-made fibres,2015,2015,eprtr_facility_id
+EPR:61982,EPR:61982,EPR,61982,,ampo scoop ampo scoop,101,Casting of steel,2008,2017,eprtr_facility_id
+EPR:9190,EPR:9190,EPR,9190,,arcelor packaging international espaa sl fabrica de etxebarri,101,Manufacture of basic iron and steel and of ferro-alloys,2011,2017,eprtr_facility_id
+EPR:9088,EPR:9088,EPR,9088,,arcelor olaberria sl aceralia perfiles olaberra sl,101,Manufacture of basic iron and steel and of ferro-alloys,2014,2014,eprtr_facility_id
+EPR:9090,EPR:9090,EPR,9090,,corrugados azpeitia,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2009,eprtr_facility_id
+EPR:9106,EPR:9106,EPR,9106,,arkema qumica sa arkema quimica sa alonsotegi,109,Manufacture of other organic basic chemicals,2007,2014,eprtr_facility_id
+EPR:9104,EPR:9104,EPR,9104,,cementos rezola aorga,102,Manufacture of cement,2007,2015,eprtr_facility_id
+EPR:9103,EPR:9103,EPR,9103,,sociedad financiera y minera sa cementos rezola arrigorriaga,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:61665,EPR:61665,EPR,61665,,bunge iberica,108,Manufacture of oils and fats,2009,2017,eprtr_facility_id
+EPR:61625,EPR:61625,EPR,61625,,dekitra sa,109,Manufacture of other inorganic basic chemicals,2007,2007,eprtr_facility_id
+EPR:9185,EPR:9185,EPR,9185,,nervacero sa nervacero,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2008,eprtr_facility_id
+EPR:9056,EPR:9056,EPR,9056,,sidenor industrial sl fabrica de basauri,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2012,eprtr_facility_id
+EPR:9118,EPR:9118,EPR,9118,,petroleos del norte petronor sa petronor,110,Manufacture of refined petroleum products,2010,2012,eprtr_facility_id
+EPR:9176,EPR:9176,EPR,9176,,acera compacta de bizkaia sa acera compacta de bizkaia,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2011,eprtr_facility_id
+EPR:9171,EPR:9171,EPR,9171,,lemona industrial sa lemona industrial sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:9652,EPR:9652,EPR,9652,,bilbaina de alquitranes sa bilbaina alquitranes,109,Manufacture of other organic basic chemicals,2011,2011,eprtr_facility_id
+EPR:7179,EPR:7179,EPR,7179,,fbrica de alcal de guadaira cementos portland valderrivas sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7036,EPR:7036,EPR,7036,,fbrica de guadarranque ivq,109,Manufacture of other organic basic chemicals,2007,2012,eprtr_facility_id
+EPR:6953,EPR:6953,EPR,6953,,fbrica de puente de mayorga cepsa qumica,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6726,EPR:6726,EPR,6726,,fbrica de crdoba sociedad de cementos y materiales de construccin de andaluca sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6748,EPR:6748,EPR,6748,,fbrica de niebla sociedad de cementos y materiales de construccin de andaluca sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6790,EPR:6790,EPR,6790,,refinera gibraltar,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:6880,EPR:6880,EPR,6880,,cementos goliat,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6934,EPR:6934,EPR,6934,,fbrica de carboneras holcim espaa sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6933,EPR:6933,EPR,6933,,fbrica de gdor holcim espaa sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6931,EPR:6931,EPR,6931,,fbrica de jerez holcim espaa sa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:6947,EPR:6947,EPR,6947,,fbrica de palos fertiberia sa,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6932,EPR:6932,EPR,6932,,fbrica de torredonjimeno holcim espaa sa,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:7006,EPR:7006,EPR,7006,,acerinox sa,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:6946,EPR:6946,EPR,6946,,fbrica de huelva fertiberia sa,109,Manufacture of fertilisers and nitrogen compounds,2007,2007,eprtr_facility_id
+EPR:7039,EPR:7039,EPR,7039,,fbrica de palos de la frontera cepsa qumica,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6805,EPR:6805,EPR,6805,,refinera la rbida,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:5705,EPR:5705,EPR,5705,,fbrica de granada puleva food sl sociedad unipersonal,108,Operation of dairies and cheese making,2007,2012,eprtr_facility_id
+EPR:8735,EPR:8735,EPR,8735,,tioxide europe sl,109,Manufacture of dyes and pigments,2007,2017,eprtr_facility_id
+EPR:23805,EPR:23805,EPR,23805,,azucarera de jerez centro de guadalete,108,Manufacture of sugar,2011,2012,eprtr_facility_id
+EPR:189801,EPR:189801,EPR,189801,,uve sa fab piensos,108,Manufacture of prepared feeds for farm animals,2012,2012,eprtr_facility_id
+EPR:5694,EPR:5694,EPR,5694,,lactiber leon sl,108,Operation of dairies and cheese making,2011,2011,eprtr_facility_id
+EPR:9012,EPR:9012,EPR,9012,,montefibre hispania sa,109,Manufacture of man-made fibres,2010,2012,eprtr_facility_id
+EPR:6834,EPR:6834,EPR,6834,,cementos cosmos toral de los vados,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:24549,EPR:24549,EPR,24549,,biocarburantes de castilla y len sa babilafuente,109,Manufacture of other organic basic chemicals,2007,2015,eprtr_facility_id
+EPR:8306,EPR:8306,EPR,8306,,renault valladolid,103,Manufacture of motor vehicles,2015,2017,eprtr_facility_id
+EPR:8309,EPR:8309,EPR,8309,,renault palencia,103,Manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi trailers,2007,2014,eprtr_facility_id
+EPR:7180,EPR:7180,EPR,7180,,cementos portland valderrivas,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:7380,EPR:7380,EPR,7380,,fbrica de cementos de la robla,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:281188,EPR:281188,EPR,281188,,rugui lvega slu,101,"Manufacture of tubes, pipes, hollow profiles and related fittings, of steel",2014,2014,eprtr_facility_id
+EPR:6898,EPR:6898,EPR,6898,,repsol petroleo sa,110,Manufacture of refined petroleum products,2010,2017,eprtr_facility_id
+EPR:6945,EPR:6945,EPR,6945,,fertiberia,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:6927,EPR:6927,EPR,6927,,repsol qumica sa,109,Manufacture of other organic basic chemicals,2007,2008,eprtr_facility_id
+EPR:6733,EPR:6733,EPR,6733,,lafarge cementos sau,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:8239,EPR:8239,EPR,8239,,cemex espaa operaciones slu,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:6825,EPR:6825,EPR,6825,,cemex espaa operaciones slu,102,Manufacture of cement,2007,2012,eprtr_facility_id
+EPR:10224,EPR:10224,EPR,10224,,air liquide iberica de gases slu,109,Manufacture of industrial gases,2008,2009,eprtr_facility_id
+EPR:23176,EPR:23176,EPR,23176,,agraz sa,108,Other processing and preserving of fruit and vegetables,2016,2016,eprtr_facility_id
+EPR:23188,EPR:23188,EPR,23188,,ag cementos balboa,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:11222,EPR:11222,EPR,11222,,agsiderrgica balboa sa,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2013,eprtr_facility_id
+EPR:24665,EPR:24665,EPR,24665,,alcurnia alimentacin s l u fbrica de alguazas,108,Other processing and preserving of fruit and vegetables,2008,2008,eprtr_facility_id
+EPR:23483,EPR:23483,EPR,23483,,el pozo alimentacin,108,Processing and preserving of meat,2009,2009,eprtr_facility_id
+EPR:9238,EPR:9238,EPR,9238,,ecocarburantes espaoles,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:6935,EPR:6935,EPR,6935,,holcim fbrica de lorca,102,Manufacture of cement,2007,2010,eprtr_facility_id
+EPR:6900,EPR:6900,EPR,6900,,repsol petrleo sa ci cartagena,110,Manufacture of refined petroleum products,2007,2011,eprtr_facility_id
+EPR:7174,EPR:7174,EPR,7174,,sabic innovative plastics espaa s com por a,109,Manufacture of plastics in primary forms,2015,2015,eprtr_facility_id
+EPR:24520,EPR:24520,EPR,24520,,air liquide iberica de gases,109,Manufacture of industrial gases,2007,2017,eprtr_facility_id
+EPR:6896,EPR:6896,EPR,6896,,repsol ypf complejo industrial a corua,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:6829,EPR:6829,EPR,6829,,cementos cosmos oural,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:10912,EPR:10912,EPR,10912,,forestal del atlantico sa,109,Manufacture of glues,2008,2017,eprtr_facility_id
+EPR:8915,EPR:8915,EPR,8915,,ferroatlantica dumbria,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:8914,EPR:8914,EPR,8914,,ferroatlantica cee,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:7606,EPR:7606,EPR,7606,,bioetanol galicia,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:7439,EPR:7439,EPR,7439,,alumina espaola sa,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:43348,EPR:43348,EPR,43348,,aluminium oxid stade gmbh,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:73896,EPR:73896,EPR,73896,,dow deutschland anlagenges mbh werk stade,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:43306,EPR:43306,EPR,43306,,peiner trger gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:43315,EPR:43315,EPR,43315,,dow wolff cellulosics gmbh,109,Manufacture of other organic basic chemicals,2007,2012,eprtr_facility_id
+EPR:43104,EPR:43104,EPR,43104,,sasol germany gmbh,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:43106,EPR:43106,EPR,43106,,covestro deutschland ag,109,Manufacture of other organic basic chemicals,2008,2017,eprtr_facility_id
+EPR:43110,EPR:43110,EPR,43110,,raffinerie heide gmbh,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:43127,EPR:43127,EPR,43127,,holcim deutschland gmbh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:43123,EPR:43123,EPR,43123,,yara brunsbttel gmbh,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:43203,EPR:43203,EPR,43203,,holborn europa raffinerie gmbh,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:43233,EPR:43233,EPR,43233,,adm hamburg aktiengesellschaft werk hamburg,108,Manufacture of oils and fats,2007,2017,eprtr_facility_id
+EPR:220711,EPR:220711,EPR,220711,,adm hamburg aktiengesellschaft werk hamburg,108,Manufacture of oils and fats,2012,2016,eprtr_facility_id
+EPR:43216,EPR:43216,EPR,43216,,arcelormittal hamburg gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2007,eprtr_facility_id
+EPR:54392,EPR:54392,EPR,54392,,nynas gmbh co kg raffinerie harburg,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:44211,EPR:44211,EPR,44211,,saltigo gmbh leverkusen,109,Manufacture of other organic basic chemicals,2008,2015,eprtr_facility_id
+EPR:44184,EPR:44184,EPR,44184,,wacker chemie ag vormals a p p bzw wacker polymers,109,Manufacture of plastics in primary forms,2008,2008,eprtr_facility_id
+EPR:44138,EPR:44138,EPR,44138,,kronos titan gmbh,109,Manufacture of dyes and pigments,2008,2017,eprtr_facility_id
+EPR:44244,EPR:44244,EPR,44244,,heidelbergcement ag zementwerk ennigerloh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44243,EPR:44243,EPR,44243,,holcim westzement gmbh werk kollenbach,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:71002,EPR:71002,EPR,71002,,phoenix zementwerke krogbeumker holding gmbh cokg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44248,EPR:44248,EPR,44248,,ineos phenol gmbh,109,Manufacture of other organic basic chemicals,2007,2013,eprtr_facility_id
+EPR:44246,EPR:44246,EPR,44246,,ruhr oel gmbh werk horst,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:44251,EPR:44251,EPR,44251,,dyckerhoff gmbh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44323,EPR:44323,EPR,44323,,evonik degussa gmbh,109,Manufacture of other organic basic chemicals,2007,2013,eprtr_facility_id
+EPR:44321,EPR:44321,EPR,44321,,evonik oxeno gmbh,109,Manufacture of other organic basic chemicals,2007,2012,eprtr_facility_id
+EPR:44322,EPR:44322,EPR,44322,,evonik stockhausen gmbh,109,Manufacture of other organic basic chemicals,2007,2011,eprtr_facility_id
+EPR:300711,EPR:300711,EPR,300711,,rtgers germany gmbh,109,Manufacture of other organic basic chemicals,2017,2017,eprtr_facility_id
+EPR:43981,EPR:43981,EPR,43981,,basf personal care and nutrition gmbh,109,Manufacture of other organic basic chemicals,2011,2016,eprtr_facility_id
+EPR:296042,EPR:296042,EPR,296042,,pierburg gmbh werk nettetal,103,Manufacture of other parts and accessories for motor vehicles,2007,2014,eprtr_facility_id
+EPR:43917,EPR:43917,EPR,43917,,venator germany gmbh,109,Manufacture of dyes and pigments,2007,2017,eprtr_facility_id
+EPR:43934,EPR:43934,EPR,43934,,solvay chemicals gmbh,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:43938,EPR:43938,EPR,43938,,arcelormittal ruhrort gmbh werk ruhrort,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2016,eprtr_facility_id
+EPR:237284,EPR:237284,EPR,237284,,arcelormittal hochfeld gmbh werk ruhrort,101,Manufacture of basic iron and steel and of ferro-alloys,2017,2017,eprtr_facility_id
+EPR:44034,EPR:44034,EPR,44034,,pfeifer langen gmbh co kg werk euskirchen,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:44053,EPR:44053,EPR,44053,,martinswerk gmbh,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:44060,EPR:44060,EPR,44060,,shell deutschland oil gmbh rheinland raffinerie werk nord,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:44061,EPR:44061,EPR,44061,,shell deutschland oil gmbh rheinland raffinerie werk sd,110,Manufacture of refined petroleum products,2012,2017,eprtr_facility_id
+EPR:200990,EPR:200990,EPR,200990,,orion engineered carbons gmbh werk kalscheuren,109,Manufacture of other inorganic basic chemicals,2014,2017,eprtr_facility_id
+EPR:44090,EPR:44090,EPR,44090,,evonik degussa gmbh werk wesseling,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:44128,EPR:44128,EPR,44128,,pfeifer langen gmbh co kg werk jlich,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:43942,EPR:43942,EPR,43942,,oxea produktion gmbh co kg werk ruhrchemie,109,Manufacture of other organic basic chemicals,2010,2017,eprtr_facility_id
+EPR:189170,EPR:189170,EPR,189170,,air liquide deutschland gmbh produktionszentrale oberhausen,109,Manufacture of industrial gases,2012,2012,eprtr_facility_id
+EPR:43781,EPR:43781,EPR,43781,,oxea deutschland gmbh werk ruhrchemie,109,Manufacture of other organic basic chemicals,2007,2009,eprtr_facility_id
+EPR:73970,EPR:73970,EPR,73970,,vallorec deutschland gmbh werk rath,101,"Manufacture of tubes, pipes, hollow profiles and related fittings, of steel",2008,2013,eprtr_facility_id
+EPR:43819,EPR:43819,EPR,43819,,thyssenkrupp steel europe ag werk bruckhausen,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:43820,EPR:43820,EPR,43820,,thyssenkrupp steel europe ag werk beeckerwerth,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:43822,EPR:43822,EPR,43822,,thyssenkrupp steel europe ag werk hamborn,101,Manufacture of basic iron and steel and of ferro-alloys,2015,2017,eprtr_facility_id
+EPR:293058,EPR:293058,EPR,293058,,thyssenkrupp steel europe ag werk kraftwerk hamborn,101,Manufacture of basic iron and steel and of ferro-alloys,2015,2016,eprtr_facility_id
+EPR:43885,EPR:43885,EPR,43885,,thyssenkrupp steel europe ag werk ruhrort,101,Manufacture of basic iron and steel and of ferro-alloys,2009,2009,eprtr_facility_id
+EPR:43935,EPR:43935,EPR,43935,,sasol huntsman gmbh co kg,109,Manufacture of other organic basic chemicals,2011,2017,eprtr_facility_id
+EPR:43871,EPR:43871,EPR,43871,,sasol solvents germany gmbh werk moers,109,Manufacture of other organic basic chemicals,2007,2012,eprtr_facility_id
+EPR:73960,EPR:73960,EPR,73960,,arcelormittal bremen gmbh brema walzwerk gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2011,2017,eprtr_facility_id
+EPR:43721,EPR:43721,EPR,43721,,arcelormittal bremen gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2012,eprtr_facility_id
+EPR:70502,EPR:70502,EPR,70502,,cargill deutschland gmbh,108,Manufacture of starches and starch products,2007,2013,eprtr_facility_id
+EPR:43937,EPR:43937,EPR,43937,,tstg schienen technik gmbh co kg,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2007,eprtr_facility_id
+EPR:43748,EPR:43748,EPR,43748,,thyssenkrupp nirosta gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2014,eprtr_facility_id
+EPR:237270,EPR:237270,EPR,237270,,solvay chlorovinyls gmbh,109,Manufacture of other organic basic chemicals,2014,2014,eprtr_facility_id
+EPR:43756,EPR:43756,EPR,43756,,compo expert gmbh werk krefeld,109,Manufacture of fertilisers and nitrogen compounds,2007,2017,eprtr_facility_id
+EPR:43763,EPR:43763,EPR,43763,,henkel ag co kgaa,109,Manufacture of other chemical products n.e.c.,2007,2017,eprtr_facility_id
+EPR:43484,EPR:43484,EPR,43484,,nordzucker ag werk nordstemmen,108,Manufacture of sugar,2008,2017,eprtr_facility_id
+EPR:43428,EPR:43428,EPR,43428,,holcim deutschland gmbh werk hver,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:43435,EPR:43435,EPR,43435,,elastogran gmbh,109,Manufacture of plastics in primary forms,2007,2007,eprtr_facility_id
+EPR:43505,EPR:43505,EPR,43505,,nordzucker ag werk uelzen,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:43561,EPR:43561,EPR,43561,,kronos titan gmbh werk nordenham,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:70343,EPR:70343,EPR,70343,,empg eaa groenkneten erdgas aufbereitungsanlage,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:43600,EPR:43600,EPR,43600,,bp europa se bp lingen,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:70297,EPR:70297,EPR,70297,,vynova wilhelmshaven gmbh,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:43611,EPR:43611,EPR,43611,,georgsmarienhtte gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:46897,EPR:46897,EPR,46897,,opterra zement gmbh werk karsdorf,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:43872,EPR:43872,EPR,43872,,dk recycling und roheisen gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:43971,EPR:43971,EPR,43971,,lanxess deutschland gmbh chempark krefeld uerdingen,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:46834,EPR:46834,EPR,46834,,dow olefinverbund gmbh werk schkopau,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:44120,EPR:44120,EPR,44120,,lafarge zement karsdorfer zement gmbh,102,Manufacture of cement,2007,2008,eprtr_facility_id
+EPR:44054,EPR:44054,EPR,44054,,eisenwerk brhl gmbh,101,Casting of iron,2007,2007,eprtr_facility_id
+EPR:43817,EPR:43817,EPR,43817,,thyssenkrupp steel ag werk httenheim,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2008,eprtr_facility_id
+EPR:70345,EPR:70345,EPR,70345,,empg neag norddeutsche erdgasaufbereitungs gmbh,109,Manufacture of other inorganic basic chemicals,2007,2013,eprtr_facility_id
+EPR:43584,EPR:43584,EPR,43584,,wilhelmshavener raffinerie gmbh,110,Manufacture of refined petroleum products,2007,2010,eprtr_facility_id
+EPR:43450,EPR:43450,EPR,43450,,heidelbergcement ag werk hannover,102,Manufacture of cement,2007,2011,eprtr_facility_id
+EPR:2554,EPR:2554,EPR,2554,,holcim sddeutschland gmbh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:2539,EPR:2539,EPR,2539,,solvay fluor gmbh,109,Manufacture of other inorganic basic chemicals,2007,2013,eprtr_facility_id
+EPR:2500,EPR:2500,EPR,2500,,basf grenzach gmbh,109,Manufacture of dyes and pigments,2007,2011,eprtr_facility_id
+EPR:2483,EPR:2483,EPR,2483,,heidelbergcement ag zementwerk leimen,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:2466,EPR:2466,EPR,2466,,miro minerallraffinerie oberrhein gmbh cokg,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:2456,EPR:2456,EPR,2456,,schwenk zement kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:45170,EPR:45170,EPR,45170,,dyckerhoff gmbh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:45143,EPR:45143,EPR,45143,,boehringer ingelheim pharma gmbh cokg,112,Manufacture of pharmaceutical preparations,2007,2017,eprtr_facility_id
+EPR:44908,EPR:44908,EPR,44908,,solvay fluor gmbh,109,Manufacture of other organic basic chemicals,2007,2011,eprtr_facility_id
+EPR:44890,EPR:44890,EPR,44890,,heidelbergcement ag zementwerk wetzlar,102,Manufacture of cement,2007,2010,eprtr_facility_id
+EPR:44855,EPR:44855,EPR,44855,,ticona gmbh,109,Manufacture of plastics in primary forms,2007,2009,eprtr_facility_id
+EPR:44746,EPR:44746,EPR,44746,,thyssenkrupp steel europe ag werk hntrop,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:44689,EPR:44689,EPR,44689,,spenner gmbh co kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44205,EPR:44205,EPR,44205,,lanxess deutschland gmbh standort leverkusen,109,Manufacture of other organic basic chemicals,2007,2007,eprtr_facility_id
+EPR:44180,EPR:44180,EPR,44180,,momentive performance materials gmbh,109,Manufacture of other organic basic chemicals,2007,2007,eprtr_facility_id
+EPR:46157,EPR:46157,EPR,46157,,mrker zement gmbh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:3131,EPR:3131,EPR,3131,,ag der dillinger httenwerke,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2017,eprtr_facility_id
+EPR:3128,EPR:3128,EPR,3128,,saarstahl ag werk vlklingen,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2011,eprtr_facility_id
+EPR:46287,EPR:46287,EPR,46287,,hes hennigsdorfer elektrostahlwerke gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:46317,EPR:46317,EPR,46317,,cemex zement gmbh,102,Manufacture of cement,2007,2015,eprtr_facility_id
+EPR:46328,EPR:46328,EPR,46328,,arcelormittal eisenhttenstadt gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:74374,EPR:74374,EPR,74374,,basf schwarzheide gmbh,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:46415,EPR:46415,EPR,46415,,yara gmbh co kg,109,Manufacture of fertilisers and nitrogen compounds,2009,2017,eprtr_facility_id
+EPR:158120,EPR:158120,EPR,158120,,sachsenmilch leppersdorf gmbh,108,Operation of dairies and cheese making,2017,2017,eprtr_facility_id
+EPR:74679,EPR:74679,EPR,74679,,wacker chemie ag,109,Manufacture of other chemical products n.e.c.,2012,2017,eprtr_facility_id
+EPR:74681,EPR:74681,EPR,74681,,esf elbe stahlwerke feralpi gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2008,2008,eprtr_facility_id
+EPR:74742,EPR:74742,EPR,74742,,dow olefinverbund gmbh werk bhlen,109,Manufacture of other organic basic chemicals,2008,2017,eprtr_facility_id
+EPR:46648,EPR:46648,EPR,46648,,dow olefinverbund gmbh werk bhlen,109,Manufacture of other organic basic chemicals,2007,2007,eprtr_facility_id
+EPR:158125,EPR:158125,EPR,158125,,trinseo deutschland gmbh,109,Manufacture of other organic basic chemicals,2010,2014,eprtr_facility_id
+EPR:46945,EPR:46945,EPR,46945,,skw stickstoffwerke piesteritz gmbh,109,Manufacture of fertilisers and nitrogen compounds,2007,2012,eprtr_facility_id
+EPR:46830,EPR:46830,EPR,46830,,pfeifer langen gmbh co kg werk knnern,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:46837,EPR:46837,EPR,46837,,schwenk zement kg bernburg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:46883,EPR:46883,EPR,46883,,ilsenburger grobblech gmbh,101,Cold drawing of bars,2007,2014,eprtr_facility_id
+EPR:74855,EPR:74855,EPR,74855,,linde gas produktions gmbh co kg,109,Manufacture of industrial gases,2008,2017,eprtr_facility_id
+EPR:46915,EPR:46915,EPR,46915,,nordzucker ag werk klein wanzleben,108,Manufacture of sugar,2008,2016,eprtr_facility_id
+EPR:47048,EPR:47048,EPR,47048,,deuna zement gmbh,102,Manufacture of cement,2007,2016,eprtr_facility_id
+EPR:46947,EPR:46947,EPR,46947,,ciech soda deutschland gmbh co kg,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:46949,EPR:46949,EPR,46949,,solvay chemicals gmbh,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:73808,EPR:73808,EPR,73808,,stahlwerk thringen gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2016,eprtr_facility_id
+EPR:46924,EPR:46924,EPR,46924,,radici chimica deutschland gmbh,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:46955,EPR:46955,EPR,46955,,sdzucker ag mannheim ochsenfurt werk zeitz,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:46956,EPR:46956,EPR,46956,,cropenergies bioethanol gmbh,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:73639,EPR:73639,EPR,73639,,total raffinerie mitteldeutschland gmbh raffineriepox,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:73640,EPR:73640,EPR,73640,,total raffinerie mitteldeutschland gmbh poxmethanol,110,Manufacture of refined petroleum products,2007,2008,eprtr_facility_id
+EPR:110066,EPR:110066,EPR,110066,,linde gas produktions gmbh co kg total,109,Manufacture of industrial gases,2008,2017,eprtr_facility_id
+EPR:46982,EPR:46982,EPR,46982,,romonta amsdorf,110,Manufacture of refined petroleum products,2008,2017,eprtr_facility_id
+EPR:2467,EPR:2467,EPR,2467,,miro minerallraffinerie oberrhein gmbh cokg,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:2484,EPR:2484,EPR,2484,,opterra wssingen gmbh,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:45388,EPR:45388,EPR,45388,,dow deutschland anlagengmbh werk rheinmnster,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:2517,EPR:2517,EPR,2517,,heidelbergcement ag,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:2516,EPR:2516,EPR,2516,,schwenk zement kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:109546,EPR:109546,EPR,109546,,linde gas produktions gmbh co kg,109,Manufacture of industrial gases,2008,2011,eprtr_facility_id
+EPR:45724,EPR:45724,EPR,45724,,wacker chemie ag werk burghausen,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:45731,EPR:45731,EPR,45731,,omv werk burghausen,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:45738,EPR:45738,EPR,45738,,gunvor raffinerie ingolstadt gmbh,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:45782,EPR:45782,EPR,45782,,basell polyolefine gmbh,109,Manufacture of plastics in primary forms,2007,2017,eprtr_facility_id
+EPR:56969,EPR:56969,EPR,56969,,bayernoil betriebsteil vohburg,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:45788,EPR:45788,EPR,45788,,zementwerk rohrdorf,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:45821,EPR:45821,EPR,45821,,sdzucker werk plattling,108,Manufacture of sugar,2008,2012,eprtr_facility_id
+EPR:57014,EPR:57014,EPR,57014,,bayernoil betriebsteil neustadt,110,Manufacture of refined petroleum products,2007,2017,eprtr_facility_id
+EPR:45825,EPR:45825,EPR,45825,,kelheim fibres gmbh,109,Manufacture of man-made fibres,2007,2017,eprtr_facility_id
+EPR:45836,EPR:45836,EPR,45836,,rottwerk pocking,109,Manufacture of other inorganic basic chemicals,2007,2017,eprtr_facility_id
+EPR:45898,EPR:45898,EPR,45898,,heidelbergcement ag zementwerk burglengenfeld,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:45997,EPR:45997,EPR,45997,,solnhofer portland zementwerke gmbh co kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:46049,EPR:46049,EPR,46049,,heidelbergcement ag zementwerk lengfurt,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:46050,EPR:46050,EPR,46050,,schwenk zement kg werk karlstadt,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:46063,EPR:46063,EPR,46063,,sdzucker werk ochsenfurt,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:46097,EPR:46097,EPR,46097,,lech stahlwerke gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:45034,EPR:45034,EPR,45034,,zkw otterbein zementwerk,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44958,EPR:44958,EPR,44958,,dyckerhoff gmbh werksgruppe sd werk amneburg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44988,EPR:44988,EPR,44988,,volkswagen ag werk kassel,103,Manufacture of other parts and accessories for motor vehicles,2007,2011,eprtr_facility_id
+EPR:44882,EPR:44882,EPR,44882,,buderus edelstahl gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2011,2015,eprtr_facility_id
+EPR:44912,EPR:44912,EPR,44912,,clariant produkte deutschland gmbh standort rhein main betriebsteil frankfurt griesheim,109,Manufacture of other organic basic chemicals,2007,2007,eprtr_facility_id
+EPR:45063,EPR:45063,EPR,45063,,solvay cpc barium strontium gmbh co kg,109,Manufacture of other chemical products n.e.c.,2007,2017,eprtr_facility_id
+EPR:45110,EPR:45110,EPR,45110,,portlandzementwerk wotan h schneider kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:45139,EPR:45139,EPR,45139,,evonik rhm gmbh,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:45137,EPR:45137,EPR,45137,,grace gmbh,109,Manufacture of other inorganic basic chemicals,2012,2017,eprtr_facility_id
+EPR:45168,EPR:45168,EPR,45168,,sdzucker ag werk offstein,108,Manufacture of sugar,2007,2017,eprtr_facility_id
+EPR:44390,EPR:44390,EPR,44390,,heinrich meier eisengieerei gmbh co kg,101,Casting of iron,2007,2007,eprtr_facility_id
+EPR:44389,EPR:44389,EPR,44389,,heidelberg cement ag zementwerk paderborn,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44522,EPR:44522,EPR,44522,,heidelbergcement ag zementwerk geseke milke,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44531,EPR:44531,EPR,44531,,portlandzementwerk wittekind hugo miebach shne kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44529,EPR:44529,EPR,44529,,portland zementwerke gebr seibel gmbh co kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44528,EPR:44528,EPR,44528,,portland zementwerke seibel shne gmbh co kg,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44523,EPR:44523,EPR,44523,,dyckerhoff gmbh werksgruppe nord werk geseke,102,Manufacture of cement,2007,2017,eprtr_facility_id
+EPR:44638,EPR:44638,EPR,44638,,deutsche edelstahlwerke gmbh werk siegen,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2011,eprtr_facility_id
+EPR:44659,EPR:44659,EPR,44659,,ineos solvents germany gmbh werk herne,109,Manufacture of other organic basic chemicals,2007,2017,eprtr_facility_id
+EPR:44740,EPR:44740,EPR,44740,,evonik degussa gmbh werk hernewitten betriebsteil w,109,Manufacture of plastics in primary forms,2008,2008,eprtr_facility_id
+EPR:44820,EPR:44820,EPR,44820,,f ritz winter eisengieerei gmbh co kg,101,Casting of iron,2007,2017,eprtr_facility_id
+EPR:46007,EPR:46007,EPR,46007,,trw automotive safety systems gmbh,103,Manufacture of other parts and accessories for motor vehicles,2007,2013,eprtr_facility_id
+EPR:45700,EPR:45700,EPR,45700,,bayernoil betriebsteil ingolstadt,110,Manufacture of refined petroleum products,2007,2008,eprtr_facility_id
+EPR:46386,EPR:46386,EPR,46386,,bes brandenburger elektrostahlwerke gmbh,101,Manufacture of basic iron and steel and of ferro-alloys,2007,2017,eprtr_facility_id
+EPR:46579,EPR:46579,EPR,46579,,sustec schwarze pumpe gmbh,109,Manufacture of industrial gases,2007,2007,eprtr_facility_id
+EPR:46986,EPR:46986,EPR,46986,,k+s kali gmbh werk zielitz,109,Manufacture of fertilisers and nitrogen compounds,2007,2009,eprtr_facility_id

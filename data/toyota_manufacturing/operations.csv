@@ -1,0 +1,12 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+TOY:japan:1,TOY:japan:1,TOY,TOY:japan:1,TYO:JP,Honsha Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:2,TOY:japan:2,TOY,TOY:japan:2,TYO:JP,Motomachi Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:3,TOY:japan:3,TOY,TOY:japan:3,TYO:JP,Kamigo Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:4,TOY:japan:4,TOY,TOY:japan:4,TYO:JP,Takaoka Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:5,TOY:japan:5,TOY,TOY:japan:5,TYO:JP,Miyoshi Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:6,TOY:japan:6,TOY,TOY:japan:6,TYO:JP,Tsutsumi Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:7,TOY:japan:7,TOY,TOY:japan:7,TYO:JP,Myochi Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:8,TOY:japan:8,TOY,TOY:japan:8,TYO:JP,Shimoyama Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:9,TOY:japan:9,TOY,TOY:japan:9,TYO:JP,Kinu-ura Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:10,TOY:japan:10,TOY,TOY:japan:10,TYO:JP,Tahara Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
+TOY:japan:11,TOY:japan:11,TOY,TOY:japan:11,TYO:JP,Teiho Plant,103,automotive production,2026-11-05,2026-11-05,named_plant
