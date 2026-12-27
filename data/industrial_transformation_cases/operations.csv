@@ -1,0 +1,225 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+MGLNh0-01,SGLNh0-01,GLN,GLNh0-01,BGLNh0-01,"Bayer, Division Pharmaceuticals — Garbagnate",112,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-02,SGLNh0-02,GLN,GLNh0-02,BGLNh0-02,BMW — Regensburg,103,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-03,SGLNh0-03,GLN,GLNh0-03,BGLNh0-03,Bosch Automotive — Wuxi,103,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-04,SGLNh0-04,GLN,GLNh0-04,BGLNh0-04,Danfoss — Tianjin,113,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-05,SGLNh0-05,GLN,GLNh0-05,BGLNh0-05,Foxconn Industrial Internet — Shenzhen,104,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-06,SGLNh0-06,GLN,GLNh0-06,BGLNh0-06,Haier — Qingdao,111,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-09,SGLNh0-09,GLN,GLNh0-09,BGLNh0-09,Procter & Gamble — Rakona,100,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-10,SGLNh0-10,GLN,GLNh0-10,BGLNh0-10,Rold — Cerro Maggiore,113,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-11,SGLNh0-11,GLN,GLNh0-11,BGLNh0-11,Sandvik Coromant — Gimo,113,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-13,SGLNh0-13,GLN,GLNh0-13,BGLNh0-13,Schneider Electric — Le Vaudreuil,100,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-14,SGLNh0-14,GLN,GLNh0-14,BGLNh0-14,Siemens Industrial Automation Products — Chengdu,113,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-15,SGLNh0-15,GLN,GLNh0-15,BGLNh0-15,Tata Steel — IJmuiden,101,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh0-16,SGLNh0-16,GLN,GLNh0-16,BGLNh0-16,Fast Radius with UPS — Chicago,100,,2019-01,2019-01,publication_case_no_cross_wave_merge
+MGLNh2-01,SGLNh2-01,GLN,GLNh2-01,BGLNh2-01,AGCO — Marktoberdorf,113,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-02,SGLNh2-02,GLN,GLNh2-02,BGLNh2-02,Arçelik AŞ — Ulmi,111,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-03,SGLNh2-03,GLN,GLNh2-03,BGLNh2-03,Baoshan Iron & Steel — Shanghai,101,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-04,SGLNh2-04,GLN,GLNh2-04,BGLNh2-04,FORD OTOSAN — Kocaeli,103,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-05,SGLNh2-05,GLN,GLNh2-05,BGLNh2-05,Foton Cummins — Beijing,103,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-06,SGLNh2-06,GLN,GLNh2-06,BGLNh2-06,GE Healthcare — Hino,100,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-07,SGLNh2-07,GLN,GLNh2-07,BGLNh2-07,Groupe Renault — Cleon,103,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-08,SGLNh2-08,GLN,GLNh2-08,BGLNh2-08,Groupe Renault — Curitiba,103,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-09,SGLNh2-09,GLN,GLNh2-09,BGLNh2-09,GSK — Ware,112,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-10,SGLNh2-10,GLN,GLNh2-10,BGLNh2-10,Haier — Shenyang,111,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-11,SGLNh2-11,GLN,GLNh2-11,BGLNh2-11,Henkel — Düsseldorf,109,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-12,SGLNh2-12,GLN,GLNh2-12,BGLNh2-12,Hitachi — Hitachi,100,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-13,SGLNh2-13,GLN,GLNh2-13,BGLNh2-13,Infineon — Singapore,105,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-14,SGLNh2-14,GLN,GLNh2-14,BGLNh2-14,Johnson & Johnson DePuy Synthes — Suzhou,100,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-15,SGLNh2-15,GLN,GLNh2-15,BGLNh2-15,Johnson & Johnson Vision Care — Jacksonville,100,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-16,SGLNh2-16,GLN,GLNh2-16,BGLNh2-16,Micron — Singapore,105,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-18,SGLNh2-18,GLN,GLNh2-18,BGLNh2-18,Nokia — Oulu,104,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-19,SGLNh2-19,GLN,GLNh2-19,BGLNh2-19,Procter & Gamble — Taicang,100,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-20,SGLNh2-20,GLN,GLNh2-20,BGLNh2-20,Petkim — Izmir,109,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-22,SGLNh2-22,GLN,GLNh2-22,BGLNh2-22,POSCO — Pohang,101,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-23,SGLNh2-23,GLN,GLNh2-23,BGLNh2-23,SAIC Maxus — Nanjing,103,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-24,SGLNh2-24,GLN,GLNh2-24,BGLNh2-24,Schneider Electric — Batam,100,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-25,SGLNh2-25,GLN,GLNh2-25,BGLNh2-25,Tata Steel — Kalinganagar,101,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-26,SGLNh2-26,GLN,GLNh2-26,BGLNh2-26,Unilever — Dubai,100,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh2-27,SGLNh2-27,GLN,GLNh2-27,BGLNh2-27,Weichai — Weifang,113,,2019-12,2019-12,publication_case_no_cross_wave_merge
+MGLNh1-01,SGLNh1-01,GLN,GLNh1-01,BGLNh1-01,Alibaba — Hangzhou,107,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNh1-02,SGLNh1-02,GLN,GLNh1-02,BGLNh1-02,Micron — Taichung,105,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNh1-03,SGLNh1-03,GLN,GLNh1-03,BGLNh1-03,Midea — Guangzhou,111,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNh1-04,SGLNh1-04,GLN,GLNh1-04,BGLNh1-04,Unilever — Hefei,100,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNh1-05,SGLNh1-05,GLN,GLNh1-05,BGLNh1-05,Groupe Renault — Maubeuge,103,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNh1-06,SGLNh1-06,GLN,GLNh1-06,BGLNh1-06,Janssen Large Molecule — Cork,112,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNh1-07,SGLNh1-07,GLN,GLNh1-07,BGLNh1-07,Novo Nordisk Device Manufacturing & Sourcing — Hillerod,100,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNh1-10,SGLNh1-10,GLN,GLNh1-10,BGLNh1-10,Schneider Electric — Lexington,100,,2020-09,2020-09,publication_case_no_cross_wave_merge
+MGLNold1-01,SGLNold1-01,GLN,GLNold1-01,BGLNold1-01,Bosch — Suzhou,103,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-02,SGLNold1-02,GLN,GLNold1-02,BGLNold1-02,Ericsson — Lewisville,104,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-03,SGLNold1-03,GLN,GLNold1-03,BGLNold1-03,Foxconn — Chengdu,104,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-04,SGLNold1-04,GLN,GLNold1-04,BGLNold1-04,Henkel — Montornès,109,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-05,SGLNold1-05,GLN,GLNold1-05,BGLNold1-05,HP Inc. — Singapore,104,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-06,SGLNold1-06,GLN,GLNold1-06,BGLNold1-06,Johnson & Johnson Consumer Health — Helsingborg,100,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-07,SGLNold1-07,GLN,GLNold1-07,BGLNold1-07,Midea — Shunde,111,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-08,SGLNold1-08,GLN,GLNold1-08,BGLNold1-08,Procter & Gamble — Amiens,100,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-09,SGLNold1-09,GLN,GLNold1-09,BGLNold1-09,Procter & Gamble — Lima,100,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-11,SGLNold1-11,GLN,GLNold1-11,BGLNold1-11,Siemens — Amberg,113,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-12,SGLNold1-12,GLN,GLNold1-12,BGLNold1-12,STAR Refinery — Izmir,110,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-13,SGLNold1-13,GLN,GLNold1-13,BGLNold1-13,Tata Steel — Jamshedpur,101,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-14,SGLNold1-14,GLN,GLNold1-14,BGLNold1-14,Tsingtao Brewery — Qingdao,108,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNold1-15,SGLNold1-15,GLN,GLNold1-15,BGLNold1-15,Wistron — Kunshan,104,,2021-03,2021-03,publication_case_no_cross_wave_merge
+MGLNh3-01,SGLNh3-01,GLN,GLNh3-01,BGLNh3-01,AUO — Taichung,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-02,SGLNh3-02,GLN,GLNh3-02,BGLNh3-02,CITIC Dicastal — Qinhuangdao,103,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-03,SGLNh3-03,GLN,GLNh3-03,BGLNh3-03,Contemporary Amperex Technology Co. Ltd. — Ningde,110,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-04,SGLNh3-04,GLN,GLNh3-04,BGLNh3-04,Foxconn — Wuhan,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-05,SGLNh3-05,GLN,GLNh3-05,BGLNh3-05,Foxconn — Zhengzhou,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-06,SGLNh3-06,GLN,GLNh3-06,BGLNh3-06,Haier — Tianjin,111,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-07,SGLNh3-07,GLN,GLNh3-07,BGLNh3-07,Innolux — Kaohsiung,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-08,SGLNh3-08,GLN,GLNh3-08,BGLNh3-08,LS ELECTRIC — Cheongju,100,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-09,SGLNh3-09,GLN,GLNh3-09,BGLNh3-09,Sany — Beijing,113,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-10,SGLNh3-10,GLN,GLNh3-10,BGLNh3-10,Schneider Electric — Wuxi,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-11,SGLNh3-11,GLN,GLNh3-11,BGLNh3-11,Unilever — Taicang,108,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-12,SGLNh3-12,GLN,GLNh3-12,BGLNh3-12,Western Digital — Penang,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-13,SGLNh3-13,GLN,GLNh3-13,BGLNh3-13,Western Digital — Prachinburi,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-14,SGLNh3-14,GLN,GLNh3-14,BGLNh3-14,De’ Longhi — Treviso,111,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-15,SGLNh3-15,GLN,GLNh3-15,BGLNh3-15,Flex — Althofen,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-17,SGLNh3-17,GLN,GLNh3-17,BGLNh3-17,Arçelik — Eskişehir,111,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-19,SGLNh3-19,GLN,GLNh3-19,BGLNh3-19,Henkel — Toluca,109,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-21,SGLNh3-21,GLN,GLNh3-21,BGLNh3-21,Protolabs — Plymouth,100,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-22,SGLNh3-22,GLN,GLNh3-22,BGLNh3-22,Ericsson — Lewisville,104,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-23,SGLNh3-23,GLN,GLNh3-23,BGLNh3-23,Henkel — Düsseldorf,109,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNh3-24,SGLNh3-24,GLN,GLNh3-24,BGLNh3-24,Schneider Electric — Lexington,100,,2021-09,2021-09,publication_case_no_cross_wave_merge
+MGLNold0-01,SGLNold0-01,GLN,GLNold0-01,BGLNold0-01,LG Electronics — Changwon,111,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-02,SGLNold0-02,GLN,GLNold0-02,BGLNold0-02,Unilever — Dapada,100,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-03,SGLNold0-03,GLN,GLNold0-03,BGLNold0-03,Midea — Jingzhou,111,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-04,SGLNold0-04,GLN,GLNold0-04,BGLNold0-04,Schneider Electric — Hyderabad,100,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-05,SGLNold0-05,GLN,GLNold0-05,BGLNold0-05,Bosch Automotive — Changsha,103,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-06,SGLNold0-06,GLN,GLNold0-06,BGLNold0-06,Johnson & Johnson Consumer Health — Bangkok,100,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-07,SGLNold0-07,GLN,GLNold0-07,BGLNold0-07,BOE Technology Group — Fuzhou,104,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-08,SGLNold0-08,GLN,GLNold0-08,BGLNold0-08,Procter & Gamble — Guangzhou,100,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-09,SGLNold0-09,GLN,GLNold0-09,BGLNold0-09,Midea — Hefei,111,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-10,SGLNold0-10,GLN,GLNold0-10,BGLNold0-10,Haier — Zhengzhou,111,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-11,SGLNold0-11,GLN,GLNold0-11,BGLNold0-11,Johnson & Johnson Janssen — Latina,112,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-14,SGLNold0-14,GLN,GLNold0-14,BGLNold0-14,Western Digital — Penang,104,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-15,SGLNold0-15,GLN,GLNold0-15,BGLNold0-15,Johnson & Johnson Janssen — Cork,112,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold0-16,SGLNold0-16,GLN,GLNold0-16,BGLNold0-16,Schneider Electric — Le Vaudreuil,100,,2022-03,2022-03,publication_case_no_cross_wave_merge
+MGLNold3-01,SGLNold3-01,GLN,GLNold3-01,BGLNold3-01,Advanced Semiconductor Engineering — Kaohsiung,105,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-02,SGLNold3-02,GLN,GLNold3-02,BGLNold3-02,Agilent Technologies — Singapore,100,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-03,SGLNold3-03,GLN,GLNold3-03,BGLNold3-03,Bosch — Bursa,103,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-04,SGLNold3-04,GLN,GLNold3-04,BGLNold3-04,CEAT — Halol,103,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-05,SGLNold3-05,GLN,GLNold3-05,BGLNold3-05,Cipla — Indore,112,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-06,SGLNold3-06,GLN,GLNold3-06,BGLNold3-06,The Coca-Cola Company — Ballina,108,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-07,SGLNold3-07,GLN,GLNold3-07,BGLNold3-07,Contemporary Amperex Technology — Yibin,110,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-08,SGLNold3-08,GLN,GLNold3-08,BGLNold3-08,Danone — Opole,108,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-09,SGLNold3-09,GLN,GLNold3-09,BGLNold3-09,Dr. Reddy’s Laboratories — Hyderabad,112,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-10,SGLNold3-10,GLN,GLNold3-10,BGLNold3-10,Flex — Sorocaba,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-11,SGLNold3-11,GLN,GLNold3-11,BGLNold3-11,Foxconn Industrial Internet — Shenzhen,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-12,SGLNold3-12,GLN,GLNold3-12,BGLNold3-12,Haier — Hefei,111,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-13,SGLNold3-13,GLN,GLNold3-13,BGLNold3-13,Haier — Qingdao,111,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-14,SGLNold3-14,GLN,GLNold3-14,BGLNold3-14,Huayi New Material — Shanghai,109,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-15,SGLNold3-15,GLN,GLNold3-15,BGLNold3-15,Johnson & Johnson Consumer Health — Mulund,100,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-16,SGLNold3-16,GLN,GLNold3-16,BGLNold3-16,Lenovo — Hefei,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-17,SGLNold3-17,GLN,GLNold3-17,BGLNold3-17,LG Electronics — Clarksville,111,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-18,SGLNold3-18,GLN,GLNold3-18,BGLNold3-18,MantaMESH — Fröttstädt,100,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-19,SGLNold3-19,GLN,GLNold3-19,BGLNold3-19,Midea — Foshan,111,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-20,SGLNold3-20,GLN,GLNold3-20,BGLNold3-20,Mondelēz — Sri City,108,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-21,SGLNold3-21,GLN,GLNold3-21,BGLNold3-21,Mondelēz — Suzhou,108,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-22,SGLNold3-22,GLN,GLNold3-22,BGLNold3-22,Procter & Gamble — Takasaki,100,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-23,SGLNold3-23,GLN,GLNold3-23,BGLNold3-23,Sany Heavy Industry — Changsha,113,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-24,SGLNold3-24,GLN,GLNold3-24,BGLNold3-24,Unilever — Indaiatuba,109,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-25,SGLNold3-25,GLN,GLNold3-25,BGLNold3-25,Unilever — Tianjin,100,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-26,SGLNold3-26,GLN,GLNold3-26,BGLNold3-26,Western Digital — Bang Pa-in,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-27,SGLNold3-27,GLN,GLNold3-27,BGLNold3-27,Western Digital — Laguna,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-28,SGLNold3-28,GLN,GLNold3-28,BGLNold3-28,Western Digital — Shanghai,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-29,SGLNold3-29,GLN,GLNold3-29,BGLNold3-29,Wistron — Zhongshan,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-30,SGLNold3-30,GLN,GLNold3-30,BGLNold3-30,Arçelik — Ulmi,111,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-31,SGLNold3-31,GLN,GLNold3-31,BGLNold3-31,Flex — Sorocaba,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-32,SGLNold3-32,GLN,GLNold3-32,BGLNold3-32,Haier — Tianjin,111,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-33,SGLNold3-33,GLN,GLNold3-33,BGLNold3-33,Micron — Singapore,105,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-34,SGLNold3-34,GLN,GLNold3-34,BGLNold3-34,Siemens — Amberg,113,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-35,SGLNold3-35,GLN,GLNold3-35,BGLNold3-35,Unilever — Dapada,100,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold3-36,SGLNold3-36,GLN,GLNold3-36,BGLNold3-36,Western Digital — Shanghai,104,,2023-01,2023-01,publication_case_no_cross_wave_merge
+MGLNold2-01,SGLNold2-01,GLN,GLNold2-01,BGLNold2-01,ACG Capsules — Pithampur,112,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-02,SGLNold2-02,GLN,GLNold2-02,BGLNold2-02,Agilent Technologies — Waldbronn,100,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-03,SGLNold2-03,GLN,GLNold2-03,BGLNold2-03,AMOREPACIFIC — Osan,109,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-04,SGLNold2-04,GLN,GLNold2-04,BGLNold2-04,Aramco — Yanbu,110,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-05,SGLNold2-05,GLN,GLNold2-05,BGLNold2-05,CITIC Pacific Special Steel — Jiangyin,101,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-06,SGLNold2-06,GLN,GLNold2-06,BGLNold2-06,Contemporary Amperex Technology (CATL) — Liyang,110,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-07,SGLNold2-07,GLN,GLNold2-07,BGLNold2-07,CR Building Materials Tech — Tianyang,102,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-08,SGLNold2-08,GLN,GLNold2-08,BGLNold2-08,GAC AION — Guangzhou,103,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-09,SGLNold2-09,GLN,GLNold2-09,BGLNold2-09,Haier — Hefei,111,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-10,SGLNold2-10,GLN,GLNold2-10,BGLNold2-10,Hengtong Alpha Optic-Electric — Suzhou,100,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-11,SGLNold2-11,GLN,GLNold2-11,BGLNold2-11,"Ingrasys, Foxconn Industrial Internet — Taoyuan",104,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-13,SGLNold2-13,GLN,GLNold2-13,BGLNold2-13,LONGi — Jiaxing,115,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-14,SGLNold2-14,GLN,GLNold2-14,BGLNold2-14,Mondelēz — Beijing,108,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-16,SGLNold2-16,GLN,GLNold2-16,BGLNold2-16,VitrA Karo — Bozüyük,100,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-19,SGLNold2-19,GLN,GLNold2-19,BGLNold2-19,Johnson & Johnson — Xi’an,112,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-20,SGLNold2-20,GLN,GLNold2-20,BGLNold2-20,Kenvue — Shanghai,100,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-21,SGLNold2-21,GLN,GLNold2-21,BGLNold2-21,Unilever — Sonepat,100,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-22,SGLNold2-22,GLN,GLNold2-22,BGLNold2-22,Johnson & Johnson — Xi’an,112,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-23,SGLNold2-23,GLN,GLNold2-23,BGLNold2-23,Kenvue — Bangkok,100,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-24,SGLNold2-24,GLN,GLNold2-24,BGLNold2-24,Schneider Electric — Hyderabad,100,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLNold2-25,SGLNold2-25,GLN,GLNold2-25,BGLNold2-25,Siemens — Chengdu,113,,2023-12,2023-12,publication_case_no_cross_wave_merge
+MGLN5-01,SGLN5-01,GLN,GLN5-01,BGLN5-01,AstraZeneca — Södertälje,112,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-02,SGLN5-02,GLN,GLN5-02,BGLN5-02,AstraZeneca — Wuxi,112,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-03,SGLN5-03,GLN,GLN5-03,BGLN5-03,Beko — Ankara,111,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-04,SGLN5-04,GLN,GLN5-04,BGLN5-04,The Coca-Cola Company — Tuas Bay,108,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-05,SGLN5-05,GLN,GLN5-05,BGLN5-05,Continental Automotive — Brandys nad Labem,103,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-06,SGLN5-06,GLN,GLN5-06,BGLN5-06,Roche — Basel,112,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-07,SGLN5-07,GLN,GLN5-07,BGLN5-07,Foxconn Industrial Internet — Bắc Giang,104,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-08,SGLN5-08,GLN,GLN5-08,BGLN5-08,GE HealthCare — Beijing,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-09,SGLN5-09,GLN,GLN5-09,BGLN5-09,Jubilant Ingrevia Limited — Bharuch,109,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-10,SGLN5-10,GLN,GLN5-10,BGLN5-10,Mengniu Dairy — Ningxia,108,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-11,SGLN5-11,GLN,GLN5-11,BGLN5-11,Hisensehitachi — Qingdao,111,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-13,SGLN5-13,GLN,GLN5-13,BGLN5-13,SANY Renewable Energy — Shaoshan,115,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-14,SGLN5-14,GLN,GLN5-14,BGLN5-14,Schneider Electric — Monterrey,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-15,SGLN5-15,GLN,GLN5-15,BGLN5-15,Siemens — Erlangen,113,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-16,SGLN5-16,GLN,GLN5-16,BGLN5-16,Taiyuan Heavy Industry Railway Transit Equipment — Taiyuan,113,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-17,SGLN5-17,GLN,GLN5-17,BGLN5-17,Zhengzhou Coal Mining Machinery — Zhengzhou,113,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-18,SGLN5-18,GLN,GLN5-18,BGLN5-18,Agilent Technologies — Shanghai,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-19,SGLN5-19,GLN,GLN5-19,BGLN5-19,Beijing Shougang Cold Rolling — Beijing,101,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-20,SGLN5-20,GLN,GLN5-20,BGLN5-20,CEAT Limited — Sriperumbudur,103,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-21,SGLN5-21,GLN,GLN5-21,BGLN5-21,CITIC Dicastal — Ameur Seflia,103,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-22,SGLN5-22,GLN,GLN5-22,BGLN5-22,Haitian Flavouring & Food — Foshan,108,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-23,SGLN5-23,GLN,GLN5-23,BGLN5-23,Guizhou Tyre — Guiyang,103,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-25,SGLN5-25,GLN,GLN5-25,BGLN5-25,United Microelectronics Corporation (UMC) — Tainan,105,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-26,SGLN5-26,GLN,GLN5-26,BGLN5-26,Valeo Interior Controls — Shenzhen,103,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-27,SGLN5-27,GLN,GLN5-27,BGLN5-27,Haier — Qingdao,111,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-28,SGLN5-28,GLN,GLN5-28,BGLN5-28,Schneider Electric — Shanghai,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-29,SGLN5-29,GLN,GLN5-29,BGLN5-29,Agilent Technologies — Penang,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-30,SGLN5-30,GLN,GLN5-30,BGLN5-30,Emirates Global Aluminium (EGA) — Al Taweelah,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-31,SGLN5-31,GLN,GLN5-31,BGLN5-31,Unilever — Tinsukia,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-32,SGLN5-32,GLN,GLN5-32,BGLN5-32,Midea — Chongqing,111,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-33,SGLN5-33,GLN,GLN5-33,BGLN5-33,Foxconn Industrial Internet — Shenzhen,104,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-34,SGLN5-34,GLN,GLN5-34,BGLN5-34,Midea — Hefei,111,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-35,SGLN5-35,GLN,GLN5-35,BGLN5-35,Tsingtao Brewery — Qingdao,108,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-36,SGLN5-36,GLN,GLN5-36,BGLN5-36,Schneider Electric — Wuxi,104,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-38,SGLN5-38,GLN,GLN5-38,BGLN5-38,Novelis — Uhrichsville,100,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-39,SGLN5-39,GLN,GLN5-39,BGLN5-39,Nucor — Sedalia,101,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN5-40,SGLN5-40,GLN,GLN5-40,BGLN5-40,Siemens — Fürth,104,,2025-01,2025-01,publication_case_no_cross_wave_merge
+MGLN4-01,SGLN4-01,GLN,GLN4-01,BGLN4-01,Lenovo — Monterrey,104,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-02,SGLN4-02,GLN,GLN4-02,BGLN4-02,Hisense Visual Technology — Qingdao,104,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-03,SGLN4-03,GLN,GLN4-03,BGLN4-03,Foxconn Industrial Internet (FII) — Bac Ninh,104,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-04,SGLN4-04,GLN,GLN4-04,BGLN4-04,AUO Corporation — Suzhou,104,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-06,SGLN4-06,GLN,GLN4-06,BGLN4-06,Global Foundries — Woodlands,105,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-07,SGLN4-07,GLN,GLN4-07,BGLN4-07,Ford Otomotiv — Kocaeli,103,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-08,SGLN4-08,GLN,GLN4-08,BGLN4-08,Faurecia — Yancheng,103,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-09,SGLN4-09,GLN,GLN4-09,BGLN4-09,Michelin — Shenyang,103,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-10,SGLN4-10,GLN,GLN4-10,BGLN4-10,Haier — Chongqing,111,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-11,SGLN4-11,GLN,GLN4-11,BGLN4-11,Haier — Shanghai,111,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-12,SGLN4-12,GLN,GLN4-12,BGLN4-12,Haier — Qingdao,111,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-13,SGLN4-13,GLN,GLN4-13,BGLN4-13,Hisensehitachi — Qingdao,111,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-14,SGLN4-14,GLN,GLN4-14,BGLN4-14,Midea — Si Racha,111,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-15,SGLN4-15,GLN,GLN4-15,BGLN4-15,Midea — Wuhu,111,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-16,SGLN4-16,GLN,GLN4-16,BGLN4-16,Eaton — Changzhou,113,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-17,SGLN4-17,GLN,GLN4-17,BGLN4-17,Mettler Toledo — Changzhou,113,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-18,SGLN4-18,GLN,GLN4-18,BGLN4-18,Siemens Numerical Control — Nanjing,113,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-19,SGLN4-19,GLN,GLN4-19,BGLN4-19,Schneider Electric — Wuhan,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-20,SGLN4-20,GLN,GLN4-20,BGLN4-20,Qatar Shell — Ras Laffan,110,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-21,SGLN4-21,GLN,GLN4-21,BGLN4-21,SOCAR Carbamide — Sumqayit,109,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-22,SGLN4-22,GLN,GLN4-22,BGLN4-22,Tüpraș — İzmit,110,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-23,SGLN4-23,GLN,GLN4-23,BGLN4-23,Carl Zeiss Vision — Guangzhou,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-24,SGLN4-24,GLN,GLN4-24,BGLN4-24,Yunnan Baiyao — Kunming,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-25,SGLN4-25,GLN,GLN4-25,BGLN4-25,Unilever — Pondicherry,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-26,SGLN4-26,GLN,GLN4-26,BGLN4-26,Unilever — Gandhidham,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-27,SGLN4-27,GLN,GLN4-27,BGLN4-27,Unilever — Hefei,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-28,SGLN4-28,GLN,GLN4-28,BGLN4-28,Tongwei Solar — Meishan,115,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-29,SGLN4-29,GLN,GLN4-29,BGLN4-29,EVE Energy — Jingmen,110,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-30,SGLN4-30,GLN,GLN4-30,BGLN4-30,HiTHIUM Energy Storage Technology — Chongqing,110,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-31,SGLN4-31,GLN,GLN4-31,BGLN4-31,CATL — Yibin,110,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-32,SGLN4-32,GLN,GLN4-32,BGLN4-32,ACG Packaging Materials — Shirwal,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-33,SGLN4-33,GLN,GLN4-33,BGLN4-33,Kunlene Film Industries — Suzhou,100,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-34,SGLN4-34,GLN,GLN4-34,BGLN4-34,Bristol Myers Squibb — Devens,112,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-35,SGLN4-35,GLN,GLN4-35,BGLN4-35,Huafon Spandex — Chongqing,106,,2026-01,2026-01,publication_case_no_cross_wave_merge
+MGLN4-36,SGLN4-36,GLN,GLN4-36,BGLN4-36,Yueda Textile — Yancheng,106,,2026-01,2026-01,publication_case_no_cross_wave_merge

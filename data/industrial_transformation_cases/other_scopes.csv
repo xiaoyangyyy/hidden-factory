@@ -1,0 +1,23 @@
+case_id,report_id,pdf_page,observed_at,operator_as_listed,source_locality,country_code,country_basis,scope,document_url
+GLNh0-07,GLNh0,10,2019-01,Johnson & Johnson DePuy Synthes,"Cork, Ireland",IE,country_in_label,innovation_centre,https://www3.weforum.org/docs/WEF_4IR_Beacons_of_Technology_and_Innovation_in_Manufacturing_report_2019.pdf#page=10
+GLNh0-08,GLNh0,10,2019-01,Phoenix Contact,"Bad Pyrmont and Blomberg, Germany",DE,country_in_label,two_localities,https://www3.weforum.org/docs/WEF_4IR_Beacons_of_Technology_and_Innovation_in_Manufacturing_report_2019.pdf#page=10
+GLNh0-12,GLNh0,12,2019-01,Saudi Aramco,"Uthmaniya, Saudi Arabia",SA,country_in_label,upstream_gas,https://www3.weforum.org/docs/WEF_4IR_Beacons_of_Technology_and_Innovation_in_Manufacturing_report_2019.pdf#page=12
+GLNh2-17,GLNh2,13,2019-12,MODEC,"Rio de Janeiro, Brazil",BR,country_in_label,offshore_process_assets,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network.pdf#page=13
+GLNh2-21,GLNh2,13,2019-12,Petrosea,"Tabang, Indonesia",ID,country_in_label,mine,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network.pdf#page=13
+GLNh2-28,GLNh2,14,2019-12,Zymergen,"Emeryville, USA",US,country_in_label,research_platform,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network.pdf#page=14
+GLNh1-08,GLNh1,9,2020-09,Saudi Aramco,Khurais,SA,locality_lookup,oil_field,https://www3.weforum.org/docs/WEF_GLN_2020_Four_Durable_Shifts_In_Manufacturing.pdf#page=9
+GLNh1-09,GLNh1,9,2020-09,DCP Midstream,Denver,US,locality_lookup,network,https://www3.weforum.org/docs/WEF_GLN_2020_Four_Durable_Shifts_In_Manufacturing.pdf#page=9
+GLNold1-10,GLNold1,12,2021-03,ReNew Power,"Hubli, India",IN,country_in_label,electricity_generation,https://www3.weforum.org/docs/WEF_GLN_2021_Reimagining_Operations_for_Growth.pdf#page=12
+GLNh3-16,GLNh3,12,2021-09,Johnson & Johnson Vision Care,London,GB,locality_lookup,order_fulfilment,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network_Unlocking_Sustainability_Through_4IR.pdf#page=12
+GLNh3-18,GLNh3,12,2021-09,Saudi Aramco,Abqaiq,SA,locality_lookup,upstream_oil_processing,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network_Unlocking_Sustainability_Through_4IR.pdf#page=12
+GLNh3-20,GLNh3,13,2021-09,Johnson& Johnson DePuy Synthes,Bridgewater,US,locality_lookup,clinical_supply_chain,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network_Unlocking_Sustainability_Through_4IR.pdf#page=13
+GLNold0-12,GLNold0,10,2022-03,Sanofi,"Paris, France",FR,country_in_label,procurement,https://www3.weforum.org/docs/WEF_The_Global_Lighthouse_Network_Playbook_for_Responsible_Industry_Transformation_2022.pdf#page=10
+GLNold0-13,GLNold0,10,2022-03,Teva Pharmaceuticals,"Amsterdam, Netherlands",NL,country_in_label,procurement,https://www3.weforum.org/docs/WEF_The_Global_Lighthouse_Network_Playbook_for_Responsible_Industry_Transformation_2022.pdf#page=10
+GLNold2-12,GLNold2,35,2023-12,K-water,"Hwaseong, South Korea",KR,country_in_label,water_utility,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network_Adopting_AI_at_Speed_and_Scale_2023.pdf#page=35
+GLNold2-15,GLNold2,35,2023-12,ReNew,"Ratlam, India",IN,country_in_label,electricity_generation,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network_Adopting_AI_at_Speed_and_Scale_2023.pdf#page=35
+GLNold2-17,GLNold2,36,2023-12,DHL Supply Chain,"Memphis, United States",US,country_in_label,distribution,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network_Adopting_AI_at_Speed_and_Scale_2023.pdf#page=36
+GLNold2-18,GLNold2,36,2023-12,Haier,"Qingdao, China",CN,country_in_label,customer_service_network,https://www3.weforum.org/docs/WEF_Global_Lighthouse_Network_Adopting_AI_at_Speed_and_Scale_2023.pdf#page=36
+GLN5-12,GLN5,38,2025-01,Sanmen Nuclear Power,"Taizhou, People’s Republic of China",CN,country_in_label,electricity_generation,https://reports.weforum.org/docs/WEF_Global_Lighthouse_Network_2025.pdf#page=38
+GLN5-24,GLN5,41,2025-01,Aramco,"North Ghawar, Saudi Arabia",SA,country_in_label,oil_field,https://reports.weforum.org/docs/WEF_Global_Lighthouse_Network_2025.pdf#page=41
+GLN5-37,GLN5,46,2025-01,Ferrovial,"London, UK",GB,country_in_label,airport_construction,https://reports.weforum.org/docs/WEF_Global_Lighthouse_Network_2025.pdf#page=46
+GLN4-05,GLN4,9,2026-01,Schneider Electric,"Evreux, France",FR,country_in_label,order_fulfilment,https://reports.weforum.org/docs/WEF_Global_Lighthouse_Network_2026.pdf#page=9

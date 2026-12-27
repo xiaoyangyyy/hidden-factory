@@ -1,0 +1,225 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+BGLNh0-01,GLN,GLNh0-01,"Bayer, Division Pharmaceuticals",,case_operator_label
+BGLNh0-02,GLN,GLNh0-02,BMW,,case_operator_label
+BGLNh0-03,GLN,GLNh0-03,Bosch Automotive,,case_operator_label
+BGLNh0-04,GLN,GLNh0-04,Danfoss,,case_operator_label
+BGLNh0-05,GLN,GLNh0-05,Foxconn Industrial Internet,,case_operator_label
+BGLNh0-06,GLN,GLNh0-06,Haier,,case_operator_label
+BGLNh0-09,GLN,GLNh0-09,Procter & Gamble,,case_operator_label
+BGLNh0-10,GLN,GLNh0-10,Rold,,case_operator_label
+BGLNh0-11,GLN,GLNh0-11,Sandvik Coromant,,case_operator_label
+BGLNh0-13,GLN,GLNh0-13,Schneider Electric,,case_operator_label
+BGLNh0-14,GLN,GLNh0-14,Siemens Industrial Automation Products,,case_operator_label
+BGLNh0-15,GLN,GLNh0-15,Tata Steel,,case_operator_label
+BGLNh0-16,GLN,GLNh0-16,Fast Radius with UPS,,case_operator_label
+BGLNh2-01,GLN,GLNh2-01,AGCO,,case_operator_label
+BGLNh2-02,GLN,GLNh2-02,Arçelik AŞ,,case_operator_label
+BGLNh2-03,GLN,GLNh2-03,Baoshan Iron & Steel,,case_operator_label
+BGLNh2-04,GLN,GLNh2-04,FORD OTOSAN,,case_operator_label
+BGLNh2-05,GLN,GLNh2-05,Foton Cummins,,case_operator_label
+BGLNh2-06,GLN,GLNh2-06,GE Healthcare,,case_operator_label
+BGLNh2-07,GLN,GLNh2-07,Groupe Renault,,case_operator_label
+BGLNh2-08,GLN,GLNh2-08,Groupe Renault,,case_operator_label
+BGLNh2-09,GLN,GLNh2-09,GSK,,case_operator_label
+BGLNh2-10,GLN,GLNh2-10,Haier,,case_operator_label
+BGLNh2-11,GLN,GLNh2-11,Henkel,,case_operator_label
+BGLNh2-12,GLN,GLNh2-12,Hitachi,,case_operator_label
+BGLNh2-13,GLN,GLNh2-13,Infineon,,case_operator_label
+BGLNh2-14,GLN,GLNh2-14,Johnson & Johnson DePuy Synthes,,case_operator_label
+BGLNh2-15,GLN,GLNh2-15,Johnson & Johnson Vision Care,,case_operator_label
+BGLNh2-16,GLN,GLNh2-16,Micron,,case_operator_label
+BGLNh2-18,GLN,GLNh2-18,Nokia,,case_operator_label
+BGLNh2-19,GLN,GLNh2-19,Procter & Gamble,,case_operator_label
+BGLNh2-20,GLN,GLNh2-20,Petkim,,case_operator_label
+BGLNh2-22,GLN,GLNh2-22,POSCO,,case_operator_label
+BGLNh2-23,GLN,GLNh2-23,SAIC Maxus,,case_operator_label
+BGLNh2-24,GLN,GLNh2-24,Schneider Electric,,case_operator_label
+BGLNh2-25,GLN,GLNh2-25,Tata Steel,,case_operator_label
+BGLNh2-26,GLN,GLNh2-26,Unilever,,case_operator_label
+BGLNh2-27,GLN,GLNh2-27,Weichai,,case_operator_label
+BGLNh1-01,GLN,GLNh1-01,Alibaba,,case_operator_label
+BGLNh1-02,GLN,GLNh1-02,Micron,,case_operator_label
+BGLNh1-03,GLN,GLNh1-03,Midea,,case_operator_label
+BGLNh1-04,GLN,GLNh1-04,Unilever,,case_operator_label
+BGLNh1-05,GLN,GLNh1-05,Groupe Renault,,case_operator_label
+BGLNh1-06,GLN,GLNh1-06,Janssen Large Molecule,,case_operator_label
+BGLNh1-07,GLN,GLNh1-07,Novo Nordisk Device Manufacturing & Sourcing,,case_operator_label
+BGLNh1-10,GLN,GLNh1-10,Schneider Electric,,case_operator_label
+BGLNold1-01,GLN,GLNold1-01,Bosch,,case_operator_label
+BGLNold1-02,GLN,GLNold1-02,Ericsson,,case_operator_label
+BGLNold1-03,GLN,GLNold1-03,Foxconn,,case_operator_label
+BGLNold1-04,GLN,GLNold1-04,Henkel,,case_operator_label
+BGLNold1-05,GLN,GLNold1-05,HP Inc.,,case_operator_label
+BGLNold1-06,GLN,GLNold1-06,Johnson & Johnson Consumer Health,,case_operator_label
+BGLNold1-07,GLN,GLNold1-07,Midea,,case_operator_label
+BGLNold1-08,GLN,GLNold1-08,Procter & Gamble,,case_operator_label
+BGLNold1-09,GLN,GLNold1-09,Procter & Gamble,,case_operator_label
+BGLNold1-11,GLN,GLNold1-11,Siemens,,case_operator_label
+BGLNold1-12,GLN,GLNold1-12,STAR Refinery,,case_operator_label
+BGLNold1-13,GLN,GLNold1-13,Tata Steel,,case_operator_label
+BGLNold1-14,GLN,GLNold1-14,Tsingtao Brewery,,case_operator_label
+BGLNold1-15,GLN,GLNold1-15,Wistron,,case_operator_label
+BGLNh3-01,GLN,GLNh3-01,AUO,,case_operator_label
+BGLNh3-02,GLN,GLNh3-02,CITIC Dicastal,,case_operator_label
+BGLNh3-03,GLN,GLNh3-03,Contemporary Amperex Technology Co. Ltd.,,case_operator_label
+BGLNh3-04,GLN,GLNh3-04,Foxconn,,case_operator_label
+BGLNh3-05,GLN,GLNh3-05,Foxconn,,case_operator_label
+BGLNh3-06,GLN,GLNh3-06,Haier,,case_operator_label
+BGLNh3-07,GLN,GLNh3-07,Innolux,,case_operator_label
+BGLNh3-08,GLN,GLNh3-08,LS ELECTRIC,,case_operator_label
+BGLNh3-09,GLN,GLNh3-09,Sany,,case_operator_label
+BGLNh3-10,GLN,GLNh3-10,Schneider Electric,,case_operator_label
+BGLNh3-11,GLN,GLNh3-11,Unilever,,case_operator_label
+BGLNh3-12,GLN,GLNh3-12,Western Digital,,case_operator_label
+BGLNh3-13,GLN,GLNh3-13,Western Digital,,case_operator_label
+BGLNh3-14,GLN,GLNh3-14,De’ Longhi,,case_operator_label
+BGLNh3-15,GLN,GLNh3-15,Flex,,case_operator_label
+BGLNh3-17,GLN,GLNh3-17,Arçelik,,case_operator_label
+BGLNh3-19,GLN,GLNh3-19,Henkel,,case_operator_label
+BGLNh3-21,GLN,GLNh3-21,Protolabs,,case_operator_label
+BGLNh3-22,GLN,GLNh3-22,Ericsson,,case_operator_label
+BGLNh3-23,GLN,GLNh3-23,Henkel,,case_operator_label
+BGLNh3-24,GLN,GLNh3-24,Schneider Electric,,case_operator_label
+BGLNold0-01,GLN,GLNold0-01,LG Electronics,,case_operator_label
+BGLNold0-02,GLN,GLNold0-02,Unilever,,case_operator_label
+BGLNold0-03,GLN,GLNold0-03,Midea,,case_operator_label
+BGLNold0-04,GLN,GLNold0-04,Schneider Electric,,case_operator_label
+BGLNold0-05,GLN,GLNold0-05,Bosch Automotive,,case_operator_label
+BGLNold0-06,GLN,GLNold0-06,Johnson & Johnson Consumer Health,,case_operator_label
+BGLNold0-07,GLN,GLNold0-07,BOE Technology Group,,case_operator_label
+BGLNold0-08,GLN,GLNold0-08,Procter & Gamble,,case_operator_label
+BGLNold0-09,GLN,GLNold0-09,Midea,,case_operator_label
+BGLNold0-10,GLN,GLNold0-10,Haier,,case_operator_label
+BGLNold0-11,GLN,GLNold0-11,Johnson & Johnson Janssen,,case_operator_label
+BGLNold0-14,GLN,GLNold0-14,Western Digital,,case_operator_label
+BGLNold0-15,GLN,GLNold0-15,Johnson & Johnson Janssen,,case_operator_label
+BGLNold0-16,GLN,GLNold0-16,Schneider Electric,,case_operator_label
+BGLNold3-01,GLN,GLNold3-01,Advanced Semiconductor Engineering,,case_operator_label
+BGLNold3-02,GLN,GLNold3-02,Agilent Technologies,,case_operator_label
+BGLNold3-03,GLN,GLNold3-03,Bosch,,case_operator_label
+BGLNold3-04,GLN,GLNold3-04,CEAT,,case_operator_label
+BGLNold3-05,GLN,GLNold3-05,Cipla,,case_operator_label
+BGLNold3-06,GLN,GLNold3-06,The Coca-Cola Company,,case_operator_label
+BGLNold3-07,GLN,GLNold3-07,Contemporary Amperex Technology,,case_operator_label
+BGLNold3-08,GLN,GLNold3-08,Danone,,case_operator_label
+BGLNold3-09,GLN,GLNold3-09,Dr. Reddy’s Laboratories,,case_operator_label
+BGLNold3-10,GLN,GLNold3-10,Flex,,case_operator_label
+BGLNold3-11,GLN,GLNold3-11,Foxconn Industrial Internet,,case_operator_label
+BGLNold3-12,GLN,GLNold3-12,Haier,,case_operator_label
+BGLNold3-13,GLN,GLNold3-13,Haier,,case_operator_label
+BGLNold3-14,GLN,GLNold3-14,Huayi New Material,,case_operator_label
+BGLNold3-15,GLN,GLNold3-15,Johnson & Johnson Consumer Health,,case_operator_label
+BGLNold3-16,GLN,GLNold3-16,Lenovo,,case_operator_label
+BGLNold3-17,GLN,GLNold3-17,LG Electronics,,case_operator_label
+BGLNold3-18,GLN,GLNold3-18,MantaMESH,,case_operator_label
+BGLNold3-19,GLN,GLNold3-19,Midea,,case_operator_label
+BGLNold3-20,GLN,GLNold3-20,Mondelēz,,case_operator_label
+BGLNold3-21,GLN,GLNold3-21,Mondelēz,,case_operator_label
+BGLNold3-22,GLN,GLNold3-22,Procter & Gamble,,case_operator_label
+BGLNold3-23,GLN,GLNold3-23,Sany Heavy Industry,,case_operator_label
+BGLNold3-24,GLN,GLNold3-24,Unilever,,case_operator_label
+BGLNold3-25,GLN,GLNold3-25,Unilever,,case_operator_label
+BGLNold3-26,GLN,GLNold3-26,Western Digital,,case_operator_label
+BGLNold3-27,GLN,GLNold3-27,Western Digital,,case_operator_label
+BGLNold3-28,GLN,GLNold3-28,Western Digital,,case_operator_label
+BGLNold3-29,GLN,GLNold3-29,Wistron,,case_operator_label
+BGLNold3-30,GLN,GLNold3-30,Arçelik,,case_operator_label
+BGLNold3-31,GLN,GLNold3-31,Flex,,case_operator_label
+BGLNold3-32,GLN,GLNold3-32,Haier,,case_operator_label
+BGLNold3-33,GLN,GLNold3-33,Micron,,case_operator_label
+BGLNold3-34,GLN,GLNold3-34,Siemens,,case_operator_label
+BGLNold3-35,GLN,GLNold3-35,Unilever,,case_operator_label
+BGLNold3-36,GLN,GLNold3-36,Western Digital,,case_operator_label
+BGLNold2-01,GLN,GLNold2-01,ACG Capsules,,case_operator_label
+BGLNold2-02,GLN,GLNold2-02,Agilent Technologies,,case_operator_label
+BGLNold2-03,GLN,GLNold2-03,AMOREPACIFIC,,case_operator_label
+BGLNold2-04,GLN,GLNold2-04,Aramco,,case_operator_label
+BGLNold2-05,GLN,GLNold2-05,CITIC Pacific Special Steel,,case_operator_label
+BGLNold2-06,GLN,GLNold2-06,Contemporary Amperex Technology (CATL),,case_operator_label
+BGLNold2-07,GLN,GLNold2-07,CR Building Materials Tech,,case_operator_label
+BGLNold2-08,GLN,GLNold2-08,GAC AION,,case_operator_label
+BGLNold2-09,GLN,GLNold2-09,Haier,,case_operator_label
+BGLNold2-10,GLN,GLNold2-10,Hengtong Alpha Optic-Electric,,case_operator_label
+BGLNold2-11,GLN,GLNold2-11,"Ingrasys, Foxconn Industrial Internet",,case_operator_label
+BGLNold2-13,GLN,GLNold2-13,LONGi,,case_operator_label
+BGLNold2-14,GLN,GLNold2-14,Mondelēz,,case_operator_label
+BGLNold2-16,GLN,GLNold2-16,VitrA Karo,,case_operator_label
+BGLNold2-19,GLN,GLNold2-19,Johnson & Johnson,,case_operator_label
+BGLNold2-20,GLN,GLNold2-20,Kenvue,,case_operator_label
+BGLNold2-21,GLN,GLNold2-21,Unilever,,case_operator_label
+BGLNold2-22,GLN,GLNold2-22,Johnson & Johnson,,case_operator_label
+BGLNold2-23,GLN,GLNold2-23,Kenvue,,case_operator_label
+BGLNold2-24,GLN,GLNold2-24,Schneider Electric,,case_operator_label
+BGLNold2-25,GLN,GLNold2-25,Siemens,,case_operator_label
+BGLN5-01,GLN,GLN5-01,AstraZeneca,,case_operator_label
+BGLN5-02,GLN,GLN5-02,AstraZeneca,,case_operator_label
+BGLN5-03,GLN,GLN5-03,Beko,,case_operator_label
+BGLN5-04,GLN,GLN5-04,The Coca-Cola Company,,case_operator_label
+BGLN5-05,GLN,GLN5-05,Continental Automotive,,case_operator_label
+BGLN5-06,GLN,GLN5-06,Roche,,case_operator_label
+BGLN5-07,GLN,GLN5-07,Foxconn Industrial Internet,,case_operator_label
+BGLN5-08,GLN,GLN5-08,GE HealthCare,,case_operator_label
+BGLN5-09,GLN,GLN5-09,Jubilant Ingrevia Limited,,case_operator_label
+BGLN5-10,GLN,GLN5-10,Mengniu Dairy,,case_operator_label
+BGLN5-11,GLN,GLN5-11,Hisensehitachi,,case_operator_label
+BGLN5-13,GLN,GLN5-13,SANY Renewable Energy,,case_operator_label
+BGLN5-14,GLN,GLN5-14,Schneider Electric,,case_operator_label
+BGLN5-15,GLN,GLN5-15,Siemens,,case_operator_label
+BGLN5-16,GLN,GLN5-16,Taiyuan Heavy Industry Railway Transit Equipment,,case_operator_label
+BGLN5-17,GLN,GLN5-17,Zhengzhou Coal Mining Machinery,,case_operator_label
+BGLN5-18,GLN,GLN5-18,Agilent Technologies,,case_operator_label
+BGLN5-19,GLN,GLN5-19,Beijing Shougang Cold Rolling,,case_operator_label
+BGLN5-20,GLN,GLN5-20,CEAT Limited,,case_operator_label
+BGLN5-21,GLN,GLN5-21,CITIC Dicastal,,case_operator_label
+BGLN5-22,GLN,GLN5-22,Haitian Flavouring & Food,,case_operator_label
+BGLN5-23,GLN,GLN5-23,Guizhou Tyre,,case_operator_label
+BGLN5-25,GLN,GLN5-25,United Microelectronics Corporation (UMC),,case_operator_label
+BGLN5-26,GLN,GLN5-26,Valeo Interior Controls,,case_operator_label
+BGLN5-27,GLN,GLN5-27,Haier,,case_operator_label
+BGLN5-28,GLN,GLN5-28,Schneider Electric,,case_operator_label
+BGLN5-29,GLN,GLN5-29,Agilent Technologies,,case_operator_label
+BGLN5-30,GLN,GLN5-30,Emirates Global Aluminium (EGA),,case_operator_label
+BGLN5-31,GLN,GLN5-31,Unilever,,case_operator_label
+BGLN5-32,GLN,GLN5-32,Midea,,case_operator_label
+BGLN5-33,GLN,GLN5-33,Foxconn Industrial Internet,,case_operator_label
+BGLN5-34,GLN,GLN5-34,Midea,,case_operator_label
+BGLN5-35,GLN,GLN5-35,Tsingtao Brewery,,case_operator_label
+BGLN5-36,GLN,GLN5-36,Schneider Electric,,case_operator_label
+BGLN5-38,GLN,GLN5-38,Novelis,,case_operator_label
+BGLN5-39,GLN,GLN5-39,Nucor,,case_operator_label
+BGLN5-40,GLN,GLN5-40,Siemens,,case_operator_label
+BGLN4-01,GLN,GLN4-01,Lenovo,,case_operator_label
+BGLN4-02,GLN,GLN4-02,Hisense Visual Technology,,case_operator_label
+BGLN4-03,GLN,GLN4-03,Foxconn Industrial Internet (FII),,case_operator_label
+BGLN4-04,GLN,GLN4-04,AUO Corporation,,case_operator_label
+BGLN4-06,GLN,GLN4-06,Global Foundries,,case_operator_label
+BGLN4-07,GLN,GLN4-07,Ford Otomotiv,,case_operator_label
+BGLN4-08,GLN,GLN4-08,Faurecia,,case_operator_label
+BGLN4-09,GLN,GLN4-09,Michelin,,case_operator_label
+BGLN4-10,GLN,GLN4-10,Haier,,case_operator_label
+BGLN4-11,GLN,GLN4-11,Haier,,case_operator_label
+BGLN4-12,GLN,GLN4-12,Haier,,case_operator_label
+BGLN4-13,GLN,GLN4-13,Hisensehitachi,,case_operator_label
+BGLN4-14,GLN,GLN4-14,Midea,,case_operator_label
+BGLN4-15,GLN,GLN4-15,Midea,,case_operator_label
+BGLN4-16,GLN,GLN4-16,Eaton,,case_operator_label
+BGLN4-17,GLN,GLN4-17,Mettler Toledo,,case_operator_label
+BGLN4-18,GLN,GLN4-18,Siemens Numerical Control,,case_operator_label
+BGLN4-19,GLN,GLN4-19,Schneider Electric,,case_operator_label
+BGLN4-20,GLN,GLN4-20,Qatar Shell,,case_operator_label
+BGLN4-21,GLN,GLN4-21,SOCAR Carbamide,,case_operator_label
+BGLN4-22,GLN,GLN4-22,Tüpraș,,case_operator_label
+BGLN4-23,GLN,GLN4-23,Carl Zeiss Vision,,case_operator_label
+BGLN4-24,GLN,GLN4-24,Yunnan Baiyao,,case_operator_label
+BGLN4-25,GLN,GLN4-25,Unilever,,case_operator_label
+BGLN4-26,GLN,GLN4-26,Unilever,,case_operator_label
+BGLN4-27,GLN,GLN4-27,Unilever,,case_operator_label
+BGLN4-28,GLN,GLN4-28,Tongwei Solar,,case_operator_label
+BGLN4-29,GLN,GLN4-29,EVE Energy,,case_operator_label
+BGLN4-30,GLN,GLN4-30,HiTHIUM Energy Storage Technology,,case_operator_label
+BGLN4-31,GLN,GLN4-31,CATL,,case_operator_label
+BGLN4-32,GLN,GLN4-32,ACG Packaging Materials,,case_operator_label
+BGLN4-33,GLN,GLN4-33,Kunlene Film Industries,,case_operator_label
+BGLN4-34,GLN,GLN4-34,Bristol Myers Squibb,,case_operator_label
+BGLN4-35,GLN,GLN4-35,Huafon Spandex,,case_operator_label
+BGLN4-36,GLN,GLN4-36,Yueda Textile,,case_operator_label
