@@ -1,0 +1,25 @@
+﻿analysis,member,rows,subset_condition,weight_field,unit
+joint_balance_capped,balanced_observations.csv,733565,,balanced_w_joint_capped,distinct_entity_year
+joint_balance,balanced_observations.csv,733565,,balanced_w_joint,distinct_entity_year
+equal_size_each_year,balanced_observations.csv,58941,equal_annual_sample = 1,,distinct_entity_year
+equal_years,balanced_observations.csv,733565,,balanced_w_year,distinct_entity_year
+equal_years_then_countries,balanced_observations.csv,733565,,balanced_w_geo_sector,distinct_entity_year
+equal_years_then_sectors,balanced_observations.csv,733565,,balanced_w_sector_geo,distinct_entity_year
+events_joint_balance_capped,balanced_events.csv,588472,,balanced_w_joint_capped,event_row
+events_joint_balance,balanced_events.csv,588472,,balanced_w_joint,event_row
+events_equal_size_each_year,balanced_events.csv,1239,equal_annual_events = 1,,event_row
+events_equal_years,balanced_events.csv,588472,,balanced_w_year,event_row
+events_equal_years_then_countries,balanced_events.csv,588472,,balanced_w_geo_sector,event_row
+events_equal_years_then_sectors,balanced_events.csv,588472,,balanced_w_sector_geo,event_row
+event_country_25_in_year,balanced_events.csv,32600,country_25_in_year = 1,,event_row
+event_equal_country_in_year,balanced_events.csv,6751,equal_country_in_year = 1,,event_row
+event_equal_pair_in_year,balanced_events.csv,17828,equal_pair_in_year = 1,,event_row
+event_equal_sector_in_year,balanced_events.csv,13139,equal_sector_in_year = 1,,event_row
+event_pair_25_in_year,balanced_events.csv,74575,pair_25_in_year = 1,,event_row
+event_sector_25_in_year,balanced_events.csv,22275,sector_25_in_year = 1,,event_row
+observation_country_25_in_year,balanced_observations.csv,43425,country_25_in_year = 1,,distinct_entity_year
+observation_equal_country_in_year,balanced_observations.csv,5047,equal_country_in_year = 1,,distinct_entity_year
+observation_equal_pair_in_year,balanced_observations.csv,20075,equal_pair_in_year = 1,,distinct_entity_year
+observation_equal_sector_in_year,balanced_observations.csv,34245,equal_sector_in_year = 1,,distinct_entity_year
+observation_pair_25_in_year,balanced_observations.csv,98500,pair_25_in_year = 1,,distinct_entity_year
+observation_sector_25_in_year,balanced_observations.csv,33950,sector_25_in_year = 1,,distinct_entity_year

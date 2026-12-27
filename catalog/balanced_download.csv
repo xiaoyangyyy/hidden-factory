@@ -1,0 +1,2 @@
+﻿archive,download_url,bytes,sha256,member,first_year,last_year,observations_in_merged_data,distinct_entity_years,eligible_entity_years,sample_rows,equal_sample_rows,equal_rows_per_year,equal_sample_filter,adds_to_primary_counts
+factory_balanced_sample.zip,https://github.com/xiaoyangyyy/hidden-factory/releases/download/v2026.12.26/factory_balanced_sample.zip,133878978,4383bb08b0da12640f30ad9c5450ca699209fc33d1473a35dd9c85127185025a,balanced_sample/balanced_observations.csv,1850,2026,20190947,12064358,8770819,733565,58941,333,equal_annual_sample = 1,0

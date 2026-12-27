@@ -1,6 +1,41 @@
 ﻿collection,country_code,country_name,sites
 aberdeen_shipbuilders,GB,UK,28
+agcan_dairy_bulletin,CA,Canada,1092
+american_trade_directories,AR,Argentina,13
+american_trade_directories,BO,Bolivia,1
+american_trade_directories,BR,Brazil,61
+american_trade_directories,CL,Chile,5
+american_trade_directories,CO,Colombia,14
+american_trade_directories,CR,Costa Rica,3
+american_trade_directories,CU,Cuba,9
+american_trade_directories,EC,Ecuador,9
+american_trade_directories,GY,Guyana,2
+american_trade_directories,HN,Honduras,1
+american_trade_directories,JM,Jamaica,1
+american_trade_directories,PA,Panama,1
+american_trade_directories,PE,Peru,11
+american_trade_directories,PY,Paraguay,1
+american_trade_directories,SV,El Salvador,1
+american_trade_directories,TT,Trinidad & Tobago,1
+american_trade_directories,UY,Uruguay,2
+american_trade_directories,VE,Venezuela,2
+amsterdam_address_books,NL,Netherlands,203
+asia_chronicle_directory,CN,China,57
+asia_chronicle_directory,HK,Hong Kong,4
+asia_chronicle_directory,JP,Japan,71
+asia_chronicle_directory,MO,Macao,1
+asia_chronicle_directory,MY,Malaysia,8
+asia_chronicle_directory,PH,Philippines,22
+asia_chronicle_directory,RU,Russia,5
+asia_chronicle_directory,SG,Singapore,11
+asia_chronicle_directory,TH,Thailand,28
+asia_chronicle_directory,VN,Vietnam,11
 au_npi_manufacturing,AU,Australia,2364
+austrian_spinning_returns,AT,Austria,80
+austrian_spinning_returns,CZ,Czechia,92
+austrian_spinning_returns,IT,Italy,35
+austrian_spinning_returns,RO,Romania,2
+austrian_spinning_returns,SI,Slovenia,3
 automotive_plant_chronologies,AR,Argentina,1
 automotive_plant_chronologies,AU,Australia,2
 automotive_plant_chronologies,BR,Brazil,2
@@ -17,6 +52,9 @@ automotive_plant_chronologies,PL,Poland,1
 automotive_plant_chronologies,RU,Russia,1
 automotive_plant_chronologies,TW,Taiwan,2
 automotive_plant_chronologies,US,US,7
+barbados_sugar_works,BB,Barbados,692
+bc_1971_manufacturers,CA,Canada,232
+bengal_small_industries,IN,India,4073
 brazil_cnpj,BR,Brazil,670239
 brewery_directory_waves,AT,Austria,13
 brewery_directory_waves,AU,Australia,514
@@ -43,9 +81,15 @@ brewery_directory_waves,UA,Ukraine,1
 brewery_directory_waves,US,US,13677
 brewery_directory_waves,ZA,South Africa,104
 british_columbia_breweries,CA,Canada,428
+brunn_manufacturers,CZ,Czechia,109
 buenos_aires_land_use,AR,Argentina,13495
+canada_britain_manufacturing_trades,CA,Canada,233
+canada_britain_manufacturing_trades,GB,UK,64
+canada_flour_feed_mills,CA,Canada,1571
 canada_industry_1871,CA,Canada,38715
+canada_manufacturing_reports,CA,Canada,22323
 canada_npri,CA,Canada,2750
+ceylon_handbook,LK,Sri Lanka,8
 chemicals,AE,United Arab Emirates,9
 chemicals,AF,Afghanistan,1
 chemicals,AO,Angola,1
@@ -311,10 +355,20 @@ climate_trace,ZA,South Africa,31
 climate_trace,ZM,Zambia,7
 climate_trace,ZW,Zimbabwe,3
 cordoba_authorizations,AR,Argentina,560
+cuban_mill_foundations,CU,Cuba,94
+cuban_sugar_directories,CU,Cuba,1407
 documented_events,GB,UK,1
 documented_events,JP,Japan,2
 documented_events,RO,Romania,1
 documented_events,US,US,4
+east_africa_trade_lists,KE,Kenya,1
+east_africa_trade_lists,TZ,Tanzania,1
+east_africa_trade_lists,UG,Uganda,238
+east_asian_directories,CN,China,3273
+east_asian_directories,HK,Hong Kong,81
+east_asian_directories,JP,Japan,794
+east_asian_directories,KR,South Korea,5
+egyptian_trade_directories,EG,Egypt,33
 england_designations,GB,UK,768
 eu_ets_installations,AT,Austria,63
 eu_ets_installations,BE,Belgium,239
@@ -1053,11 +1107,66 @@ historic_brewery_directories,US,US,7009
 historic_brewery_directories,UY,Uruguay,4
 historic_brewery_directories,VE,Venezuela,4
 historic_british_map_labels,GB,UK,13847
+historical_ship_launches,AR,Argentina,5
+historical_ship_launches,AU,Australia,60
+historical_ship_launches,BE,Belgium,16
+historical_ship_launches,BR,Brazil,6
+historical_ship_launches,BY,Belarus,1
+historical_ship_launches,CA,Canada,149
+historical_ship_launches,CH,Switzerland,2
+historical_ship_launches,CL,Chile,2
+historical_ship_launches,CN,China,13
+historical_ship_launches,DE,Germany,229
+historical_ship_launches,DK,Denmark,41
+historical_ship_launches,EE,Estonia,1
+historical_ship_launches,ES,Spain,28
+historical_ship_launches,FI,Finland,38
+historical_ship_launches,FR,France,186
+historical_ship_launches,GB,UK,4334
+historical_ship_launches,GR,Greece,3
+historical_ship_launches,HK,Hong Kong,6
+historical_ship_launches,HR,Croatia,8
+historical_ship_launches,HU,Hungary,1
+historical_ship_launches,IE,Ireland,40
+historical_ship_launches,IM,Isle of Man,6
+historical_ship_launches,IN,India,5
+historical_ship_launches,IT,Italy,72
+historical_ship_launches,JE,Jersey,13
+historical_ship_launches,JP,Japan,56
+historical_ship_launches,KR,South Korea,5
+historical_ship_launches,LT,Lithuania,1
+historical_ship_launches,MT,Malta,2
+historical_ship_launches,NL,Netherlands,78
+historical_ship_launches,NO,Norway,50
+historical_ship_launches,NZ,New Zealand,6
+historical_ship_launches,PA,Panama,1
+historical_ship_launches,PE,Peru,2
+historical_ship_launches,PH,Philippines,4
+historical_ship_launches,PL,Poland,47
+historical_ship_launches,PN,Pitcairn,1
+historical_ship_launches,RO,Romania,1
+historical_ship_launches,RU,Russia,53
+historical_ship_launches,SE,Sweden,55
+historical_ship_launches,SG,Singapore,1
+historical_ship_launches,SK,Slovakia,1
+historical_ship_launches,TR,Türkiye,5
+historical_ship_launches,TW,Taiwan,2
+historical_ship_launches,UA,Ukraine,15
+historical_ship_launches,US,US,1026
+historical_ship_launches,ZA,South Africa,1
 honda_production,JP,Japan,18
+hong_kong_classified_trades,HK,Hong Kong,14
 hong_kong_directory,HK,Hong Kong,263
 in_export_units,IN,India,191
 in_solar_manufacturing,IN,India,160
 in_wind_components,IN,India,8
+india_industrial_register,IN,India,169
+india_interwar_trade,BD,Bangladesh,26
+india_interwar_trade,IN,India,724
+india_interwar_trade,MM,Myanmar,50
+india_interwar_trade,PK,Pakistan,40
+indian_processed_food_directory,IN,India,3923
+indianapolis_industries_1862,US,US,54
 industrial_assets_2022,,,30
 industrial_assets_2022,AE,United Arab Emirates,46
 industrial_assets_2022,AF,Afghanistan,2
@@ -1234,6 +1343,18 @@ industrial_assets_2022,YE,Yemen,6
 industrial_assets_2022,ZA,South Africa,50
 industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
+industrial_city_directories,CA,Canada,1253
+industrial_city_directories,US,US,498
+industrial_listings_1850s,BE,Belgium,1
+industrial_listings_1850s,DE,Germany,14
+industrial_listings_1850s,GB,UK,6
+industrial_listings_1850s,IN,India,5
+industrial_listings_1850s,US,US,4
+industrial_new_jersey,US,US,461
+industrial_places_1891_1902,CA,Canada,61
+industrial_places_1891_1902,IN,India,1
+industrial_places_1891_1902,PE,Peru,2
+industrial_places_1891_1902,US,US,9
 industrial_transformation_cases,AE,United Arab Emirates,2
 industrial_transformation_cases,AT,Austria,1
 industrial_transformation_cases,AZ,Azerbaijan,1
@@ -1269,14 +1390,92 @@ industrial_transformation_cases,TR,Türkiye,9
 industrial_transformation_cases,TW,Taiwan,6
 industrial_transformation_cases,US,US,12
 industrial_transformation_cases,VN,Vietnam,2
+industry_asia_references,IN,India,16
+industry_asia_references,PH,Philippines,6
+interwar_manufactures,US,US,57161
+jamaica_manufacturing_places,JM,Jamaica,11
+japan_book_companies,CN,China,1
+japan_book_companies,JP,Japan,21
+japan_book_companies,TW,Taiwan,7
 japan_food_permits,JP,Japan,175482
+java_sugar_inquiry,ID,Indonesia,96
 ke_pharmacy_register,KE,Kenya,26
 korea_industrial_parks,KR,South Korea,2810
+luebeck_sydney_industry,AU,Australia,4
+luebeck_sydney_industry,DE,Germany,7
 madrid_premises,ES,Spain,5174
+manila_classified_1903,PH,Philippines,78
+manila_trade_directories,CN,China,10
+manila_trade_directories,PH,Philippines,53
+manufacturing_yearbook_plants,AT,Austria,6
+manufacturing_yearbook_plants,AZ,Azerbaijan,4
+manufacturing_yearbook_plants,BA,Bosnia,8
+manufacturing_yearbook_plants,BE,Belgium,8
+manufacturing_yearbook_plants,BG,Bulgaria,4
+manufacturing_yearbook_plants,BO,Bolivia,1
+manufacturing_yearbook_plants,BR,Brazil,19
+manufacturing_yearbook_plants,BY,Belarus,10
+manufacturing_yearbook_plants,CH,Switzerland,3
+manufacturing_yearbook_plants,CN,China,26
+manufacturing_yearbook_plants,CO,Colombia,12
+manufacturing_yearbook_plants,CR,Costa Rica,6
+manufacturing_yearbook_plants,CU,Cuba,3
+manufacturing_yearbook_plants,DK,Denmark,2
+manufacturing_yearbook_plants,EE,Estonia,3
+manufacturing_yearbook_plants,EG,Egypt,38
+manufacturing_yearbook_plants,FI,Finland,4
+manufacturing_yearbook_plants,GA,Gabon,5
+manufacturing_yearbook_plants,GH,Ghana,2
+manufacturing_yearbook_plants,GR,Greece,11
+manufacturing_yearbook_plants,GT,Guatemala,3
+manufacturing_yearbook_plants,HN,Honduras,5
+manufacturing_yearbook_plants,HR,Croatia,15
+manufacturing_yearbook_plants,HU,Hungary,1
+manufacturing_yearbook_plants,ID,Indonesia,10
+manufacturing_yearbook_plants,IE,Ireland,3
+manufacturing_yearbook_plants,IN,India,28
+manufacturing_yearbook_plants,IS,Iceland,2
+manufacturing_yearbook_plants,IT,Italy,1
+manufacturing_yearbook_plants,JP,Japan,15
+manufacturing_yearbook_plants,KG,Kyrgyzstan,1
+manufacturing_yearbook_plants,KW,Kuwait,5
+manufacturing_yearbook_plants,LT,Lithuania,4
+manufacturing_yearbook_plants,MA,Morocco,5
+manufacturing_yearbook_plants,MD,Moldova,2
+manufacturing_yearbook_plants,MX,Mexico,5
+manufacturing_yearbook_plants,NA,Namibia,1
+manufacturing_yearbook_plants,NG,Nigeria,8
+manufacturing_yearbook_plants,PA,Panama,3
+manufacturing_yearbook_plants,PE,Peru,8
+manufacturing_yearbook_plants,PG,Papua New Guinea,1
+manufacturing_yearbook_plants,PH,Philippines,11
+manufacturing_yearbook_plants,RO,Romania,7
+manufacturing_yearbook_plants,RS,Serbia,4
+manufacturing_yearbook_plants,SA,Saudi Arabia,15
+manufacturing_yearbook_plants,SI,Slovenia,11
+manufacturing_yearbook_plants,SK,Slovakia,7
+manufacturing_yearbook_plants,SR,Suriname,1
+manufacturing_yearbook_plants,TH,Thailand,13
+manufacturing_yearbook_plants,TM,Turkmenistan,1
+manufacturing_yearbook_plants,TW,Taiwan,20
+manufacturing_yearbook_plants,UY,Uruguay,1
+manufacturing_yearbook_plants,VE,Venezuela,4
+manufacturing_yearbook_plants,ZA,South Africa,11
+manufacturing_yearbook_plants,ZM,Zambia,1
+manufacturing_yearbook_plants,ZW,Zimbabwe,1
+massey_gilbert_mexico_industry,MX,Mexico,66
 melbourne_clue,AU,Australia,883
+mexico_brewery_returns,MX,Mexico,72
 mexico_denue,MX,Mexico,1130823
+mid_victorian_manufacturers,CA,Canada,90
+mid_victorian_manufacturers,GB,UK,70
+mid_victorian_manufacturers,US,US,18
 nairobi_industries,KE,Kenya,609
 new_england_cotton_mills,US,US,21
+north_american_midcentury_industry,CA,Canada,14
+north_american_midcentury_industry,US,US,104
+north_american_textile_mills,CA,Canada,160
+north_american_textile_mills,MX,Mexico,105
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
 open_supply_hub_2022,AI,Anguilla,2
@@ -1936,11 +2135,33 @@ palm_oil_mills,ST,São Tomé & Príncipe,1
 palm_oil_mills,TH,Thailand,70
 palm_oil_mills,UG,Uganda,2
 palm_oil_mills,VE,Venezuela,3
+paris_trade_directories,FR,France,5159
+polish_industrial_histories,PL,Poland,246
+queensland_mill_returns,AU,Australia,36
+rio_industrial_almanak,BR,Brazil,46
+san_francisco_1902,US,US,183
 san_francisco_manufacturing,US,US,1164
+sands_mcdougall,AU,Australia,17639
+scotland_dundee_edinburgh,GB,UK,147
+scottish_industrial_directories,GB,UK,158
 seoul_permits,KR,South Korea,10553
 shanghai_hong_list,CN,China,507
 shanghai_manufacturing_1947,CN,China,8519
 solar_manufacturing,US,US,149
+south_asia_panel_reports,BD,Bangladesh,3
+south_asia_panel_reports,IN,India,99
+south_asia_panel_reports,PK,Pakistan,13
+south_asia_trade_lists,BD,Bangladesh,36
+south_asia_trade_lists,IN,India,1343
+south_asia_trade_lists,LK,Sri Lanka,2
+south_asia_trade_lists,MM,Myanmar,59
+south_asia_trade_lists,PK,Pakistan,91
+south_australia_1919,AU,Australia,151
+subcontinent_textile_handbook,BD,Bangladesh,7
+subcontinent_textile_handbook,IN,India,286
+subcontinent_textile_handbook,PK,Pakistan,3
+sugar_factory_statistics,JM,Jamaica,22
+sugar_factory_statistics,MU,Mauritius,27
 supplier_disclosures,AR,Argentina,4
 supplier_disclosures,BD,Bangladesh,228
 supplier_disclosures,BG,Bulgaria,2
@@ -2001,9 +2222,13 @@ supplier_disclosures,US,US,16
 supplier_disclosures,VN,Vietnam,365
 supplier_disclosures,ZA,South Africa,2
 sweden_manufacturing_census,SE,Sweden,22592
+toronto_business_editions,CA,Canada,403
+toronto_midcentury_trades,CA,Canada,221
+toronto_wartime_directory,CA,Canada,85
 toyota_manufacturing,JP,Japan,11
 tw_factory_register,TW,Taiwan,90833
 ug_industrial_register,UG,Uganda,13233
+uganda_cotton_ginneries,UG,Uganda,123
 us_census_manufactures,US,US,248495
 us_chips_projects,US,US,52
 us_energy_announcements,PR,Puerto Rico,1
@@ -2030,7 +2255,12 @@ us_refinery_capacity,VI,U.S. Virgin Islands,4
 us_refinery_notices,PR,Puerto Rico,7
 us_refinery_notices,US,US,284
 us_refinery_notices,VI,U.S. Virgin Islands,5
+usda_dairy_lists,US,US,3437
+usda_historic_meat,US,US,367
+usda_meat_1910_additional,US,US,44
+usda_poultry_lists,US,US,568
 vancouver_food_manufacturing,CA,Canada,564
+vernon_kitchener,CA,Canada,487
 wikidata,,,117
 wikidata,AL,Albania,2
 wikidata,AM,Armenia,4
