@@ -1,0 +1,9 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+db0ada2b80fd1b11448309d5,b076b2bdfe81bb50911c98d3,MWTC,1,2d8ebcd790ad1eda60476876,Pioneer Wincon Energy Systems Pvt. Ltd.,115,blade,2026-06-02,2026-11-17,company_at_listed_manufacturing_unit
+10cbec6bcd706446fadbda59,60c9c18be6ab75ea733e8c70,MWTC,2,02ce1f81cca127286f7b2757,Envision Energy India Private Limited,115,blade,2026-11-17,2026-11-17,company_at_listed_manufacturing_unit
+5756a51fb217d6773f8aafdd,90c446cc9da8cace178b487f,MWTC,3,03b60841d263a40aefcde6b1,Flender Drives Private Limited,115,gearbox,2026-11-17,2026-11-17,company_at_listed_manufacturing_unit
+d4cfd93931ab6dc0e07ec333,15b7e1d4faf5e3554b14618d,MWTC,4,20a1c4790a6bba2616894ce5,ZF Wind Power Coimbatore Private Limited,115,gearbox,2026-06-02,2026-11-17,company_at_listed_manufacturing_unit
+63cac1cfd595a0874381df24,ad8dc655e2bb20657005bcb6,MWTC,5,202a53d7fc187149acfee6f9,Anawil Wire and Engineering Limited,115,tower,2026-11-17,2026-11-17,company_at_listed_manufacturing_unit
+f6abb3568fb3acae42e2f7e6,52069551a9e88ac756a7e2d0,MWTC,6,10fbe0b323f56f7689db4866,Suzlon Energy Limited,115,tower,2026-11-17,2026-11-17,company_at_listed_manufacturing_unit
+bf828b90f6695479427f007c,b6c5c028fc24f5d699c86d7b,MWTC,7,d58059be675b785170542550,Laulagun Bearings India Private Limited,115,pitch_bearing,2026-11-17,2026-11-17,company_at_listed_manufacturing_unit
+3526ec86c1c5d46a40e92d7f,d483e60f76f9deed108bae37,MWTC,8,00714200722033a3a47fb777,Rothe Erde India Private Limited,115,pitch_bearing / yaw_bearing,2026-11-17,2026-11-17,company_at_listed_manufacturing_unit

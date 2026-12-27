@@ -1,0 +1,9 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+b076b2bdfe81bb50911c98d3,MWTC,IN,Tamil Nadu,Ranipet,632403,"Plot No. 5, Shed B, Ponnai Main Road, SIPCOT Phase I, SIPCOT Industrial Complex, Vanapadi, Walajah",,,,,ALMM_WTC_manufacturing_facility_address,604a4a0f2a89774263a2d3b3
+60c9c18be6ab75ea733e8c70,MWTC,IN,Tamil Nadu,Pudukkottai,621316,"Pudukkottai Unit, SF No. 07 Road, Boothakkudi Village, Iluppur Viralimalai High Road, Viralimalai",,,,,ALMM_WTC_manufacturing_facility_address,22c4e6cc831b94e17cad0c75
+90c446cc9da8cace178b487f,MWTC,IN,Tamil Nadu,Chennai,602105,"309/2 Chettipattu Village, Thandalam Post",,,,,ALMM_WTC_manufacturing_facility_address,05d4d539b03e60dcae21c515
+15b7e1d4faf5e3554b14618d,MWTC,IN,Tamil Nadu,Coimbatore,641659,"Plot No. 3, Hi Tech Engineering and Services Sector SEZ, Karumathampatty and Kittampalayam Village, Annur Road",,,,,ALMM_WTC_manufacturing_facility_address,de385e0ad4142c45b9daf397
+ad8dc655e2bb20657005bcb6,MWTC,IN,Karnataka,Koppal,583231,"Survey No. 10/1, 12/5, 12/2, Irakalgada Hobli, Metagal",,,,,ALMM_WTC_manufacturing_facility_address,11f8f0e36c9bd2fb46ab11b3
+52069551a9e88ac756a7e2d0,MWTC,IN,Gujarat,Chopadava,370140,"Tubular Tower Unit, Survey No. 367, NH 8A, Village Chopadava, Taluka Bhachau, District Kutch",,,,,ALMM_WTC_manufacturing_facility_address,c4e62bc1a4f9a4f7a465cdfc
+b6c5c028fc24f5d699c86d7b,MWTC,IN,Tamil Nadu,Gummidipoondi,601202,"Plot No. A6, Thervoy Kandigai Taluk, SIPCOT",,,,,ALMM_WTC_manufacturing_facility_address,2691f7be59d0e32aea73a725
+d483e60f76f9deed108bae37,MWTC,IN,Maharashtra,Nashik,422403,"Gat No. 428-429, Village Wadivarhe, Post Gonde, Taluka Igatpuri",,,,,ALMM_WTC_manufacturing_facility_address,94bb5c1e7630e19cb0e89875

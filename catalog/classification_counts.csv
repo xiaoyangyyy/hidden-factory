@@ -135,9 +135,9 @@ filing_transfers,113,machinery,机械,2
 footwear_disclosures,100,manufacturing_unspecified,制造业未细分,424
 footwear_disclosures,106,textiles,纺织,23
 footwear_disclosures,107,apparel_and_footwear,服装及制鞋,674
-foursquare,100,manufacturing_unspecified,制造业未细分,794802
-foursquare,108,food_and_beverage,食品及饮料,216077
-foursquare,109,chemicals,化工,72348
+foursquare,100,manufacturing_unspecified,制造业未细分,846350
+foursquare,108,food_and_beverage,食品及饮料,230194
+foursquare,109,chemicals,化工,77212
 fr_activity_inventory,100,manufacturing_unspecified,制造业未细分,29034
 fr_activity_inventory,101,iron_and_steel,钢铁,853
 fr_activity_inventory,102,cement,水泥,72
@@ -212,6 +212,7 @@ in_export_units,113,machinery,机械,10
 in_export_units,114,shipbuilding,造船,1
 in_export_units,115,renewable_equipment,新能源设备,3
 in_solar_manufacturing,115,renewable_equipment,新能源设备,160
+in_wind_components,115,renewable_equipment,新能源设备,8
 industrial_assets_2022,101,iron_and_steel,钢铁,1599
 industrial_assets_2022,102,cement,水泥,3117
 industrial_assets_2022,112,pharmaceuticals,医药,18079
