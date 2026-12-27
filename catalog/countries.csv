@@ -849,7 +849,7 @@ industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
 korea_industrial_parks,KR,South Korea,2810
 melbourne_clue,AU,Australia,883
-mexico_denue,MX,Mexico,120135
+mexico_denue,MX,Mexico,217976
 nairobi_industries,KE,Kenya,609
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
@@ -1489,6 +1489,7 @@ supplier_disclosures,VN,Vietnam,365
 supplier_disclosures,ZA,South Africa,2
 toyota_manufacturing,JP,Japan,11
 us_census_manufactures,US,US,248495
+us_chips_projects,US,US,52
 us_epa_echo,AS,American Samoa,3
 us_epa_echo,GU,Guam,11
 us_epa_echo,MP,Northern Mariana Islands,1

@@ -69,10 +69,10 @@ in_solar_manufacturing,almm_revised_list_entry,6
 korea_industrial_parks,factory_registration,2162
 korea_industrial_parks,park_listing_registration,587
 melbourne_clue,reported_industry_changed,1
-mexico_denue,directory_activity_code_changed,2500
-mexico_denue,directory_entry,96773
-mexico_denue,directory_name_changed,23795
-mexico_denue,directory_position_changed,2090
+mexico_denue,directory_activity_code_changed,3936
+mexico_denue,directory_entry,174359
+mexico_denue,directory_name_changed,42161
+mexico_denue,directory_position_changed,2940
 osm_history,end_date_tag,63
 osm_history,mapped_brand_change,37
 osm_history,mapped_category_change,2061
@@ -92,6 +92,11 @@ seoul_permits,licence_issued,10936
 seoul_permits,registered_closure,9598
 shanghai_manufacturing_1947,reported_establishment,3584
 toyota_manufacturing,production_started,11
+us_chips_projects,funding_award_announced,34
+us_chips_projects,investment_announced,4
+us_chips_projects,letter_of_intent_announced,1
+us_chips_projects,preliminary_terms_announced,40
+us_chips_projects,supplemental_award_announced,1
 us_epa_tri,reported_industry_group_change,1115
 us_ghgrp_operators,electronics_product_labels_changed,2
 us_ghgrp_operators,reported_facility_name_changed,380
