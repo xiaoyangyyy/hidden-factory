@@ -1,4 +1,5 @@
 ﻿collection,source,archives,sites,with_coordinates,country_codes,operations,with_name,observations,first_observation_year,last_observation_year,events,first_event_year,last_event_year,pages,web_observations,monthly_estimates
+au_npi_manufacturing,AUNP,1,2364,2364,1,3440,3440,33265,1998,2026,0,,,0,0,0
 brazil_cnpj,RFB,16,670239,0,1,670239,670132,670239,2026,2026,1337933,1891,2026,0,0,0
 brewery_directory_waves,OBDB,1,17357,14610,24,17357,17357,17357,2018,2026,0,,,0,0,0
 british_columbia_breweries,SFBC,1,428,0,1,428,428,428,2025,2025,618,1858,2025,0,0,0
@@ -19,7 +20,7 @@ europe_reported_facilities,EPR,1,1104,1104,31,1104,1104,7486,2007,2017,0,,,0,0,0
 european_semiconductors,EFA,1,219,219,21,246,246,246,2026,2026,123,1945,2026,0,0,0
 filing_transfers,FT,1,29,0,10,29,29,0,,,36,1998,2024,0,0,0
 footwear_disclosures,NIKE|OSHLINK|PUMA,1,1121,716,49,1121,1121,1121,2026,2026,0,,,0,0,0
-foursquare,FSQ,95,1154368,1154368,235,1153756,1153468,4601181,2024,2025,1187263,2003,2025,0,0,0
+foursquare,FSQ,96,1166182,1166182,235,1165565,1165274,4648254,2024,2025,1199427,2003,2025,0,0,0
 fr_activity_inventory,FCAS,1,38698,29627,1,38698,38687,38698,2026,2026,74,1850,2022,0,0,0
 fr_classified_installations,ICFR,1,8146,7261,1,8146,8133,15850,2019,2021,13671,1870,2019,0,0,0
 france_sirene,SIR,1,140255,89704,12,140255,140255,537703,1900,2026,240674,1900,2026,0,0,0
@@ -50,6 +51,7 @@ openhistoricalmap_attributed,OHMBY,1,6,6,2,6,0,6,2025,2026,2,1955,1968,0,0,0
 openhistoricalmap_odbl,OHMOD,1,57,57,5,57,16,57,2020,2026,64,1852,2019,0,0,0
 osm_history,OSM,25,377508,371679,208,385218,206708,730202,2006,2026,131762,1854,2026,0,0,0
 overture,OV,24,928818,928818,226,926580,926240,1676511,2026,2026,14020,2026,2026,0,0,0
+overture_identity_links,OV,16,0,0,0,0,0,0,,,0,,,0,0,0
 palm_oil_mills,UML,1,2402,2402,33,2402,2402,2402,2026,2026,0,,,0,0,0
 san_francisco_manufacturing,SFREG,1,1164,1139,1,1503,1503,1503,2026,2026,2017,1968,2026,0,0,0
 satellite_context,WSF,1,0,0,0,0,0,0,,,0,,,0,0,0

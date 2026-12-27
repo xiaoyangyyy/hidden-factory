@@ -60,11 +60,11 @@ filing_transfers,relocated,15
 filing_transfers,suspended,1
 filing_transfers,workforce_reduced,1
 foursquare,mapped_category_changed,26
-foursquare,mapped_location_changed,612
-foursquare,mapped_name_changed,322
+foursquare,mapped_location_changed,617
+foursquare,mapped_name_changed,323
 foursquare,platform_closure_flag_cleared,10
-foursquare,platform_closure_mark,32484
-foursquare,platform_entry_created,1153809
+foursquare,platform_closure_mark,32833
+foursquare,platform_entry_created,1165618
 fr_activity_inventory,registry_activity_end,32
 fr_activity_inventory,registry_activity_start,42
 fr_classified_installations,approved,13671

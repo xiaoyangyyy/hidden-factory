@@ -1,4 +1,5 @@
 ﻿collection,country_code,country_name,sites
+au_npi_manufacturing,AU,Australia,2364
 brazil_cnpj,BR,Brazil,670239
 brewery_directory_waves,AT,Austria,13
 brewery_directory_waves,AU,Australia,514
@@ -471,207 +472,207 @@ footwear_disclosures,UA,Ukraine,3
 footwear_disclosures,US,US,29
 footwear_disclosures,VN,Vietnam,278
 footwear_disclosures,ZA,South Africa,1
-foursquare,,,208
+foursquare,,,212
 foursquare,AD,Andorra,31
-foursquare,AE,United Arab Emirates,1108
+foursquare,AE,United Arab Emirates,1118
 foursquare,AF,Afghanistan,17
-foursquare,AG,Antigua & Barbuda,18
+foursquare,AG,Antigua & Barbuda,19
 foursquare,AI,Anguilla,1
 foursquare,AL,Albania,101
-foursquare,AM,Armenia,164
-foursquare,AO,Angola,120
+foursquare,AM,Armenia,165
+foursquare,AO,Angola,122
 foursquare,AQ,Antarctica,4
-foursquare,AR,Argentina,5024
+foursquare,AR,Argentina,5082
 foursquare,AS,American Samoa,3
-foursquare,AT,Austria,5044
-foursquare,AU,Australia,9194
+foursquare,AT,Austria,5098
+foursquare,AU,Australia,9294
 foursquare,AW,Aruba,45
 foursquare,AX,Åland Islands,10
-foursquare,AZ,Azerbaijan,637
-foursquare,BA,Bosnia,245
+foursquare,AZ,Azerbaijan,642
+foursquare,BA,Bosnia,248
 foursquare,BB,Barbados,80
-foursquare,BD,Bangladesh,453
-foursquare,BE,Belgium,21293
+foursquare,BD,Bangladesh,455
+foursquare,BE,Belgium,21529
 foursquare,BF,Burkina Faso,19
-foursquare,BG,Bulgaria,2041
-foursquare,BH,Bahrain,165
+foursquare,BG,Bulgaria,2071
+foursquare,BH,Bahrain,166
 foursquare,BI,Burundi,7
 foursquare,BJ,Benin,47
 foursquare,BL,St. Barthélemy,3
 foursquare,BM,Bermuda,16
 foursquare,BN,Brunei,67
-foursquare,BO,Bolivia,530
+foursquare,BO,Bolivia,536
 foursquare,BQ,Caribbean Netherlands,5
-foursquare,BR,Brazil,87302
+foursquare,BR,Brazil,88241
 foursquare,BS,Bahamas,52
 foursquare,BT,Bhutan,7
 foursquare,BW,Botswana,39
-foursquare,BY,Belarus,1995
+foursquare,BY,Belarus,2014
 foursquare,BZ,Belize,23
-foursquare,CA,Canada,17361
-foursquare,CD,Congo - Kinshasa,100
+foursquare,CA,Canada,17521
+foursquare,CD,Congo - Kinshasa,102
 foursquare,CF,Central African Republic,6
 foursquare,CG,Congo - Brazzaville,20
-foursquare,CH,Switzerland,3313
-foursquare,CI,Côte d’Ivoire,80
+foursquare,CH,Switzerland,3346
+foursquare,CI,Côte d’Ivoire,82
 foursquare,CK,Cook Islands,2
-foursquare,CL,Chile,8704
+foursquare,CL,Chile,8799
 foursquare,CM,Cameroon,110
-foursquare,CN,China,10334
-foursquare,CO,Colombia,7327
-foursquare,CR,Costa Rica,2404
+foursquare,CN,China,10446
+foursquare,CO,Colombia,7409
+foursquare,CR,Costa Rica,2420
 foursquare,CU,Cuba,32
 foursquare,CV,Cape Verde,12
 foursquare,CW,Curaçao,29
-foursquare,CY,Cyprus,1071
-foursquare,CZ,Czechia,6913
-foursquare,DE,Germany,30570
+foursquare,CY,Cyprus,1080
+foursquare,CZ,Czechia,6985
+foursquare,DE,Germany,30854
 foursquare,DJ,Djibouti,2
-foursquare,DK,Denmark,2216
+foursquare,DK,Denmark,2233
 foursquare,DM,Dominica,8
-foursquare,DO,Dominican Republic,1226
+foursquare,DO,Dominican Republic,1239
 foursquare,DZ,Algeria,222
-foursquare,EC,Ecuador,1624
-foursquare,EE,Estonia,1243
-foursquare,EG,Egypt,1393
+foursquare,EC,Ecuador,1635
+foursquare,EE,Estonia,1257
+foursquare,EG,Egypt,1406
 foursquare,EH,Western Sahara,6
 foursquare,ER,Eritrea,1
-foursquare,ES,Spain,32214
+foursquare,ES,Spain,32544
 foursquare,ET,Ethiopia,79
-foursquare,FI,Finland,4514
+foursquare,FI,Finland,4557
 foursquare,FJ,Fiji,58
 foursquare,FK,Falkland Islands,2
 foursquare,FO,Faroe Islands,8
-foursquare,FR,France,25081
-foursquare,GA,Gabon,20
-foursquare,GB,UK,28438
+foursquare,FR,France,25346
+foursquare,GA,Gabon,21
+foursquare,GB,UK,28720
 foursquare,GD,Grenada,14
-foursquare,GE,Georgia,469
+foursquare,GE,Georgia,472
 foursquare,GF,French Guiana,9
 foursquare,GG,Guernsey,10
-foursquare,GH,Ghana,339
+foursquare,GH,Ghana,341
 foursquare,GI,Gibraltar,4
-foursquare,GL,Greenland,6
+foursquare,GL,Greenland,7
 foursquare,GM,Gambia,3
 foursquare,GN,Guinea,15
 foursquare,GP,Guadeloupe,63
 foursquare,GQ,Equatorial Guinea,6
-foursquare,GR,Greece,4298
-foursquare,GT,Guatemala,957
+foursquare,GR,Greece,4350
+foursquare,GT,Guatemala,970
 foursquare,GU,Guam,16
 foursquare,GW,Guinea-Bissau,2
 foursquare,GY,Guyana,18
-foursquare,HK,Hong Kong,359
-foursquare,HN,Honduras,549
-foursquare,HR,Croatia,1952
-foursquare,HT,Haiti,70
-foursquare,HU,Hungary,5569
-foursquare,ID,Indonesia,34185
-foursquare,IE,Ireland,674
-foursquare,IL,Israel,990
+foursquare,HK,Hong Kong,363
+foursquare,HN,Honduras,556
+foursquare,HR,Croatia,1972
+foursquare,HT,Haiti,71
+foursquare,HU,Hungary,5640
+foursquare,ID,Indonesia,34521
+foursquare,IE,Ireland,680
+foursquare,IL,Israel,997
 foursquare,IM,Isle of Man,15
-foursquare,IN,India,37837
+foursquare,IN,India,38241
 foursquare,IO,British Indian Ocean Territory,1
-foursquare,IQ,Iraq,368
-foursquare,IR,Iran,8791
-foursquare,IS,Iceland,203
-foursquare,IT,Italy,33751
+foursquare,IQ,Iraq,371
+foursquare,IR,Iran,8875
+foursquare,IS,Iceland,207
+foursquare,IT,Italy,34086
 foursquare,JE,Jersey,5
-foursquare,JM,Jamaica,195
-foursquare,JO,Jordan,287
-foursquare,JP,Japan,34235
-foursquare,KE,Kenya,682
-foursquare,KG,Kyrgyzstan,226
-foursquare,KH,Cambodia,251
+foursquare,JM,Jamaica,198
+foursquare,JO,Jordan,290
+foursquare,JP,Japan,34556
+foursquare,KE,Kenya,694
+foursquare,KG,Kyrgyzstan,229
+foursquare,KH,Cambodia,256
 foursquare,KI,Kiribati,4
 foursquare,KM,Comoros,1
 foursquare,KN,St. Kitts & Nevis,8
 foursquare,KP,North Korea,10
-foursquare,KR,South Korea,7976
-foursquare,KW,Kuwait,818
+foursquare,KR,South Korea,8071
+foursquare,KW,Kuwait,824
 foursquare,KY,Cayman Islands,12
-foursquare,KZ,Kazakhstan,979
-foursquare,LA,Laos,180
-foursquare,LB,Lebanon,426
+foursquare,KZ,Kazakhstan,983
+foursquare,LA,Laos,181
+foursquare,LB,Lebanon,433
 foursquare,LC,St. Lucia,10
 foursquare,LI,Liechtenstein,16
-foursquare,LK,Sri Lanka,894
+foursquare,LK,Sri Lanka,899
 foursquare,LR,Liberia,6
 foursquare,LS,Lesotho,10
-foursquare,LT,Lithuania,594
-foursquare,LU,Luxembourg,292
-foursquare,LV,Latvia,3898
+foursquare,LT,Lithuania,600
+foursquare,LU,Luxembourg,298
+foursquare,LV,Latvia,3937
 foursquare,LY,Libya,55
-foursquare,MA,Morocco,575
+foursquare,MA,Morocco,584
 foursquare,MC,Monaco,7
-foursquare,MD,Moldova,208
-foursquare,ME,Montenegro,124
+foursquare,MD,Moldova,210
+foursquare,ME,Montenegro,125
 foursquare,MF,St. Martin,5
-foursquare,MG,Madagascar,56
+foursquare,MG,Madagascar,58
 foursquare,MH,Marshall Islands,2
-foursquare,MK,North Macedonia,1191
-foursquare,ML,Mali,42
-foursquare,MM,Myanmar,204
-foursquare,MN,Mongolia,178
+foursquare,MK,North Macedonia,1204
+foursquare,ML,Mali,45
+foursquare,MM,Myanmar,206
+foursquare,MN,Mongolia,180
 foursquare,MO,Macao,2
 foursquare,MP,Northern Mariana Islands,1
 foursquare,MQ,Martinique,96
 foursquare,MR,Mauritania,27
-foursquare,MT,Malta,90
+foursquare,MT,Malta,92
 foursquare,MU,Mauritius,104
-foursquare,MV,Maldives,297
+foursquare,MV,Maldives,304
 foursquare,MW,Malawi,47
-foursquare,MX,Mexico,46123
-foursquare,MY,Malaysia,20650
-foursquare,MZ,Mozambique,112
-foursquare,NA,Namibia,53
+foursquare,MX,Mexico,46606
+foursquare,MY,Malaysia,20865
+foursquare,MZ,Mozambique,113
+foursquare,NA,Namibia,54
 foursquare,NC,New Caledonia,13
 foursquare,NE,Niger,13
 foursquare,NF,Norfolk Island,2
-foursquare,NG,Nigeria,447
-foursquare,NI,Nicaragua,480
-foursquare,NL,Netherlands,10630
-foursquare,NO,Norway,2009
+foursquare,NG,Nigeria,452
+foursquare,NI,Nicaragua,487
+foursquare,NL,Netherlands,10734
+foursquare,NO,Norway,2029
 foursquare,NP,Nepal,62
 foursquare,NU,Niue,1
-foursquare,NZ,New Zealand,1505
-foursquare,OM,Oman,276
-foursquare,PA,Panama,593
-foursquare,PE,Peru,3828
+foursquare,NZ,New Zealand,1522
+foursquare,OM,Oman,280
+foursquare,PA,Panama,598
+foursquare,PE,Peru,3865
 foursquare,PF,French Polynesia,19
 foursquare,PG,Papua New Guinea,25
-foursquare,PH,Philippines,4534
-foursquare,PK,Pakistan,900
-foursquare,PL,Poland,3175
-foursquare,PR,Puerto Rico,553
-foursquare,PS,Palestine,69
-foursquare,PT,Portugal,4735
+foursquare,PH,Philippines,4572
+foursquare,PK,Pakistan,904
+foursquare,PL,Poland,3216
+foursquare,PR,Puerto Rico,558
+foursquare,PS,Palestine,70
+foursquare,PT,Portugal,4785
 foursquare,PW,Palau,1
-foursquare,PY,Paraguay,5520
-foursquare,QA,Qatar,266
-foursquare,RE,Réunion,55
-foursquare,RO,Romania,2775
-foursquare,RS,Serbia,1357
-foursquare,RU,Russia,46257
+foursquare,PY,Paraguay,5583
+foursquare,QA,Qatar,267
+foursquare,RE,Réunion,56
+foursquare,RO,Romania,2812
+foursquare,RS,Serbia,1367
+foursquare,RU,Russia,46744
 foursquare,RW,Rwanda,27
-foursquare,SA,Saudi Arabia,3653
+foursquare,SA,Saudi Arabia,3691
 foursquare,SB,Solomon Islands,4
 foursquare,SC,Seychelles,8
-foursquare,SD,Sudan,282
-foursquare,SE,Sweden,5164
-foursquare,SG,Singapore,2066
+foursquare,SD,Sudan,287
+foursquare,SE,Sweden,5220
+foursquare,SG,Singapore,2093
 foursquare,SH,St. Helena,1
-foursquare,SI,Slovenia,851
+foursquare,SI,Slovenia,859
 foursquare,SJ,Svalbard & Jan Mayen,9
-foursquare,SK,Slovakia,1671
+foursquare,SK,Slovakia,1691
 foursquare,SL,Sierra Leone,3
 foursquare,SM,San Marino,46
-foursquare,SN,Senegal,36
+foursquare,SN,Senegal,37
 foursquare,SO,Somalia,7
 foursquare,SR,Suriname,52
 foursquare,SS,South Sudan,13
 foursquare,ST,São Tomé & Príncipe,6
-foursquare,SV,El Salvador,739
+foursquare,SV,El Salvador,744
 foursquare,SX,Sint Maarten,6
 foursquare,SY,Syria,58
 foursquare,SZ,Eswatini,12
@@ -679,34 +680,34 @@ foursquare,TC,Turks & Caicos Islands,7
 foursquare,TD,Chad,9
 foursquare,TF,French Southern Territories,2
 foursquare,TG,Togo,13
-foursquare,TH,Thailand,21685
+foursquare,TH,Thailand,21898
 foursquare,TJ,Tajikistan,31
 foursquare,TL,Timor-Leste,9
-foursquare,TM,Turkmenistan,110
-foursquare,TN,Tunisia,1161
+foursquare,TM,Turkmenistan,111
+foursquare,TN,Tunisia,1169
 foursquare,TO,Tonga,3
-foursquare,TR,Türkiye,218797
-foursquare,TT,Trinidad & Tobago,268
-foursquare,TW,Taiwan,2189
-foursquare,TZ,Tanzania,165
-foursquare,UA,Ukraine,6979
-foursquare,UG,Uganda,179
-foursquare,US,US,210272
-foursquare,UY,Uruguay,580
-foursquare,UZ,Uzbekistan,519
+foursquare,TR,Türkiye,221053
+foursquare,TT,Trinidad & Tobago,271
+foursquare,TW,Taiwan,2207
+foursquare,TZ,Tanzania,167
+foursquare,UA,Ukraine,7048
+foursquare,UG,Uganda,182
+foursquare,US,US,212372
+foursquare,UY,Uruguay,586
+foursquare,UZ,Uzbekistan,531
 foursquare,VC,St. Vincent & Grenadines,12
-foursquare,VE,Venezuela,2586
+foursquare,VE,Venezuela,2607
 foursquare,VG,British Virgin Islands,9
 foursquare,VI,U.S. Virgin Islands,25
-foursquare,VN,Vietnam,2972
+foursquare,VN,Vietnam,3000
 foursquare,VU,Vanuatu,4
 foursquare,WS,Samoa,5
 foursquare,XK,Kosovo,183
 foursquare,YE,Yemen,4
 foursquare,YT,Mayotte,2
-foursquare,ZA,South Africa,3917
-foursquare,ZM,Zambia,106
-foursquare,ZW,Zimbabwe,83
+foursquare,ZA,South Africa,3951
+foursquare,ZM,Zambia,108
+foursquare,ZW,Zimbabwe,85
 fr_activity_inventory,FR,France,38698
 fr_classified_installations,FR,France,8146
 france_sirene,BL,St. Barthélemy,60
