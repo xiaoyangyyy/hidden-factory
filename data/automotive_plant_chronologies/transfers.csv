@@ -1,0 +1,25 @@
+event_id,origin_site_id,destination_site_id,origin_operation_id,destination_operation_id,transfer_scope,transferred_item,date_min,date_max,proof_type,document_id,transfer_group_id,destinations_in_group
+TY75:E:0090,TY75:L:Honsha,TY75:L:Motomachi,TY75:O:Honsha,TY75:O:Motomachi,process_and_line,Crown frame assembly and painting,1983-08-01,1983-08-31,explicit_manufacturer_chronology,TY75:ty_honsha,TY75:T:1,1
+TY75:E:0091,TY75:L:Honsha,TY75:L:Myochi,TY75:O:Honsha,TY75:O:Myochi,component_production,Celsior differential production,1997-06-01,1997-06-30,explicit_manufacturer_chronology,TY75:ty_honsha,TY75:T:2,1
+TY75:E:0092,TY75:L:Honsha,TY75:L:Miyoshi,TY75:O:Honsha,TY75:O:Miyoshi,component_production,Celsior propeller production,1997-06-01,1997-06-30,explicit_manufacturer_chronology,TY75:ty_honsha,TY75:T:3,1
+TY75:E:0093,TY75:L:Honsha,TY75:L:Motomachi,TY75:O:Honsha,TY75:O:Motomachi,component_production,Coaster and Dyna axle assembly,2005-12-01,2005-12-31,explicit_manufacturer_chronology,TY75:ty_honsha,TY75:T:4,1
+TY75:E:0094,TY75:L:Kinuura,TY75:L:Miyoshi,TY75:O:Kinuura,TY75:O:Miyoshi,component_production,driveshaft production,2003-12-01,2003-12-31,explicit_manufacturer_chronology,TY75:ty_kinuura,TY75:T:5,1
+TY75:E:0095,TY75:L:Motomachi,TY75:L:Takaoka,TY75:O:Motomachi,TY75:O:Takaoka,vehicle_production,Publica,1967-01-01,1968-01-31,explicit_manufacturer_chronology,TY75:ty_motomachi,TY75:T:6,1
+TY75:E:0096,TY75:L:Motomachi,TY75:L:Tsutsumi,TY75:O:Motomachi,TY75:O:Tsutsumi,vehicle_production,Corona,1973-08-01,1973-08-31,explicit_manufacturer_chronology,TY75:ty_motomachi,TY75:T:7,1
+TY75:E:0097,TY75:L:Motomachi,TY75:L:Tahara,TY75:O:Motomachi,TY75:O:Tahara,vehicle_production,Ipsum,2000-04-01,2000-04-30,explicit_manufacturer_chronology,TY75:ty_motomachi,TY75:T:8,1
+TY75:E:0098,TY75:L:Motomachi,TY75:L:Tahara,TY75:O:Motomachi,TY75:O:Tahara,vehicle_production,RAV4,2000-07-01,2000-07-31,explicit_manufacturer_chronology,TY75:ty_motomachi,TY75:T:9,1
+TY75:E:0099,TY75:L:Motomachi,TY75:L:Tsutsumi,TY75:O:Motomachi,TY75:O:Tsutsumi,vehicle_production,Prius,2003-06-01,2003-06-30,explicit_manufacturer_chronology,TY75:ty_motomachi,TY75:T:10,1
+TY75:E:0100,TY75:L:Myochi,TY75:L:Miyoshi,TY75:O:Myochi,TY75:O:Miyoshi,component_production,steering column production,2003-04-01,2003-04-30,explicit_manufacturer_chronology,TY75:ty_myochi,TY75:T:11,1
+TY75:E:0101,TY75:L:Myochi,TY75:L:Motomachi,TY75:O:Myochi,TY75:O:Motomachi,component_production,axle production,2004-11-01,2004-11-30,explicit_manufacturer_chronology,TY75:ty_myochi,TY75:T:12,1
+TY75:E:0102,TY75:L:Tahara,TY75:L:Tsutsumi,TY75:O:Tahara,TY75:O:Tsutsumi,vehicle_production,Corona Coupe,1989-07-01,1989-07-31,explicit_manufacturer_chronology,TY75:ty_tahara,TY75:T:13,1
+TY75:E:0103,TY75:L:Tahara,TY75:L:Motomachi,TY75:O:Tahara,TY75:O:Motomachi,vehicle_production,Soarer,1991-02-01,1991-04-30,explicit_manufacturer_chronology,TY75:ty_tahara,TY75:T:14,1
+TY75:E:0104,TY75:L:Tahara,TY75:L:Motomachi,TY75:O:Tahara,TY75:O:Motomachi,vehicle_production,Supra,1993-05-01,1993-05-31,explicit_manufacturer_chronology,TY75:ty_motomachi,TY75:T:15,1
+TY75:E:0105,TY75:L:Tahara,TY75:L:Motomachi,TY75:O:Tahara,TY75:O:Motomachi,vehicle_production,Crown Majesta,2004-05-01,2004-05-31,explicit_manufacturer_chronology,TY75:ty_tahara,TY75:T:16,1
+TY75:E:0106,TY75:L:Tsutsumi,TY75:L:Tahara,TY75:O:Tsutsumi,TY75:O:Tahara,vehicle_production,Celica,1985-07-01,1985-07-31,explicit_manufacturer_chronology,TY75:ty_tsutsumi,TY75:T:17,1
+TY75:E:0107,TY75:L:Tsutsumi,TY75:L:Tahara,TY75:O:Tsutsumi,TY75:O:Tahara,vehicle_production,Corona Coupe,1986-04-01,1986-05-31,explicit_manufacturer_chronology,TY75:ty_tsutsumi,TY75:T:18,1
+TY75:E:0108,TY75:L:Tsutsumi,TY75:L:Tahara,TY75:O:Tsutsumi,TY75:O:Tahara,vehicle_production,Carina ED,1987-08-01,1987-12-31,explicit_manufacturer_chronology,TY75:ty_tsutsumi,TY75:T:19,1
+TY75:E:0109,TY75:L:Tsutsumi,TY75:L:Tahara,TY75:O:Tsutsumi,TY75:O:Tahara,vehicle_production,WISH,2009-03-01,2009-03-31,explicit_manufacturer_chronology,TY75:ty_tsutsumi,TY75:T:20,1
+TY75:E:0110,TY75:L:Takaoka,TY75:L:Motomachi,TY75:O:Takaoka,TY75:O:Motomachi,vehicle_production,Prius,2000-02-01,2000-05-31,explicit_manufacturer_chronology,TY75:tyb0,TY75:T:21,1
+TY75:E:0111,TY75:L:TMMK,TY75:L:TMMI,TY75:O:TMMK,TY75:O:TMMI,vehicle_production,Sienna,2002-12-01,2003-01-31,explicit_manufacturer_chronology,TY75:tyg_north_america,TY75:T:22,1
+TY75:E:0112,TY75:L:TMMI,TY75:L:TMMTX,TY75:O:TMMI,TY75:O:TMMTX,vehicle_production,Tundra,2008-11-01,2008-11-30,explicit_manufacturer_chronology,TY75:tyg_north_america,TY75:T:23,1
+TY75:E:0113,TY75:L:Chengdu0,TY75:L:Chengdu1,TY75:O:Chengdu0,TY75:O:Chengdu1,plant_operations,Chengdu vehicle manufacturing operation,2010-03-01,2010-03-31,explicit_manufacturer_chronology,TY75:tyg_china,TY75:T:24,1

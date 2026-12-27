@@ -1,0 +1,119 @@
+observation_id,operation_id,site_id,observed_at,observation_type,status,industry_code,name_at_observation,source_id,evidence
+8a10e4f3c0e6456a97364968,TY75:O:AVA,TY75:L:AVA,1977-08,dated_corporate_milestone,documented,103,Associated Vehicle Assemblers Ltd. (AVA),AVA,TY75:tyg_africa:2:3
+e90a28bb8f2c46a018522b9f,TY75:O:Altona,TY75:L:Altona,1994-07,dated_corporate_milestone,documented,103,Altona Plant,Altona,TY75:tyg_oceania:2:21
+383ce4c89fbd09b6d90232a8,TY75:O:Bicutan,TY75:L:Bicutan,2004-12,dated_corporate_milestone,documented,103,Bicutan Plant,Bicutan,TY75:tyg_asia:18:14
+30a9c326907291be93e85601,TY75:O:Burnaston,TY75:L:Burnaston,1992-12,dated_corporate_milestone,documented,103,Burnaston Plant,Burnaston,TY75:tyg_europa:14:4
+be71daf2b6cb5518865dd517,TY75:O:CAPTIN,TY75:L:CAPTIN,1985-02,dated_corporate_milestone,documented,103,Canadian Autoparts Toyota Inc. (CAPTIN),CAPTIN,TY75:tyg_north_america:2:3
+78c5d23f550352795134ff4b,TY75:O:CAPTIN,TY75:L:CAPTIN,1989-11,dated_corporate_milestone,documented,103,Canadian Autoparts Toyota Inc. (CAPTIN),CAPTIN,TY75:tyg_north_america:2:4
+f26c8c09c0e4338d175ffc1c,TY75:O:CAPTIN,TY75:L:CAPTIN,1992-10,dated_corporate_milestone,documented,103,Canadian Autoparts Toyota Inc. (CAPTIN),CAPTIN,TY75:tyg_north_america:2:5
+1f8448ed2c557706cf6b7798,TY75:O:CAPTIN,TY75:L:CAPTIN,1998-03,dated_corporate_milestone,documented,103,Canadian Autoparts Toyota Inc. (CAPTIN),CAPTIN,TY75:tyg_north_america:2:8
+5091171a07b5af86e27510ca,TY75:O:CAPTIN,TY75:L:CAPTIN,1999-09,dated_corporate_milestone,documented,103,Canadian Autoparts Toyota Inc. (CAPTIN),CAPTIN,TY75:tyg_north_america:2:9
+f6a612c18e942d4931188532,TY75:O:CAPTIN,TY75:L:CAPTIN,2004-08,dated_corporate_milestone,documented,103,Canadian Autoparts Toyota Inc. (CAPTIN),CAPTIN,TY75:tyg_north_america:2:11
+6c7d0b4718feba5df6562054,TY75:O:CAPTIN,TY75:L:CAPTIN,2007-06,dated_corporate_milestone,documented,103,Canadian Autoparts Toyota Inc. (CAPTIN),CAPTIN,TY75:tyg_north_america:2:12
+9b1990dd93bcba5dc6f4b3cb,TY75:O:Chengdu0,TY75:L:Chengdu0,1999-12,dated_corporate_milestone,documented,103,Chengdu plant before the 2010 move,Chengdu0,TY75:tyg_china:16:3
+33a99567b577118a160a42a5,TY75:O:Chengdu0,TY75:L:Chengdu0,2010-03,dated_corporate_milestone,documented,103,Chengdu plant before the 2010 move,Chengdu0,TY75:tyg_china:16:8
+4c4db971f54448a9b1086881,TY75:O:Chengdu1,TY75:L:Chengdu1,2008-07-05,dated_corporate_milestone,documented,103,Chengdu replacement plant,Chengdu1,TY75:tychengcn:release
+7f039a09c5500b28984079db,TY75:O:Chengdu1,TY75:L:Chengdu1,2010-05,dated_corporate_milestone,documented,103,Chengdu replacement plant,Chengdu1,TY75:tycheng:release
+d8d027758a0f7ad30944398d,TY75:O:Chengdu1,TY75:L:Chengdu1,2010-05,dated_corporate_milestone,documented,103,Chengdu replacement plant,Chengdu1,TY75:tyg_china:16:9
+4db3e1f60ff6b027b1ad0e18,TY75:O:Chengdu1,TY75:L:Chengdu1,2010-05-19,dated_corporate_milestone,documented,103,Chengdu replacement plant,Chengdu1,TY75:tycheng:release
+375b7e1cae6d83997416890b,TY75:O:Chungli,TY75:L:Chungli,2005-08,dated_corporate_milestone,documented,103,Chungli Plant,Chungli,TY75:tyg_asia:2:16
+994339d56c02f8f1c1f3a935,TY75:O:Dandenong,TY75:L:Dandenong,1989-03,dated_corporate_milestone,documented,103,Dandenong Plant,Dandenong,TY75:tyg_oceania:2:15
+16b5ecf9e513408a9aae99e8,TY75:O:Dandenong,TY75:L:Dandenong,1994-06,dated_corporate_milestone,documented,103,Dandenong Plant,Dandenong,TY75:tyg_oceania:2:20
+c9c658cdecc39eb39c00577e,TY75:O:Deeside,TY75:L:Deeside,1992-08,dated_corporate_milestone,documented,103,Deeside Plant,Deeside,TY75:tyg_europa:14:3
+2c4243fc7e71a806491cf513,TY75:O:Hirose,TY75:L:Hirose,1987-11,dated_corporate_milestone,documented,103,Hirose Plant,Hirose,TY75:ty_hirose:3:2
+1a432c87168291a301b8ab60,TY75:O:Hirose,TY75:L:Hirose,1989-01,dated_corporate_milestone,documented,103,Hirose Plant,Hirose,TY75:ty_hirose:3:3
+209307c85e99bf4f553f020a,TY75:O:Honsha,TY75:L:Honsha,1935-12,dated_corporate_milestone,documented,103,Honsha Plant,Honsha,TY75:ty_honsha:3:2
+c4bb947584f28066f18a51fb,TY75:O:Honsha,TY75:L:Honsha,1938-11,dated_corporate_milestone,documented,103,Honsha Plant,Honsha,TY75:ty_honsha:3:3
+b4b6db12b7da74f95f2be5c8,TY75:O:Honsha,TY75:L:Honsha,1983-08,dated_corporate_milestone,documented,103,Honsha Plant,Honsha,TY75:ty_honsha:3:27
+e98bf118ae6683d0a0f63581,TY75:O:Honsha,TY75:L:Honsha,1988-08,dated_corporate_milestone,documented,103,Honsha Plant,Honsha,TY75:ty_honsha:3:33
+217f0e176396bd5fdc4bf98b,TY75:O:Honsha,TY75:L:Honsha,1997-06,dated_corporate_milestone,documented,103,Honsha Plant,Honsha,TY75:ty_honsha:3:36
+90c1fed1042ba2f408d08920,TY75:O:Honsha,TY75:L:Honsha,2005-12,dated_corporate_milestone,documented,103,Honsha Plant,Honsha,TY75:ty_honsha:3:58
+6d94594f3a53f90d87208e50,TY75:O:IMC,TY75:L:IMC,1993-03,dated_corporate_milestone,documented,103,Indus Motor Company Ltd. (IMC),IMC,TY75:tyg_asia:16:4
+c73dd96618b8996b786373cf,TY75:O:IMC,TY75:L:IMC,2005-09,dated_corporate_milestone,documented,103,Indus Motor Company Ltd. (IMC),IMC,TY75:tyg_asia:16:8
+53ee88cde3f01f962d572f4a,TY75:O:IMC,TY75:L:IMC,2008-10,dated_corporate_milestone,documented,103,Indus Motor Company Ltd. (IMC),IMC,TY75:tyg_asia:16:12
+dfdbfc5b8d9b164f1a3fa32f,TY75:O:Indaiatuba,TY75:L:Indaiatuba,1998-08,dated_corporate_milestone,documented,103,Indaiatuba Plant,Indaiatuba,TY75:tyg_latin_america:4:6
+836514c70235daf5c7c601d1,TY75:O:Kamigo,TY75:L:Kamigo,1964-10,dated_corporate_milestone,documented,103,Kamigo Plant,Kamigo,TY75:ty_kamigo:3:2
+cadec202d698bc78be57c081,TY75:O:Kamigo,TY75:L:Kamigo,1965-09,dated_corporate_milestone,documented,103,Kamigo Plant,Kamigo,TY75:ty_kamigo:3:5
+051e1f85bc330e4239d2d315,TY75:O:Kamigo,TY75:L:Kamigo,2000-04,dated_corporate_milestone,documented,103,Kamigo Plant,Kamigo,TY75:ty_kamigo:3:42
+7f65b1fabcf648a9e34625a2,TY75:O:Karnataka2,TY75:L:Karnataka2,2010-12,dated_corporate_milestone,documented,103,Toyota Kirloskar No. 2 plant,Karnataka2,TY75:tyg_asia:4:13
+6185f99d341746c29656a982,TY75:O:Kinuura,TY75:L:Kinuura,1977-03,dated_corporate_milestone,documented,103,Kinuura Plant,Kinuura,TY75:ty_kinuura:3:2
+569f65e184b47994f4a5f50f,TY75:O:Kinuura,TY75:L:Kinuura,1978-05,dated_corporate_milestone,documented,103,Kinuura Plant,Kinuura,TY75:ty_kinuura:3:3
+dfdd249a3c4e4cb3e217b973,TY75:O:Kinuura,TY75:L:Kinuura,2003-12,dated_corporate_milestone,documented,103,Kinuura Plant,Kinuura,TY75:ty_kinuura:3:29
+c490e14c7e397c54be525903,TY75:O:Kuanying,TY75:L:Kuanying,1995-03,dated_corporate_milestone,documented,103,Kuanying Plant,Kuanying,TY75:tyg_asia:2:7
+80137e1672eff25b3f463d7c,TY75:O:Kuanying,TY75:L:Kuanying,2006-08,dated_corporate_milestone,documented,103,Kuanying Plant,Kuanying,TY75:tyg_asia:2:17
+5b7005a8120bad3db8b04ab0,TY75:O:Miyoshi,TY75:L:Miyoshi,1967-08,dated_corporate_milestone,documented,103,Miyoshi Plant,Miyoshi,TY75:ty_miyoshi:3:2
+118620f84ab9c74bda3787e7,TY75:O:Miyoshi,TY75:L:Miyoshi,1968-03,dated_corporate_milestone,documented,103,Miyoshi Plant,Miyoshi,TY75:ty_miyoshi:3:3
+d04bf99817a6b4dbe809b7a4,TY75:O:Motomachi,TY75:L:Motomachi,1958-09,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:2
+d6da81d9644244db53ae53e5,TY75:O:Motomachi,TY75:L:Motomachi,1959-08,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:3
+f3729545c9a4348347eee828,TY75:O:Motomachi,TY75:L:Motomachi,1968-01,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:7
+e1a47d4cd17a86136fb85552,TY75:O:Motomachi,TY75:L:Motomachi,1968-03,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:8
+bf1c1eec890fa7f115e09a3e,TY75:O:Motomachi,TY75:L:Motomachi,1973-08,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:12
+9e7ef743f6e2a1818c924bc1,TY75:O:Motomachi,TY75:L:Motomachi,1991-04,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:20
+519bcf1eb2829d5f70913c5d,TY75:O:Motomachi,TY75:L:Motomachi,1993-05,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:22
+a283170bcf8431701ec73b26,TY75:O:Motomachi,TY75:L:Motomachi,2000-04,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:30
+840f30c20189f8bbf47ce447,TY75:O:Motomachi,TY75:L:Motomachi,2000-05,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:31
+10c1568c6d56bb85ee8b3783,TY75:O:Motomachi,TY75:L:Motomachi,2000-07,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:32
+7bd816ecd64c7b11c63ef260,TY75:O:Motomachi,TY75:L:Motomachi,2003-06,dated_corporate_milestone,documented,103,Motomachi Plant,Motomachi,TY75:ty_motomachi:3:38
+fc60d91f77392c339234095d,TY75:O:Myochi,TY75:L:Myochi,1971-07,dated_corporate_milestone,documented,103,Myochi Plant,Myochi,TY75:ty_myochi:3:2
+d2d6bd9ddb56af713f8ff12e,TY75:O:Myochi,TY75:L:Myochi,1973-06,dated_corporate_milestone,documented,103,Myochi Plant,Myochi,TY75:ty_myochi:3:3
+beee8a64f4c593aba64727b3,TY75:O:Myochi,TY75:L:Myochi,1984-12,dated_corporate_milestone,documented,103,Myochi Plant,Myochi,TY75:ty_myochi:3:9
+0f148c336c12073dd1fcc58e,TY75:O:Myochi,TY75:L:Myochi,2003-04,dated_corporate_milestone,documented,103,Myochi Plant,Myochi,TY75:ty_myochi:3:23
+52837e5735139201288bd1e2,TY75:O:Myochi,TY75:L:Myochi,2004-11,dated_corporate_milestone,documented,103,Myochi Plant,Myochi,TY75:ty_myochi:3:27
+2f3668fbe72a5447fbd1be13,TY75:O:SaoBernardo,TY75:L:SaoBernardo,1959-05,dated_corporate_milestone,documented,103,São Bernardo Plant,SaoBernardo,TY75:tyg_latin_america:4:3
+f6fd2b9809b6c179bcb14f76,TY75:O:Shimoyama,TY75:L:Shimoyama,1973-04,dated_corporate_milestone,documented,103,Shimoyama Plant,Shimoyama,TY75:ty_shimoyama:3:2
+3559bf53890728208197bc7b,TY75:O:Shimoyama,TY75:L:Shimoyama,1975-03,dated_corporate_milestone,documented,103,Shimoyama Plant,Shimoyama,TY75:ty_shimoyama:3:4
+61819f20479184e34ccdca45,TY75:O:TFTD,TY75:L:TFTD,2004-12,dated_corporate_milestone,documented,103,"Toyota FAW (Tianjin) Dies Co., Ltd. (TFTD)",TFTD,TY75:tyg_china:12:3
+9962e3dcaf7bf81ad0fcbb4e,TY75:O:TFTD,TY75:L:TFTD,2006-06,dated_corporate_milestone,documented,103,"Toyota FAW (Tianjin) Dies Co., Ltd. (TFTD)",TFTD,TY75:tyg_china:12:5
+f3e9a77a2d7687f1dd6517d4,TY75:O:TMIP,TY75:L:TMIP,2003-04,dated_corporate_milestone,documented,103,Toyota Motor Industries Poland Sp.zo.o. (TMIP),TMIP,TY75:tyg_europa:8:3
+735899c966738a6a154eb821,TY75:O:TMIP,TY75:L:TMIP,2005-03,dated_corporate_milestone,documented,103,Toyota Motor Industries Poland Sp.zo.o. (TMIP),TMIP,TY75:tyg_europa:8:5
+7b1c1073676ba9cef5ce4640,TY75:O:TMIP,TY75:L:TMIP,2007-02,dated_corporate_milestone,documented,103,Toyota Motor Industries Poland Sp.zo.o. (TMIP),TMIP,TY75:tyg_europa:8:9
+9de21fbb5a9a8ce313914510,TY75:O:TMMAL,TY75:L:TMMAL,2001-06,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Alabama, Inc. (TMMAL)",TMMAL,TY75:tyg_north_america:16:2
+cc73f7c0e7e49ced1d651b2b,TY75:O:TMMAL,TY75:L:TMMAL,2003-04,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Alabama, Inc. (TMMAL)",TMMAL,TY75:tyg_north_america:16:3
+172636a2a6d4e66894920efe,TY75:O:TMMAL,TY75:L:TMMAL,2009-04,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Alabama, Inc. (TMMAL)",TMMAL,TY75:tyg_north_america:16:11
+0767ca8b098e481d7a8a59ce,TY75:O:TMMBC,TY75:L:TMMBC,2004-09,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing de Baja California, S.de R.L. de C.V. (TMMBC)",TMMBC,TY75:tyg_latin_america:6:3
+541a10b0f64470c2b8c5793d,TY75:O:TMMBC,TY75:L:TMMBC,2004-12,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing de Baja California, S.de R.L. de C.V. (TMMBC)",TMMBC,TY75:tyg_latin_america:6:4
+8a88b44b7b11ba6ac2dabf50,TY75:O:TMMBC,TY75:L:TMMBC,2007-11,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing de Baja California, S.de R.L. de C.V. (TMMBC)",TMMBC,TY75:tyg_latin_america:6:5
+1cb257e570ca47742b17ea8a,TY75:O:TMMI,TY75:L:TMMI,1999-02,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Indiana, Inc. (TMMI)",TMMI,TY75:tyg_north_america:14:3
+35afaefaedca2cd673c805d1,TY75:O:TMMI,TY75:L:TMMI,2003-01,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Indiana, Inc. (TMMI)",TMMI,TY75:tyg_north_america:14:8
+1f0461f5b1f35b124ab4aaf5,TY75:O:TMMI,TY75:L:TMMI,2008-11,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Indiana, Inc. (TMMI)",TMMI,TY75:tyg_north_america:18:4
+02f0987388718f5ff00871ec,TY75:O:TMMK,TY75:L:TMMK,1988-05,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Kentucky, Inc (TMMK)",TMMK,TY75:tyg_north_america:8:3
+bd7d3940d211af5f087cbb3c,TY75:O:TMMK,TY75:L:TMMK,1997-08,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Kentucky, Inc (TMMK)",TMMK,TY75:tyg_north_america:8:10
+103c570c3ea04f5d9a74d89b,TY75:O:TMMK,TY75:L:TMMK,2002-12,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Kentucky, Inc (TMMK)",TMMK,TY75:tyg_north_america:8:12
+20a235a654da39831d8413d8,TY75:O:TMMR,TY75:L:TMMR,2005-06,dated_corporate_milestone,documented,103,"Limited Liability Company ""Toyota Motor Manufacturing Russia"" (TMMR)",TMMR,TY75:tyg_europa:16:3
+6b5e131ec1c2e2d27ec90090,TY75:O:TMMR,TY75:L:TMMR,2007-12,dated_corporate_milestone,documented,103,"Limited Liability Company ""Toyota Motor Manufacturing Russia"" (TMMR)",TMMR,TY75:tyg_europa:16:4
+e35ca60aaa20ffe66c8578de,TY75:O:TMMTX,TY75:L:TMMTX,2006-11,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Texas, Inc. (TMMTX)",TMMTX,TY75:tyg_north_america:18:3
+cd3255755178eb2ed45feb5c,TY75:O:TMMTX,TY75:L:TMMTX,2008-11,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Texas, Inc. (TMMTX)",TMMTX,TY75:tyg_north_america:18:4
+ad4683cc5f7bf42de05a943c,TY75:O:TMMTX,TY75:L:TMMTX,2010-07,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, Texas, Inc. (TMMTX)",TMMTX,TY75:tyg_north_america:18:5
+6e5fa5e42a769be0ff142625,TY75:O:TMMWV,TY75:L:TMMWV,1998-11,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, West Virginia, Inc. (TMMWV)",TMMWV,TY75:tyg_north_america:12:3
+c2ab7265194fddd6d3d60c70,TY75:O:TMMWV,TY75:L:TMMWV,2007-01,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, West Virginia, Inc. (TMMWV)",TMMWV,TY75:tyg_north_america:12:8
+8c46008950439e415884ce22,TY75:O:TMMWV,TY75:L:TMMWV,2007-12,dated_corporate_milestone,documented,103,"Toyota Motor Manufacturing, West Virginia, Inc. (TMMWV)",TMMWV,TY75:tyg_north_america:12:10
+83591a5946036716f98ed9e7,TY75:O:Tahara,TY75:L:Tahara,1978-02,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_tahara:3:2
+c2e004f55f26a8174a357af5,TY75:O:Tahara,TY75:L:Tahara,1979-01,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_tahara:3:3
+d6cd6f6510a7f3624394d963,TY75:O:Tahara,TY75:L:Tahara,1986-05,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_tahara:3:20
+740486a86d3d11a5450b6ffb,TY75:O:Tahara,TY75:L:Tahara,1987-08,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_tahara:3:25
+ee38207a8e7b80f145047099,TY75:O:Tahara,TY75:L:Tahara,1989-07,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_tahara:3:29
+ec78331a55d169dfb5ce9fab,TY75:O:Tahara,TY75:L:Tahara,1991-02,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_tahara:3:33
+9f693e4090b8384995858f49,TY75:O:Tahara,TY75:L:Tahara,1993-05,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_motomachi:3:22
+edc36444f563aa43bd2593a2,TY75:O:Tahara,TY75:L:Tahara,2004-05,dated_corporate_milestone,documented,103,Tahara Plant,Tahara,TY75:ty_tahara:3:67
+9db035ed6bf75a0b796fd04f,TY75:O:Takaoka,TY75:L:Takaoka,1966-03,dated_corporate_milestone,documented,103,Takaoka Plant,Takaoka,TY75:tyb0:3:2
+7a8bf6e01a50b0e2ef625b6b,TY75:O:Takaoka,TY75:L:Takaoka,1966-09,dated_corporate_milestone,documented,103,Takaoka Plant,Takaoka,TY75:tyb0:3:3
+0daf8c6eccf76d6192db0a93,TY75:O:Takaoka,TY75:L:Takaoka,1967-01,dated_corporate_milestone,documented,103,Takaoka Plant,Takaoka,TY75:tyb0:3:5
+e2fbbe5c67d2f2b0eca837dc,TY75:O:Takaoka,TY75:L:Takaoka,2000-02,dated_corporate_milestone,documented,103,Takaoka Plant,Takaoka,TY75:tyb0:3:34
+bd61604714b8db502b6819ba,TY75:O:Takaoka,TY75:L:Takaoka,2010-02,dated_corporate_milestone,documented,103,Takaoka Plant,Takaoka,TY75:tyb0:3:60
+f0b9bf3422a41c69c1a3306e,TY75:O:Takaoka,TY75:L:Takaoka,2010-02,dated_corporate_milestone,documented,103,Takaoka Plant,Takaoka,TY75:tyb0:3:61
+da2242a63afd64483a762a85,TY75:O:Teiho,TY75:L:Teiho,1985-02,dated_corporate_milestone,documented,103,Teiho Plant,Teiho,TY75:ty_teihou:3:2
+79e88a561604cca837d5d724,TY75:O:Teiho,TY75:L:Teiho,1986-02,dated_corporate_milestone,documented,103,Teiho Plant,Teiho,TY75:ty_teihou:3:3
+178463e981063ec8a00c4426,TY75:O:Teiho,TY75:L:Teiho,1986-05,dated_corporate_milestone,documented,103,Teiho Plant,Teiho,TY75:ty_teihou:3:4
+5dcf3660afa3dc173b1e7312,TY75:O:Teiho,TY75:L:Teiho,1986-07,dated_corporate_milestone,documented,103,Teiho Plant,Teiho,TY75:ty_teihou:3:6
+bdc382d3439968eecc500771,TY75:O:Tennessee,TY75:L:Tennessee,2005-12,dated_corporate_milestone,documented,103,Tennessee Plant,Tennessee,TY75:tyg_north_america:10:12
+5104e2c21c02a5b9f78d0cb8,TY75:O:Troy,TY75:L:Troy,1993-01,dated_corporate_milestone,documented,103,Troy Plant,Troy,TY75:tyg_north_america:10:5
+04a6ecd867f375ee2e06b89f,TY75:O:Tsutsumi,TY75:L:Tsutsumi,1969-07,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:2
+8f0ce235599873db1a7f3925,TY75:O:Tsutsumi,TY75:L:Tsutsumi,1970-11,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:3
+aa9dd81902c8a6e54b66a0c7,TY75:O:Tsutsumi,TY75:L:Tsutsumi,1973-08,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:6
+06806ff90c506dff156356f9,TY75:O:Tsutsumi,TY75:L:Tsutsumi,1985-07,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:11
+283e777b9cd459ff127db548,TY75:O:Tsutsumi,TY75:L:Tsutsumi,1986-04,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:13
+5afd7bdac2c9ea67677c2588,TY75:O:Tsutsumi,TY75:L:Tsutsumi,1987-12,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:17
+e8871cae9ad5c88cb54151a5,TY75:O:Tsutsumi,TY75:L:Tsutsumi,1991-10,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:19
+f7ad90ef7735ba33f9247ced,TY75:O:Tsutsumi,TY75:L:Tsutsumi,2009-03,dated_corporate_milestone,documented,103,Tsutsumi Plant,Tsutsumi,TY75:ty_tsutsumi:3:44
+d50eaf20d5cd6fbc9779bfc3,TY75:O:Woodstock,TY75:L:Woodstock,2008-11,dated_corporate_milestone,documented,103,Woodstock Plant,Woodstock,TY75:tyg_north_america:4:21
+367daad3f57d2c492318defb,TY75:O:Zarate,TY75:L:Zarate,2011-11,dated_corporate_milestone,documented,103,Zarate Plant,Zarate,TY75:tyg_latin_america:2:12

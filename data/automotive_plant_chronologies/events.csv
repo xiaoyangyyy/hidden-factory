@@ -1,0 +1,114 @@
+event_id,operation_id,site_id,event_type,event_date,date_precision,date_basis,previous_value,new_value,evidence_id,related_site_id
+TY75:E:0001,TY75:O:Hirose,TY75:L:Hirose,groundbreaking_ceremony,1987-11,month,corporate_history_row,,Hirose Plant,TY75:ty_hirose:3:2,
+TY75:E:0002,TY75:O:Honsha,TY75:L:Honsha,groundbreaking_ceremony,1935-12,month,corporate_history_row,,Honsha Plant,TY75:ty_honsha:3:2,
+TY75:E:0003,TY75:O:Kamigo,TY75:L:Kamigo,groundbreaking_ceremony,1964-10,month,corporate_history_row,,Kamigo Plant,TY75:ty_kamigo:3:2,
+TY75:E:0004,TY75:O:Kinuura,TY75:L:Kinuura,groundbreaking_ceremony,1977-03,month,corporate_history_row,,Kinuura Plant,TY75:ty_kinuura:3:2,
+TY75:E:0005,TY75:O:Miyoshi,TY75:L:Miyoshi,groundbreaking_ceremony,1967-08,month,corporate_history_row,,Miyoshi Plant,TY75:ty_miyoshi:3:2,
+TY75:E:0006,TY75:O:Motomachi,TY75:L:Motomachi,groundbreaking_ceremony,1958-09,month,corporate_history_row,,Motomachi Plant,TY75:ty_motomachi:3:2,
+TY75:E:0007,TY75:O:Myochi,TY75:L:Myochi,groundbreaking_ceremony,1971-07,month,corporate_history_row,,Myochi Plant,TY75:ty_myochi:3:2,
+TY75:E:0008,TY75:O:Shimoyama,TY75:L:Shimoyama,groundbreaking_ceremony,1973-04,month,corporate_history_row,,Shimoyama Plant,TY75:ty_shimoyama:3:2,
+TY75:E:0009,TY75:O:Tahara,TY75:L:Tahara,groundbreaking_ceremony,1978-02,month,corporate_history_row,,Tahara Plant,TY75:ty_tahara:3:2,
+TY75:E:0010,TY75:O:Takaoka,TY75:L:Takaoka,groundbreaking_ceremony,1966-03,month,corporate_history_row,,Takaoka Plant,TY75:tyb0:3:2,
+TY75:E:0011,TY75:O:Teiho,TY75:L:Teiho,groundbreaking_ceremony,1985-02,month,corporate_history_row,,Teiho Plant,TY75:ty_teihou:3:2,
+TY75:E:0012,TY75:O:Tsutsumi,TY75:L:Tsutsumi,groundbreaking_ceremony,1969-07,month,corporate_history_row,,Tsutsumi Plant,TY75:ty_tsutsumi:3:2,
+TY75:E:0013,TY75:O:Hirose,TY75:L:Hirose,production_started,1989-01,month,corporate_history_row,,Electronic control units and electrical parts,TY75:ty_hirose:3:3,
+TY75:E:0014,TY75:O:Honsha,TY75:L:Honsha,production_started,1938-11,month,corporate_history_row,,vehicle production,TY75:ty_honsha:3:3,
+TY75:E:0015,TY75:O:Kamigo,TY75:L:Kamigo,production_started,1965-09,month,corporate_history_row,,Crown M engine,TY75:ty_kamigo:3:5,
+TY75:E:0016,TY75:O:Kinuura,TY75:L:Kinuura,production_started,1978-05,month,corporate_history_row,,Tercel and Corsa transmissions,TY75:ty_kinuura:3:3,
+TY75:E:0017,TY75:O:Miyoshi,TY75:L:Miyoshi,production_started,1968-03,month,corporate_history_row,,Steering columns,TY75:ty_miyoshi:3:3,
+TY75:E:0018,TY75:O:Motomachi,TY75:L:Motomachi,production_started,1959-08,month,corporate_history_row,,Toyopet Crown,TY75:ty_motomachi:3:3,
+TY75:E:0019,TY75:O:Myochi,TY75:L:Myochi,production_started,1973-06,month,corporate_history_row,,Differentials and differential cases,TY75:ty_myochi:3:3,
+TY75:E:0020,TY75:O:Shimoyama,TY75:L:Shimoyama,production_started,1975-03,month,corporate_history_row,,M engine connecting rods,TY75:ty_shimoyama:3:4,
+TY75:E:0021,TY75:O:Tahara,TY75:L:Tahara,production_started,1979-01,month,corporate_history_row,,Hilux,TY75:ty_tahara:3:3,
+TY75:E:0022,TY75:O:Tsutsumi,TY75:L:Tsutsumi,production_started,1970-11,month,corporate_history_row,,Celica and Carina,TY75:ty_tsutsumi:3:3,
+TY75:E:0023,TY75:O:Takaoka,TY75:L:Takaoka,production_started,1966-09,month,corporate_history_row,,Corolla KE10,TY75:tyb0:3:3,
+TY75:E:0024,TY75:O:CAPTIN,TY75:L:CAPTIN,production_started,1985-02,month,corporate_history_row,,Aluminum wheels,TY75:tyg_north_america:2:3,
+TY75:E:0025,TY75:O:TMMBC,TY75:L:TMMBC,production_started,2004-09,month,corporate_history_row,,Tacoma truck bed,TY75:tyg_latin_america:6:3,
+TY75:E:0026,TY75:O:TMMK,TY75:L:TMMK,production_started,1988-05,month,corporate_history_row,,Camry sedan,TY75:tyg_north_america:8:3,
+TY75:E:0027,TY75:O:TMMI,TY75:L:TMMI,production_started,1999-02,month,corporate_history_row,,Tundra,TY75:tyg_north_america:14:3,
+TY75:E:0028,TY75:O:TMMTX,TY75:L:TMMTX,production_started,2006-11,month,corporate_history_row,,Tundra,TY75:tyg_north_america:18:3,
+TY75:E:0029,TY75:O:TMMWV,TY75:L:TMMWV,production_started,1998-11,month,corporate_history_row,,Corolla ZZ L4 engine,TY75:tyg_north_america:12:3,
+TY75:E:0030,TY75:O:TMMAL,TY75:L:TMMAL,production_started,2003-04,month,corporate_history_row,,Tundra 2UZ engine,TY75:tyg_north_america:16:3,
+TY75:E:0031,TY75:O:TMIP,TY75:L:TMIP,production_started,2005-03,month,corporate_history_row,,Engines,TY75:tyg_europa:8:5,
+TY75:E:0032,TY75:O:TFTD,TY75:L:TFTD,production_started,2004-12,month,corporate_history_row,,Automotive stamping dies,TY75:tyg_china:12:3,
+TY75:E:0033,TY75:O:IMC,TY75:L:IMC,production_started,1993-03,month,corporate_history_row,,Corolla 1.3 litre,TY75:tyg_asia:16:4,
+TY75:E:0034,TY75:O:TMMR,TY75:L:TMMR,production_started,2007-12,month,corporate_history_row,,Camry,TY75:tyg_europa:16:4,
+TY75:E:0035,TY75:O:Chengdu0,TY75:L:Chengdu0,production_started,1999-12,month,corporate_history_row,,Coaster CKD,TY75:tyg_china:16:3,
+TY75:E:0036,TY75:O:Chengdu1,TY75:L:Chengdu1,production_started,2010-05,month,corporate_history_row,,Coaster and Land Cruiser Prado,TY75:tyg_china:16:9,
+TY75:E:0037,TY75:O:Altona,TY75:L:Altona,production_started,1994-07,month,corporate_history_row,,Vehicles,TY75:tyg_oceania:2:21,
+TY75:E:0038,TY75:O:Deeside,TY75:L:Deeside,production_started,1992-08,month,corporate_history_row,,Carina E 4A engine,TY75:tyg_europa:14:3,
+TY75:E:0039,TY75:O:Burnaston,TY75:L:Burnaston,production_started,1992-12,month,corporate_history_row,,Carina E,TY75:tyg_europa:14:4,
+TY75:E:0040,TY75:O:SaoBernardo,TY75:L:SaoBernardo,production_started,1959-05,month,corporate_history_row,,Land Cruiser,TY75:tyg_latin_america:4:3,
+TY75:E:0041,TY75:O:Indaiatuba,TY75:L:Indaiatuba,production_started,1998-08,month,corporate_history_row,,Corolla,TY75:tyg_latin_america:4:6,
+TY75:E:0042,TY75:O:Woodstock,TY75:L:Woodstock,production_started,2008-11,month,corporate_history_row,,RAV4,TY75:tyg_north_america:4:21,
+TY75:E:0043,TY75:O:Troy,TY75:L:Troy,production_started,1993-01,month,corporate_history_row,,Camry engine cylinder heads,TY75:tyg_north_america:10:5,
+TY75:E:0044,TY75:O:Tennessee,TY75:L:Tennessee,production_started,2005-12,month,corporate_history_row,,2GR engine cylinder blocks,TY75:tyg_north_america:10:12,
+TY75:E:0045,TY75:O:Karnataka2,TY75:L:Karnataka2,production_started,2010-12,month,corporate_history_row,,Etios,TY75:tyg_asia:4:13,
+TY75:E:0046,TY75:O:Teiho,TY75:L:Teiho,completion_ceremony,1986-02,month,corporate_history_row,,production engineering facility,TY75:ty_teihou:3:3,
+TY75:E:0047,TY75:O:Teiho,TY75:L:Teiho,equipment_installed,1986-05,month,corporate_history_row,,resin mold trials,TY75:ty_teihou:3:4,
+TY75:E:0048,TY75:O:Honsha,TY75:L:Honsha,automation_upgrade,1988-08,month,corporate_history_row,,4500T crankshaft forging line,TY75:ty_honsha:3:33,
+TY75:E:0049,TY75:O:Motomachi,TY75:L:Motomachi,automation_upgrade,1968-03,month,corporate_history_row,,bumper stamping,TY75:ty_motomachi:3:8,
+TY75:E:0050,TY75:O:Motomachi,TY75:L:Motomachi,capacity_expanded,1968-03,month,corporate_history_row,,plating facility,TY75:ty_motomachi:3:8,
+TY75:E:0051,TY75:O:Myochi,TY75:L:Myochi,automation_upgrade,1984-12,month,corporate_history_row,,outdoor automated guided vehicle,TY75:ty_myochi:3:9,
+TY75:E:0052,TY75:O:Kamigo,TY75:L:Kamigo,line_discontinued,2000-04,month,corporate_history_row,casting line 1,,TY75:ty_kamigo:3:42,
+TY75:E:0053,TY75:O:Teiho,TY75:L:Teiho,equipment_developed,1986-07,month,corporate_history_row,,automated engine head subassembly machine,TY75:ty_teihou:3:6,
+TY75:E:0054,TY75:O:Takaoka,TY75:L:Takaoka,line_suspended,2010-02,month,corporate_history_row,production line 2,,TY75:tyb0:3:60,
+TY75:E:0055,TY75:O:Takaoka,TY75:L:Takaoka,model_production_ended,2010-02,month,corporate_history_row,Vitz,,TY75:tyb0:3:61,
+TY75:E:0056,TY75:O:Tsutsumi,TY75:L:Tsutsumi,production_changed,1991-10,month,corporate_history_row,Lexus ES 250,Lexus ES 300,TY75:ty_tsutsumi:3:19,
+TY75:E:0057,TY75:O:TMMWV,TY75:L:TMMWV,production_changed,2007-01,month,corporate_history_row,MZ engine,GR engine,TY75:tyg_north_america:12:8,
+TY75:E:0058,TY75:O:TMMWV,TY75:L:TMMWV,production_changed,2007-12,month,corporate_history_row,ZZ engine,ZR engine,TY75:tyg_north_america:12:10,
+TY75:E:0059,TY75:O:TMMAL,TY75:L:TMMAL,production_changed,2009-04,month,corporate_history_row,2UZ engine,1UR engine,TY75:tyg_north_america:16:11,
+TY75:E:0060,TY75:O:TMMK,TY75:L:TMMK,model_production_started,1997-08,month,corporate_history_row,,Sienna,TY75:tyg_north_america:8:10,
+TY75:E:0061,TY75:O:TMMI,TY75:L:TMMI,model_production_started,2003-01,month,corporate_history_row,,Sienna,TY75:tyg_north_america:14:8,
+TY75:E:0062,TY75:O:TMMTX,TY75:L:TMMTX,model_production_started,2010-07,month,corporate_history_row,,Tacoma,TY75:tyg_north_america:18:5,
+TY75:E:0063,TY75:O:TMMBC,TY75:L:TMMBC,model_production_started,2004-12,month,corporate_history_row,,Tacoma vehicle,TY75:tyg_latin_america:6:4,
+TY75:E:0064,TY75:O:AVA,TY75:L:AVA,contract_production_started,1977-08,month,corporate_history_row,,Stout and Toyota truck,TY75:tyg_africa:2:3,
+TY75:E:0065,TY75:O:Dandenong,TY75:L:Dandenong,model_production_started,1989-03,month,corporate_history_row,,Corolla,TY75:tyg_oceania:2:15,
+TY75:E:0066,TY75:O:Dandenong,TY75:L:Dandenong,closed,1994-06,month,corporate_history_row,Dandenong Plant,,TY75:tyg_oceania:2:20,
+TY75:E:0067,TY75:O:Bicutan,TY75:L:Bicutan,closed,2004-12,month,corporate_history_row,Bicutan Plant,,TY75:tyg_asia:18:14,
+TY75:E:0068,TY75:O:Kuanying,TY75:L:Kuanying,construction_completed,1995-03,month,corporate_history_row,,Kuanying Plant,TY75:tyg_asia:2:7,
+TY75:E:0069,TY75:O:IMC,TY75:L:IMC,unit_operations_started,2008-10,month,corporate_history_row,,stamping,TY75:tyg_asia:16:12,
+TY75:E:0070,TY75:O:TMIP,TY75:L:TMIP,construction_started,2003-04,month,corporate_history_row,,engine facility,TY75:tyg_europa:8:3,
+TY75:E:0071,TY75:O:TMMAL,TY75:L:TMMAL,groundbreaking_ceremony,2001-06,month,corporate_history_row,,engine facility,TY75:tyg_north_america:16:2,
+TY75:E:0072,TY75:O:TMMR,TY75:L:TMMR,groundbreaking_ceremony,2005-06,month,corporate_history_row,,vehicle facility,TY75:tyg_europa:16:3,
+TY75:E:0073,TY75:O:Chungli,TY75:L:Chungli,capacity_expanded,2005-08,month,corporate_history_row,85000 vehicles,100000 vehicles,TY75:tyg_asia:2:16,
+TY75:E:0074,TY75:O:Kuanying,TY75:L:Kuanying,capacity_expanded,2006-08,month,corporate_history_row,40000 vehicles,65000 vehicles,TY75:tyg_asia:2:17,
+TY75:E:0075,TY75:O:IMC,TY75:L:IMC,capacity_expanded,2005-09,month,corporate_history_row,27000 units,42000 units,TY75:tyg_asia:16:8,
+TY75:E:0076,TY75:O:TFTD,TY75:L:TFTD,capacity_expanded,2006-06,month,corporate_history_row,,automotive stamping dies,TY75:tyg_china:12:5,
+TY75:E:0077,TY75:O:TMIP,TY75:L:TMIP,capacity_expanded,2007-02,month,corporate_history_row,,15000 units/month,TY75:tyg_europa:8:9,
+TY75:E:0078,TY75:O:TMMBC,TY75:L:TMMBC,capacity_expanded,2007-11,month,corporate_history_row,30000 vehicles/year,50000 vehicles/year,TY75:tyg_latin_america:6:5,
+TY75:E:0079,TY75:O:CAPTIN,TY75:L:CAPTIN,capacity_at_start,1985-02,month,corporate_history_row,,240000 aluminum wheels/year,TY75:tyg_north_america:2:3,
+TY75:E:0080,TY75:O:CAPTIN,TY75:L:CAPTIN,capacity_expanded,1989-11,month,corporate_history_row,,480000 aluminum wheels/year,TY75:tyg_north_america:2:4,
+TY75:E:0081,TY75:O:CAPTIN,TY75:L:CAPTIN,capacity_expanded,1992-10,month,corporate_history_row,,720000 aluminum wheels/year,TY75:tyg_north_america:2:5,
+TY75:E:0082,TY75:O:CAPTIN,TY75:L:CAPTIN,capacity_expanded,1998-03,month,corporate_history_row,,960000 aluminum wheels/year,TY75:tyg_north_america:2:8,
+TY75:E:0083,TY75:O:CAPTIN,TY75:L:CAPTIN,capacity_expanded,1999-09,month,corporate_history_row,,1200000 aluminum wheels/year,TY75:tyg_north_america:2:9,
+TY75:E:0084,TY75:O:CAPTIN,TY75:L:CAPTIN,capacity_expanded,2004-08,month,corporate_history_row,,1440000 aluminum wheels/year,TY75:tyg_north_america:2:11,
+TY75:E:0085,TY75:O:CAPTIN,TY75:L:CAPTIN,capacity_expanded,2007-06,month,corporate_history_row,,1680000 aluminum wheels/year,TY75:tyg_north_america:2:12,
+TY75:E:0086,TY75:O:Zarate,TY75:L:Zarate,expansion_decision,2011-11,month,corporate_history_row,70000 vehicles,90000 vehicles,TY75:tyg_latin_america:2:12,
+TY75:E:0087,TY75:O:Chengdu1,TY75:L:Chengdu1,construction_started,2008-07-05,day,dated_start_in_retroactive_release,,replacement facility,TY75:tychengcn:release,
+TY75:E:0088,TY75:O:Chengdu1,TY75:L:Chengdu1,relocation_ceremony,2010-05-19,day,corporate_release_date,,Chengdu,TY75:tycheng:release,
+TY75:E:0089,TY75:O:Chengdu1,TY75:L:Chengdu1,capacity_expanded,2010-05,month,new_site_start_month,13000 vehicles/year at prior facility,30000 vehicles/year at replacement facility,TY75:tycheng:release,
+TY75:E:0090,TY75:O:Honsha,TY75:L:Honsha,relocated,1983-08,month,explicit_transfer_origin_entry,Crown frame assembly and painting,Motomachi Plant,TY75:ty_honsha:3:27,TY75:L:Motomachi
+TY75:E:0091,TY75:O:Honsha,TY75:L:Honsha,relocated,1997-06,month,dated_transfer_within_entry,Celsior differential production,Myochi Plant,TY75:ty_honsha:3:36,TY75:L:Myochi
+TY75:E:0092,TY75:O:Honsha,TY75:L:Honsha,relocated,1997-06,month,dated_transfer_within_entry,Celsior propeller production,Miyoshi Plant,TY75:ty_honsha:3:36,TY75:L:Miyoshi
+TY75:E:0093,TY75:O:Honsha,TY75:L:Honsha,relocated,2005-12,month,explicit_transfer_origin_entry,Coaster and Dyna axle assembly,Motomachi Plant,TY75:ty_honsha:3:58,TY75:L:Motomachi
+TY75:E:0094,TY75:O:Kinuura,TY75:L:Kinuura,relocated,2003-12,month,explicit_transfer_origin_entry,driveshaft production,Miyoshi Plant,TY75:ty_kinuura:3:29,TY75:L:Miyoshi
+TY75:E:0095,TY75:O:Motomachi,TY75:L:Motomachi,relocated,1968-01,month,explicit_transfer_origin_entry,Publica,Takaoka Plant,TY75:ty_motomachi:3:7,TY75:L:Takaoka
+TY75:E:0096,TY75:O:Motomachi,TY75:L:Motomachi,relocated,1973-08,month,explicit_transfer_origin_entry,Corona,Tsutsumi Plant,TY75:ty_motomachi:3:12,TY75:L:Tsutsumi
+TY75:E:0097,TY75:O:Motomachi,TY75:L:Motomachi,relocated,2000-04,month,explicit_transfer_origin_entry,Ipsum,Tahara Plant,TY75:ty_motomachi:3:30,TY75:L:Tahara
+TY75:E:0098,TY75:O:Motomachi,TY75:L:Motomachi,relocated,2000-07,month,explicit_transfer_origin_entry,RAV4,Tahara Plant,TY75:ty_motomachi:3:32,TY75:L:Tahara
+TY75:E:0099,TY75:O:Motomachi,TY75:L:Motomachi,relocated,2003-06,month,explicit_transfer_origin_entry,Prius,Tsutsumi Plant,TY75:ty_motomachi:3:38,TY75:L:Tsutsumi
+TY75:E:0100,TY75:O:Myochi,TY75:L:Myochi,relocated,2003-04,month,explicit_transfer_origin_entry,steering column production,Miyoshi Plant,TY75:ty_myochi:3:23,TY75:L:Miyoshi
+TY75:E:0101,TY75:O:Myochi,TY75:L:Myochi,relocated,2004-11,month,explicit_transfer_origin_entry,axle production,Motomachi Plant,TY75:ty_myochi:3:27,TY75:L:Motomachi
+TY75:E:0102,TY75:O:Tahara,TY75:L:Tahara,relocated,1989-07,month,explicit_transfer_origin_entry,Corona Coupe,Tsutsumi Plant,TY75:ty_tahara:3:29,TY75:L:Tsutsumi
+TY75:E:0103,TY75:O:Tahara,TY75:L:Tahara,relocated,1991-02,month,explicit_transfer_origin_entry,Soarer,Motomachi Plant,TY75:ty_tahara:3:33,TY75:L:Motomachi
+TY75:E:0104,TY75:O:Tahara,TY75:L:Tahara,relocated,1993-05,month,explicit_transfer_destination_entry,Supra,Motomachi Plant,TY75:ty_motomachi:3:22,TY75:L:Motomachi
+TY75:E:0105,TY75:O:Tahara,TY75:L:Tahara,relocated,2004-05,month,explicit_transfer_origin_entry,Crown Majesta,Motomachi Plant,TY75:ty_tahara:3:67,TY75:L:Motomachi
+TY75:E:0106,TY75:O:Tsutsumi,TY75:L:Tsutsumi,relocated,1985-07,month,explicit_transfer_origin_entry,Celica,Tahara Plant,TY75:ty_tsutsumi:3:11,TY75:L:Tahara
+TY75:E:0107,TY75:O:Tsutsumi,TY75:L:Tsutsumi,relocated,1986-04,month,explicit_transfer_origin_entry,Corona Coupe,Tahara Plant,TY75:ty_tsutsumi:3:13,TY75:L:Tahara
+TY75:E:0108,TY75:O:Tsutsumi,TY75:L:Tsutsumi,relocated,1987-12,month,explicit_transfer_origin_entry,Carina ED,Tahara Plant,TY75:ty_tsutsumi:3:17,TY75:L:Tahara
+TY75:E:0109,TY75:O:Tsutsumi,TY75:L:Tsutsumi,relocated,2009-03,month,explicit_transfer_origin_entry,WISH,Tahara Plant,TY75:ty_tsutsumi:3:44,TY75:L:Tahara
+TY75:E:0110,TY75:O:Takaoka,TY75:L:Takaoka,relocated,2000-02,month,explicit_transfer_origin_entry,Prius,Motomachi Plant,TY75:tyb0:3:34,TY75:L:Motomachi
+TY75:E:0111,TY75:O:TMMK,TY75:L:TMMK,relocated,2002-12,month,explicit_transfer_origin_entry,Sienna,"Toyota Motor Manufacturing, Indiana, Inc. (TMMI)",TY75:tyg_north_america:8:12,TY75:L:TMMI
+TY75:E:0112,TY75:O:TMMI,TY75:L:TMMI,relocated,2008-11,month,explicit_transfer_destination_entry,Tundra,"Toyota Motor Manufacturing, Texas, Inc. (TMMTX)",TY75:tyg_north_america:18:4,TY75:L:TMMTX
+TY75:E:0113,TY75:O:Chengdu0,TY75:L:Chengdu0,relocated,2010-03,month,corporate_relocation_chronology,Chengdu vehicle manufacturing operation,Chengdu replacement plant,TY75:tyg_china:16:8,TY75:L:Chengdu1

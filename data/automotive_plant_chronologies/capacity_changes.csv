@@ -1,0 +1,16 @@
+event_id,item,previous_units,reported_units,time_unit,status,reported_at,basis
+TY75:E:0073,vehicles,85000,100000,unspecified,reported_increase,2005-08,production_chronology
+TY75:E:0074,vehicles,40000,65000,unspecified,reported_increase,2006-08,production_chronology
+TY75:E:0075,units,27000,42000,unspecified,reported_increase,2005-09,production_chronology
+TY75:E:0076,automotive stamping dies,,,unspecified,reported_increase,2006-06,production_chronology
+TY75:E:0077,units,,15000,month,reported_increase,2007-02,production_chronology
+TY75:E:0078,vehicles,30000,50000,year,reported_increase,2007-11,production_chronology
+TY75:E:0079,aluminum wheels,,240000,year,at_start,1985-02,production_chronology
+TY75:E:0080,aluminum wheels,,480000,year,reported_increase,1989-11,production_chronology
+TY75:E:0081,aluminum wheels,,720000,year,reported_increase,1992-10,production_chronology
+TY75:E:0082,aluminum wheels,,960000,year,reported_increase,1998-03,production_chronology
+TY75:E:0083,aluminum wheels,,1200000,year,reported_increase,1999-09,production_chronology
+TY75:E:0084,aluminum wheels,,1440000,year,reported_increase,2004-08,production_chronology
+TY75:E:0085,aluminum wheels,,1680000,year,reported_increase,2007-06,production_chronology
+TY75:E:0086,vehicles,70000,90000,unspecified,decision_only,2011-11,production_chronology
+TY75:E:0089,vehicles,13000,30000,year,replacement_site_vs_old,2010-05-19,reported_total_capacity_not_increment

@@ -1,0 +1,32 @@
+regional_group,country_as_printed,receiving_operation,supporting_plant,document_id,table_number,row_number
+North America,U.S.,NUMMI,Takaoka,TY75:tyg_index,1,4
+North America,U.S.,TMMK,Tsutsumi,TY75:tyg_index,1,5
+North America,U.S.,TMMI,Tahara,TY75:tyg_index,1,6
+North America,U.S.,TMMTX,TMMI,TY75:tyg_index,1,7
+North America,U.S.,TMMMS,TMMK,TY75:tyg_index,1,8
+North America,Canada,TMMC No. 1 Plant,Takaoka,TY75:tyg_index,1,9
+North America,Canada,TMMC No. 2 Plant,TMMC No. 1,TY75:tyg_index,1,10
+Latin America,Mexico,TMMBC,TMMK,TY75:tyg_index,1,11
+Latin America,Brazil,TDB,Tahara,TY75:tyg_index,1,12
+Latin America,Venezuela,TDV,Tahara,TY75:tyg_index,1,13
+Latin America,Argentina,TASA,Tahara,TY75:tyg_index,1,14
+Europe,U.K,TMUK,Tsutsumi,TY75:tyg_index,1,15
+Europe,France,TMMF,Takaoka,TY75:tyg_index,1,16
+Europe,Turkey,TMMT,Tsutsumi,TY75:tyg_index,1,17
+Europe,Czech,TPCA,Takaoka,TY75:tyg_index,1,18
+Europe,Russia,TMMR,Motomachi,TY75:tyg_index,1,19
+Africa,South Africa,TSAM,Tahara,TY75:tyg_index,1,20
+Asia,Indonesia,TMMIN,Motomachi,TY75:tyg_index,1,21
+Asia,Philippines,TMP,Motomachi,TY75:tyg_index,1,22
+Asia,Thailand,TMT Samrong Plant,Motomachi,TY75:tyg_index,1,23
+Asia,Thailand,TMT Ban Pho Plant,TMT Samrong Plant,TY75:tyg_index,1,24
+Asia,Malaysia,ASSB,Motomachi,TY75:tyg_index,1,25
+Asia,Taiwan,Kuozui,Motomachi,TY75:tyg_index,1,26
+Asia,Vietnam,TMV,Motomachi,TY75:tyg_index,1,27
+Asia,India,TKM,Motomachi,TY75:tyg_index,1,28
+Asia,Pakistan,IMC,Motomachi,TY75:tyg_index,1,29
+China,China,SFTM,Motomachi,TY75:tyg_index,1,30
+China,China,SFTM,Takaoka,TY75:tyg_index,1,30
+China,China,TFTM,Takaoka,TY75:tyg_index,1,31
+China,China,GTMC,Tsutsumi,TY75:tyg_index,1,32
+Oceania,Australia,TMCA,Motomachi,TY75:tyg_index,1,33

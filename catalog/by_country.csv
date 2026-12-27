@@ -9,10 +9,10 @@ AL,Albania,741,9,104
 AM,Armenia,490,9,120
 AO,Angola,371,8,111
 AQ,Antarctica,6,2,5
-AR,Argentina,33615,16,155
+AR,Argentina,33616,17,156
 AS,American Samoa,26,6,10
 AT,Austria,13804,18,157
-AU,Australia,31475,15,155
+AU,Australia,31477,16,156
 AW,Aruba,81,4,56
 AX,Åland Islands,18,3,14
 AZ,Azerbaijan,1516,10,144
@@ -30,13 +30,13 @@ BM,Bermuda,29,3,21
 BN,Brunei,138,8,78
 BO,Bolivia,2771,9,143
 BQ,Caribbean Netherlands,17,2,14
-BR,Brazil,853361,17,170
+BR,Brazil,853363,18,171
 BS,Bahamas,132,7,68
 BT,Bhutan,60,7,30
 BW,Botswana,217,8,70
 BY,Belarus,3666,10,149
 BZ,Belize,125,8,55
-CA,Canada,86583,20,156
+CA,Canada,86585,21,157
 CD,Congo - Kinshasa,398,8,102
 CF,Central African Republic,11,3,10
 CG,Congo - Brazzaville,169,6,41
@@ -45,7 +45,7 @@ CI,Côte d’Ivoire,709,9,103
 CK,Cook Islands,7,3,6
 CL,Chile,16784,12,149
 CM,Cameroon,315,8,99
-CN,China,84821,18,155
+CN,China,84824,19,156
 CO,Colombia,17149,14,152
 CR,Costa Rica,3943,11,149
 CU,Cuba,3658,9,72
@@ -73,7 +73,7 @@ FM,Micronesia,1,1,1
 FO,Faroe Islands,77,4,27
 FR,France,256188,22,160
 GA,Gabon,63,8,42
-GB,UK,107894,25,161
+GB,UK,107896,26,162
 GD,Grenada,40,4,28
 GE,Georgia,3524,12,143
 GF,French Guiana,560,5,26
@@ -100,7 +100,7 @@ ID,Indonesia,62922,14,151
 IE,Ireland,3600,15,153
 IL,Israel,2439,11,144
 IM,Isle of Man,83,5,40
-IN,India,125134,18,156
+IN,India,125135,19,157
 IO,British Indian Ocean Territory,2,2,2
 IQ,Iraq,1462,8,140
 IR,Iran,15389,9,146
@@ -109,8 +109,8 @@ IT,Italy,131989,17,155
 JE,Jersey,35,3,17
 JM,Jamaica,336,9,117
 JO,Jordan,1004,10,131
-JP,Japan,244357,19,156
-KE,Kenya,3078,13,148
+JP,Japan,244369,20,157
+KE,Kenya,3079,14,149
 KG,Kyrgyzstan,517,8,124
 KH,Cambodia,2198,10,139
 KI,Kiribati,5,2,5
@@ -151,7 +151,7 @@ MT,Malta,441,8,96
 MU,Mauritius,443,9,100
 MV,Maldives,339,4,111
 MW,Malawi,173,6,71
-MX,Mexico,1216494,18,184
+MX,Mexico,1216495,19,185
 MY,Malaysia,33189,14,149
 MZ,Mozambique,361,9,102
 NA,Namibia,261,8,78
@@ -170,9 +170,9 @@ PA,Panama,1026,10,140
 PE,Peru,10844,14,148
 PF,French Polynesia,114,5,45
 PG,Papua New Guinea,189,8,59
-PH,Philippines,15518,16,155
-PK,Pakistan,7953,12,145
-PL,Poland,21060,18,156
+PH,Philippines,15519,17,156
+PK,Pakistan,7954,13,146
+PL,Poland,21061,19,157
 PM,St. Pierre & Miquelon,33,4,4
 PR,Puerto Rico,2215,14,137
 PS,Palestine,488,6,93
@@ -183,7 +183,7 @@ QA,Qatar,678,9,126
 RE,Réunion,2084,6,71
 RO,Romania,8197,17,153
 RS,Serbia,3719,13,149
-RU,Russia,73761,11,151
+RU,Russia,73762,12,152
 RW,Rwanda,144,7,57
 SA,Saudi Arabia,5067,10,143
 SB,Solomon Islands,12,4,10
@@ -219,11 +219,11 @@ TO,Tonga,6,2,5
 TR,Türkiye,271563,14,149
 TT,Trinidad & Tobago,626,9,130
 TV,Tuvalu,1,1,1
-TW,Taiwan,107136,12,148
+TW,Taiwan,107138,13,149
 TZ,Tanzania,34418,9,130
 UA,Ukraine,13092,15,152
 UG,Uganda,14173,10,134
-US,US,1179388,30,165
+US,US,1179395,31,166
 UY,Uruguay,1354,10,140
 UZ,Uzbekistan,1426,8,145
 VC,St. Vincent & Grenadines,20,3,18

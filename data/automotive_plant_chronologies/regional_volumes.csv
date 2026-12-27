@@ -1,0 +1,746 @@
+product_family,year,reporting_region,units,published_value_state,document_id,table_number,row_number
+complete_vehicles,1959,North America,,dash,TY75:typroduction,1,2
+complete_vehicles,1959,Latin America,489,value,TY75:typroduction,1,2
+complete_vehicles,1959,Europe,,dash,TY75:typroduction,1,2
+complete_vehicles,1959,Africa,,dash,TY75:typroduction,1,2
+complete_vehicles,1959,Asia,,dash,TY75:typroduction,1,2
+complete_vehicles,1959,China,,dash,TY75:typroduction,1,2
+complete_vehicles,1959,Oceania,,dash,TY75:typroduction,1,2
+complete_vehicles,1960,North America,164,value,TY75:typroduction,1,3
+complete_vehicles,1960,Latin America,295,value,TY75:typroduction,1,3
+complete_vehicles,1960,Europe,,dash,TY75:typroduction,1,3
+complete_vehicles,1960,Africa,,dash,TY75:typroduction,1,3
+complete_vehicles,1960,Asia,,dash,TY75:typroduction,1,3
+complete_vehicles,1960,China,,dash,TY75:typroduction,1,3
+complete_vehicles,1960,Oceania,,dash,TY75:typroduction,1,3
+complete_vehicles,1961,North America,2498,value,TY75:typroduction,1,4
+complete_vehicles,1961,Latin America,5,value,TY75:typroduction,1,4
+complete_vehicles,1961,Europe,,dash,TY75:typroduction,1,4
+complete_vehicles,1961,Africa,,dash,TY75:typroduction,1,4
+complete_vehicles,1961,Asia,,dash,TY75:typroduction,1,4
+complete_vehicles,1961,China,,dash,TY75:typroduction,1,4
+complete_vehicles,1961,Oceania,,dash,TY75:typroduction,1,4
+complete_vehicles,1962,North America,680,value,TY75:typroduction,1,5
+complete_vehicles,1962,Latin America,624,value,TY75:typroduction,1,5
+complete_vehicles,1962,Europe,,dash,TY75:typroduction,1,5
+complete_vehicles,1962,Africa,625,value,TY75:typroduction,1,5
+complete_vehicles,1962,Asia,100,value,TY75:typroduction,1,5
+complete_vehicles,1962,China,,dash,TY75:typroduction,1,5
+complete_vehicles,1962,Oceania,,dash,TY75:typroduction,1,5
+complete_vehicles,1963,North America,130,value,TY75:typroduction,1,6
+complete_vehicles,1963,Latin America,1936,value,TY75:typroduction,1,6
+complete_vehicles,1963,Europe,,dash,TY75:typroduction,1,6
+complete_vehicles,1963,Africa,3476,value,TY75:typroduction,1,6
+complete_vehicles,1963,Asia,580,value,TY75:typroduction,1,6
+complete_vehicles,1963,China,,dash,TY75:typroduction,1,6
+complete_vehicles,1963,Oceania,1464,value,TY75:typroduction,1,6
+complete_vehicles,1964,North America,,dash,TY75:typroduction,1,7
+complete_vehicles,1964,Latin America,2904,value,TY75:typroduction,1,7
+complete_vehicles,1964,Europe,,dash,TY75:typroduction,1,7
+complete_vehicles,1964,Africa,5660,value,TY75:typroduction,1,7
+complete_vehicles,1964,Asia,760,value,TY75:typroduction,1,7
+complete_vehicles,1964,China,,dash,TY75:typroduction,1,7
+complete_vehicles,1964,Oceania,1500,value,TY75:typroduction,1,7
+complete_vehicles,1965,North America,,dash,TY75:typroduction,1,8
+complete_vehicles,1965,Latin America,1496,value,TY75:typroduction,1,8
+complete_vehicles,1965,Europe,,dash,TY75:typroduction,1,8
+complete_vehicles,1965,Africa,3190,value,TY75:typroduction,1,8
+complete_vehicles,1965,Asia,2520,value,TY75:typroduction,1,8
+complete_vehicles,1965,China,,dash,TY75:typroduction,1,8
+complete_vehicles,1965,Oceania,5240,value,TY75:typroduction,1,8
+complete_vehicles,1966,North America,,dash,TY75:typroduction,1,9
+complete_vehicles,1966,Latin America,1741,value,TY75:typroduction,1,9
+complete_vehicles,1966,Europe,,dash,TY75:typroduction,1,9
+complete_vehicles,1966,Africa,7160,value,TY75:typroduction,1,9
+complete_vehicles,1966,Asia,6770,value,TY75:typroduction,1,9
+complete_vehicles,1966,China,,dash,TY75:typroduction,1,9
+complete_vehicles,1966,Oceania,7720,value,TY75:typroduction,1,9
+complete_vehicles,1967,North America,,dash,TY75:typroduction,1,10
+complete_vehicles,1967,Latin America,2145,value,TY75:typroduction,1,10
+complete_vehicles,1967,Europe,,dash,TY75:typroduction,1,10
+complete_vehicles,1967,Africa,12300,value,TY75:typroduction,1,10
+complete_vehicles,1967,Asia,9651,value,TY75:typroduction,1,10
+complete_vehicles,1967,China,,dash,TY75:typroduction,1,10
+complete_vehicles,1967,Oceania,10940,value,TY75:typroduction,1,10
+complete_vehicles,1968,North America,,dash,TY75:typroduction,1,11
+complete_vehicles,1968,Latin America,3863,value,TY75:typroduction,1,11
+complete_vehicles,1968,Europe,720,value,TY75:typroduction,1,11
+complete_vehicles,1968,Africa,16560,value,TY75:typroduction,1,11
+complete_vehicles,1968,Asia,24971,value,TY75:typroduction,1,11
+complete_vehicles,1968,China,,dash,TY75:typroduction,1,11
+complete_vehicles,1968,Oceania,17820,value,TY75:typroduction,1,11
+complete_vehicles,1969,North America,680,value,TY75:typroduction,1,12
+complete_vehicles,1969,Latin America,4310,value,TY75:typroduction,1,12
+complete_vehicles,1969,Europe,1580,value,TY75:typroduction,1,12
+complete_vehicles,1969,Africa,26730,value,TY75:typroduction,1,12
+complete_vehicles,1969,Asia,24220,value,TY75:typroduction,1,12
+complete_vehicles,1969,China,,dash,TY75:typroduction,1,12
+complete_vehicles,1969,Oceania,22820,value,TY75:typroduction,1,12
+complete_vehicles,1970,North America,1120,value,TY75:typroduction,1,13
+complete_vehicles,1970,Latin America,3873,value,TY75:typroduction,1,13
+complete_vehicles,1970,Europe,2100,value,TY75:typroduction,1,13
+complete_vehicles,1970,Africa,22110,value,TY75:typroduction,1,13
+complete_vehicles,1970,Asia,22492,value,TY75:typroduction,1,13
+complete_vehicles,1970,China,,dash,TY75:typroduction,1,13
+complete_vehicles,1970,Oceania,23880,value,TY75:typroduction,1,13
+complete_vehicles,1971,North America,1000,value,TY75:typroduction,1,14
+complete_vehicles,1971,Latin America,8683,value,TY75:typroduction,1,14
+complete_vehicles,1971,Europe,5500,value,TY75:typroduction,1,14
+complete_vehicles,1971,Africa,31400,value,TY75:typroduction,1,14
+complete_vehicles,1971,Asia,27915,value,TY75:typroduction,1,14
+complete_vehicles,1971,China,,dash,TY75:typroduction,1,14
+complete_vehicles,1971,Oceania,28980,value,TY75:typroduction,1,14
+complete_vehicles,1972,North America,1350,value,TY75:typroduction,1,15
+complete_vehicles,1972,Latin America,10489,value,TY75:typroduction,1,15
+complete_vehicles,1972,Europe,10360,value,TY75:typroduction,1,15
+complete_vehicles,1972,Africa,26326,value,TY75:typroduction,1,15
+complete_vehicles,1972,Asia,26122,value,TY75:typroduction,1,15
+complete_vehicles,1972,China,,dash,TY75:typroduction,1,15
+complete_vehicles,1972,Oceania,27587,value,TY75:typroduction,1,15
+complete_vehicles,1973,North America,1929,value,TY75:typroduction,1,16
+complete_vehicles,1973,Latin America,13567,value,TY75:typroduction,1,16
+complete_vehicles,1973,Europe,12530,value,TY75:typroduction,1,16
+complete_vehicles,1973,Africa,33924,value,TY75:typroduction,1,16
+complete_vehicles,1973,Asia,28885,value,TY75:typroduction,1,16
+complete_vehicles,1973,China,,dash,TY75:typroduction,1,16
+complete_vehicles,1973,Oceania,33034,value,TY75:typroduction,1,16
+complete_vehicles,1974,North America,1661,value,TY75:typroduction,1,17
+complete_vehicles,1974,Latin America,13585,value,TY75:typroduction,1,17
+complete_vehicles,1974,Europe,12396,value,TY75:typroduction,1,17
+complete_vehicles,1974,Africa,41067,value,TY75:typroduction,1,17
+complete_vehicles,1974,Asia,35784,value,TY75:typroduction,1,17
+complete_vehicles,1974,China,,dash,TY75:typroduction,1,17
+complete_vehicles,1974,Oceania,33878,value,TY75:typroduction,1,17
+complete_vehicles,1975,North America,719,value,TY75:typroduction,1,18
+complete_vehicles,1975,Latin America,17628,value,TY75:typroduction,1,18
+complete_vehicles,1975,Europe,9781,value,TY75:typroduction,1,18
+complete_vehicles,1975,Africa,44554,value,TY75:typroduction,1,18
+complete_vehicles,1975,Asia,39187,value,TY75:typroduction,1,18
+complete_vehicles,1975,China,,dash,TY75:typroduction,1,18
+complete_vehicles,1975,Oceania,42339,value,TY75:typroduction,1,18
+complete_vehicles,1976,North America,,dash,TY75:typroduction,1,19
+complete_vehicles,1976,Latin America,19717,value,TY75:typroduction,1,19
+complete_vehicles,1976,Europe,10346,value,TY75:typroduction,1,19
+complete_vehicles,1976,Africa,32661,value,TY75:typroduction,1,19
+complete_vehicles,1976,Asia,48930,value,TY75:typroduction,1,19
+complete_vehicles,1976,China,,dash,TY75:typroduction,1,19
+complete_vehicles,1976,Oceania,49061,value,TY75:typroduction,1,19
+complete_vehicles,1977,North America,,dash,TY75:typroduction,1,20
+complete_vehicles,1977,Latin America,21193,value,TY75:typroduction,1,20
+complete_vehicles,1977,Europe,13436,value,TY75:typroduction,1,20
+complete_vehicles,1977,Africa,29056,value,TY75:typroduction,1,20
+complete_vehicles,1977,Asia,67593,value,TY75:typroduction,1,20
+complete_vehicles,1977,China,,dash,TY75:typroduction,1,20
+complete_vehicles,1977,Oceania,45577,value,TY75:typroduction,1,20
+complete_vehicles,1978,North America,,dash,TY75:typroduction,1,21
+complete_vehicles,1978,Latin America,20696,value,TY75:typroduction,1,21
+complete_vehicles,1978,Europe,9733,value,TY75:typroduction,1,21
+complete_vehicles,1978,Africa,36555,value,TY75:typroduction,1,21
+complete_vehicles,1978,Asia,82850,value,TY75:typroduction,1,21
+complete_vehicles,1978,China,,dash,TY75:typroduction,1,21
+complete_vehicles,1978,Oceania,50157,value,TY75:typroduction,1,21
+complete_vehicles,1979,North America,,dash,TY75:typroduction,1,22
+complete_vehicles,1979,Latin America,20018,value,TY75:typroduction,1,22
+complete_vehicles,1979,Europe,9680,value,TY75:typroduction,1,22
+complete_vehicles,1979,Africa,41162,value,TY75:typroduction,1,22
+complete_vehicles,1979,Asia,79891,value,TY75:typroduction,1,22
+complete_vehicles,1979,China,,dash,TY75:typroduction,1,22
+complete_vehicles,1979,Oceania,58697,value,TY75:typroduction,1,22
+complete_vehicles,1980,North America,,dash,TY75:typroduction,1,23
+complete_vehicles,1980,Latin America,23288,value,TY75:typroduction,1,23
+complete_vehicles,1980,Europe,15307,value,TY75:typroduction,1,23
+complete_vehicles,1980,Africa,55188,value,TY75:typroduction,1,23
+complete_vehicles,1980,Asia,111631,value,TY75:typroduction,1,23
+complete_vehicles,1980,China,,dash,TY75:typroduction,1,23
+complete_vehicles,1980,Oceania,55788,value,TY75:typroduction,1,23
+complete_vehicles,1981,North America,,dash,TY75:typroduction,1,24
+complete_vehicles,1981,Latin America,21528,value,TY75:typroduction,1,24
+complete_vehicles,1981,Europe,16619,value,TY75:typroduction,1,24
+complete_vehicles,1981,Africa,83363,value,TY75:typroduction,1,24
+complete_vehicles,1981,Asia,120782,value,TY75:typroduction,1,24
+complete_vehicles,1981,China,,dash,TY75:typroduction,1,24
+complete_vehicles,1981,Oceania,56065,value,TY75:typroduction,1,24
+complete_vehicles,1982,North America,,dash,TY75:typroduction,1,25
+complete_vehicles,1982,Latin America,23789,value,TY75:typroduction,1,25
+complete_vehicles,1982,Europe,15764,value,TY75:typroduction,1,25
+complete_vehicles,1982,Africa,94555,value,TY75:typroduction,1,25
+complete_vehicles,1982,Asia,111730,value,TY75:typroduction,1,25
+complete_vehicles,1982,China,,dash,TY75:typroduction,1,25
+complete_vehicles,1982,Oceania,56010,value,TY75:typroduction,1,25
+complete_vehicles,1983,North America,,dash,TY75:typroduction,1,26
+complete_vehicles,1983,Latin America,19541,value,TY75:typroduction,1,26
+complete_vehicles,1983,Europe,6854,value,TY75:typroduction,1,26
+complete_vehicles,1983,Africa,91227,value,TY75:typroduction,1,26
+complete_vehicles,1983,Asia,103952,value,TY75:typroduction,1,26
+complete_vehicles,1983,China,,dash,TY75:typroduction,1,26
+complete_vehicles,1983,Oceania,47993,value,TY75:typroduction,1,26
+complete_vehicles,1984,North America,,dash,TY75:typroduction,1,27
+complete_vehicles,1984,Latin America,19709,value,TY75:typroduction,1,27
+complete_vehicles,1984,Europe,3339,value,TY75:typroduction,1,27
+complete_vehicles,1984,Africa,101749,value,TY75:typroduction,1,27
+complete_vehicles,1984,Asia,90329,value,TY75:typroduction,1,27
+complete_vehicles,1984,China,,dash,TY75:typroduction,1,27
+complete_vehicles,1984,Oceania,68339,value,TY75:typroduction,1,27
+complete_vehicles,1985,North America,64690,value,TY75:typroduction,1,28
+complete_vehicles,1985,Latin America,18645,value,TY75:typroduction,1,28
+complete_vehicles,1985,Europe,4510,value,TY75:typroduction,1,28
+complete_vehicles,1985,Africa,81420,value,TY75:typroduction,1,28
+complete_vehicles,1985,Asia,74195,value,TY75:typroduction,1,28
+complete_vehicles,1985,China,,dash,TY75:typroduction,1,28
+complete_vehicles,1985,Oceania,64665,value,TY75:typroduction,1,28
+complete_vehicles,1986,North America,205854,value,TY75:typroduction,1,29
+complete_vehicles,1986,Latin America,27726,value,TY75:typroduction,1,29
+complete_vehicles,1986,Europe,7675,value,TY75:typroduction,1,29
+complete_vehicles,1986,Africa,79692,value,TY75:typroduction,1,29
+complete_vehicles,1986,Asia,61840,value,TY75:typroduction,1,29
+complete_vehicles,1986,China,,dash,TY75:typroduction,1,29
+complete_vehicles,1986,Oceania,65446,value,TY75:typroduction,1,29
+complete_vehicles,1987,North America,187373,value,TY75:typroduction,1,30
+complete_vehicles,1987,Latin America,25154,value,TY75:typroduction,1,30
+complete_vehicles,1987,Europe,12702,value,TY75:typroduction,1,30
+complete_vehicles,1987,Africa,89169,value,TY75:typroduction,1,30
+complete_vehicles,1987,Asia,74094,value,TY75:typroduction,1,30
+complete_vehicles,1987,China,,dash,TY75:typroduction,1,30
+complete_vehicles,1987,Oceania,55867,value,TY75:typroduction,1,30
+complete_vehicles,1988,North America,147132,value,TY75:typroduction,1,31
+complete_vehicles,1988,Latin America,25955,value,TY75:typroduction,1,31
+complete_vehicles,1988,Europe,13592,value,TY75:typroduction,1,31
+complete_vehicles,1988,Africa,94687,value,TY75:typroduction,1,31
+complete_vehicles,1988,Asia,94383,value,TY75:typroduction,1,31
+complete_vehicles,1988,China,,dash,TY75:typroduction,1,31
+complete_vehicles,1988,Oceania,67006,value,TY75:typroduction,1,31
+complete_vehicles,1989,North America,364342,value,TY75:typroduction,1,32
+complete_vehicles,1989,Latin America,14222,value,TY75:typroduction,1,32
+complete_vehicles,1989,Europe,18747,value,TY75:typroduction,1,32
+complete_vehicles,1989,Africa,96556,value,TY75:typroduction,1,32
+complete_vehicles,1989,Asia,137826,value,TY75:typroduction,1,32
+complete_vehicles,1989,China,,dash,TY75:typroduction,1,32
+complete_vehicles,1989,Oceania,81953,value,TY75:typroduction,1,32
+complete_vehicles,1990,North America,484274,value,TY75:typroduction,1,33
+complete_vehicles,1990,Latin America,17317,value,TY75:typroduction,1,33
+complete_vehicles,1990,Europe,20470,value,TY75:typroduction,1,33
+complete_vehicles,1990,Africa,94138,value,TY75:typroduction,1,33
+complete_vehicles,1990,Asia,224619,value,TY75:typroduction,1,33
+complete_vehicles,1990,China,,dash,TY75:typroduction,1,33
+complete_vehicles,1990,Oceania,86357,value,TY75:typroduction,1,33
+complete_vehicles,1991,North America,464232,value,TY75:typroduction,1,34
+complete_vehicles,1991,Latin America,25301,value,TY75:typroduction,1,34
+complete_vehicles,1991,Europe,23847,value,TY75:typroduction,1,34
+complete_vehicles,1991,Africa,91885,value,TY75:typroduction,1,34
+complete_vehicles,1991,Asia,234018,value,TY75:typroduction,1,34
+complete_vehicles,1991,China,29,value,TY75:typroduction,1,34
+complete_vehicles,1991,Oceania,69754,value,TY75:typroduction,1,34
+complete_vehicles,1992,North America,565275,value,TY75:typroduction,1,35
+complete_vehicles,1992,Latin America,26712,value,TY75:typroduction,1,35
+complete_vehicles,1992,Europe,25380,value,TY75:typroduction,1,35
+complete_vehicles,1992,Africa,74612,value,TY75:typroduction,1,35
+complete_vehicles,1992,Asia,218267,value,TY75:typroduction,1,35
+complete_vehicles,1992,China,1632,value,TY75:typroduction,1,35
+complete_vehicles,1992,Oceania,69393,value,TY75:typroduction,1,35
+complete_vehicles,1993,North America,636315,value,TY75:typroduction,1,36
+complete_vehicles,1993,Latin America,29291,value,TY75:typroduction,1,36
+complete_vehicles,1993,Europe,57119,value,TY75:typroduction,1,36
+complete_vehicles,1993,Africa,87923,value,TY75:typroduction,1,36
+complete_vehicles,1993,Asia,262822,value,TY75:typroduction,1,36
+complete_vehicles,1993,China,3907,value,TY75:typroduction,1,36
+complete_vehicles,1993,Oceania,80801,value,TY75:typroduction,1,36
+complete_vehicles,1994,North America,735234,value,TY75:typroduction,1,37
+complete_vehicles,1994,Latin America,23513,value,TY75:typroduction,1,37
+complete_vehicles,1994,Europe,103436,value,TY75:typroduction,1,37
+complete_vehicles,1994,Africa,82403,value,TY75:typroduction,1,37
+complete_vehicles,1994,Asia,313015,value,TY75:typroduction,1,37
+complete_vehicles,1994,China,3621,value,TY75:typroduction,1,37
+complete_vehicles,1994,Oceania,92464,value,TY75:typroduction,1,37
+complete_vehicles,1995,North America,824228,value,TY75:typroduction,1,38
+complete_vehicles,1995,Latin America,27897,value,TY75:typroduction,1,38
+complete_vehicles,1995,Europe,123867,value,TY75:typroduction,1,38
+complete_vehicles,1995,Africa,96230,value,TY75:typroduction,1,38
+complete_vehicles,1995,Asia,373543,value,TY75:typroduction,1,38
+complete_vehicles,1995,China,3733,value,TY75:typroduction,1,38
+complete_vehicles,1995,Oceania,73155,value,TY75:typroduction,1,38
+complete_vehicles,1996,North America,848466,value,TY75:typroduction,1,39
+complete_vehicles,1996,Latin America,23198,value,TY75:typroduction,1,39
+complete_vehicles,1996,Europe,156073,value,TY75:typroduction,1,39
+complete_vehicles,1996,Africa,93665,value,TY75:typroduction,1,39
+complete_vehicles,1996,Asia,379880,value,TY75:typroduction,1,39
+complete_vehicles,1996,China,5101,value,TY75:typroduction,1,39
+complete_vehicles,1996,Oceania,80034,value,TY75:typroduction,1,39
+complete_vehicles,1997,North America,899019,value,TY75:typroduction,1,40
+complete_vehicles,1997,Latin America,42224,value,TY75:typroduction,1,40
+complete_vehicles,1997,Europe,135477,value,TY75:typroduction,1,40
+complete_vehicles,1997,Africa,99133,value,TY75:typroduction,1,40
+complete_vehicles,1997,Asia,332441,value,TY75:typroduction,1,40
+complete_vehicles,1997,China,17012,value,TY75:typroduction,1,40
+complete_vehicles,1997,Oceania,85268,value,TY75:typroduction,1,40
+complete_vehicles,1998,North America,1008120,value,TY75:typroduction,1,41
+complete_vehicles,1998,Latin America,49489,value,TY75:typroduction,1,41
+complete_vehicles,1998,Europe,193097,value,TY75:typroduction,1,41
+complete_vehicles,1998,Africa,79446,value,TY75:typroduction,1,41
+complete_vehicles,1998,Asia,152369,value,TY75:typroduction,1,41
+complete_vehicles,1998,China,27239,value,TY75:typroduction,1,41
+complete_vehicles,1998,Oceania,104399,value,TY75:typroduction,1,41
+complete_vehicles,1999,North America,1111848,value,TY75:typroduction,1,42
+complete_vehicles,1999,Latin America,39099,value,TY75:typroduction,1,42
+complete_vehicles,1999,Europe,193615,value,TY75:typroduction,1,42
+complete_vehicles,1999,Africa,71059,value,TY75:typroduction,1,42
+complete_vehicles,1999,Asia,232195,value,TY75:typroduction,1,42
+complete_vehicles,1999,China,38305,value,TY75:typroduction,1,42
+complete_vehicles,1999,Oceania,91005,value,TY75:typroduction,1,42
+complete_vehicles,2000,North America,1153984,value,TY75:typroduction,1,43
+complete_vehicles,2000,Latin America,55492,value,TY75:typroduction,1,43
+complete_vehicles,2000,Europe,190613,value,TY75:typroduction,1,43
+complete_vehicles,2000,Africa,80055,value,TY75:typroduction,1,43
+complete_vehicles,2000,Asia,329991,value,TY75:typroduction,1,43
+complete_vehicles,2000,China,54017,value,TY75:typroduction,1,43
+complete_vehicles,2000,Oceania,92422,value,TY75:typroduction,1,43
+complete_vehicles,2001,North America,1134512,value,TY75:typroduction,1,44
+complete_vehicles,2001,Latin America,55972,value,TY75:typroduction,1,44
+complete_vehicles,2001,Europe,221995,value,TY75:typroduction,1,44
+complete_vehicles,2001,Africa,79832,value,TY75:typroduction,1,44
+complete_vehicles,2001,Asia,319864,value,TY75:typroduction,1,44
+complete_vehicles,2001,China,2178,value,TY75:typroduction,1,44
+complete_vehicles,2001,Oceania,94589,value,TY75:typroduction,1,44
+complete_vehicles,2002,North America,1264851,value,TY75:typroduction,1,45
+complete_vehicles,2002,Latin America,44976,value,TY75:typroduction,1,45
+complete_vehicles,2002,Europe,387048,value,TY75:typroduction,1,45
+complete_vehicles,2002,Africa,82222,value,TY75:typroduction,1,45
+complete_vehicles,2002,Asia,407448,value,TY75:typroduction,1,45
+complete_vehicles,2002,China,4987,value,TY75:typroduction,1,45
+complete_vehicles,2002,Oceania,86558,value,TY75:typroduction,1,45
+complete_vehicles,2003,North America,1352586,value,TY75:typroduction,1,46
+complete_vehicles,2003,Latin America,65648,value,TY75:typroduction,1,46
+complete_vehicles,2003,Europe,468359,value,TY75:typroduction,1,46
+complete_vehicles,2003,Africa,96291,value,TY75:typroduction,1,46
+complete_vehicles,2003,Asia,536621,value,TY75:typroduction,1,46
+complete_vehicles,2003,China,53427,value,TY75:typroduction,1,46
+complete_vehicles,2003,Oceania,113621,value,TY75:typroduction,1,46
+complete_vehicles,2004,North America,1513387,value,TY75:typroduction,1,47
+complete_vehicles,2004,Latin America,94975,value,TY75:typroduction,1,47
+complete_vehicles,2004,Europe,585432,value,TY75:typroduction,1,47
+complete_vehicles,2004,Africa,112855,value,TY75:typroduction,1,47
+complete_vehicles,2004,Asia,627506,value,TY75:typroduction,1,47
+complete_vehicles,2004,China,95113,value,TY75:typroduction,1,47
+complete_vehicles,2004,Oceania,109864,value,TY75:typroduction,1,47
+complete_vehicles,2005,North America,1621153,value,TY75:typroduction,1,48
+complete_vehicles,2005,Latin America,133050,value,TY75:typroduction,1,48
+complete_vehicles,2005,Europe,711233,value,TY75:typroduction,1,48
+complete_vehicles,2005,Africa,125510,value,TY75:typroduction,1,48
+complete_vehicles,2005,Asia,827774,value,TY75:typroduction,1,48
+complete_vehicles,2005,China,144449,value,TY75:typroduction,1,48
+complete_vehicles,2005,Oceania,109202,value,TY75:typroduction,1,48
+complete_vehicles,2006,North America,1612199,value,TY75:typroduction,1,49
+complete_vehicles,2006,Latin America,154660,value,TY75:typroduction,1,49
+complete_vehicles,2006,Europe,1005422,value,TY75:typroduction,1,49
+complete_vehicles,2006,Africa,147406,value,TY75:typroduction,1,49
+complete_vehicles,2006,Asia,787762,value,TY75:typroduction,1,49
+complete_vehicles,2006,China,285895,value,TY75:typroduction,1,49
+complete_vehicles,2006,Oceania,111605,value,TY75:typroduction,1,49
+complete_vehicles,2007,North America,1720409,value,TY75:typroduction,1,50
+complete_vehicles,2007,Latin America,161424,value,TY75:typroduction,1,50
+complete_vehicles,2007,Europe,1014223,value,TY75:typroduction,1,50
+complete_vehicles,2007,Africa,149554,value,TY75:typroduction,1,50
+complete_vehicles,2007,Asia,845908,value,TY75:typroduction,1,50
+complete_vehicles,2007,China,460814,value,TY75:typroduction,1,50
+complete_vehicles,2007,Oceania,148936,value,TY75:typroduction,1,50
+complete_vehicles,2008,North America,1525704,value,TY75:typroduction,1,51
+complete_vehicles,2008,Latin America,151902,value,TY75:typroduction,1,51
+complete_vehicles,2008,Europe,916709,value,TY75:typroduction,1,51
+complete_vehicles,2008,Africa,181805,value,TY75:typroduction,1,51
+complete_vehicles,2008,Asia,934282,value,TY75:typroduction,1,51
+complete_vehicles,2008,China,566371,value,TY75:typroduction,1,51
+complete_vehicles,2008,Oceania,141447,value,TY75:typroduction,1,51
+complete_vehicles,2009,North America,1260072,value,TY75:typroduction,1,52
+complete_vehicles,2009,Latin America,138968,value,TY75:typroduction,1,52
+complete_vehicles,2009,Europe,749845,value,TY75:typroduction,1,52
+complete_vehicles,2009,Africa,104410,value,TY75:typroduction,1,52
+complete_vehicles,2009,Asia,786116,value,TY75:typroduction,1,52
+complete_vehicles,2009,China,612910,value,TY75:typroduction,1,52
+complete_vehicles,2009,Oceania,96836,value,TY75:typroduction,1,52
+complete_vehicles,2010,North America,1404257,value,TY75:typroduction,1,53
+complete_vehicles,2010,Latin America,205412,value,TY75:typroduction,1,53
+complete_vehicles,2010,Europe,695394,value,TY75:typroduction,1,53
+complete_vehicles,2010,Africa,127075,value,TY75:typroduction,1,53
+complete_vehicles,2010,Asia,1112228,value,TY75:typroduction,1,53
+complete_vehicles,2010,China,778023,value,TY75:typroduction,1,53
+complete_vehicles,2010,Oceania,119442,value,TY75:typroduction,1,53
+complete_vehicles,2011,North America,1206029,value,TY75:typroduction,1,54
+complete_vehicles,2011,Latin America,196085,value,TY75:typroduction,1,54
+complete_vehicles,2011,Europe,656402,value,TY75:typroduction,1,54
+complete_vehicles,2011,Africa,154806,value,TY75:typroduction,1,54
+complete_vehicles,2011,Asia,749656,value,TY75:typroduction,1,54
+complete_vehicles,2011,China,809217,value,TY75:typroduction,1,54
+complete_vehicles,2011,Oceania,93617,value,TY75:typroduction,1,54
+engines,1978,North America,,dash,TY75:tyg_engine,1,2
+engines,1978,Latin America,,dash,TY75:tyg_engine,1,2
+engines,1978,Europe,,dash,TY75:tyg_engine,1,2
+engines,1978,Africa,,dash,TY75:tyg_engine,1,2
+engines,1978,Asia,,dash,TY75:tyg_engine,1,2
+engines,1978,China,,dash,TY75:tyg_engine,1,2
+engines,1978,Oceania,,dash,TY75:tyg_engine,1,2
+engines,1979,North America,,dash,TY75:tyg_engine,1,3
+engines,1979,Latin America,,dash,TY75:tyg_engine,1,3
+engines,1979,Europe,,dash,TY75:tyg_engine,1,3
+engines,1979,Africa,,dash,TY75:tyg_engine,1,3
+engines,1979,Asia,,dash,TY75:tyg_engine,1,3
+engines,1979,China,,dash,TY75:tyg_engine,1,3
+engines,1979,Oceania,,dash,TY75:tyg_engine,1,3
+engines,1980,North America,,dash,TY75:tyg_engine,1,4
+engines,1980,Latin America,,dash,TY75:tyg_engine,1,4
+engines,1980,Europe,,dash,TY75:tyg_engine,1,4
+engines,1980,Africa,,dash,TY75:tyg_engine,1,4
+engines,1980,Asia,,dash,TY75:tyg_engine,1,4
+engines,1980,China,,dash,TY75:tyg_engine,1,4
+engines,1980,Oceania,,dash,TY75:tyg_engine,1,4
+engines,1981,North America,,dash,TY75:tyg_engine,1,5
+engines,1981,Latin America,,dash,TY75:tyg_engine,1,5
+engines,1981,Europe,,dash,TY75:tyg_engine,1,5
+engines,1981,Africa,,dash,TY75:tyg_engine,1,5
+engines,1981,Asia,,dash,TY75:tyg_engine,1,5
+engines,1981,China,,dash,TY75:tyg_engine,1,5
+engines,1981,Oceania,,dash,TY75:tyg_engine,1,5
+engines,1982,North America,,dash,TY75:tyg_engine,1,6
+engines,1982,Latin America,,dash,TY75:tyg_engine,1,6
+engines,1982,Europe,,dash,TY75:tyg_engine,1,6
+engines,1982,Africa,,dash,TY75:tyg_engine,1,6
+engines,1982,Asia,,dash,TY75:tyg_engine,1,6
+engines,1982,China,,dash,TY75:tyg_engine,1,6
+engines,1982,Oceania,,dash,TY75:tyg_engine,1,6
+engines,1983,North America,,dash,TY75:tyg_engine,1,7
+engines,1983,Latin America,,dash,TY75:tyg_engine,1,7
+engines,1983,Europe,,dash,TY75:tyg_engine,1,7
+engines,1983,Africa,,dash,TY75:tyg_engine,1,7
+engines,1983,Asia,,dash,TY75:tyg_engine,1,7
+engines,1983,China,,dash,TY75:tyg_engine,1,7
+engines,1983,Oceania,17000,value,TY75:tyg_engine,1,7
+engines,1984,North America,,dash,TY75:tyg_engine,1,8
+engines,1984,Latin America,,dash,TY75:tyg_engine,1,8
+engines,1984,Europe,,dash,TY75:tyg_engine,1,8
+engines,1984,Africa,,dash,TY75:tyg_engine,1,8
+engines,1984,Asia,,dash,TY75:tyg_engine,1,8
+engines,1984,China,,dash,TY75:tyg_engine,1,8
+engines,1984,Oceania,21000,value,TY75:tyg_engine,1,8
+engines,1985,North America,,dash,TY75:tyg_engine,1,9
+engines,1985,Latin America,,dash,TY75:tyg_engine,1,9
+engines,1985,Europe,,dash,TY75:tyg_engine,1,9
+engines,1985,Africa,,dash,TY75:tyg_engine,1,9
+engines,1985,Asia,,dash,TY75:tyg_engine,1,9
+engines,1985,China,,dash,TY75:tyg_engine,1,9
+engines,1985,Oceania,27441,value,TY75:tyg_engine,1,9
+engines,1986,North America,,dash,TY75:tyg_engine,1,10
+engines,1986,Latin America,,dash,TY75:tyg_engine,1,10
+engines,1986,Europe,,dash,TY75:tyg_engine,1,10
+engines,1986,Africa,,dash,TY75:tyg_engine,1,10
+engines,1986,Asia,,dash,TY75:tyg_engine,1,10
+engines,1986,China,,dash,TY75:tyg_engine,1,10
+engines,1986,Oceania,29215,value,TY75:tyg_engine,1,10
+engines,1987,North America,,dash,TY75:tyg_engine,1,11
+engines,1987,Latin America,,dash,TY75:tyg_engine,1,11
+engines,1987,Europe,,dash,TY75:tyg_engine,1,11
+engines,1987,Africa,,dash,TY75:tyg_engine,1,11
+engines,1987,Asia,33860,value,TY75:tyg_engine,1,11
+engines,1987,China,,dash,TY75:tyg_engine,1,11
+engines,1987,Oceania,42890,value,TY75:tyg_engine,1,11
+engines,1988,North America,,dash,TY75:tyg_engine,1,12
+engines,1988,Latin America,,dash,TY75:tyg_engine,1,12
+engines,1988,Europe,,dash,TY75:tyg_engine,1,12
+engines,1988,Africa,,dash,TY75:tyg_engine,1,12
+engines,1988,Asia,40551,value,TY75:tyg_engine,1,12
+engines,1988,China,,dash,TY75:tyg_engine,1,12
+engines,1988,Oceania,52512,value,TY75:tyg_engine,1,12
+engines,1989,North America,181,value,TY75:tyg_engine,1,13
+engines,1989,Latin America,,dash,TY75:tyg_engine,1,13
+engines,1989,Europe,,dash,TY75:tyg_engine,1,13
+engines,1989,Africa,,dash,TY75:tyg_engine,1,13
+engines,1989,Asia,73934,value,TY75:tyg_engine,1,13
+engines,1989,China,,dash,TY75:tyg_engine,1,13
+engines,1989,Oceania,64714,value,TY75:tyg_engine,1,13
+engines,1990,North America,129800,value,TY75:tyg_engine,1,14
+engines,1990,Latin America,,dash,TY75:tyg_engine,1,14
+engines,1990,Europe,,dash,TY75:tyg_engine,1,14
+engines,1990,Africa,,dash,TY75:tyg_engine,1,14
+engines,1990,Asia,133459,value,TY75:tyg_engine,1,14
+engines,1990,China,,dash,TY75:tyg_engine,1,14
+engines,1990,Oceania,69897,value,TY75:tyg_engine,1,14
+engines,1991,North America,153928,value,TY75:tyg_engine,1,15
+engines,1991,Latin America,,dash,TY75:tyg_engine,1,15
+engines,1991,Europe,,dash,TY75:tyg_engine,1,15
+engines,1991,Africa,,dash,TY75:tyg_engine,1,15
+engines,1991,Asia,130578,value,TY75:tyg_engine,1,15
+engines,1991,China,,dash,TY75:tyg_engine,1,15
+engines,1991,Oceania,58417,value,TY75:tyg_engine,1,15
+engines,1992,North America,200351,value,TY75:tyg_engine,1,16
+engines,1992,Latin America,,dash,TY75:tyg_engine,1,16
+engines,1992,Europe,,dash,TY75:tyg_engine,1,16
+engines,1992,Africa,61008,value,TY75:tyg_engine,1,16
+engines,1992,Asia,108851,value,TY75:tyg_engine,1,16
+engines,1992,China,,dash,TY75:tyg_engine,1,16
+engines,1992,Oceania,54912,value,TY75:tyg_engine,1,16
+engines,1993,North America,206529,value,TY75:tyg_engine,1,17
+engines,1993,Latin America,,dash,TY75:tyg_engine,1,17
+engines,1993,Europe,28269,value,TY75:tyg_engine,1,17
+engines,1993,Africa,68360,value,TY75:tyg_engine,1,17
+engines,1993,Asia,129698,value,TY75:tyg_engine,1,17
+engines,1993,China,,dash,TY75:tyg_engine,1,17
+engines,1993,Oceania,59274,value,TY75:tyg_engine,1,17
+engines,1994,North America,233352,value,TY75:tyg_engine,1,18
+engines,1994,Latin America,,dash,TY75:tyg_engine,1,18
+engines,1994,Europe,73383,value,TY75:tyg_engine,1,18
+engines,1994,Africa,63411,value,TY75:tyg_engine,1,18
+engines,1994,Asia,170335,value,TY75:tyg_engine,1,18
+engines,1994,China,,dash,TY75:tyg_engine,1,18
+engines,1994,Oceania,73030,value,TY75:tyg_engine,1,18
+engines,1995,North America,353350,value,TY75:tyg_engine,1,19
+engines,1995,Latin America,,dash,TY75:tyg_engine,1,19
+engines,1995,Europe,85081,value,TY75:tyg_engine,1,19
+engines,1995,Africa,69245,value,TY75:tyg_engine,1,19
+engines,1995,Asia,201129,value,TY75:tyg_engine,1,19
+engines,1995,China,,dash,TY75:tyg_engine,1,19
+engines,1995,Oceania,61894,value,TY75:tyg_engine,1,19
+engines,1996,North America,462457,value,TY75:tyg_engine,1,20
+engines,1996,Latin America,,dash,TY75:tyg_engine,1,20
+engines,1996,Europe,102736,value,TY75:tyg_engine,1,20
+engines,1996,Africa,63420,value,TY75:tyg_engine,1,20
+engines,1996,Asia,247197,value,TY75:tyg_engine,1,20
+engines,1996,China,,dash,TY75:tyg_engine,1,20
+engines,1996,Oceania,67313,value,TY75:tyg_engine,1,20
+engines,1997,North America,540227,value,TY75:tyg_engine,1,21
+engines,1997,Latin America,,dash,TY75:tyg_engine,1,21
+engines,1997,Europe,91746,value,TY75:tyg_engine,1,21
+engines,1997,Africa,89435,value,TY75:tyg_engine,1,21
+engines,1997,Asia,271919,value,TY75:tyg_engine,1,21
+engines,1997,China,,dash,TY75:tyg_engine,1,21
+engines,1997,Oceania,78882,value,TY75:tyg_engine,1,21
+engines,1998,North America,684307,value,TY75:tyg_engine,1,22
+engines,1998,Latin America,32034,value,TY75:tyg_engine,1,22
+engines,1998,Europe,107816,value,TY75:tyg_engine,1,22
+engines,1998,Africa,57657,value,TY75:tyg_engine,1,22
+engines,1998,Asia,157957,value,TY75:tyg_engine,1,22
+engines,1998,China,,dash,TY75:tyg_engine,1,22
+engines,1998,Oceania,54158,value,TY75:tyg_engine,1,22
+engines,1999,North America,842779,value,TY75:tyg_engine,1,23
+engines,1999,Latin America,22560,value,TY75:tyg_engine,1,23
+engines,1999,Europe,104112,value,TY75:tyg_engine,1,23
+engines,1999,Africa,47137,value,TY75:tyg_engine,1,23
+engines,1999,Asia,245303,value,TY75:tyg_engine,1,23
+engines,1999,China,17392,value,TY75:tyg_engine,1,23
+engines,1999,Oceania,63652,value,TY75:tyg_engine,1,23
+engines,2000,North America,919537,value,TY75:tyg_engine,1,24
+engines,2000,Latin America,28951,value,TY75:tyg_engine,1,24
+engines,2000,Europe,132600,value,TY75:tyg_engine,1,24
+engines,2000,Africa,50294,value,TY75:tyg_engine,1,24
+engines,2000,Asia,335217,value,TY75:tyg_engine,1,24
+engines,2000,China,20054,value,TY75:tyg_engine,1,24
+engines,2000,Oceania,64494,value,TY75:tyg_engine,1,24
+engines,2001,North America,833462,value,TY75:tyg_engine,1,25
+engines,2001,Latin America,29665,value,TY75:tyg_engine,1,25
+engines,2001,Europe,173147,value,TY75:tyg_engine,1,25
+engines,2001,Africa,50004,value,TY75:tyg_engine,1,25
+engines,2001,Asia,322554,value,TY75:tyg_engine,1,25
+engines,2001,China,34267,value,TY75:tyg_engine,1,25
+engines,2001,Oceania,74535,value,TY75:tyg_engine,1,25
+engines,2002,North America,1039653,value,TY75:tyg_engine,1,26
+engines,2002,Latin America,29511,value,TY75:tyg_engine,1,26
+engines,2002,Europe,292637,value,TY75:tyg_engine,1,26
+engines,2002,Africa,65845,value,TY75:tyg_engine,1,26
+engines,2002,Asia,208089,value,TY75:tyg_engine,1,26
+engines,2002,China,40608,value,TY75:tyg_engine,1,26
+engines,2002,Oceania,63518,value,TY75:tyg_engine,1,26
+engines,2003,North America,1119864,value,TY75:tyg_engine,1,27
+engines,2003,Latin America,52328,value,TY75:tyg_engine,1,27
+engines,2003,Europe,364619,value,TY75:tyg_engine,1,27
+engines,2003,Africa,95156,value,TY75:tyg_engine,1,27
+engines,2003,Asia,288013,value,TY75:tyg_engine,1,27
+engines,2003,China,83104,value,TY75:tyg_engine,1,27
+engines,2003,Oceania,86673,value,TY75:tyg_engine,1,27
+engines,2004,North America,1274648,value,TY75:tyg_engine,1,28
+engines,2004,Latin America,73481,value,TY75:tyg_engine,1,28
+engines,2004,Europe,494635,value,TY75:tyg_engine,1,28
+engines,2004,Africa,72941,value,TY75:tyg_engine,1,28
+engines,2004,Asia,342880,value,TY75:tyg_engine,1,28
+engines,2004,China,153527,value,TY75:tyg_engine,1,28
+engines,2004,Oceania,84257,value,TY75:tyg_engine,1,28
+engines,2005,North America,1403606,value,TY75:tyg_engine,1,29
+engines,2005,Latin America,107587,value,TY75:tyg_engine,1,29
+engines,2005,Europe,590833,value,TY75:tyg_engine,1,29
+engines,2005,Africa,96077,value,TY75:tyg_engine,1,29
+engines,2005,Asia,604530,value,TY75:tyg_engine,1,29
+engines,2005,China,183083,value,TY75:tyg_engine,1,29
+engines,2005,Oceania,86376,value,TY75:tyg_engine,1,29
+engines,2006,North America,1422814,value,TY75:tyg_engine,1,30
+engines,2006,Latin America,130993,value,TY75:tyg_engine,1,30
+engines,2006,Europe,864917,value,TY75:tyg_engine,1,30
+engines,2006,Africa,91328,value,TY75:tyg_engine,1,30
+engines,2006,Asia,470835,value,TY75:tyg_engine,1,30
+engines,2006,China,432778,value,TY75:tyg_engine,1,30
+engines,2006,Oceania,98029,value,TY75:tyg_engine,1,30
+engines,2007,North America,1572219,value,TY75:tyg_engine,1,31
+engines,2007,Latin America,132187,value,TY75:tyg_engine,1,31
+engines,2007,Europe,873037,value,TY75:tyg_engine,1,31
+engines,2007,Africa,27766,value,TY75:tyg_engine,1,31
+engines,2007,Asia,468923,value,TY75:tyg_engine,1,31
+engines,2007,China,686309,value,TY75:tyg_engine,1,31
+engines,2007,Oceania,112415,value,TY75:tyg_engine,1,31
+engines,2008,North America,1292438,value,TY75:tyg_engine,1,32
+engines,2008,Latin America,138672,value,TY75:tyg_engine,1,32
+engines,2008,Europe,808405,value,TY75:tyg_engine,1,32
+engines,2008,Africa,,blank,TY75:tyg_engine,1,32
+engines,2008,Asia,417805,value,TY75:tyg_engine,1,32
+engines,2008,China,718760,value,TY75:tyg_engine,1,32
+engines,2008,Oceania,115128,value,TY75:tyg_engine,1,32
+engines,2009,North America,1019607,value,TY75:tyg_engine,1,33
+engines,2009,Latin America,132951,value,TY75:tyg_engine,1,33
+engines,2009,Europe,525680,value,TY75:tyg_engine,1,33
+engines,2009,Africa,,blank,TY75:tyg_engine,1,33
+engines,2009,Asia,649395,value,TY75:tyg_engine,1,33
+engines,2009,China,737820,value,TY75:tyg_engine,1,33
+engines,2009,Oceania,75940,value,TY75:tyg_engine,1,33
+engines,2010,North America,1250193,value,TY75:tyg_engine,1,34
+engines,2010,Latin America,,dash,TY75:tyg_engine,1,34
+engines,2010,Europe,1222846,value,TY75:tyg_engine,1,34
+engines,2010,Africa,,dash,TY75:tyg_engine,1,34
+engines,2010,Asia,104987,value,TY75:tyg_engine,1,34
+engines,2010,China,840135,value,TY75:tyg_engine,1,34
+engines,2010,Oceania,88894,value,TY75:tyg_engine,1,34
+engines,2011,North America,1141615,value,TY75:tyg_engine,1,35
+engines,2011,Latin America,,dash,TY75:tyg_engine,1,35
+engines,2011,Europe,607580,value,TY75:tyg_engine,1,35
+engines,2011,Africa,,dash,TY75:tyg_engine,1,35
+engines,2011,Asia,759763,value,TY75:tyg_engine,1,35
+engines,2011,China,735329,value,TY75:tyg_engine,1,35
+engines,2011,Oceania,60648,value,TY75:tyg_engine,1,35
+transmissions,1978,North America,,dash,TY75:tyg_transmission,1,2
+transmissions,1978,Latin America,,dash,TY75:tyg_transmission,1,2
+transmissions,1978,Europe,,dash,TY75:tyg_transmission,1,2
+transmissions,1978,Asia,,dash,TY75:tyg_transmission,1,2
+transmissions,1979,North America,,dash,TY75:tyg_transmission,1,3
+transmissions,1979,Latin America,,dash,TY75:tyg_transmission,1,3
+transmissions,1979,Europe,,dash,TY75:tyg_transmission,1,3
+transmissions,1979,Asia,,dash,TY75:tyg_transmission,1,3
+transmissions,1980,North America,,dash,TY75:tyg_transmission,1,4
+transmissions,1980,Latin America,,dash,TY75:tyg_transmission,1,4
+transmissions,1980,Europe,,dash,TY75:tyg_transmission,1,4
+transmissions,1980,Asia,,dash,TY75:tyg_transmission,1,4
+transmissions,1981,North America,,dash,TY75:tyg_transmission,1,5
+transmissions,1981,Latin America,,dash,TY75:tyg_transmission,1,5
+transmissions,1981,Europe,,dash,TY75:tyg_transmission,1,5
+transmissions,1981,Asia,,dash,TY75:tyg_transmission,1,5
+transmissions,1982,North America,,dash,TY75:tyg_transmission,1,6
+transmissions,1982,Latin America,,dash,TY75:tyg_transmission,1,6
+transmissions,1982,Europe,,dash,TY75:tyg_transmission,1,6
+transmissions,1982,Asia,,dash,TY75:tyg_transmission,1,6
+transmissions,1983,North America,,dash,TY75:tyg_transmission,1,7
+transmissions,1983,Latin America,,dash,TY75:tyg_transmission,1,7
+transmissions,1983,Europe,,dash,TY75:tyg_transmission,1,7
+transmissions,1983,Asia,,dash,TY75:tyg_transmission,1,7
+transmissions,1984,North America,,dash,TY75:tyg_transmission,1,8
+transmissions,1984,Latin America,,dash,TY75:tyg_transmission,1,8
+transmissions,1984,Europe,,dash,TY75:tyg_transmission,1,8
+transmissions,1984,Asia,,dash,TY75:tyg_transmission,1,8
+transmissions,1985,North America,,dash,TY75:tyg_transmission,1,9
+transmissions,1985,Latin America,,dash,TY75:tyg_transmission,1,9
+transmissions,1985,Europe,,dash,TY75:tyg_transmission,1,9
+transmissions,1985,Asia,,dash,TY75:tyg_transmission,1,9
+transmissions,1986,North America,,dash,TY75:tyg_transmission,1,10
+transmissions,1986,Latin America,,dash,TY75:tyg_transmission,1,10
+transmissions,1986,Europe,,dash,TY75:tyg_transmission,1,10
+transmissions,1986,Asia,,dash,TY75:tyg_transmission,1,10
+transmissions,1987,North America,,dash,TY75:tyg_transmission,1,11
+transmissions,1987,Latin America,,dash,TY75:tyg_transmission,1,11
+transmissions,1987,Europe,,dash,TY75:tyg_transmission,1,11
+transmissions,1987,Asia,,dash,TY75:tyg_transmission,1,11
+transmissions,1988,North America,,dash,TY75:tyg_transmission,1,12
+transmissions,1988,Latin America,,dash,TY75:tyg_transmission,1,12
+transmissions,1988,Europe,,dash,TY75:tyg_transmission,1,12
+transmissions,1988,Asia,,dash,TY75:tyg_transmission,1,12
+transmissions,1989,North America,,dash,TY75:tyg_transmission,1,13
+transmissions,1989,Latin America,,dash,TY75:tyg_transmission,1,13
+transmissions,1989,Europe,,dash,TY75:tyg_transmission,1,13
+transmissions,1989,Asia,,dash,TY75:tyg_transmission,1,13
+transmissions,1990,North America,,dash,TY75:tyg_transmission,1,14
+transmissions,1990,Latin America,,dash,TY75:tyg_transmission,1,14
+transmissions,1990,Europe,,dash,TY75:tyg_transmission,1,14
+transmissions,1990,Asia,,dash,TY75:tyg_transmission,1,14
+transmissions,1991,North America,,dash,TY75:tyg_transmission,1,15
+transmissions,1991,Latin America,,dash,TY75:tyg_transmission,1,15
+transmissions,1991,Europe,,dash,TY75:tyg_transmission,1,15
+transmissions,1991,Asia,,dash,TY75:tyg_transmission,1,15
+transmissions,1992,North America,,dash,TY75:tyg_transmission,1,16
+transmissions,1992,Latin America,3048,value,TY75:tyg_transmission,1,16
+transmissions,1992,Europe,,dash,TY75:tyg_transmission,1,16
+transmissions,1992,Asia,2505,value,TY75:tyg_transmission,1,16
+transmissions,1993,North America,,dash,TY75:tyg_transmission,1,17
+transmissions,1993,Latin America,2642,value,TY75:tyg_transmission,1,17
+transmissions,1993,Europe,,dash,TY75:tyg_transmission,1,17
+transmissions,1993,Asia,80730,value,TY75:tyg_transmission,1,17
+transmissions,1994,North America,,dash,TY75:tyg_transmission,1,18
+transmissions,1994,Latin America,3729,value,TY75:tyg_transmission,1,18
+transmissions,1994,Europe,,dash,TY75:tyg_transmission,1,18
+transmissions,1994,Asia,166244,value,TY75:tyg_transmission,1,18
+transmissions,1995,North America,,dash,TY75:tyg_transmission,1,19
+transmissions,1995,Latin America,3825,value,TY75:tyg_transmission,1,19
+transmissions,1995,Europe,,dash,TY75:tyg_transmission,1,19
+transmissions,1995,Asia,139464,value,TY75:tyg_transmission,1,19
+transmissions,1996,North America,,dash,TY75:tyg_transmission,1,20
+transmissions,1996,Latin America,3213,value,TY75:tyg_transmission,1,20
+transmissions,1996,Europe,,dash,TY75:tyg_transmission,1,20
+transmissions,1996,Asia,139518,value,TY75:tyg_transmission,1,20
+transmissions,1997,North America,,dash,TY75:tyg_transmission,1,21
+transmissions,1997,Latin America,3806,value,TY75:tyg_transmission,1,21
+transmissions,1997,Europe,,dash,TY75:tyg_transmission,1,21
+transmissions,1997,Asia,81646,value,TY75:tyg_transmission,1,21
+transmissions,1998,North America,,dash,TY75:tyg_transmission,1,22
+transmissions,1998,Latin America,3142,value,TY75:tyg_transmission,1,22
+transmissions,1998,Europe,,dash,TY75:tyg_transmission,1,22
+transmissions,1998,Asia,78910,value,TY75:tyg_transmission,1,22
+transmissions,1999,North America,,dash,TY75:tyg_transmission,1,23
+transmissions,1999,Latin America,3603,value,TY75:tyg_transmission,1,23
+transmissions,1999,Europe,,dash,TY75:tyg_transmission,1,23
+transmissions,1999,Asia,126118,value,TY75:tyg_transmission,1,23
+transmissions,2000,North America,,dash,TY75:tyg_transmission,1,24
+transmissions,2000,Latin America,2365,value,TY75:tyg_transmission,1,24
+transmissions,2000,Europe,,dash,TY75:tyg_transmission,1,24
+transmissions,2000,Asia,108985,value,TY75:tyg_transmission,1,24
+transmissions,2001,North America,129933,value,TY75:tyg_transmission,1,25
+transmissions,2001,Latin America,,dash,TY75:tyg_transmission,1,25
+transmissions,2001,Europe,,dash,TY75:tyg_transmission,1,25
+transmissions,2001,Asia,101306,value,TY75:tyg_transmission,1,25
+transmissions,2002,North America,357286,value,TY75:tyg_transmission,1,26
+transmissions,2002,Latin America,,dash,TY75:tyg_transmission,1,26
+transmissions,2002,Europe,24817,value,TY75:tyg_transmission,1,26
+transmissions,2002,Asia,121347,value,TY75:tyg_transmission,1,26
+transmissions,2003,North America,382510,value,TY75:tyg_transmission,1,27
+transmissions,2003,Latin America,,dash,TY75:tyg_transmission,1,27
+transmissions,2003,Europe,117388,value,TY75:tyg_transmission,1,27
+transmissions,2003,Asia,221616,value,TY75:tyg_transmission,1,27
+transmissions,2004,North America,389807,value,TY75:tyg_transmission,1,28
+transmissions,2004,Latin America,,dash,TY75:tyg_transmission,1,28
+transmissions,2004,Europe,195090,value,TY75:tyg_transmission,1,28
+transmissions,2004,Asia,232799,value,TY75:tyg_transmission,1,28
+transmissions,2005,North America,394460,value,TY75:tyg_transmission,1,29
+transmissions,2005,Latin America,,dash,TY75:tyg_transmission,1,29
+transmissions,2005,Europe,339485,value,TY75:tyg_transmission,1,29
+transmissions,2005,Asia,449897,value,TY75:tyg_transmission,1,29
+transmissions,2006,North America,390233,value,TY75:tyg_transmission,1,30
+transmissions,2006,Latin America,,dash,TY75:tyg_transmission,1,30
+transmissions,2006,Europe,561003,value,TY75:tyg_transmission,1,30
+transmissions,2006,Asia,346300,value,TY75:tyg_transmission,1,30
+transmissions,2007,North America,380391,value,TY75:tyg_transmission,1,31
+transmissions,2007,Latin America,,dash,TY75:tyg_transmission,1,31
+transmissions,2007,Europe,583852,value,TY75:tyg_transmission,1,31
+transmissions,2007,Asia,367237,value,TY75:tyg_transmission,1,31
+transmissions,2008,North America,414677,value,TY75:tyg_transmission,1,32
+transmissions,2008,Latin America,,dash,TY75:tyg_transmission,1,32
+transmissions,2008,Europe,581770,value,TY75:tyg_transmission,1,32
+transmissions,2008,Asia,408523,value,TY75:tyg_transmission,1,32
+transmissions,2009,North America,241580,value,TY75:tyg_transmission,1,33
+transmissions,2009,Latin America,,dash,TY75:tyg_transmission,1,33
+transmissions,2009,Europe,531977,value,TY75:tyg_transmission,1,33
+transmissions,2009,Asia,338095,value,TY75:tyg_transmission,1,33
+transmissions,2010,North America,285346,value,TY75:tyg_transmission,1,34
+transmissions,2010,Latin America,,dash,TY75:tyg_transmission,1,34
+transmissions,2010,Europe,530317,value,TY75:tyg_transmission,1,34
+transmissions,2010,Asia,492926,value,TY75:tyg_transmission,1,34
+transmissions,2011,North America,259077,value,TY75:tyg_transmission,1,35
+transmissions,2011,Latin America,,dash,TY75:tyg_transmission,1,35
+transmissions,2011,Europe,507115,value,TY75:tyg_transmission,1,35
+transmissions,2011,Asia,478610,value,TY75:tyg_transmission,1,35

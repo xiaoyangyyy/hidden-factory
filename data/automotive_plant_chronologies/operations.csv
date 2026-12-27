@@ -1,0 +1,41 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+TY75:O:AVA,TY75:L:AVA,TY75,AVA,TY75:C:AVA,Associated Vehicle Assemblers Ltd. (AVA),103,Automotive manufacturing,1977-08,1977-08,manufacturing_affiliate_reporting_unit
+TY75:O:Altona,TY75:L:Altona,TY75,Altona,TY75:C:TMCA,Altona Plant,103,Automotive manufacturing,1994-07,1994-07,named_plant_in_affiliate_chronology
+TY75:O:Bicutan,TY75:L:Bicutan,TY75,Bicutan,TY75:C:TMP,Bicutan Plant,103,Automotive manufacturing,2004-12,2004-12,named_plant_in_affiliate_chronology
+TY75:O:Burnaston,TY75:L:Burnaston,TY75,Burnaston,TY75:C:TMUK,Burnaston Plant,103,Automotive manufacturing,1992-12,1992-12,named_plant_in_affiliate_chronology
+TY75:O:CAPTIN,TY75:L:CAPTIN,TY75,CAPTIN,TY75:C:CAPTIN,Canadian Autoparts Toyota Inc. (CAPTIN),103,Automotive manufacturing,1985-02,2007-06,manufacturing_affiliate_reporting_unit
+TY75:O:Chengdu0,TY75:L:Chengdu0,TY75,Chengdu0,TY75:C:SFTM,Chengdu plant before the 2010 move,103,Automotive manufacturing,1999-12,2010-03,named_plant_in_affiliate_chronology
+TY75:O:Chengdu1,TY75:L:Chengdu1,TY75,Chengdu1,TY75:C:SFTM,Chengdu replacement plant,103,Automotive manufacturing,2008-07-05,2010-05-19,named_plant_in_affiliate_chronology
+TY75:O:Chungli,TY75:L:Chungli,TY75,Chungli,TY75:C:Kuozui,Chungli Plant,103,Automotive manufacturing,2005-08,2005-08,named_plant_in_affiliate_chronology
+TY75:O:Dandenong,TY75:L:Dandenong,TY75,Dandenong,TY75:C:TMCA,Dandenong Plant,103,Automotive manufacturing,1989-03,1994-06,named_plant_in_affiliate_chronology
+TY75:O:Deeside,TY75:L:Deeside,TY75,Deeside,TY75:C:TMUK,Deeside Plant,103,Automotive manufacturing,1992-08,1992-08,named_plant_in_affiliate_chronology
+TY75:O:Hirose,TY75:L:Hirose,TY75,Hirose,TY75:C:TMC,Hirose Plant,103,Automotive manufacturing,1987-11,1989-01,named_production_plant
+TY75:O:Honsha,TY75:L:Honsha,TY75,Honsha,TY75:C:TMC,Honsha Plant,103,Automotive manufacturing,1935-12,2005-12,named_production_plant
+TY75:O:IMC,TY75:L:IMC,TY75,IMC,TY75:C:IMC,Indus Motor Company Ltd. (IMC),103,Automotive manufacturing,1993-03,2008-10,manufacturing_affiliate_reporting_unit
+TY75:O:Indaiatuba,TY75:L:Indaiatuba,TY75,Indaiatuba,TY75:C:TDB,Indaiatuba Plant,103,Automotive manufacturing,1998-08,1998-08,named_plant_in_affiliate_chronology
+TY75:O:Kamigo,TY75:L:Kamigo,TY75,Kamigo,TY75:C:TMC,Kamigo Plant,103,Automotive manufacturing,1964-10,2000-04,named_production_plant
+TY75:O:Karnataka2,TY75:L:Karnataka2,TY75,Karnataka2,TY75:C:TKM,Toyota Kirloskar No. 2 plant,103,Automotive manufacturing,2010-12,2010-12,named_plant_in_affiliate_chronology
+TY75:O:Kinuura,TY75:L:Kinuura,TY75,Kinuura,TY75:C:TMC,Kinuura Plant,103,Automotive manufacturing,1977-03,2003-12,named_production_plant
+TY75:O:Kuanying,TY75:L:Kuanying,TY75,Kuanying,TY75:C:Kuozui,Kuanying Plant,103,Automotive manufacturing,1995-03,2006-08,named_plant_in_affiliate_chronology
+TY75:O:Miyoshi,TY75:L:Miyoshi,TY75,Miyoshi,TY75:C:TMC,Miyoshi Plant,103,Automotive manufacturing,1967-08,2003-12,named_production_plant
+TY75:O:Motomachi,TY75:L:Motomachi,TY75,Motomachi,TY75:C:TMC,Motomachi Plant,103,Automotive manufacturing,1958-09,2005-12,named_production_plant
+TY75:O:Myochi,TY75:L:Myochi,TY75,Myochi,TY75:C:TMC,Myochi Plant,103,Automotive manufacturing,1971-07,2004-11,named_production_plant
+TY75:O:SaoBernardo,TY75:L:SaoBernardo,TY75,SaoBernardo,TY75:C:TDB,São Bernardo Plant,103,Automotive manufacturing,1959-05,1959-05,named_plant_in_affiliate_chronology
+TY75:O:Shimoyama,TY75:L:Shimoyama,TY75,Shimoyama,TY75:C:TMC,Shimoyama Plant,103,Automotive manufacturing,1973-04,1975-03,named_production_plant
+TY75:O:TFTD,TY75:L:TFTD,TY75,TFTD,TY75:C:TFTD,"Toyota FAW (Tianjin) Dies Co., Ltd. (TFTD)",103,Automotive manufacturing,2004-12,2006-06,manufacturing_affiliate_reporting_unit
+TY75:O:TMIP,TY75:L:TMIP,TY75,TMIP,TY75:C:TMIP,Toyota Motor Industries Poland Sp.zo.o. (TMIP),103,Automotive manufacturing,2003-04,2007-02,manufacturing_affiliate_reporting_unit
+TY75:O:TMMAL,TY75:L:TMMAL,TY75,TMMAL,TY75:C:TMMAL,"Toyota Motor Manufacturing, Alabama, Inc. (TMMAL)",103,Automotive manufacturing,2001-06,2009-04,manufacturing_affiliate_reporting_unit
+TY75:O:TMMBC,TY75:L:TMMBC,TY75,TMMBC,TY75:C:TMMBC,"Toyota Motor Manufacturing de Baja California, S.de R.L. de C.V. (TMMBC)",103,Automotive manufacturing,2004-09,2007-11,manufacturing_affiliate_reporting_unit
+TY75:O:TMMI,TY75:L:TMMI,TY75,TMMI,TY75:C:TMMI,"Toyota Motor Manufacturing, Indiana, Inc. (TMMI)",103,Automotive manufacturing,1999-02,2008-11,manufacturing_affiliate_reporting_unit
+TY75:O:TMMK,TY75:L:TMMK,TY75,TMMK,TY75:C:TMMK,"Toyota Motor Manufacturing, Kentucky, Inc (TMMK)",103,Automotive manufacturing,1988-05,2002-12,manufacturing_affiliate_reporting_unit
+TY75:O:TMMR,TY75:L:TMMR,TY75,TMMR,TY75:C:TMMR,"Limited Liability Company ""Toyota Motor Manufacturing Russia"" (TMMR)",103,Automotive manufacturing,2005-06,2007-12,manufacturing_affiliate_reporting_unit
+TY75:O:TMMTX,TY75:L:TMMTX,TY75,TMMTX,TY75:C:TMMTX,"Toyota Motor Manufacturing, Texas, Inc. (TMMTX)",103,Automotive manufacturing,2006-11,2010-07,manufacturing_affiliate_reporting_unit
+TY75:O:TMMWV,TY75:L:TMMWV,TY75,TMMWV,TY75:C:TMMWV,"Toyota Motor Manufacturing, West Virginia, Inc. (TMMWV)",103,Automotive manufacturing,1998-11,2007-12,manufacturing_affiliate_reporting_unit
+TY75:O:Tahara,TY75:L:Tahara,TY75,Tahara,TY75:C:TMC,Tahara Plant,103,Automotive manufacturing,1978-02,2009-03,named_production_plant
+TY75:O:Takaoka,TY75:L:Takaoka,TY75,Takaoka,TY75:C:TMC,Takaoka Plant,103,Automotive manufacturing,1966-03,2010-02,named_production_plant
+TY75:O:Teiho,TY75:L:Teiho,TY75,Teiho,TY75:C:TMC,Teiho Plant,103,Automotive manufacturing,1985-02,1986-07,named_production_plant
+TY75:O:Tennessee,TY75:L:Tennessee,TY75,Tennessee,TY75:C:BODINE,Tennessee Plant,103,Automotive manufacturing,2005-12,2005-12,named_plant_in_affiliate_chronology
+TY75:O:Troy,TY75:L:Troy,TY75,Troy,TY75:C:BODINE,Troy Plant,103,Automotive manufacturing,1993-01,1993-01,named_plant_in_affiliate_chronology
+TY75:O:Tsutsumi,TY75:L:Tsutsumi,TY75,Tsutsumi,TY75:C:TMC,Tsutsumi Plant,103,Automotive manufacturing,1969-07,2009-03,named_production_plant
+TY75:O:Woodstock,TY75:L:Woodstock,TY75,Woodstock,TY75:C:TMMC,Woodstock Plant,103,Automotive manufacturing,2008-11,2008-11,named_plant_in_affiliate_chronology
+TY75:O:Zarate,TY75:L:Zarate,TY75,Zarate,TY75:C:TASA,Zarate Plant,103,Automotive manufacturing,2011-11,2011-11,named_plant_in_affiliate_chronology

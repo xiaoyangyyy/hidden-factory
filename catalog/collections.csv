@@ -1,6 +1,7 @@
 ﻿collection,source,archives,sites,with_coordinates,country_codes,operations,with_name,observations,first_observation_year,last_observation_year,events,first_event_year,last_event_year,pages,web_observations,monthly_estimates
 aberdeen_shipbuilders,ABSV,1,28,0,1,28,28,2256,1850,1991,0,,,0,0,0
 au_npi_manufacturing,AUNP,1,2364,2364,1,3440,3440,33265,1998,2026,0,,,0,0,0
+automotive_plant_chronologies,TY75,1,40,0,16,40,40,118,1935,2011,113,1935,2011,0,0,0
 brazil_cnpj,RFB,16,670239,0,1,670239,670132,670239,2026,2026,1337933,1891,2026,0,0,0
 brewery_directory_waves,OBDB,1,17357,14610,24,17357,17357,17357,2018,2026,0,,,0,0,0
 british_columbia_breweries,SFBC,1,428,0,1,428,428,428,2025,2025,618,1858,2025,0,0,0

@@ -1,0 +1,24 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+TY75:C:AVA,TY75,AVA,Associated Vehicle Assemblers Ltd. (AVA),KE,reporting_group_in_company_history
+TY75:C:TMCA,TY75,TMCA,Toyota Motor Corporation Australia Ltd. (TMCA),AU,reporting_group_in_company_history
+TY75:C:TMP,TY75,TMP,Toyota Motor Philippines Corp. (TMP),PH,reporting_group_in_company_history
+TY75:C:TMUK,TY75,TMUK,Toyota Motor Manufacturing (UK) Ltd. (TMUK),GB,reporting_group_in_company_history
+TY75:C:CAPTIN,TY75,CAPTIN,Canadian Autoparts Toyota Inc. (CAPTIN),CA,reporting_group_in_company_history
+TY75:C:SFTM,TY75,SFTM,"Sichuan FAW Toyota Motor Co., Ltd. (SFTM)",CN,reporting_group_in_company_history
+TY75:C:Kuozui,TY75,Kuozui,"Kuozui Motors, Ltd. (Kuozui)",TW,reporting_group_in_company_history
+TY75:C:TMC,TY75,TMC,Toyota Motor Corporation,JP,reporting_group_in_company_history
+TY75:C:IMC,TY75,IMC,Indus Motor Company Ltd. (IMC),PK,reporting_group_in_company_history
+TY75:C:TDB,TY75,TDB,Toyota do Brasil Ltda. (TDB),BR,reporting_group_in_company_history
+TY75:C:TKM,TY75,TKM,Toyota Kirloskar Motor Private Ltd. (TKM),IN,reporting_group_in_company_history
+TY75:C:TFTD,TY75,TFTD,"Toyota FAW (Tianjin) Dies Co., Ltd. (TFTD)",CN,reporting_group_in_company_history
+TY75:C:TMIP,TY75,TMIP,Toyota Motor Industries Poland Sp.zo.o. (TMIP),PL,reporting_group_in_company_history
+TY75:C:TMMAL,TY75,TMMAL,"Toyota Motor Manufacturing, Alabama, Inc. (TMMAL)",US,reporting_group_in_company_history
+TY75:C:TMMBC,TY75,TMMBC,"Toyota Motor Manufacturing de Baja California, S.de R.L. de C.V. (TMMBC)",MX,reporting_group_in_company_history
+TY75:C:TMMI,TY75,TMMI,"Toyota Motor Manufacturing, Indiana, Inc. (TMMI)",US,reporting_group_in_company_history
+TY75:C:TMMK,TY75,TMMK,"Toyota Motor Manufacturing, Kentucky, Inc (TMMK)",US,reporting_group_in_company_history
+TY75:C:TMMR,TY75,TMMR,"Limited Liability Company ""Toyota Motor Manufacturing Russia"" (TMMR)",RU,reporting_group_in_company_history
+TY75:C:TMMTX,TY75,TMMTX,"Toyota Motor Manufacturing, Texas, Inc. (TMMTX)",US,reporting_group_in_company_history
+TY75:C:TMMWV,TY75,TMMWV,"Toyota Motor Manufacturing, West Virginia, Inc. (TMMWV)",US,reporting_group_in_company_history
+TY75:C:BODINE,TY75,BODINE,"Bodine Aluminum, Inc. (BODINE)",US,reporting_group_in_company_history
+TY75:C:TMMC,TY75,TMMC,Toyota Motor Manufacturing Canada Inc (TMMC),CA,reporting_group_in_company_history
+TY75:C:TASA,TY75,TASA,Toyota Argentina S.A. (TASA),AR,reporting_group_in_company_history
