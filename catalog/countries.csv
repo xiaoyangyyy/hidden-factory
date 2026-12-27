@@ -443,208 +443,221 @@ footwear_disclosures,UA,Ukraine,3
 footwear_disclosures,US,US,29
 footwear_disclosures,VN,Vietnam,278
 footwear_disclosures,ZA,South Africa,1
-foursquare,,,45
+foursquare,,,66
 foursquare,AD,Andorra,6
-foursquare,AE,United Arab Emirates,201
-foursquare,AF,Afghanistan,2
-foursquare,AG,Antigua & Barbuda,2
-foursquare,AL,Albania,15
-foursquare,AM,Armenia,30
-foursquare,AO,Angola,24
+foursquare,AE,United Arab Emirates,307
+foursquare,AF,Afghanistan,4
+foursquare,AG,Antigua & Barbuda,5
+foursquare,AL,Albania,26
+foursquare,AM,Armenia,46
+foursquare,AO,Angola,38
 foursquare,AQ,Antarctica,1
-foursquare,AR,Argentina,881
-foursquare,AS,American Samoa,1
-foursquare,AT,Austria,914
-foursquare,AU,Australia,1705
-foursquare,AW,Aruba,7
-foursquare,AX,Åland Islands,1
-foursquare,AZ,Azerbaijan,112
-foursquare,BA,Bosnia,40
-foursquare,BB,Barbados,20
-foursquare,BD,Bangladesh,87
-foursquare,BE,Belgium,3834
-foursquare,BF,Burkina Faso,4
-foursquare,BG,Bulgaria,389
-foursquare,BH,Bahrain,33
+foursquare,AR,Argentina,1417
+foursquare,AS,American Samoa,2
+foursquare,AT,Austria,1480
+foursquare,AU,Australia,2701
+foursquare,AW,Aruba,9
+foursquare,AX,Åland Islands,3
+foursquare,AZ,Azerbaijan,178
+foursquare,BA,Bosnia,72
+foursquare,BB,Barbados,29
+foursquare,BD,Bangladesh,132
+foursquare,BE,Belgium,6301
+foursquare,BF,Burkina Faso,7
+foursquare,BG,Bulgaria,624
+foursquare,BH,Bahrain,54
 foursquare,BI,Burundi,2
-foursquare,BJ,Benin,13
-foursquare,BM,Bermuda,3
-foursquare,BN,Brunei,16
-foursquare,BO,Bolivia,93
-foursquare,BQ,Caribbean Netherlands,1
-foursquare,BR,Brazil,15971
-foursquare,BS,Bahamas,15
-foursquare,BW,Botswana,5
-foursquare,BY,Belarus,347
+foursquare,BJ,Benin,14
+foursquare,BM,Bermuda,4
+foursquare,BN,Brunei,26
+foursquare,BO,Bolivia,145
+foursquare,BQ,Caribbean Netherlands,2
+foursquare,BR,Brazil,25757
+foursquare,BS,Bahamas,18
+foursquare,BW,Botswana,11
+foursquare,BY,Belarus,590
 foursquare,BZ,Belize,3
-foursquare,CA,Canada,3166
-foursquare,CD,Congo - Kinshasa,28
-foursquare,CG,Congo - Brazzaville,2
-foursquare,CH,Switzerland,574
-foursquare,CI,Côte d’Ivoire,16
-foursquare,CL,Chile,1584
-foursquare,CM,Cameroon,22
-foursquare,CN,China,1830
-foursquare,CO,Colombia,1315
-foursquare,CR,Costa Rica,448
-foursquare,CU,Cuba,3
+foursquare,CA,Canada,5102
+foursquare,CD,Congo - Kinshasa,41
+foursquare,CG,Congo - Brazzaville,4
+foursquare,CH,Switzerland,981
+foursquare,CI,Côte d’Ivoire,24
+foursquare,CK,Cook Islands,1
+foursquare,CL,Chile,2545
+foursquare,CM,Cameroon,30
+foursquare,CN,China,2989
+foursquare,CO,Colombia,2119
+foursquare,CR,Costa Rica,706
+foursquare,CU,Cuba,6
 foursquare,CV,Cape Verde,4
-foursquare,CW,Curaçao,3
-foursquare,CY,Cyprus,187
-foursquare,CZ,Czechia,1309
-foursquare,DE,Germany,5465
-foursquare,DK,Denmark,425
+foursquare,CW,Curaçao,7
+foursquare,CY,Cyprus,306
+foursquare,CZ,Czechia,2054
+foursquare,DE,Germany,8944
+foursquare,DK,Denmark,678
 foursquare,DM,Dominica,2
-foursquare,DO,Dominican Republic,247
-foursquare,DZ,Algeria,35
-foursquare,EC,Ecuador,268
-foursquare,EE,Estonia,243
-foursquare,EG,Egypt,275
-foursquare,ES,Spain,5957
-foursquare,ET,Ethiopia,18
-foursquare,FI,Finland,799
-foursquare,FJ,Fiji,9
+foursquare,DO,Dominican Republic,375
+foursquare,DZ,Algeria,69
+foursquare,EC,Ecuador,441
+foursquare,EE,Estonia,387
+foursquare,EG,Egypt,445
+foursquare,EH,Western Sahara,1
+foursquare,ES,Spain,9586
+foursquare,ET,Ethiopia,21
+foursquare,FI,Finland,1273
+foursquare,FJ,Fiji,14
 foursquare,FK,Falkland Islands,1
-foursquare,FO,Faroe Islands,2
-foursquare,FR,France,4687
-foursquare,GA,Gabon,3
-foursquare,GB,UK,5283
-foursquare,GD,Grenada,4
-foursquare,GE,Georgia,92
-foursquare,GF,French Guiana,1
-foursquare,GG,Guernsey,1
-foursquare,GH,Ghana,75
+foursquare,FO,Faroe Islands,3
+foursquare,FR,France,7458
+foursquare,GA,Gabon,6
+foursquare,GB,UK,8472
+foursquare,GD,Grenada,7
+foursquare,GE,Georgia,154
+foursquare,GF,French Guiana,2
+foursquare,GG,Guernsey,3
+foursquare,GH,Ghana,118
+foursquare,GI,Gibraltar,1
+foursquare,GL,Greenland,1
 foursquare,GM,Gambia,1
-foursquare,GN,Guinea,5
-foursquare,GP,Guadeloupe,10
-foursquare,GQ,Equatorial Guinea,1
-foursquare,GR,Greece,826
-foursquare,GT,Guatemala,178
-foursquare,GU,Guam,4
-foursquare,GW,Guinea-Bissau,1
+foursquare,GN,Guinea,6
+foursquare,GP,Guadeloupe,12
+foursquare,GQ,Equatorial Guinea,3
+foursquare,GR,Greece,1300
+foursquare,GT,Guatemala,281
+foursquare,GU,Guam,5
+foursquare,GW,Guinea-Bissau,2
 foursquare,GY,Guyana,3
-foursquare,HK,Hong Kong,63
-foursquare,HN,Honduras,115
-foursquare,HR,Croatia,356
-foursquare,HT,Haiti,17
-foursquare,HU,Hungary,1033
-foursquare,ID,Indonesia,6201
-foursquare,IE,Ireland,122
-foursquare,IL,Israel,187
-foursquare,IM,Isle of Man,2
-foursquare,IN,India,7018
-foursquare,IQ,Iraq,76
-foursquare,IR,Iran,1607
-foursquare,IS,Iceland,32
-foursquare,IT,Italy,6229
-foursquare,JM,Jamaica,29
-foursquare,JO,Jordan,43
-foursquare,JP,Japan,6305
-foursquare,KE,Kenya,128
-foursquare,KG,Kyrgyzstan,49
-foursquare,KH,Cambodia,50
-foursquare,KP,North Korea,2
-foursquare,KR,South Korea,1457
-foursquare,KW,Kuwait,145
-foursquare,KY,Cayman Islands,1
-foursquare,KZ,Kazakhstan,163
-foursquare,LA,Laos,30
-foursquare,LB,Lebanon,84
-foursquare,LI,Liechtenstein,2
-foursquare,LK,Sri Lanka,169
+foursquare,HK,Hong Kong,98
+foursquare,HN,Honduras,177
+foursquare,HR,Croatia,580
+foursquare,HT,Haiti,28
+foursquare,HU,Hungary,1694
+foursquare,ID,Indonesia,9970
+foursquare,IE,Ireland,203
+foursquare,IL,Israel,294
+foursquare,IM,Isle of Man,7
+foursquare,IN,India,11474
+foursquare,IQ,Iraq,112
+foursquare,IR,Iran,2563
+foursquare,IS,Iceland,57
+foursquare,IT,Italy,10013
+foursquare,JM,Jamaica,45
+foursquare,JO,Jordan,83
+foursquare,JP,Japan,10159
+foursquare,KE,Kenya,206
+foursquare,KG,Kyrgyzstan,76
+foursquare,KH,Cambodia,74
+foursquare,KN,St. Kitts & Nevis,3
+foursquare,KP,North Korea,3
+foursquare,KR,South Korea,2371
+foursquare,KW,Kuwait,233
+foursquare,KY,Cayman Islands,2
+foursquare,KZ,Kazakhstan,291
+foursquare,LA,Laos,54
+foursquare,LB,Lebanon,128
+foursquare,LC,St. Lucia,2
+foursquare,LI,Liechtenstein,5
+foursquare,LK,Sri Lanka,278
+foursquare,LR,Liberia,2
 foursquare,LS,Lesotho,4
-foursquare,LT,Lithuania,103
-foursquare,LU,Luxembourg,47
-foursquare,LV,Latvia,713
-foursquare,LY,Libya,12
-foursquare,MA,Morocco,99
-foursquare,MD,Moldova,42
-foursquare,ME,Montenegro,18
-foursquare,MG,Madagascar,5
-foursquare,MK,North Macedonia,217
-foursquare,ML,Mali,11
-foursquare,MM,Myanmar,41
-foursquare,MN,Mongolia,34
-foursquare,MQ,Martinique,18
-foursquare,MR,Mauritania,9
-foursquare,MT,Malta,19
-foursquare,MU,Mauritius,17
-foursquare,MV,Maldives,55
-foursquare,MW,Malawi,12
-foursquare,MX,Mexico,8310
-foursquare,MY,Malaysia,3751
-foursquare,MZ,Mozambique,25
-foursquare,NA,Namibia,12
-foursquare,NC,New Caledonia,3
-foursquare,NE,Niger,3
+foursquare,LT,Lithuania,170
+foursquare,LU,Luxembourg,79
+foursquare,LV,Latvia,1153
+foursquare,LY,Libya,19
+foursquare,MA,Morocco,177
+foursquare,MD,Moldova,68
+foursquare,ME,Montenegro,34
+foursquare,MG,Madagascar,9
+foursquare,MK,North Macedonia,340
+foursquare,ML,Mali,15
+foursquare,MM,Myanmar,64
+foursquare,MN,Mongolia,48
+foursquare,MQ,Martinique,26
+foursquare,MR,Mauritania,11
+foursquare,MT,Malta,25
+foursquare,MU,Mauritius,29
+foursquare,MV,Maldives,84
+foursquare,MW,Malawi,20
+foursquare,MX,Mexico,13473
+foursquare,MY,Malaysia,6081
+foursquare,MZ,Mozambique,30
+foursquare,NA,Namibia,18
+foursquare,NC,New Caledonia,4
+foursquare,NE,Niger,4
 foursquare,NF,Norfolk Island,1
-foursquare,NG,Nigeria,84
-foursquare,NI,Nicaragua,101
-foursquare,NL,Netherlands,1899
-foursquare,NO,Norway,376
-foursquare,NP,Nepal,15
-foursquare,NZ,New Zealand,266
-foursquare,OM,Oman,54
-foursquare,PA,Panama,102
-foursquare,PE,Peru,704
+foursquare,NG,Nigeria,133
+foursquare,NI,Nicaragua,150
+foursquare,NL,Netherlands,3150
+foursquare,NO,Norway,594
+foursquare,NP,Nepal,21
+foursquare,NZ,New Zealand,433
+foursquare,OM,Oman,94
+foursquare,PA,Panama,163
+foursquare,PE,Peru,1138
 foursquare,PF,French Polynesia,5
-foursquare,PG,Papua New Guinea,2
-foursquare,PH,Philippines,870
-foursquare,PK,Pakistan,157
-foursquare,PL,Poland,599
-foursquare,PR,Puerto Rico,96
-foursquare,PS,Palestine,12
-foursquare,PT,Portugal,861
-foursquare,PY,Paraguay,990
-foursquare,QA,Qatar,50
-foursquare,RE,Réunion,11
-foursquare,RO,Romania,462
-foursquare,RS,Serbia,228
-foursquare,RU,Russia,8389
-foursquare,RW,Rwanda,4
-foursquare,SA,Saudi Arabia,640
-foursquare,SC,Seychelles,1
-foursquare,SD,Sudan,53
-foursquare,SE,Sweden,952
-foursquare,SG,Singapore,378
+foursquare,PG,Papua New Guinea,5
+foursquare,PH,Philippines,1398
+foursquare,PK,Pakistan,268
+foursquare,PL,Poland,946
+foursquare,PR,Puerto Rico,168
+foursquare,PS,Palestine,17
+foursquare,PT,Portugal,1376
+foursquare,PY,Paraguay,1603
+foursquare,QA,Qatar,80
+foursquare,RE,Réunion,15
+foursquare,RO,Romania,755
+foursquare,RS,Serbia,375
+foursquare,RU,Russia,13621
+foursquare,RW,Rwanda,6
+foursquare,SA,Saudi Arabia,1048
+foursquare,SB,Solomon Islands,1
+foursquare,SC,Seychelles,3
+foursquare,SD,Sudan,74
+foursquare,SE,Sweden,1524
+foursquare,SG,Singapore,603
 foursquare,SH,St. Helena,1
-foursquare,SI,Slovenia,152
+foursquare,SI,Slovenia,246
 foursquare,SJ,Svalbard & Jan Mayen,3
-foursquare,SK,Slovakia,328
-foursquare,SM,San Marino,12
-foursquare,SN,Senegal,3
+foursquare,SK,Slovakia,506
+foursquare,SM,San Marino,19
+foursquare,SN,Senegal,6
 foursquare,SO,Somalia,1
-foursquare,SR,Suriname,8
-foursquare,SS,South Sudan,1
-foursquare,SV,El Salvador,128
-foursquare,SY,Syria,10
-foursquare,SZ,Eswatini,2
-foursquare,TC,Turks & Caicos Islands,1
-foursquare,TD,Chad,3
+foursquare,SR,Suriname,14
+foursquare,SS,South Sudan,4
+foursquare,ST,São Tomé & Príncipe,1
+foursquare,SV,El Salvador,217
+foursquare,SY,Syria,16
+foursquare,SZ,Eswatini,4
+foursquare,TC,Turks & Caicos Islands,3
+foursquare,TD,Chad,5
+foursquare,TF,French Southern Territories,1
 foursquare,TG,Togo,4
-foursquare,TH,Thailand,3816
-foursquare,TJ,Tajikistan,4
-foursquare,TL,Timor-Leste,1
-foursquare,TM,Turkmenistan,21
-foursquare,TN,Tunisia,194
-foursquare,TR,Türkiye,40093
-foursquare,TT,Trinidad & Tobago,52
-foursquare,TW,Taiwan,391
-foursquare,TZ,Tanzania,29
-foursquare,UA,Ukraine,1242
-foursquare,UG,Uganda,25
-foursquare,US,US,38434
-foursquare,UY,Uruguay,110
-foursquare,UZ,Uzbekistan,97
-foursquare,VC,St. Vincent & Grenadines,2
-foursquare,VE,Venezuela,489
+foursquare,TH,Thailand,6255
+foursquare,TJ,Tajikistan,7
+foursquare,TL,Timor-Leste,2
+foursquare,TM,Turkmenistan,35
+foursquare,TN,Tunisia,308
+foursquare,TO,Tonga,1
+foursquare,TR,Türkiye,64369
+foursquare,TT,Trinidad & Tobago,77
+foursquare,TW,Taiwan,648
+foursquare,TZ,Tanzania,42
+foursquare,UA,Ukraine,2004
+foursquare,UG,Uganda,49
+foursquare,US,US,61997
+foursquare,UY,Uruguay,172
+foursquare,UZ,Uzbekistan,155
+foursquare,VC,St. Vincent & Grenadines,4
+foursquare,VE,Venezuela,769
 foursquare,VG,British Virgin Islands,2
-foursquare,VI,U.S. Virgin Islands,6
-foursquare,VN,Vietnam,534
-foursquare,XK,Kosovo,31
-foursquare,ZA,South Africa,720
-foursquare,ZM,Zambia,19
-foursquare,ZW,Zimbabwe,10
+foursquare,VI,U.S. Virgin Islands,8
+foursquare,VN,Vietnam,875
+foursquare,VU,Vanuatu,1
+foursquare,XK,Kosovo,52
+foursquare,YE,Yemen,1
+foursquare,ZA,South Africa,1130
+foursquare,ZM,Zambia,36
+foursquare,ZW,Zimbabwe,13
 france_sirene,BL,St. Barthélemy,60
 france_sirene,FR,France,133560
 france_sirene,GF,French Guiana,527
@@ -1162,7 +1175,7 @@ industrial_transformation_cases,VN,Vietnam,2
 japan_food_permits,JP,Japan,175482
 korea_industrial_parks,KR,South Korea,2810
 melbourne_clue,AU,Australia,883
-mexico_denue,MX,Mexico,656751
+mexico_denue,MX,Mexico,760949
 nairobi_industries,KE,Kenya,609
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
@@ -1300,6 +1313,60 @@ open_supply_hub_2022,VN,Vietnam,3134
 open_supply_hub_2022,WS,Samoa,8
 open_supply_hub_2022,YT,Mayotte,1
 open_supply_hub_2022,ZA,South Africa,82
+openhistoricalmap,,,54
+openhistoricalmap,AR,Argentina,1
+openhistoricalmap,AT,Austria,1
+openhistoricalmap,AU,Australia,46
+openhistoricalmap,BE,Belgium,1
+openhistoricalmap,BR,Brazil,4
+openhistoricalmap,BZ,Belize,12
+openhistoricalmap,CA,Canada,135
+openhistoricalmap,CN,China,40
+openhistoricalmap,CZ,Czechia,14
+openhistoricalmap,DE,Germany,244
+openhistoricalmap,DK,Denmark,5
+openhistoricalmap,EE,Estonia,1
+openhistoricalmap,ES,Spain,97
+openhistoricalmap,FI,Finland,27
+openhistoricalmap,FR,France,39
+openhistoricalmap,GB,UK,515
+openhistoricalmap,GL,Greenland,1
+openhistoricalmap,HK,Hong Kong,49
+openhistoricalmap,HR,Croatia,17
+openhistoricalmap,HU,Hungary,7
+openhistoricalmap,IE,Ireland,12
+openhistoricalmap,IN,India,1
+openhistoricalmap,JP,Japan,16
+openhistoricalmap,KZ,Kazakhstan,52
+openhistoricalmap,LT,Lithuania,11
+openhistoricalmap,LU,Luxembourg,8
+openhistoricalmap,LY,Libya,2
+openhistoricalmap,MX,Mexico,4
+openhistoricalmap,MY,Malaysia,1
+openhistoricalmap,NL,Netherlands,18
+openhistoricalmap,NO,Norway,1
+openhistoricalmap,PE,Peru,8
+openhistoricalmap,PH,Philippines,4
+openhistoricalmap,PL,Poland,5
+openhistoricalmap,RO,Romania,3
+openhistoricalmap,RU,Russia,86
+openhistoricalmap,SE,Sweden,4
+openhistoricalmap,SI,Slovenia,5
+openhistoricalmap,SK,Slovakia,11
+openhistoricalmap,TH,Thailand,1
+openhistoricalmap,TR,Türkiye,5
+openhistoricalmap,TZ,Tanzania,1
+openhistoricalmap,UA,Ukraine,7
+openhistoricalmap,US,US,950
+openhistoricalmap,VN,Vietnam,1
+openhistoricalmap,ZA,South Africa,19
+openhistoricalmap_attributed,AT,Austria,2
+openhistoricalmap_attributed,FI,Finland,4
+openhistoricalmap_odbl,AT,Austria,5
+openhistoricalmap_odbl,CH,Switzerland,1
+openhistoricalmap_odbl,DE,Germany,2
+openhistoricalmap_odbl,GB,UK,7
+openhistoricalmap_odbl,UA,Ukraine,42
 osm_history,,,10536
 osm_history,AE,United Arab Emirates,127
 osm_history,AF,Afghanistan,289

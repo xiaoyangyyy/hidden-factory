@@ -1,0 +1,150 @@
+zone_id,date_type,reported_date,precision,registry_reference,raw_date
+THIE1,reported_establishment_year,1989,year,,1989
+THIE2,reported_establishment_year,1989,year,,1989
+THIE3,reported_establishment_year,2013,year,,2013
+THIE4,reported_establishment_year,1994,year,,1994
+THIE5,reported_establishment_year,1978,year,,1978
+THIE6,reported_establishment_year,1972,year,,1972
+THIE7,reported_establishment_year,1993,year,,1993
+THIE8,reported_establishment_year,2008,year,,2008
+THIE9,reported_establishment_year,1990,year,,1990
+THIE10,reported_establishment_year,2007,year,,2007
+THIE11,reported_establishment_year,1990,year,,1990
+THIE12,reported_establishment_year,1989,year,,1989
+THIE13,reported_establishment_year,2008,year,,2008
+THIE14,reported_establishment_year,1989,year,,1989
+THIE15,reported_establishment_year,2010,year,,2010
+THIE16,reported_establishment_year,2011,year,,2011
+THIE17,reported_establishment_year,1995,year,,1995
+THIE18,reported_establishment_year,2005,year,,2005
+THIE19,reported_establishment_year,2014,year,,2014
+THIE20,reported_establishment_year,2014,year,,2014
+THIE21,reported_establishment_year,1996,year,,1996
+THIE22,reported_establishment_year,1989,year,,1989
+THIE23,reported_establishment_year,2013,year,,2013
+THIE24,reported_establishment_year,2014,year,,2014
+THIE25,reported_establishment_year,1982,year,,1982
+THIE26,reported_establishment_year,2012,year,,2012
+THIE27,reported_establishment_year,1997,year,,1997
+THIE28,reported_establishment_year,2015,year,,2015
+THIE29,reported_establishment_year,2008,year,,2008
+THIE30,reported_establishment_year,2010,year,,2010
+THIE31,reported_establishment_year,1998,year,,1998
+THIE32,reported_establishment_year,1998,year,,1998
+THIE33,reported_establishment_year,2001,year,,2001
+THIE34,reported_establishment_year,2011,year,,2011
+THIE35,reported_establishment_year,1992,year,,1992
+THIE36,reported_establishment_year,1989,year,,1989
+THIE37,reported_establishment_year,1989,year,,1989
+THIE38,reported_establishment_year,1988,year,,1988
+THIE39,reported_establishment_year,2011,year,,2011
+THIE40,reported_establishment_year,2011,year,,2011
+THIE41,reported_establishment_year,1996,year,,1996
+THIE42,reported_establishment_year,1999,year,,1999
+THIE43,reported_establishment_year,2013,year,,2013
+THIE44,reported_establishment_year,2013,year,,2013
+THIE45,reported_establishment_year,2013,year,,2013
+THIE46,reported_establishment_year,2011,year,,2011
+THIE47,reported_establishment_year,1989,year,,1989
+THIE48,reported_establishment_year,2008,year,,2008
+THIE49,reported_establishment_year,1977,year,,1977
+THIE50,reported_establishment_year,2003,year,,2003
+THIE51,reported_establishment_year,2007,year,,2007
+THIE52,reported_establishment_year,1990,year,,1990
+THIE53,reported_establishment_year,1990,year,,1990
+THIE54,reported_establishment_year,1995,year,,1995
+THIE55,reported_establishment_year,2013,year,,2013
+KHSEZ21,council_record,2010-09-30,day,2030,30 Sep 2010
+KHSEZ22,council_record,2005-07-15,day,2403,15 Jul 2005
+KHSEZ23,council_record,2013-04-19,day,765/13,19 Apr 2013
+KHSEZ23,sub_decree,2013-05-07,day,219,07 May 2013
+KHSEZ24,council_record,2013-01-16,day,131/13,16 Jan 2013
+KHSEZ24,sub_decree,2013-05-30,day,285,30 May 2013
+KHSEZ1,council_record,2007-06-11,day,1931,11 Jun 2007
+KHSEZ1,sub_decree,2007-07-16,day,74,16 Jul 2007
+KHSEZ2,council_record,2007-01-04,day,24,04 Jan 2007
+KHSEZ2,sub_decree,2007-04-04,day,29,04 Apr 2007
+KHSEZ3,council_record,2005-08-28,day,2942,28 Aug 2005
+KHSEZ3,sub_decree,2006-11-29,day,135,29 Nov 2006
+KHSEZ4,council_record,2007-01-04,day,25,04 Jan 2007
+KHSEZ4,sub_decree,2007-04-04,day,30,04 Apr 2007
+KHSEZ5,council_record,2006-02-20,day,268,20 Feb 2006
+KHSEZ5,sub_decree,2006-12-08,day,140,08 Dec 2006
+KHSEZ6,council_record,2007-11-01,day,4134,01 Nov 2007
+KHSEZ7,council_record,2006-05-23,day,1947,23 May 2006
+KHSEZ7,sub_decree,2007-01-09,day,3,09 Jan 2007
+KHSEZ8,council_record,2006-02-20,day,268,20 Feb 2006
+KHSEZ8,sub_decree,2006-04-19,day,33,19 Apr 2006
+KHSEZ9,council_record,2005-10-07,day,3412,07 Oct 2005
+KHSEZ9,sub_decree,2006-06-01,day,57,01 Jun 2006
+KHSEZ10,council_record,2002-11-26,day,3399,26 Nov 2002
+KHSEZ10,sub_decree,2007-10-26,day,159,26 Oct 2007
+KHSEZ11,council_record,2002-11-26,day,3391,26 Nov 2002
+KHSEZ12,council_record,2007-01-04,day,26,04 Jan 2007
+KHSEZ13,council_record,2009-01-06,day,21,06 Jan 2009
+KHSEZ14,council_record,2009-01-06,day,20,06 Jan 2009
+KHSEZ15,council_record,2007-12-25,day,4762,25 Dec 2007
+KHSEZ15,sub_decree,2008-09-05,day,125,05 Sep 2008
+KHSEZ16,council_record,2002-11-26,day,3388,26 Nov 2002
+KHSEZ17,council_record,2005-02-18,day,544,18 Feb 2005
+KHSEZ17,council_record,2010-05-28,day,1114,28 May 2010
+KHSEZ17,sub_decree,2005-03-25,day,50,25 Mar 2005
+KHSEZ18,council_record,1998-09-04,day,1966,04 Sep 1998
+KHSEZ18,sub_decree,2006-10-25,day,113,25 Oct 2006
+KHSEZ19,council_record,2007-09-05,day,3479,05 Sep 2007
+KHSEZ19,council_record,2007-06-29,day,2162,29 June 2007
+KHSEZ19,sub_decree,2008-03-17,day,24,17 Mar 2008
+KHSEZ20,council_record,2008-02-08,day,502,08 Feb 2008
+KHSEZ20,sub_decree,2009-09-02,day,147,02 Sep 2009
+KHSEZ25,council_record,2013-03-27,day,607/13,27 Mar 2013
+KHSEZ25,sub_decree,2013-07-01,day,462,01 Jul 2013
+KHSEZ26,council_record,2013-04-19,day,767/13,19 Apr 2013
+KHSEZ26,sub_decree,2013-07-22,day,466,22 Jul 2013
+KHSEZ27,council_record,2013-05-03,day,911/13,03 May 2013
+KHSEZ27,sub_decree,2013-09-11,day,481,11 Sep 2013
+KHSEZ28,council_record,2012-08-16,day,1875/12,16 Aug 2012
+KHSEZ28,sub_decree,2012-10-25,day,190,25 Oct 2012
+KHSEZ29,sub_decree,2014-02-11,day,60,11 Feb 2014
+KHSEZ30,sub_decree,2014-07-24,day,219,24 Jul 2014
+KHSEZ31,council_record,2012-06-04,day,1143/12,04 Jun 2012
+KHSEZ32,council_record,2012-08-15,day,1862/12,15 Aug 2012
+KHSEZ32,sub_decree,2012-10-25,day,189,25 Oct 2012
+KHSEZ33,council_record,2013-01-16,day,131/13,16 Jan 2013
+KHSEZ34,sub_decree,2016-03-29,day,53,29 Mar 2016
+KHSEZ35,sub_decree,2016-06-24,day,131,24 June 2016
+KHSEZ36,sub_decree,2016-06-24,day,132,24 June 2016
+KHSEZ37,sub_decree,2017-05-29,day,92,29 May 2017
+KHSEZ38,sub_decree,2017-06-27,day,103,27 June 2017
+KHSEZ39,sub_decree,2018-11-01,day,145,01 Nov 2018
+KHSEZ41,sub_decree,2019-08-27,day,122,27 Aug 2019
+KHSEZ42,sub_decree,2019-10-25,day,159,25 Oct 2019
+KHSEZ43,sub_decree,2019-12-06,day,200,06 Dec 2019
+KHSEZ44,sub_decree,2020-04-03,day,47,03 April 2020
+KHSEZ47,sub_decree,2022-02-14,day,34,14 Feb 2022
+KHSEZ48,sub_decree,2022-02-16,day,36,16 Feb 2022
+KHSEZ49,sub_decree,2023-01-25,day,32,25 Jan 2023
+KHSEZ50,sub_decree,2023-03-03,day,54,03 Mar 2023
+KHSEZ51,sub_decree,2023-04-25,day,78,25 April 2023
+KHSEZ52,sub_decree,2023-08-08,day,235,08 August 2023
+KHSEZ53,sub_decree,2024-03-28,day,79,28 March 2024
+KHSEZ54,sub_decree,2024-06-28,day,145,28 June 2024
+KHSEZ55,sub_decree,2024-06-28,day,144,28 June 2024
+KHSEZ56,sub_decree,2024-08-13,day,179,13 Aug 2024
+KHSEZ57,sub_decree,2024-08-28,day,200,28 Aug 2024
+KHSEZ58,sub_decree,2024-09-16,day,218,16 Sep 2024
+KHSEZ59,sub_decree,2024-10-31,day,247,31 Oct 2024
+KHSEZ60,sub_decree,2024-11-13,day,260,13 Nov 2024
+KHSEZ61,sub_decree,2024-12-13,day,288,13 Dec 2024
+KHSEZ62,sub_decree,2025-01-20,day,9,20 Jan 2025
+KHSEZ63,sub_decree,2025-02-27,day,25,27 Feb 2025
+KHSEZ64,sub_decree,2025-04-02,day,49,02 April 2025
+KHSEZ65,sub_decree,2025-05-12,day,75,12 May 2025
+KHSEZ66,sub_decree,2025-06-06,day,89,06 June 2025
+KHSEZ67,sub_decree,2025-07-10,day,119,10 July 2025
+KHSEZ68,sub_decree,2026-03-11,day,39,11 March 2026
+KHSEZ69,sub_decree,2026-01-08,day,04,08 Jan 2026
+KHSEZ70,sub_decree,2026-01-19,day,08,19 January 2026
+KHSEZ71,sub_decree,2026-01-19,day,06,19 January 2026
+KHSEZ72,sub_decree,2026-04-29,day,70,29 April 2026
+KHSEZ73,sub_decree,2026-05-29,day,103,29 May 2026
+KHSEZ74,sub_decree,2026-06-05,day,114,05 June 2026
