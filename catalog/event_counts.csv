@@ -1,4 +1,7 @@
 ﻿collection,event_type,events
+buenos_aires_land_use,address_category_observed_changed,71
+buenos_aires_land_use,address_label_observed_changed,51
+buenos_aires_land_use,address_use_status_observed_changed,423
 canada_npri,reported_facility_name_changed,2049
 canada_npri,reported_naics_changed,436
 canada_npri,reporting_company_label_changed,4494
@@ -9,6 +12,7 @@ chemicals,production_started,748
 chile_environmental_units,environmental_assessment_resolution,1940
 china_industrial_gazetteer,founding_recorded,2328
 china_industrial_gazetteer,reorganization_recorded,1
+cordoba_authorizations,municipal_authorization_approved,560
 documented_events,acquisition_announced,1
 documented_events,approved,2
 documented_events,automation_upgrade,1
@@ -34,6 +38,8 @@ eu_industrial_portal,ied_operation_start_reported,4590
 eu_industrial_portal,ied_permit_granted,12925
 eu_industrial_portal,ied_permit_updated,6394
 eu_industrial_portal,ied_status_changed,1625
+european_semiconductors,atlas_reported_opening,122
+european_semiconductors,first_production_reported,1
 filing_transfers,capacity_expanded,1
 filing_transfers,closed,9
 filing_transfers,closure_announced,2
@@ -44,6 +50,12 @@ filing_transfers,production_ended,3
 filing_transfers,relocated,15
 filing_transfers,suspended,1
 filing_transfers,workforce_reduced,1
+foursquare,mapped_category_changed,4
+foursquare,mapped_location_changed,54
+foursquare,mapped_name_changed,16
+foursquare,platform_closure_flag_cleared,1
+foursquare,platform_closure_mark,1881
+foursquare,platform_entry_created,70013
 france_sirene,establishment_registered,137553
 france_sirene,registered_activity_change,24654
 france_sirene,registered_closure,76814
@@ -70,10 +82,10 @@ in_solar_manufacturing,almm_revised_list_entry,6
 korea_industrial_parks,factory_registration,2162
 korea_industrial_parks,park_listing_registration,587
 melbourne_clue,reported_industry_changed,1
-mexico_denue,directory_activity_code_changed,7747
-mexico_denue,directory_entry,330321
-mexico_denue,directory_name_changed,90077
-mexico_denue,directory_position_changed,5878
+mexico_denue,directory_activity_code_changed,10174
+mexico_denue,directory_entry,438615
+mexico_denue,directory_name_changed,113970
+mexico_denue,directory_position_changed,7244
 osm_history,end_date_tag,63
 osm_history,mapped_brand_change,37
 osm_history,mapped_category_change,2061

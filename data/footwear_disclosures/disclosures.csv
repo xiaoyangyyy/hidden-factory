@@ -1,0 +1,1122 @@
+observation_id,operation_id,brand,factory_tier,product_group,product_component,supplier_label,parent_label,strategic_flag,industry_basis,page_or_section,source_row
+NIKE:ID003271:o,NIKE:ID003271,Nike,Tier 2/BTL,Footwear,,BAIKSAN,,,component_or_equipment_unspecified,manufacturing_map,1
+NIKE:US000169:o,NIKE:US000169,Nike,Tier 1/ATL,Apparel,,TEGRA,,,finished_product,manufacturing_map,2
+NIKE:VN001041:o,NIKE:VN001041,Nike,Tier 2/BTL,Footwear,,KURIM,,,component_or_equipment_unspecified,manufacturing_map,3
+NIKE:CN002111:o,NIKE:CN002111,Nike,Tier 2/ATL,Footwear,,TIONG LIONG GROUP,,,component_or_equipment_unspecified,manufacturing_map,4
+NIKE:KH000257:o,NIKE:KH000257,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,5
+NIKE:KH000699:o,NIKE:KH000699,Nike,Tier 1/ATL,Apparel,,SABRINA,,,finished_product,manufacturing_map,6
+NIKE:BR000701:o,NIKE:BR000701,Converse,Tier 1/ATL,Footwear,,COOPERSHOES,,,finished_product,manufacturing_map,7
+NIKE:VN001337:o,NIKE:VN001337,Nike,Tier 1/ATL,Equipment,,HESHENG,,,component_or_equipment_unspecified,manufacturing_map,8
+NIKE:VN000221:o,NIKE:VN000221,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,9
+NIKE:KH003245:o,NIKE:KH003245,Nike,Tier 1/ATL,Apparel,,SHCA GARMENT,,,finished_product,manufacturing_map,10
+NIKE:CN000300:o,NIKE:CN000300,Nike,Tier 2/ATL,Footwear,,STELLA,,,component_or_equipment_unspecified,manufacturing_map,11
+NIKE:TW000912:o,NIKE:TW000912,Nike,Tier 2/BTL,Footwear,,FORMOSA TING SHO,,,component_or_equipment_unspecified,manufacturing_map,12
+NIKE:VN003240:o,NIKE:VN003240,Nike,Tier 1/ATL,Apparel,,BLAO SPORT,,,finished_product,manufacturing_map,13
+NIKE:TH001504:o,NIKE:TH001504,Nike,Tier 2/BTL,Footwear,,SADESA,,,component_or_equipment_unspecified,manufacturing_map,14
+NIKE:MD000597:o,NIKE:MD000597,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,15
+NIKE:CN000579:o,NIKE:CN000579,Nike,Tier 1/ATL,Footwear,,DEAN SHOES,,,finished_product,manufacturing_map,16
+NIKE:US000047:o,NIKE:US000047,Nike,Tier 1/ATL,Apparel,,CC CREATIONS,,,finished_product,manufacturing_map,17
+NIKE:VN002630:o,NIKE:VN002630,Nike,Tier 1/ATL,Apparel,,TNG,,,finished_product,manufacturing_map,18
+NIKE:CN003467:o,NIKE:CN003467,Nike,Tier 1/ATL,Equipment,,HIP KEUNG,,,component_or_equipment_unspecified,manufacturing_map,19
+NIKE:ID002713:o,NIKE:ID002713,Nike,Tier 1/ATL,Apparel,,PT.BERKAH KARYA,,,finished_product,manufacturing_map,20
+NIKE:KR000610:o,NIKE:KR000610,Nike,Tier 2/ATL,Footwear,,DONGJIN,,,component_or_equipment_unspecified,manufacturing_map,21
+NIKE:TH000339:o,NIKE:TH000339,Nike,Tier 1/ATL,Apparel,,NAN YANG,,,finished_product,manufacturing_map,22
+NIKE:VN003235:o,NIKE:VN003235,Nike,Tier 1/ATL,Apparel,,ELITE APPARATECH,,,finished_product,manufacturing_map,23
+NIKE:ID000110:o,NIKE:ID000110,Nike,Tier 1/ATL,Equipment,,FORMOSA,,,component_or_equipment_unspecified,manufacturing_map,24
+NIKE:VN000682:o,NIKE:VN000682,Nike,Tier 1/ATL,Apparel,,SPORTS CITY,,,finished_product,manufacturing_map,25
+NIKE:US000258:o,NIKE:US000258,Nike,Tier 1/ATL,Apparel,,K&L MANUFACTURING,,,finished_product,manufacturing_map,26
+NIKE:CN000494:o,NIKE:CN000494,Nike,Tier 1/ATL,Footwear,,STELLA,,,finished_product,manufacturing_map,27
+NIKE:VN000625:o,NIKE:VN000625,Nike,Tier 1/ATL,Apparel,,MAXPORT,,,finished_product,manufacturing_map,28
+NIKE:CN000193:o,NIKE:CN000193,Nike,Tier 1/ATL,Equipment,,HAIYAN,,,component_or_equipment_unspecified,manufacturing_map,29
+NIKE:US000043:o,NIKE:US000043,Nike,Tier 1/ATL,Apparel,,BLUE STAR,,,finished_product,manufacturing_map,30
+NIKE:VN003275:o,NIKE:VN003275,Nike,Tier 1/ATL,Apparel,,GERMTON DEVELOPMENT,,,finished_product,manufacturing_map,31
+NIKE:IN003232:o,NIKE:IN003232,Nike,Tier 1/ATL,Apparel,,SHAHI,,,finished_product,manufacturing_map,32
+NIKE:ID000422:o,NIKE:ID000422,Nike,Tier 1/ATL,Footwear,,POU CHEN,,,finished_product,manufacturing_map,33
+NIKE:ID002799:o,NIKE:ID002799,Nike,Tier 1/ATL,Apparel,,GLORYSTAR WISESA,,,finished_product,manufacturing_map,34
+NIKE:IN002914:o,NIKE:IN002914,Nike,Tier 2/ATL,Footwear,,BHARATH,,,component_or_equipment_unspecified,manufacturing_map,35
+NIKE:KH003563:o,NIKE:KH003563,Nike,Tier 1/ATL,Equipment,,DI SETA (CAMBODIA),,,component_or_equipment_unspecified,manufacturing_map,36
+NIKE:CN000495:o,NIKE:CN000495,Nike,Tier 1/ATL,Footwear,,STELLA,,,finished_product,manufacturing_map,37
+NIKE:TH000216:o,NIKE:TH000216,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,38
+NIKE:ES000232:o,NIKE:ES000232,Nike,Tier 1/ATL,Apparel,,IRUNA,,,finished_product,manufacturing_map,39
+NIKE:TH000710:o,NIKE:TH000710,Nike,Tier 1/ATL,Equipment,,MINONE,,,component_or_equipment_unspecified,manufacturing_map,40
+NIKE:LK002303:o,NIKE:LK002303,Nike,Tier 2/BTL,Apparel,,MAS HOLDINGS,,,component_or_equipment_unspecified,manufacturing_map,41
+NIKE:VN000658:o,NIKE:VN000658,Nike,Tier 1/ATL,Apparel,,TUNTEX,,,finished_product,manufacturing_map,42
+NIKE:JP001195:o,NIKE:JP001195,Nike,Tier 2/BTL,Footwear,,TEIJIN CORDLEY,,,component_or_equipment_unspecified,manufacturing_map,43
+NIKE:ID000522:o,NIKE:ID000522,Nike,Tier 1/ATL,Footwear,,TAEKWANG,,,finished_product,manufacturing_map,44
+NIKE:TH000143:o,NIKE:TH000143,Nike,Tier 1/ATL,Apparel,,UNIVERSAL,,,finished_product,manufacturing_map,45
+NIKE:VN002334:o,NIKE:VN002334,Nike,Tier 1/ATL,Footwear,,CHING LUH,,,finished_product,manufacturing_map,46
+NIKE:PK000480:o,NIKE:PK000480,Nike,Tier 1/ATL,Apparel,,STYLE TEXTILE,,,finished_product,manufacturing_map,47
+NIKE:US000010:o,NIKE:US000010,Nike,Tier 1/ATL,Apparel,,TEGRA,,,finished_product,manufacturing_map,48
+NIKE:VN000451:o,NIKE:VN000451,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,49
+NIKE:KH003287:o,NIKE:KH003287,Nike,Tier 1/ATL,Equipment,,MINGYANG,,,component_or_equipment_unspecified,manufacturing_map,50
+NIKE:ID000234:o,NIKE:ID000234,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,51
+NIKE:CN002812:o,NIKE:CN002812,Nike,Tier 1/ATL,Equipment,,NANTONG GOLDEN,,,component_or_equipment_unspecified,manufacturing_map,52
+NIKE:VN002659:o,NIKE:VN002659,Nike,Tier 1/ATL,Equipment,,HAIVINA,,,component_or_equipment_unspecified,manufacturing_map,53
+NIKE:GT002611:o,NIKE:GT002611,Nike,Tier 1/ATL,Apparel,,INDIANA KNITWEAR,,,finished_product,manufacturing_map,54
+NIKE:VN002614:o,NIKE:VN002614,Nike,Tier 1/ATL,Apparel,,FASHION GARMENTS,,,finished_product,manufacturing_map,55
+NIKE:NI000473:o,NIKE:NI000473,Nike,Tier 1/ATL,Apparel,,GILDAN,,,finished_product,manufacturing_map,56
+NIKE:VN000166:o,NIKE:VN000166,Nike,Tier 1/ATL,Apparel,,HIRDARAMANI,,,finished_product,manufacturing_map,57
+NIKE:ID000492:o,NIKE:ID000492,Nike,Tier 1/ATL,Apparel,,TUNTEX,,,finished_product,manufacturing_map,58
+NIKE:CN002791:o,NIKE:CN002791,Nike,Tier 2/BTL,Footwear,,COSMOPOLITAN TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,59
+NIKE:CN000811:o,NIKE:CN000811,Nike,Tier 2/BTL,Apparel,,CHI YANG RIBBON,,,component_or_equipment_unspecified,manufacturing_map,60
+NIKE:TW001149:o,NIKE:TW001149,Nike,Tier 2/BTL,Footwear,,SHAN BEEN,,,component_or_equipment_unspecified,manufacturing_map,61
+NIKE:VN001251:o,NIKE:VN001251,Nike,Tier 2/BTL,Apparel,,YKK,,,component_or_equipment_unspecified,manufacturing_map,62
+NIKE:CN002474:o,NIKE:CN002474,Nike,Tier 1/ATL,Equipment,,QINGDAO QIEN,,,component_or_equipment_unspecified,manufacturing_map,63
+NIKE:TW002497:o,NIKE:TW002497,Nike,Tier 1/ATL,Equipment,,YIECHONG,,,component_or_equipment_unspecified,manufacturing_map,64
+NIKE:ID001299:o,NIKE:ID001299,Nike,Tier 2/ATL,Footwear,,GOLD LONG JOHN,,,component_or_equipment_unspecified,manufacturing_map,65
+NIKE:MX002657:o,NIKE:MX002657,Nike,Tier 2/BTL,Apparel,,SABRINA,,,component_or_equipment_unspecified,manufacturing_map,66
+NIKE:ID002322:o,NIKE:ID002322,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,67
+NIKE:BR000419:o,NIKE:BR000419,Nike,Tier 2/ATL,Footwear,,RS TUPA INDUSTRIA DE PLASTICOS,,,component_or_equipment_unspecified,manufacturing_map,68
+NIKE:CN000683:o,NIKE:CN000683,Nike,Tier 1/ATL,Equipment,,FORMOSA,,,component_or_equipment_unspecified,manufacturing_map,69
+NIKE:VN000651:o,NIKE:VN000651,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,70
+NIKE:TH000340:o,NIKE:TH000340,Nike,Tier 1/ATL,Apparel,,NAN YANG,,,finished_product,manufacturing_map,71
+NIKE:ID002304:o,NIKE:ID002304,Nike,Tier 1/ATL,Apparel,,ONTIDE,,,finished_product,manufacturing_map,72
+NIKE:CN000784:o,NIKE:CN000784,Nike,Tier 2/BTL,Footwear,,BAIKSAN,,,component_or_equipment_unspecified,manufacturing_map,73
+NIKE:AR000412:o,NIKE:AR000412,Nike,Tier 1/ATL,Apparel,,RA INTERTRADING,,,finished_product,manufacturing_map,74
+NIKE:IN001335:o,NIKE:IN001335,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,75
+NIKE:VN000567:o,NIKE:VN000567,Nike,Tier 1/ATL,Footwear,,TAEKWANG,,,finished_product,manufacturing_map,76
+NIKE:CN000117:o,NIKE:CN000117,Nike,Tier 1/ATL,Equipment,,PMI JOINEASE,,,component_or_equipment_unspecified,manufacturing_map,77
+NIKE:VN001005:o,NIKE:VN001005,Nike,Tier 2/BTL,Footwear,,TKG ECO MATERIAL,,,component_or_equipment_unspecified,manufacturing_map,78
+NIKE:VN003594:o,NIKE:VN003594,Nike,Tier 1/ATL,Apparel,,DOMEX GROUP,,,finished_product,manufacturing_map,79
+NIKE:VN002920:o,NIKE:VN002920,Nike,Tier 2/ATL,Footwear,,LI CHENG ENTERPRISE,,,component_or_equipment_unspecified,manufacturing_map,80
+NIKE:CN000348:o,NIKE:CN000348,Nike,Tier 1/ATL,Apparel,,SHENZHOU,,,finished_product,manufacturing_map,81
+NIKE:HN000194:o,NIKE:HN000194,Nike,Tier 1/ATL,Apparel,,TEGRA,,,finished_product,manufacturing_map,82
+NIKE:CN000123:o,NIKE:CN000123,Nike,Tier 1/ATL,Equipment,,KANAAN,,,component_or_equipment_unspecified,manufacturing_map,83
+NIKE:KR000926:o,NIKE:KR000926,Nike,Tier 2/BTL,Footwear,,GB LIGHT,,,component_or_equipment_unspecified,manufacturing_map,84
+NIKE:KH002507:o,NIKE:KH002507,Nike,Tier 1/ATL,Apparel,,SABRINA,,,finished_product,manufacturing_map,85
+NIKE:TH000330:o,NIKE:TH000330,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,86
+NIKE:US000272:o,NIKE:US000272,Nike,Tier 1/ATL,Apparel,,RJ LIEBE ATHLETIC LETTERING,,,finished_product,manufacturing_map,87
+NIKE:VN003293:o,NIKE:VN003293,Nike,Tier 1/ATL,Equipment,,ESANG,,,component_or_equipment_unspecified,manufacturing_map,88
+NIKE:US003010:o,NIKE:US003010,Nike,Tier 1/ATL,Apparel,,REDWALL,,,finished_product,manufacturing_map,89
+NIKE:IN002421:o,NIKE:IN002421,Nike,Tier 2/ATL,Footwear,,ORTHOLITE,,,component_or_equipment_unspecified,manufacturing_map,90
+NIKE:MX003484:o,NIKE:MX003484,Nike,Tier 1/ATL,Apparel,,MOMENTEC,,,finished_product,manufacturing_map,91
+NIKE:CN000629:o,NIKE:CN000629,Nike,Tier 1/ATL,Equipment,,YEGIN,,,component_or_equipment_unspecified,manufacturing_map,92
+NIKE:VN001136:o,NIKE:VN001136,Nike,Tier 2/ATL,Footwear,,SAMBU FINE CHEMICAL,,,component_or_equipment_unspecified,manufacturing_map,93
+NIKE:CN000024:o,NIKE:CN000024,Nike,Tier 1/ATL,Apparel,,ASIAN SOURCING HEADWEAR,,,finished_product,manufacturing_map,94
+NIKE:VN000704:o,NIKE:VN000704,Nike,Tier 1/ATL,Apparel,,CRYSTAL,,,finished_product,manufacturing_map,95
+NIKE:LK000291:o,NIKE:LK000291,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,96
+NIKE:IN002333:o,NIKE:IN002333,Nike,Tier 1/ATL,Apparel,,SHAHI,,,finished_product,manufacturing_map,97
+NIKE:ID001304:o,NIKE:ID001304,Nike,Tier 1/ATL,Apparel,,TUNTEX,,,finished_product,manufacturing_map,98
+NIKE:CN000672:o,NIKE:CN000672,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,99
+NIKE:PK000479:o,NIKE:PK000479,Nike,Tier 1/ATL,Apparel,,STYLE TEXTILE,,,finished_product,manufacturing_map,100
+NIKE:ID001163:o,NIKE:ID001163,Nike,Tier 2/BTL,Footwear,,SHINTA WOOSUNG,,,component_or_equipment_unspecified,manufacturing_map,101
+NIKE:FR002658:o,NIKE:FR002658,Nike,Tier 1/ATL,Apparel,,LELAB,,,finished_product,manufacturing_map,102
+NIKE:CN002384:o,NIKE:CN002384,Nike,Tier 1/ATL,Apparel,,CRYSTAL,,,finished_product,manufacturing_map,103
+NIKE:VN003483:o,NIKE:VN003483,Nike,Tier 2/BTL,Apparel,,JOV GARMENT ACCESSORIAL MATERIAL,,,component_or_equipment_unspecified,manufacturing_map,104
+NIKE:CA000464:o,NIKE:CA000464,Nike,Tier 1/ATL,Apparel,,SP APPAREL,,,finished_product,manufacturing_map,105
+NIKE:KR000601:o,NIKE:KR000601,Nike,Tier 2/ATL,Footwear,,YOU YOUNG,,,component_or_equipment_unspecified,manufacturing_map,106
+NIKE:VN001014:o,NIKE:VN001014,Nike,Tier 2/BTL,Footwear,,JOOWON TECH,,,component_or_equipment_unspecified,manufacturing_map,107
+NIKE:VN000008:o,NIKE:VN000008,Converse,Tier 1/ATL,Footwear,,HUALI,,,finished_product,manufacturing_map,108
+NIKE:CN001338:o,NIKE:CN001338,Nike,Tier 1/ATL,Equipment,,ARTS OPTICAL,,,component_or_equipment_unspecified,manufacturing_map,109
+NIKE:CN003475:o,NIKE:CN003475,Converse,Tier 1/ATL,Apparel,,NANJING GUOTAI SHENGYANG,,,finished_product,manufacturing_map,110
+NIKE:US000366:o,NIKE:US000366,Nike,Tier 1/ATL,Apparel,,OREGON SCREEN IMPRESSIONS,,,finished_product,manufacturing_map,111
+NIKE:CN000465:o,NIKE:CN000465,Nike,Tier 1/ATL,Apparel,,SHENZHEN PENGYIFA,,,finished_product,manufacturing_map,112
+NIKE:CN000602:o,NIKE:CN000602,Nike,Tier 1/ATL,Apparel,,ZHEJIANG XIANCHEN IMPORT AND EXPORT,,,finished_product,manufacturing_map,113
+NIKE:VN000504:o,NIKE:VN000504,Nike,Tier 1/ATL,Apparel,,TNG,,,finished_product,manufacturing_map,114
+NIKE:CN000199:o,NIKE:CN000199,Nike,Tier 2/ATL,Footwear,,HUA FENG TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,115
+NIKE:IN002067:o,NIKE:IN002067,Nike,Tier 2/BTL,Footwear,,SPRINGFEEL POLYURETHANE,,,component_or_equipment_unspecified,manufacturing_map,116
+NIKE:CN000605:o,NIKE:CN000605,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,117
+NIKE:MX003284:o,NIKE:MX003284,Nike,Tier 1/ATL,Apparel,,FAR EASTERN,,,finished_product,manufacturing_map,118
+NIKE:VN001099:o,NIKE:VN001099,Nike,Tier 2/BTL,Footwear,,ORTHOLITE,,,component_or_equipment_unspecified,manufacturing_map,119
+NIKE:CN001432:o,NIKE:CN001432,Nike,Tier 2/ATL,Apparel,,TRIMCO GROUP,,,component_or_equipment_unspecified,manufacturing_map,120
+NIKE:TH000734:o,NIKE:TH000734,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,121
+NIKE:CN000581:o,NIKE:CN000581,Nike,Tier 2/ATL,Footwear,,SHOETOWN,,,component_or_equipment_unspecified,manufacturing_map,122
+NIKE:LK003397:o,NIKE:LK003397,Nike,Tier 1/ATL,Equipment,,SARASAVI,,,component_or_equipment_unspecified,manufacturing_map,123
+NIKE:US002643:o,NIKE:US002643,Nike,Tier 1/ATL,Apparel,,BLUE RIDGE DESIGNS,,,finished_product,manufacturing_map,124
+NIKE:LK000722:o,NIKE:LK000722,Nike,Tier 1/ATL,Apparel,,BRANDIX ASIA HOLDINGS,,,finished_product,manufacturing_map,125
+NIKE:KH000640:o,NIKE:KH000640,Nike,Tier 1/ATL,Apparel,,FOOTMARK,,,finished_product,manufacturing_map,126
+NIKE:VN000739:o,NIKE:VN000739,Converse,Tier 1/ATL,Footwear,,HUALI,,,finished_product,manufacturing_map,127
+NIKE:VN401161:o,NIKE:VN401161,Nike,Tier 1/ATL,Apparel,,SEYANG,,,finished_product,manufacturing_map,128
+NIKE:KR002300:o,NIKE:KR002300,Nike,Tier 2/BTL,Footwear,,SEOHEUNG,,,component_or_equipment_unspecified,manufacturing_map,129
+NIKE:US000686:o,NIKE:US000686,Nike,Tier 1/ATL,Apparel,,FANATICS,,,finished_product,manufacturing_map,130
+NIKE:VN000098:o,NIKE:VN000098,Nike,Tier 1/ATL,Footwear,,SPORTS GEAR,,,finished_product,manufacturing_map,131
+NIKE:VN401101:o,NIKE:VN401101,Nike,Tier 1/ATL,Apparel,,GERMTON,,,finished_product,manufacturing_map,132
+NIKE:TH000201:o,NIKE:TH000201,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,133
+NIKE:VN002709:o,NIKE:VN002709,Nike,Tier 2/BTL,Footwear,,TIONG LIONG GROUP,,,component_or_equipment_unspecified,manufacturing_map,134
+NIKE:US003280:o,NIKE:US003280,Converse,Tier 1/ATL,Apparel,,MARCO FINE ARTS,,,finished_product,manufacturing_map,135
+NIKE:TW000813:o,NIKE:TW000813,Nike,Tier 2/ATL,Apparel,,CHI YANG RIBBON,,,component_or_equipment_unspecified,manufacturing_map,136
+NIKE:VN000374:o,NIKE:VN000374,Nike,Tier 1/ATL,Apparel,,HUNG LONG GARMENT,,,finished_product,manufacturing_map,137
+NIKE:CN002466:o,NIKE:CN002466,Nike,Tier 1/ATL,Equipment,,NANTONG NAFUNG,,,component_or_equipment_unspecified,manufacturing_map,138
+NIKE:VN003472:o,NIKE:VN003472,Nike,Tier 1/ATL,Apparel,,TNG,,,finished_product,manufacturing_map,139
+NIKE:KH003572:o,NIKE:KH003572,Nike,Tier 1/ATL,Apparel,,GREAT MEIBANG GROUP,,,finished_product,manufacturing_map,140
+NIKE:IN001395:o,NIKE:IN001395,Nike,Tier 2/BTL,Apparel,,MAXIM,,,component_or_equipment_unspecified,manufacturing_map,141
+NIKE:LK001344:o,NIKE:LK001344,Nike,Tier 2/BTL,Apparel,,MAS HOLDINGS,,,component_or_equipment_unspecified,manufacturing_map,142
+NIKE:LK000919:o,NIKE:LK000919,Nike,Tier 2/BTL,Apparel,,STRETCHLINE,,,component_or_equipment_unspecified,manufacturing_map,143
+NIKE:VN000639:o,NIKE:VN000639,Nike,Tier 1/ATL,Equipment,,YEGIN,,,component_or_equipment_unspecified,manufacturing_map,144
+NIKE:TW000881:o,NIKE:TW000881,Nike,Tier 2/ATL,Apparel,,ECLAT,,,component_or_equipment_unspecified,manufacturing_map,145
+NIKE:IN001371:o,NIKE:IN001371,Nike,Tier 1/ATL,Apparel,,BRANDIX ASIA HOLDINGS,,,finished_product,manufacturing_map,146
+NIKE:MY000524:o,NIKE:MY000524,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,147
+NIKE:VN000571:o,NIKE:VN000571,Nike,Tier 1/ATL,Footwear,,POU CHEN,,,finished_product,manufacturing_map,148
+NIKE:AR000074:o,NIKE:AR000074,Nike,Tier 1/ATL,Footwear,,DASS,,,finished_product,manufacturing_map,149
+NIKE:ID000253:o,NIKE:ID000253,Nike,Tier 1/ATL,Footwear,,KMK,,,finished_product,manufacturing_map,150
+NIKE:CN001017:o,NIKE:CN001017,Nike,Tier 2/BTL,Apparel,,JOV GARMENT ACCESSORIAL MATERIAL,,,component_or_equipment_unspecified,manufacturing_map,151
+NIKE:CN000426:o,NIKE:CN000426,Nike,Tier 1/ATL,Apparel,,SABRINA,,,finished_product,manufacturing_map,152
+NIKE:SV003007:o,NIKE:SV003007,Nike,Tier 1/ATL,Apparel,,CELERITAS MANUFACTURING S.A. DE C.V.,,,finished_product,manufacturing_map,153
+NIKE:MY000212:o,NIKE:MY000212,Nike,Tier 1/ATL,Apparel,,HONSIN,,,finished_product,manufacturing_map,154
+NIKE:KH003457:o,NIKE:KH003457,Nike,Tier 1/ATL,Apparel,,SHCA GARMENT,,,finished_product,manufacturing_map,155
+NIKE:LK000280:o,NIKE:LK000280,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,156
+NIKE:KH000638:o,NIKE:KH000638,Nike,Tier 1/ATL,Apparel,,CASTLECRAFTS,,,finished_product,manufacturing_map,157
+NIKE:EG000186:o,NIKE:EG000186,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,158
+NIKE:CN000197:o,NIKE:CN000197,Nike,Tier 1/ATL,Apparel,,DELTA,,,finished_product,manufacturing_map,159
+NIKE:CN000670:o,NIKE:CN000670,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,160
+NIKE:ID000619:o,NIKE:ID000619,Converse,Tier 1/ATL,Footwear,,KMK,,,finished_product,manufacturing_map,161
+NIKE:BR000306:o,NIKE:BR000306,Converse,Tier 1/ATL,Footwear,,W.S CALCADOS,,,finished_product,manufacturing_map,162
+NIKE:TW001244:o,NIKE:TW001244,Nike,Tier 2/BTL,Equipment,,YAW LIAMY,,,component_or_equipment_unspecified,manufacturing_map,163
+NIKE:VN000072:o,NIKE:VN000072,Nike,Tier 1/ATL,Apparel,,ECLAT,,,finished_product,manufacturing_map,164
+NIKE:TR000179:o,NIKE:TR000179,Nike,Tier 1/ATL,Equipment,,DELTA EQ GROUP,,,component_or_equipment_unspecified,manufacturing_map,165
+NIKE:CN002287:o,NIKE:CN002287,Nike,Tier 1/ATL,Apparel,,HENGTAI,,,finished_product,manufacturing_map,166
+NIKE:VN000557:o,NIKE:VN000557,Nike,Tier 1/ATL,Footwear,,DEAN SHOES,,,finished_product,manufacturing_map,167
+NIKE:TH000202:o,NIKE:TH000202,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,168
+NIKE:IN001354:o,NIKE:IN001354,Nike,Tier 2/BTL,Apparel,,SHAHI,,,component_or_equipment_unspecified,manufacturing_map,169
+NIKE:VN003304:o,NIKE:VN003304,Nike,Tier 1/ATL,Apparel,,DELTA,,,finished_product,manufacturing_map,170
+NIKE:CN002473:o,NIKE:CN002473,Nike,Tier 1/ATL,Equipment,,QINGDAO LICHENG,,,component_or_equipment_unspecified,manufacturing_map,171
+NIKE:CN000687:o,NIKE:CN000687,Nike,Tier 1/ATL,Apparel,,SHENZHOU,,,finished_product,manufacturing_map,172
+NIKE:CN000995:o,NIKE:CN000995,Nike,Tier 2/BTL,Footwear,,ISA,,,component_or_equipment_unspecified,manufacturing_map,173
+NIKE:US000416:o,NIKE:US000416,Nike,Tier 1/ATL,Apparel,,ROBINSON,,,finished_product,manufacturing_map,174
+NIKE:VN002015:o,NIKE:VN002015,Nike,Tier 2/BTL,Footwear,,DONGJIN,,,component_or_equipment_unspecified,manufacturing_map,175
+NIKE:TW001287:o,NIKE:TW001287,Nike,Tier 1/ATL,Apparel,,EMBLEM SOURCE,,,finished_product,manufacturing_map,176
+NIKE:VN000644:o,NIKE:VN000644,Nike,Tier 2/BTL,Footwear,,PAIHO GROUP,,,component_or_equipment_unspecified,manufacturing_map,177
+NIKE:GB002627:o,NIKE:GB002627,Nike,Tier 1/ATL,Apparel,,TOWER GARMENTS,,,finished_product,manufacturing_map,178
+NIKE:NL000421:o,NIKE:NL000421,Nike,Tier 1/ATL,Apparel,,RIETVELD,,,finished_product,manufacturing_map,179
+NIKE:CN001112:o,NIKE:CN001112,Nike,Tier 2/BTL,Footwear,,PRIME ASIA,,,component_or_equipment_unspecified,manufacturing_map,180
+NIKE:KR000069:o,NIKE:KR000069,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,181
+NIKE:CN000586:o,NIKE:CN000586,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,182
+NIKE:CN002295:o,NIKE:CN002295,Nike,Tier 1/ATL,Apparel,,BEIJING CLOTHING,,,finished_product,manufacturing_map,183
+NIKE:VN000785:o,NIKE:VN000785,Nike,Tier 2/BTL,Footwear,,BAIKSAN,,,component_or_equipment_unspecified,manufacturing_map,184
+NIKE:LK002985:o,NIKE:LK002985,Nike,Tier 1/ATL,Apparel,,JAY JAY MILLS,,,finished_product,manufacturing_map,185
+NIKE:US000600:o,NIKE:US000600,Nike,Tier 1/ATL,Apparel,,YY & ASSOCIATES,,,finished_product,manufacturing_map,186
+NIKE:VN001346:o,NIKE:VN001346,Nike,Tier 2/BTL,Apparel,,FORMOSA TAFFETA,,,component_or_equipment_unspecified,manufacturing_map,187
+NIKE:US000436:o,NIKE:US000436,Nike,Tier 1/ATL,Apparel,,SFO APPAREL,,,finished_product,manufacturing_map,188
+NIKE:TW001350:o,NIKE:TW001350,Nike,Tier 2/BTL,Footwear,,YKK,,,component_or_equipment_unspecified,manufacturing_map,189
+NIKE:CN002340:o,NIKE:CN002340,Nike,Tier 2/ATL,Footwear,,STELLA,,,component_or_equipment_unspecified,manufacturing_map,190
+NIKE:AR002408:o,NIKE:AR002408,Converse,Tier 1/ATL,Apparel,,DER WILL,,,finished_product,manufacturing_map,191
+NIKE:CN000025:o,NIKE:CN000025,Converse,Tier 1/ATL,Equipment,,ASIAN SOURCING HEADWEAR,,,component_or_equipment_unspecified,manufacturing_map,192
+NIKE:LK000045:o,NIKE:LK000045,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,193
+NIKE:VN001443:o,NIKE:VN001443,Converse,Tier 1/ATL,Footwear,,LAI YIH,,,finished_product,manufacturing_map,194
+NIKE:TR000323:o,NIKE:TR000323,Nike,Tier 1/ATL,Apparel,,MILTEKS,,,finished_product,manufacturing_map,195
+NIKE:KH003009:o,NIKE:KH003009,Nike,Tier 1/ATL,Apparel,,SUPER KNITTING,,,finished_product,manufacturing_map,196
+NIKE:TR000675:o,NIKE:TR000675,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,197
+NIKE:ID000677:o,NIKE:ID000677,Nike,Tier 1/ATL,Footwear,,CHING LUH,,,finished_product,manufacturing_map,198
+NIKE:VN003236:o,NIKE:VN003236,Nike,Tier 1/ATL,Footwear,,DONG SHIN GLOBAL MARKETING TECHNOLOGY,,,finished_product,manufacturing_map,199
+NIKE:US002646:o,NIKE:US002646,Nike,Tier 1/ATL,Apparel,,G AND G OUTFITTERS,,,finished_product,manufacturing_map,200
+NIKE:CN000738:o,NIKE:CN000738,Converse,Tier 1/ATL,Footwear,,HUALI,,,finished_product,manufacturing_map,201
+NIKE:CN003506:o,NIKE:CN003506,Nike,Tier 1/ATL,Equipment,,QUANZHOU UNISON LIGHT INDUSTRIAL,,,component_or_equipment_unspecified,manufacturing_map,202
+NIKE:VN003476:o,NIKE:VN003476,Converse,Tier 1/ATL,Apparel,,PHU HUNG,,,finished_product,manufacturing_map,203
+NIKE:VN000554:o,NIKE:VN000554,Converse,Tier 1/ATL,Footwear,,LAI YIH,,,finished_product,manufacturing_map,204
+NIKE:CN003396:o,NIKE:CN003396,Nike,Tier 1/ATL,Apparel,,SI HAN,,,finished_product,manufacturing_map,205
+NIKE:LK003134:o,NIKE:LK003134,Nike,Tier 1/ATL,Apparel,,BRANDIX SOLUTIONS,,,finished_product,manufacturing_map,206
+NIKE:ID001400:o,NIKE:ID001400,Nike,Tier 2/BTL,Footwear,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,207
+NIKE:VN000454:o,NIKE:VN000454,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,208
+NIKE:JP000559:o,NIKE:JP000559,Nike,Tier 1/ATL,Apparel,,KITAI,,,finished_product,manufacturing_map,209
+NIKE:CN002511:o,NIKE:CN002511,Nike,Tier 2/BTL,Apparel,,RAMATEX,,,component_or_equipment_unspecified,manufacturing_map,210
+NIKE:ID002395:o,NIKE:ID002395,Nike,Tier 1/ATL,Equipment,,PT. WONEEL MIDAS LEATHERS,,,component_or_equipment_unspecified,manufacturing_map,211
+NIKE:KR000845:o,NIKE:KR000845,Nike,Tier 2/BTL,Footwear,,DAERIM TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,212
+NIKE:ID001212:o,NIKE:ID001212,Nike,Tier 2/BTL,Footwear,,TONG HONG,,,component_or_equipment_unspecified,manufacturing_map,213
+NIKE:TW000593:o,NIKE:TW000593,Nike,Tier 2/BTL,Footwear,,YUAN LING,,,component_or_equipment_unspecified,manufacturing_map,214
+NIKE:VN000167:o,NIKE:VN000167,Nike,Tier 1/ATL,Apparel,,HIRDARAMANI,,,finished_product,manufacturing_map,215
+NIKE:CN002989:o,NIKE:CN002989,Nike,Tier 2/ATL,Footwear,,"FUJIAN XINGXUN NEW MATERIALS TECHNOLOGY CO., LTD.",,,component_or_equipment_unspecified,manufacturing_map,216
+NIKE:VN000743:o,NIKE:VN000743,Nike,Tier 1/ATL,Equipment,,FENG TAY AC,,,component_or_equipment_unspecified,manufacturing_map,217
+NIKE:TH000354:o,NIKE:TH000354,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,218
+NIKE:ID000434:o,NIKE:ID000434,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,219
+NIKE:VN401091:o,NIKE:VN401091,Nike,Tier 1/ATL,Apparel,,THUAN PHUONG,,,finished_product,manufacturing_map,220
+NIKE:IT003538:o,NIKE:IT003538,Nike,Tier 1/ATL,Equipment,,OBI,,,component_or_equipment_unspecified,manufacturing_map,221
+NIKE:CN002789:o,NIKE:CN002789,Nike,Tier 1/ATL,Apparel,,JIANGSU NINGSHENG GARMENT,,,finished_product,manufacturing_map,222
+NIKE:HN002979:o,NIKE:HN002979,Nike,Tier 2/BTL,Apparel,,GILDAN,,,component_or_equipment_unspecified,manufacturing_map,223
+NIKE:TW001430:o,NIKE:TW001430,Nike,Tier 2/BTL,Apparel,,BUTTON INTERNATIONAL,,,component_or_equipment_unspecified,manufacturing_map,224
+NIKE:VN003313:o,NIKE:VN003313,Nike,Tier 2/BTL,Apparel,,PROMAX TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,225
+NIKE:VN000353:o,NIKE:VN000353,Nike,Tier 1/ATL,Apparel,,SHENZHOU,,,finished_product,manufacturing_map,226
+NIKE:CN000222:o,NIKE:CN000222,Converse,Tier 1/ATL,Apparel,,PT MAP,,,finished_product,manufacturing_map,227
+NIKE:CN002294:o,NIKE:CN002294,Nike,Tier 1/ATL,Apparel,,SHANGHAI SHENGAOYU,,,finished_product,manufacturing_map,228
+NIKE:EG000702:o,NIKE:EG000702,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,229
+NIKE:VN000568:o,NIKE:VN000568,Nike,Tier 1/ATL,Apparel,,THUAN PHUONG,,,finished_product,manufacturing_map,230
+NIKE:TW000897:o,NIKE:TW000897,Nike,Tier 2/BTL,Apparel,,FAR EASTERN,,,component_or_equipment_unspecified,manufacturing_map,231
+NIKE:TR002792:o,NIKE:TR002792,Converse,Tier 1/ATL,Apparel,,EREN PERAKENDE,,,finished_product,manufacturing_map,232
+NIKE:ID000106:o,NIKE:ID000106,Nike,Tier 1/ATL,Equipment,,DAYUP,,,component_or_equipment_unspecified,manufacturing_map,233
+NIKE:KH000200:o,NIKE:KH000200,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,234
+NIKE:ID003321:o,NIKE:ID003321,Nike,Tier 2/ATL,Footwear,,CHENG ZHAN WANG,,,component_or_equipment_unspecified,manufacturing_map,235
+NIKE:VN000626:o,NIKE:VN000626,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,236
+NIKE:VN000879:o,NIKE:VN000879,Nike,Tier 2/BTL,Apparel,,ECLAT,,,component_or_equipment_unspecified,manufacturing_map,237
+NIKE:VN002002:o,NIKE:VN002002,Converse,Tier 2/BTL,Footwear,,COSMOPOLITAN TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,238
+NIKE:VN002571:o,NIKE:VN002571,Nike,Tier 1/ATL,Apparel,,UN AVAILABLE,,,finished_product,manufacturing_map,239
+NIKE:SV001103:o,NIKE:SV001103,Nike,Tier 2/BTL,Apparel,,PETTENATI,,,component_or_equipment_unspecified,manufacturing_map,240
+NIKE:TH000146:o,NIKE:TH000146,Nike,Tier 1/ATL,Equipment,,VEGA BALL,,,component_or_equipment_unspecified,manufacturing_map,241
+NIKE:VN000671:o,NIKE:VN000671,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,242
+NIKE:GT000731:o,NIKE:GT000731,Nike,Tier 1/ATL,Apparel,,INDIANA KNITWEAR,,,finished_product,manufacturing_map,243
+NIKE:CN001182:o,NIKE:CN001182,Nike,Tier 2/ATL,Apparel,,TAG TIME,,,component_or_equipment_unspecified,manufacturing_map,244
+NIKE:TW000476:o,NIKE:TW000476,Nike,Tier 2/ATL,Apparel,,STANWELL-EXPAN,,,component_or_equipment_unspecified,manufacturing_map,245
+NIKE:CN000596:o,NIKE:CN000596,Nike,Tier 1/ATL,Footwear,,POU CHEN,,,finished_product,manufacturing_map,246
+NIKE:TH003286:o,NIKE:TH003286,Nike,Tier 2/ATL,Apparel,,NICE APPAREL,,,component_or_equipment_unspecified,manufacturing_map,247
+NIKE:ID001137:o,NIKE:ID001137,Nike,Tier 2/ATL,Footwear,,SAMBU FINE CHEMICAL,,,component_or_equipment_unspecified,manufacturing_map,248
+NIKE:CN000099:o,NIKE:CN000099,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,249
+NIKE:TW000935:o,NIKE:TW000935,Nike,Tier 2/ATL,Footwear,,GOLD LONG JOHN,,,component_or_equipment_unspecified,manufacturing_map,250
+NIKE:VN001474:o,NIKE:VN001474,Nike,Tier 1/ATL,Apparel,,TUNTEX,,,finished_product,manufacturing_map,251
+NIKE:CN000727:o,NIKE:CN000727,Nike,Tier 1/ATL,Apparel,,HUAYUAN ACCESSORIES,,,finished_product,manufacturing_map,252
+NIKE:LK003519:o,NIKE:LK003519,Nike,Tier 1/ATL,Equipment,,DIPPED,,,component_or_equipment_unspecified,manufacturing_map,253
+NIKE:PK000703:o,NIKE:PK000703,Nike,Tier 1/ATL,Apparel,,STYLE TEXTILE,,,finished_product,manufacturing_map,254
+NIKE:VN000706:o,NIKE:VN000706,Nike,Tier 2/ATL,Footwear,,TAEKWANG,,,component_or_equipment_unspecified,manufacturing_map,255
+NIKE:JO000531:o,NIKE:JO000531,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,256
+NIKE:VN001275:o,NIKE:VN001275,Nike,Tier 2/BTL,Footwear,,YOUNGIL LEATHER,,,component_or_equipment_unspecified,manufacturing_map,257
+NIKE:TW002621:o,NIKE:TW002621,Nike,Tier 1/ATL,Equipment,,ACE ACCESSORIES,,,component_or_equipment_unspecified,manufacturing_map,258
+NIKE:IT000460:o,NIKE:IT000460,Nike,Tier 1/ATL,Apparel,,SELF MAGLIERIA,,,finished_product,manufacturing_map,259
+NIKE:LK000445:o,NIKE:LK000445,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,260
+NIKE:CN000470:o,NIKE:CN000470,Nike,Tier 1/ATL,Footwear,,STELLA,,,finished_product,manufacturing_map,261
+NIKE:CN002316:o,NIKE:CN002316,Nike,Tier 1/ATL,Apparel,,ZHANGPU HENGXIN,,,finished_product,manufacturing_map,262
+NIKE:LK001366:o,NIKE:LK001366,Nike,Tier 1/ATL,Apparel,,BRANDIX ASIA HOLDINGS,,,finished_product,manufacturing_map,263
+NIKE:VN401121:o,NIKE:VN401121,Nike,Tier 1/ATL,Apparel,,SONG HONG,,,finished_product,manufacturing_map,264
+NIKE:CN000835:o,NIKE:CN000835,Nike,Tier 2/BTL,Footwear,,COSMOPOLITAN TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,265
+NIKE:CN001216:o,NIKE:CN001216,Nike,Tier 2/BTL,Apparel,,TORAY,,,component_or_equipment_unspecified,manufacturing_map,266
+NIKE:VN002986:o,NIKE:VN002986,Nike,Tier 1/ATL,Apparel,,MAXTURN APPAREL,,,finished_product,manufacturing_map,267
+NIKE:ID003314:o,NIKE:ID003314,Nike,Tier 2/ATL,Footwear,,PRATAMA,,,component_or_equipment_unspecified,manufacturing_map,268
+NIKE:LK001345:o,NIKE:LK001345,Nike,Tier 2/BTL,Apparel,,MAS HOLDINGS,,,component_or_equipment_unspecified,manufacturing_map,269
+NIKE:KH003199:o,NIKE:KH003199,Nike,Tier 1/ATL,Equipment,,UNITED CREATION,,,component_or_equipment_unspecified,manufacturing_map,270
+NIKE:VN003565:o,NIKE:VN003565,Nike,Tier 1/ATL,Apparel,,THAGACO,,,finished_product,manufacturing_map,271
+NIKE:CN000129:o,NIKE:CN000129,Nike,Tier 1/ATL,Equipment,,ANHUI COSMO,,,component_or_equipment_unspecified,manufacturing_map,272
+NIKE:CN001327:o,NIKE:CN001327,Nike,Tier 1/ATL,Apparel,,CRYSTAL,,,finished_product,manufacturing_map,273
+NIKE:IN001435:o,NIKE:IN001435,Nike,Tier 2/ATL,Apparel,,TRIMCO GROUP,,,component_or_equipment_unspecified,manufacturing_map,274
+NIKE:VN001331:o,NIKE:VN001331,Nike,Tier 1/ATL,Apparel,,TP INC,,,finished_product,manufacturing_map,275
+NIKE:TH000337:o,NIKE:TH000337,Nike,Tier 1/ATL,Apparel,,NAN YANG,,,finished_product,manufacturing_map,276
+NIKE:PH002644:o,NIKE:PH002644,Nike,Tier 1/ATL,Equipment,,MAXPRO,,,component_or_equipment_unspecified,manufacturing_map,277
+NIKE:GT000227:o,NIKE:GT000227,Nike,Tier 1/ATL,Apparel,,INDIANA KNITWEAR,,,finished_product,manufacturing_map,278
+NIKE:US003502:o,NIKE:US003502,Nike,Tier 1/ATL,Footwear,,ZELLERFELD,,,finished_product,manufacturing_map,279
+NIKE:VN000502:o,NIKE:VN000502,Nike,Tier 1/ATL,Apparel,,THUAN PHUONG,,,finished_product,manufacturing_map,280
+NIKE:EG002335:o,NIKE:EG002335,Nike,Tier 1/ATL,Apparel,,MILTEKS,,,finished_product,manufacturing_map,281
+NIKE:CN000198:o,NIKE:CN000198,Nike,Tier 1/ATL,Equipment,,SUN HING OPTICAL,,,component_or_equipment_unspecified,manufacturing_map,282
+NIKE:VN001508:o,NIKE:VN001508,Nike,Tier 2/ATL,Footwear,,GOLD LONG JOHN,,,component_or_equipment_unspecified,manufacturing_map,283
+NIKE:TW000048:o,NIKE:TW000048,Nike,Tier 1/ATL,Apparel,,CHUAN CHENG,,,finished_product,manufacturing_map,284
+NIKE:IN003322:o,NIKE:IN003322,Nike,Tier 1/ATL,Equipment,,REMBRANDT LEATHERWORKS,,,component_or_equipment_unspecified,manufacturing_map,285
+NIKE:GE001319:o,NIKE:GE001319,Nike,Tier 1/ATL,Apparel,,MILTEKS,,,finished_product,manufacturing_map,286
+NIKE:TW000921:o,NIKE:TW000921,Nike,Tier 2/BTL,Equipment,,FULL TIDE,,,component_or_equipment_unspecified,manufacturing_map,287
+NIKE:MX002995:o,NIKE:MX002995,Nike,Tier 1/ATL,Apparel,,SABRINA,,,finished_product,manufacturing_map,288
+NIKE:VN003234:o,NIKE:VN003234,Nike,Tier 1/ATL,Apparel,,LEADING STAR,,,finished_product,manufacturing_map,289
+NIKE:VN000210:o,NIKE:VN000210,Nike,Tier 1/ATL,Apparel,,H&L,,,finished_product,manufacturing_map,290
+NIKE:ID000411:o,NIKE:ID000411,Nike,Tier 1/ATL,Apparel,,PRIMA,,,finished_product,manufacturing_map,291
+NIKE:TR002992:o,NIKE:TR002992,Converse,Tier 1/ATL,Apparel,,EREN PERAKENDE,,,finished_product,manufacturing_map,292
+NIKE:LK002998:o,NIKE:LK002998,Nike,Tier 1/ATL,Apparel,,HIRDARAMANI FASHIONS (PVT) LTD VAVUNIYA,,,finished_product,manufacturing_map,293
+NIKE:IN001259:o,NIKE:IN001259,Nike,Tier 2/ATL,Apparel,,YKK,,,component_or_equipment_unspecified,manufacturing_map,294
+NIKE:CN001506:o,NIKE:CN001506,Nike,Tier 2/BTL,Footwear,,TIONG LIONG GROUP,,,component_or_equipment_unspecified,manufacturing_map,295
+NIKE:CN000318:o,NIKE:CN000318,Nike,Tier 1/ATL,Apparel,,NINGBO MITSUBANA,,,finished_product,manufacturing_map,296
+NIKE:TH001221:o,NIKE:TH001221,Nike,Tier 2/ATL,Apparel,,TRANSFER TECH CO LTD,,,component_or_equipment_unspecified,manufacturing_map,297
+NIKE:CN000162:o,NIKE:CN000162,Nike,Tier 1/ATL,Apparel,,FAR EASTERN,,,finished_product,manufacturing_map,298
+NIKE:VN003283:o,NIKE:VN003283,Nike,Tier 1/ATL,Equipment,,WENZHOU OUTLOOK,,,component_or_equipment_unspecified,manufacturing_map,299
+NIKE:CN002278:o,NIKE:CN002278,Nike,Tier 2/BTL,Footwear,,TAYIN,,,component_or_equipment_unspecified,manufacturing_map,300
+NIKE:CN000396:o,NIKE:CN000396,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,301
+NIKE:VN000732:o,NIKE:VN000732,Nike,Tier 1/ATL,Equipment,,ARTISTIC BELT AND ACCESSORIES,,,component_or_equipment_unspecified,manufacturing_map,302
+NIKE:CN003522:o,NIKE:CN003522,Nike,Tier 1/ATL,Apparel,,YOUSHUN GARMENTS,,,finished_product,manufacturing_map,303
+NIKE:VN000653:o,NIKE:VN000653,Nike,Tier 1/ATL,Apparel,,REGINA MIRACLE,,,finished_product,manufacturing_map,304
+NIKE:LK001394:o,NIKE:LK001394,Nike,Tier 2/BTL,Apparel,,MAXIM,,,component_or_equipment_unspecified,manufacturing_map,305
+NIKE:ID000223:o,NIKE:ID000223,Nike,Tier 1/ATL,Footwear,,SHOETOWN,,,finished_product,manufacturing_map,306
+NIKE:KH001316:o,NIKE:KH001316,Nike,Tier 1/ATL,Equipment,,ZHEJIANG WALT,,,component_or_equipment_unspecified,manufacturing_map,307
+NIKE:VN002999:o,NIKE:VN002999,Nike,Tier 2/ATL,Footwear,,SHENZHOU,,,component_or_equipment_unspecified,manufacturing_map,308
+NIKE:MY001487:o,NIKE:MY001487,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,309
+NIKE:VN000071:o,NIKE:VN000071,Nike,Tier 1/ATL,Apparel,,ECLAT,,,finished_product,manufacturing_map,310
+NIKE:EG000627:o,NIKE:EG000627,Nike,Tier 1/ATL,Apparel,,DELTA EQ GROUP,,,finished_product,manufacturing_map,311
+NIKE:VN000684:o,NIKE:VN000684,Nike,Tier 1/ATL,Equipment,,EXCELLENCE SPORTING GOODS,,,component_or_equipment_unspecified,manufacturing_map,312
+NIKE:ID002911:o,NIKE:ID002911,Nike,Tier 2/ATL,Footwear,,SHIN JIN TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,313
+NIKE:CN002296:o,NIKE:CN002296,Nike,Tier 1/ATL,Apparel,,ZHIXIANG KNITTING FACTORY,,,finished_product,manufacturing_map,314
+NIKE:VN000618:o,NIKE:VN000618,Nike,Tier 1/ATL,Apparel,,DELTA EQ GROUP,,,finished_product,manufacturing_map,315
+NIKE:MX003474:o,NIKE:MX003474,Nike,Tier 1/ATL,Apparel,,MOMENTEC,,,finished_product,manufacturing_map,316
+NIKE:CN000406:o,NIKE:CN000406,Converse,Tier 1/ATL,Apparel,,GRUPO MEXICO,,,finished_product,manufacturing_map,317
+NIKE:LT000735:o,NIKE:LT000735,Nike,Tier 1/ATL,Apparel,,UAB HALTEX,,,finished_product,manufacturing_map,318
+NIKE:CN001340:o,NIKE:CN001340,Nike,Tier 2/ATL,Apparel,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,319
+NIKE:ID003229:o,NIKE:ID003229,Nike,Tier 2/ATL,Footwear,,TAYIN,,,component_or_equipment_unspecified,manufacturing_map,320
+NIKE:VN000311:o,NIKE:VN000311,Nike,Tier 1/ATL,Apparel,,THUAN PHUONG,,,finished_product,manufacturing_map,321
+NIKE:LK002797:o,NIKE:LK002797,Nike,Tier 1/ATL,Apparel,,FOUNDATION GARMENTS,,,finished_product,manufacturing_map,322
+NIKE:VN002512:o,NIKE:VN002512,Nike,Tier 1/ATL,Equipment,,SIGMA,,,component_or_equipment_unspecified,manufacturing_map,323
+NIKE:CN001389:o,NIKE:CN001389,Nike,Tier 2/BTL,Footwear,,PAIHO GROUP,,,component_or_equipment_unspecified,manufacturing_map,324
+NIKE:ID002313:o,NIKE:ID002313,Nike,Tier 1/ATL,Equipment,,MERCINDO,,,component_or_equipment_unspecified,manufacturing_map,325
+NIKE:CN003277:o,NIKE:CN003277,Nike,Tier 1/ATL,Equipment,,HCMB EASEPAL,,,component_or_equipment_unspecified,manufacturing_map,326
+NIKE:TW000576:o,NIKE:TW000576,Nike,Tier 1/ATL,Equipment,,WAN WAY,,,component_or_equipment_unspecified,manufacturing_map,327
+NIKE:VN000746:o,NIKE:VN000746,Nike,Tier 1/ATL,Apparel,,ECLAT,,,finished_product,manufacturing_map,328
+NIKE:CN000898:o,NIKE:CN000898,Nike,Tier 2/BTL,Apparel,,FAR EASTERN,,,component_or_equipment_unspecified,manufacturing_map,329
+NIKE:IN001330:o,NIKE:IN001330,Nike,Tier 1/ATL,Apparel,,SHAHI,,,finished_product,manufacturing_map,330
+NIKE:ID000238:o,NIKE:ID000238,Nike,Tier 2/ATL,Footwear,,SHOETOWN,,,component_or_equipment_unspecified,manufacturing_map,331
+NIKE:CN000191:o,NIKE:CN000191,Nike,Tier 1/ATL,Apparel,,HONSIN,,,finished_product,manufacturing_map,332
+NIKE:CN002896:o,NIKE:CN002896,Nike,Tier 1/ATL,Equipment,,WEIFANG AOXIANG SPORTS,,,component_or_equipment_unspecified,manufacturing_map,333
+NIKE:CN002001:o,NIKE:CN002001,Converse,Tier 2/BTL,Footwear,,COSMOPOLITAN TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,334
+NIKE:LK001317:o,NIKE:LK001317,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,335
+NIKE:KR001505:o,NIKE:KR001505,Nike,Tier 2/BTL,Footwear,,SAMIL,,,component_or_equipment_unspecified,manufacturing_map,336
+NIKE:KH003456:o,NIKE:KH003456,Nike,Tier 1/ATL,Equipment,,HIP KEUNG,,,component_or_equipment_unspecified,manufacturing_map,337
+NIKE:US002822:o,NIKE:US002822,Nike,Tier 1/ATL,Apparel,,RJ LIEBE ATHLETIC LETTERING,,,finished_product,manufacturing_map,338
+NIKE:US003140:o,NIKE:US003140,Nike,Tier 1/ATL,Apparel,,EMBLEM SOURCE,,,finished_product,manufacturing_map,339
+NIKE:VN000148:o,NIKE:VN000148,Nike,Tier 1/ATL,Equipment,,FENG TAY AC,,,component_or_equipment_unspecified,manufacturing_map,340
+NIKE:CN001043:o,NIKE:CN001043,Nike,Tier 2/BTL,Footwear,,KURIM,,,component_or_equipment_unspecified,manufacturing_map,341
+NIKE:VN000552:o,NIKE:VN000552,Nike,Tier 1/ATL,Footwear,,CHING LUH,,,finished_product,manufacturing_map,342
+NIKE:CN000978:o,NIKE:CN000978,Nike,Tier 2/BTL,Footwear,,HUA FENG TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,343
+NIKE:CN000397:o,NIKE:CN000397,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,344
+NIKE:CN000539:o,NIKE:CN000539,Nike,Tier 1/ATL,Equipment,,DONGGUAN YOUKAI,,,component_or_equipment_unspecified,manufacturing_map,345
+NIKE:PK003488:o,NIKE:PK003488,Nike,Tier 1/ATL,Apparel,,INTERLOOP LIMITED DENIM,,,finished_product,manufacturing_map,346
+NIKE:CN001267:o,NIKE:CN001267,Nike,Tier 2/BTL,Footwear,,YKK,,,component_or_equipment_unspecified,manufacturing_map,347
+NIKE:CN000766:o,NIKE:CN000766,Nike,Tier 2/BTL,Footwear,,ASIATAN,,,component_or_equipment_unspecified,manufacturing_map,348
+NIKE:VN001368:o,NIKE:VN001368,Nike,Tier 1/ATL,Footwear,,CHING LUH,,,finished_product,manufacturing_map,349
+NIKE:VN001367:o,NIKE:VN001367,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,350
+NIKE:SV000080:o,NIKE:SV000080,Nike,Tier 1/ATL,Apparel,,TEGRA,,,finished_product,manufacturing_map,351
+NIKE:CN001484:o,NIKE:CN001484,Nike,Tier 1/ATL,Apparel,,SPORTS CITY,,,finished_product,manufacturing_map,352
+NIKE:CN002991:o,NIKE:CN002991,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,353
+NIKE:CN000578:o,NIKE:CN000578,Nike,Tier 1/ATL,Footwear,,SHOETOWN,,,finished_product,manufacturing_map,354
+NIKE:TW000910:o,NIKE:TW000910,Nike,Tier 2/BTL,Apparel,,FORMOSA TAFFETA,,,component_or_equipment_unspecified,manufacturing_map,355
+NIKE:AR000079:o,NIKE:AR000079,Nike,Tier 1/ATL,Equipment,,DER WILL,,,component_or_equipment_unspecified,manufacturing_map,356
+NIKE:VN001507:o,NIKE:VN001507,Nike,Tier 2/BTL,Footwear,,KUO YUEN,,,component_or_equipment_unspecified,manufacturing_map,357
+NIKE:VN002411:o,NIKE:VN002411,Nike,Tier 2/BTL,Footwear,,HUA FENG TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,358
+NIKE:VN001450:o,NIKE:VN001450,Nike,Tier 2/ATL,Apparel,,WILSON GARMENT,,,component_or_equipment_unspecified,manufacturing_map,359
+NIKE:VN000551:o,NIKE:VN000551,Nike,Tier 1/ATL,Footwear,,SPORTS GEAR,,,finished_product,manufacturing_map,360
+NIKE:ID000243:o,NIKE:ID000243,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,361
+NIKE:VN002819:o,NIKE:VN002819,Nike,Tier 1/ATL,Equipment,,TREMON,,,component_or_equipment_unspecified,manufacturing_map,362
+NIKE:CN001347:o,NIKE:CN001347,Nike,Tier 2/BTL,Apparel,,YKK,,,component_or_equipment_unspecified,manufacturing_map,363
+NIKE:US000378:o,NIKE:US000378,Nike,Tier 1/ATL,Apparel,,PARAMOUNT,,,finished_product,manufacturing_map,364
+NIKE:ID000589:o,NIKE:ID000589,Nike,Tier 2/ATL,Footwear,,YC TEC CORPORATION,,,component_or_equipment_unspecified,manufacturing_map,365
+NIKE:CN000580:o,NIKE:CN000580,Nike,Tier 1/ATL,Footwear,,SHOETOWN,,,finished_product,manufacturing_map,366
+NIKE:TH000218:o,NIKE:TH000218,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,367
+NIKE:KH000669:o,NIKE:KH000669,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,368
+NIKE:VN001503:o,NIKE:VN001503,Nike,Tier 2/BTL,Footwear,,DUCKSAN,,,component_or_equipment_unspecified,manufacturing_map,369
+NIKE:VN001379:o,NIKE:VN001379,Nike,Tier 1/ATL,Apparel,,HWASEUNG CROWN,,,finished_product,manufacturing_map,370
+NIKE:US000467:o,NIKE:US000467,Nike,Tier 1/ATL,Apparel,,STAPLES CONTRACT AND COMMERCIAL,,,finished_product,manufacturing_map,371
+NIKE:CN001211:o,NIKE:CN001211,Nike,Tier 2/BTL,Footwear,,TONG HONG,,,component_or_equipment_unspecified,manufacturing_map,372
+NIKE:JO000283:o,NIKE:JO000283,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,373
+NIKE:ID000659:o,NIKE:ID000659,Nike,Tier 1/ATL,Footwear,,PRATAMA,,,finished_product,manufacturing_map,374
+NIKE:IT000431:o,NIKE:IT000431,Nike,Tier 1/ATL,Equipment,,GATTO,,,component_or_equipment_unspecified,manufacturing_map,375
+NIKE:JP000430:o,NIKE:JP000430,Nike,Tier 1/ATL,Apparel,,SATO KNIT,,,finished_product,manufacturing_map,376
+NIKE:CN000275:o,NIKE:CN000275,Nike,Tier 2/ATL,Apparel,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,377
+NIKE:TW000174:o,NIKE:TW000174,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,378
+NIKE:VN000665:o,NIKE:VN000665,Nike,Tier 1/ATL,Apparel,,FAR EASTERN,,,finished_product,manufacturing_map,379
+NIKE:IL000090:o,NIKE:IL000090,Nike,Tier 1/ATL,Equipment,,DELTA EQ GROUP,,,component_or_equipment_unspecified,manufacturing_map,380
+NIKE:IN003416:o,NIKE:IN003416,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,381
+NIKE:CN002605:o,NIKE:CN002605,Nike,Tier 1/ATL,Apparel,,XIAMEN GOGE,,,finished_product,manufacturing_map,382
+NIKE:VN000458:o,NIKE:VN000458,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,383
+NIKE:JP000343:o,NIKE:JP000343,Nike,Tier 1/ATL,Footwear,,HAYAFUJI,,,finished_product,manufacturing_map,384
+NIKE:CN001401:o,NIKE:CN001401,Nike,Tier 2/BTL,Footwear,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,385
+NIKE:LK000369:o,NIKE:LK000369,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,386
+NIKE:CN000673:o,NIKE:CN000673,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,387
+NIKE:CN003606:o,NIKE:CN003606,Nike,Tier 1/ATL,Equipment,,DONGGUAN KENXIN GROUP,,,component_or_equipment_unspecified,manufacturing_map,388
+NIKE:TH000382:o,NIKE:TH000382,Nike,Tier 1/ATL,Apparel,,PILOT,,,finished_product,manufacturing_map,389
+NIKE:ID000317:o,NIKE:ID000317,Nike,Tier 1/ATL,Apparel,,MORICH,,,finished_product,manufacturing_map,390
+NIKE:MX000259:o,NIKE:MX000259,Nike,Tier 1/ATL,Apparel,,VERTICAL KNITS,,,finished_product,manufacturing_map,391
+NIKE:SV000176:o,NIKE:SV000176,Nike,Tier 1/ATL,Apparel,,FUN TEES,,,finished_product,manufacturing_map,392
+NIKE:KR001011:o,NIKE:KR001011,Nike,Tier 2/BTL,Footwear,,JOONGANG TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,393
+NIKE:KH002810:o,NIKE:KH002810,Nike,Tier 1/ATL,Apparel,,SUNNY JET,,,finished_product,manufacturing_map,394
+NIKE:TW001192:o,NIKE:TW001192,Nike,Tier 2/BTL,Footwear,,PAIHO GROUP,,,component_or_equipment_unspecified,manufacturing_map,395
+NIKE:VN000444:o,NIKE:VN000444,Nike,Tier 1/ATL,Apparel,,SONG HONG,,,finished_product,manufacturing_map,396
+NIKE:US000377:o,NIKE:US000377,Nike,Tier 1/ATL,Apparel,,PARAMOUNT,,,finished_product,manufacturing_map,397
+NIKE:CN000526:o,NIKE:CN000526,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,398
+NIKE:VN002534:o,NIKE:VN002534,Nike,Tier 1/ATL,Apparel,,VO NHAI 1 GARMENT BRANCH,,,finished_product,manufacturing_map,399
+NIKE:TW001142:o,NIKE:TW001142,Nike,Tier 2/BTL,Footwear,,SAN FANG,,,component_or_equipment_unspecified,manufacturing_map,400
+NIKE:LK003610:o,NIKE:LK003610,Nike,Tier 1/ATL,Apparel,,FOUNDATION GARMENTS,,,finished_product,manufacturing_map,401
+NIKE:BR000086:o,NIKE:BR000086,Nike,Tier 1/ATL,Footwear,,DASS,,,finished_product,manufacturing_map,402
+NIKE:IN001406:o,NIKE:IN001406,Nike,Tier 2/BTL,Footwear,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,403
+NIKE:CN001333:o,NIKE:CN001333,Nike,Tier 2/ATL,Footwear,,DEAN SHOES,,,component_or_equipment_unspecified,manufacturing_map,404
+NIKE:US000371:o,NIKE:US000371,Nike,Tier 1/ATL,Apparel,,PACIFIC ATHLETIC WEAR,,,finished_product,manufacturing_map,405
+NIKE:KR000782:o,NIKE:KR000782,Nike,Tier 2/BTL,Footwear,,BAIKSAN,,,component_or_equipment_unspecified,manufacturing_map,406
+NIKE:TR000780:o,NIKE:TR000780,Nike,Tier 2/BTL,Apparel,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,407
+NIKE:CN000131:o,NIKE:CN000131,Nike,Tier 1/ATL,Equipment,,GUANG DER,,,component_or_equipment_unspecified,manufacturing_map,408
+NIKE:ID001276:o,NIKE:ID001276,Nike,Tier 2/BTL,Footwear,,YOUNGIL LEATHER,,,component_or_equipment_unspecified,manufacturing_map,409
+NIKE:ID003482:o,NIKE:ID003482,Nike,Tier 2/ATL,Footwear,,MULTI KARYA USAHA,,,component_or_equipment_unspecified,manufacturing_map,410
+NIKE:CN000242:o,NIKE:CN000242,Nike,Tier 1/ATL,Apparel,,DECOR,,,finished_product,manufacturing_map,411
+NIKE:ID001481:o,NIKE:ID001481,Nike,Tier 1/ATL,Footwear,,PRATAMA,,,finished_product,manufacturing_map,412
+NIKE:VN001399:o,NIKE:VN001399,Nike,Tier 2/ATL,Apparel,,LEE BOU LABEL ENTERPRISE,,,component_or_equipment_unspecified,manufacturing_map,413
+NIKE:KH002616:o,NIKE:KH002616,Nike,Tier 2/BTL,Apparel,,MAXIM,,,component_or_equipment_unspecified,manufacturing_map,414
+NIKE:VN000666:o,NIKE:VN000666,Nike,Tier 1/ATL,Apparel,,ASIAN SOURCING HEADWEAR,,,finished_product,manufacturing_map,415
+NIKE:VN000452:o,NIKE:VN000452,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,416
+NIKE:ID002993:o,NIKE:ID002993,Nike,Tier 1/ATL,Equipment,,FORMOSA,,,component_or_equipment_unspecified,manufacturing_map,417
+NIKE:VN000555:o,NIKE:VN000555,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,418
+NIKE:BR000058:o,NIKE:BR000058,Nike,Tier 1/ATL,Footwear,,ANIGER,,,finished_product,manufacturing_map,419
+NIKE:IT000385:o,NIKE:IT000385,Nike,Tier 1/ATL,Apparel,,POVOLO,,,finished_product,manufacturing_map,420
+NIKE:VN002407:o,NIKE:VN002407,Nike,Tier 2/ATL,Apparel,,MEN CHUEN,,,component_or_equipment_unspecified,manufacturing_map,421
+NIKE:ID001492:o,NIKE:ID001492,Nike,Tier 1/ATL,Footwear,,CHING LUH,,,finished_product,manufacturing_map,422
+NIKE:KH000533:o,NIKE:KH000533,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,423
+NIKE:ID000120:o,NIKE:ID000120,Nike,Tier 1/ATL,Equipment,,KANAAN,,,component_or_equipment_unspecified,manufacturing_map,424
+NIKE:TW001061:o,NIKE:TW001061,Nike,Tier 2/BTL,Apparel,,MEN CHUEN,,,component_or_equipment_unspecified,manufacturing_map,425
+NIKE:MY000446:o,NIKE:MY000446,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,426
+NIKE:TW000894:o,NIKE:TW000894,Nike,Tier 2/BTL,Apparel,,EVEREST TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,427
+NIKE:JO003282:o,NIKE:JO003282,Converse,Tier 1/ATL,Apparel,,"JERASH GARMENTS & FASHIONS, UNIT 4",,,finished_product,manufacturing_map,428
+NIKE:US000503:o,NIKE:US000503,Nike,Tier 1/ATL,Equipment,,BIG GAME SPORTS,,,component_or_equipment_unspecified,manufacturing_map,429
+NIKE:ID000381:o,NIKE:ID000381,Nike,Tier 1/ATL,Apparel,,ONTIDE,,,finished_product,manufacturing_map,430
+NIKE:KH002414:o,NIKE:KH002414,Nike,Tier 1/ATL,Apparel,,CHARMGO,,,finished_product,manufacturing_map,431
+NIKE:CN001143:o,NIKE:CN001143,Nike,Tier 2/BTL,Footwear,,SAN FANG,,,component_or_equipment_unspecified,manufacturing_map,432
+NIKE:VN002506:o,NIKE:VN002506,Nike,Tier 1/ATL,Apparel,,SONG HONG NGHIA HUNG COMPANY,,,finished_product,manufacturing_map,433
+NIKE:VN000624:o,NIKE:VN000624,Nike,Tier 1/ATL,Apparel,,MAXPORT,,,finished_product,manufacturing_map,434
+NIKE:VN000546:o,NIKE:VN000546,Nike,Tier 1/ATL,Footwear,,CHING LUH,,,finished_product,manufacturing_map,435
+NIKE:TW001074:o,NIKE:TW001074,Nike,Tier 2/BTL,Footwear,,TIONG LIONG GROUP,,,component_or_equipment_unspecified,manufacturing_map,436
+NIKE:VN000070:o,NIKE:VN000070,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,437
+NIKE:VN003013:o,NIKE:VN003013,Nike,Tier 1/ATL,Apparel,,"THUAN PHUONG EMBROIDERIES GARMENTS CO., LTD - BINH CHANH FACTORY 2",,,finished_product,manufacturing_map,438
+NIKE:TH000207:o,NIKE:TH000207,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,439
+NIKE:LK003571:o,NIKE:LK003571,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,440
+NIKE:US002988:o,NIKE:US002988,Nike,Tier 1/ATL,Apparel,,ELITE SPORTSWEAR,,,finished_product,manufacturing_map,441
+NIKE:CN001302:o,NIKE:CN001302,Nike,Tier 1/ATL,Footwear,,SHOETOWN,,,finished_product,manufacturing_map,442
+NIKE:TW001341:o,NIKE:TW001341,Nike,Tier 2/BTL,Apparel,,LITTLE KING,,,component_or_equipment_unspecified,manufacturing_map,443
+NIKE:CN003252:o,NIKE:CN003252,Nike,Tier 1/ATL,Equipment,,DONGGUAN DINGJIA,,,component_or_equipment_unspecified,manufacturing_map,444
+NIKE:VN001467:o,NIKE:VN001467,Nike,Tier 1/ATL,Apparel,,ASIAN SOURCING HEADWEAR,,,finished_product,manufacturing_map,445
+NIKE:IT000680:o,NIKE:IT000680,Converse,Tier 1/ATL,Footwear,,GIANEL,,,finished_product,manufacturing_map,446
+NIKE:KH001480:o,NIKE:KH001480,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,447
+NIKE:CN001232:o,NIKE:CN001232,Nike,Tier 2/BTL,Apparel,,WEIXING INDUSTRIAL DEVELOPMENT CO LTD,,,component_or_equipment_unspecified,manufacturing_map,448
+NIKE:VN000564:o,NIKE:VN000564,Nike,Tier 1/ATL,Footwear,,HUALI,,,finished_product,manufacturing_map,449
+NIKE:VN000566:o,NIKE:VN000566,Nike,Tier 2/ATL,Footwear,,TAEKWANG,,,component_or_equipment_unspecified,manufacturing_map,450
+NIKE:PH003225:o,NIKE:PH003225,Nike,Tier 1/ATL,Apparel,,SPORTS CITY,,,finished_product,manufacturing_map,451
+NIKE:TW000373:o,NIKE:TW000373,Nike,Tier 1/ATL,Footwear,,POU CHEN,,,finished_product,manufacturing_map,452
+NIKE:VN000547:o,NIKE:VN000547,Nike,Tier 1/ATL,Footwear,,STELLA,,,finished_product,manufacturing_map,453
+NIKE:CN000095:o,NIKE:CN000095,Nike,Tier 1/ATL,Equipment,,DELTA EQ GROUP,,,component_or_equipment_unspecified,manufacturing_map,454
+NIKE:TH000364:o,NIKE:TH000364,Nike,Tier 1/ATL,Apparel,,ORIENTAL GARMENT,,,finished_product,manufacturing_map,455
+NIKE:KR000889:o,NIKE:KR000889,Nike,Tier 2/BTL,Footwear,,EUN SUNG GLOBAL,,,component_or_equipment_unspecified,manufacturing_map,456
+NIKE:VN003226:o,NIKE:VN003226,Nike,Tier 2/ATL,Footwear,,DAE YOUNG RUBBER,,,component_or_equipment_unspecified,manufacturing_map,457
+NIKE:PK000115:o,NIKE:PK000115,Nike,Tier 1/ATL,Equipment,,INTERLOOP,,,component_or_equipment_unspecified,manufacturing_map,458
+NIKE:MX003307:o,NIKE:MX003307,Nike,Tier 2/BTL,Apparel,,FAR EASTERN,,,component_or_equipment_unspecified,manufacturing_map,459
+NIKE:VN000565:o,NIKE:VN000565,Nike,Tier 1/ATL,Footwear,,TAEKWANG,,,finished_product,manufacturing_map,460
+NIKE:BA000363:o,NIKE:BA000363,Nike,Tier 1/ATL,Footwear,,DIAMANT,,,finished_product,manufacturing_map,461
+NIKE:CN001039:o,NIKE:CN001039,Nike,Tier 2/BTL,Footwear,,KURARAY,,,component_or_equipment_unspecified,manufacturing_map,462
+NIKE:BR000057:o,NIKE:BR000057,Nike,Tier 1/ATL,Apparel,,CLASSICO,,,finished_product,manufacturing_map,463
+NIKE:CN000292:o,NIKE:CN000292,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,464
+NIKE:ID000608:o,NIKE:ID000608,Nike,Tier 1/ATL,Footwear,,SHOETOWN,,,finished_product,manufacturing_map,465
+NIKE:VN001141:o,NIKE:VN001141,Nike,Tier 2/BTL,Footwear,,SAN FANG,,,component_or_equipment_unspecified,manufacturing_map,466
+NIKE:CN000100:o,NIKE:CN000100,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,467
+NIKE:US003585:o,NIKE:US003585,Nike,Tier 1/ATL,Footwear,,SUSTAINABLE MANUFACTURING GROUP,,,finished_product,manufacturing_map,468
+NIKE:ID002293:o,NIKE:ID002293,Nike,Tier 1/ATL,Apparel,,ECLAT,,,finished_product,manufacturing_map,469
+NIKE:CN000188:o,NIKE:CN000188,Nike,Tier 2/ATL,Footwear,,SHOETOWN,,,component_or_equipment_unspecified,manufacturing_map,470
+NIKE:VN000628:o,NIKE:VN000628,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,471
+NIKE:VN001272:o,NIKE:VN001272,Nike,Tier 2/BTL,Footwear,,YOU YOUNG,,,component_or_equipment_unspecified,manufacturing_map,472
+NIKE:SV003295:o,NIKE:SV003295,Nike,Tier 1/ATL,Apparel,,SUPERTEX,,,finished_product,manufacturing_map,473
+NIKE:VN002385:o,NIKE:VN002385,Nike,Tier 2/ATL,Footwear,,HUALI,,,component_or_equipment_unspecified,manufacturing_map,474
+NIKE:VN000455:o,NIKE:VN000455,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,475
+NIKE:VN002815:o,NIKE:VN002815,Nike,Tier 1/ATL,Apparel,,KWAN TAT VIET NAM INDUSTRIAL LIMITED,,,finished_product,manufacturing_map,476
+NIKE:CN001037:o,NIKE:CN001037,Nike,Tier 2/BTL,Footwear,,KUO YUEN,,,component_or_equipment_unspecified,manufacturing_map,477
+NIKE:CN001339:o,NIKE:CN001339,Nike,Tier 1/ATL,Apparel,,HADDAD,,,finished_product,manufacturing_map,478
+NIKE:VN003478:o,NIKE:VN003478,Converse,Tier 1/ATL,Apparel,,TDT INVESTMENT AND DEVELOPMENT,,,finished_product,manufacturing_map,479
+NIKE:IT002346:o,NIKE:IT002346,Nike,Tier 1/ATL,Apparel,,TIGAMARO,,,finished_product,manufacturing_map,480
+NIKE:VN000661:o,NIKE:VN000661,Nike,Tier 1/ATL,Apparel,,MAXPORT,,,finished_product,manufacturing_map,481
+NIKE:BR000087:o,NIKE:BR000087,Nike,Tier 1/ATL,Footwear,,DASS,,,finished_product,manufacturing_map,482
+NIKE:JO000282:o,NIKE:JO000282,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,483
+NIKE:CN000582:o,NIKE:CN000582,Nike,Tier 1/ATL,Apparel,,DECOR,,,finished_product,manufacturing_map,484
+NIKE:IT000082:o,NIKE:IT000082,Nike,Tier 1/ATL,Footwear,,DIAMANT,,,finished_product,manufacturing_map,485
+NIKE:EG002317:o,NIKE:EG002317,Nike,Tier 1/ATL,Apparel,,ENVA TEXTILE GROUP,,,finished_product,manufacturing_map,486
+NIKE:IN000297:o,NIKE:IN000297,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,487
+NIKE:VN003558:o,NIKE:VN003558,Nike,Tier 1/ATL,Apparel,,HIRDARAMANI,,,finished_product,manufacturing_map,488
+NIKE:TR003462:o,NIKE:TR003462,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,489
+NIKE:VN003255:o,NIKE:VN003255,Nike,Tier 1/ATL,Apparel,,THO XUAN CORP,,,finished_product,manufacturing_map,490
+NIKE:VN000994:o,NIKE:VN000994,Nike,Tier 2/BTL,Footwear,,ISA,,,component_or_equipment_unspecified,manufacturing_map,491
+NIKE:TR002022:o,NIKE:TR002022,Nike,Tier 2/BTL,Apparel,,MILTEKS,,,component_or_equipment_unspecified,manufacturing_map,492
+NIKE:JP000700:o,NIKE:JP000700,Nike,Tier 1/ATL,Equipment,,ATOMS,,,component_or_equipment_unspecified,manufacturing_map,493
+NIKE:VN002314:o,NIKE:VN002314,Nike,Tier 1/ATL,Equipment,,HAIVINA HONG,,,component_or_equipment_unspecified,manufacturing_map,494
+NIKE:HN003577:o,NIKE:HN003577,Nike,Tier 1/ATL,Apparel,,5 STAR GROUP,,,finished_product,manufacturing_map,495
+NIKE:VN003292:o,NIKE:VN003292,Nike,Tier 1/ATL,Apparel,,CRYSTAL,,,finished_product,manufacturing_map,496
+NIKE:VN000927:o,NIKE:VN000927,Nike,Tier 2/BTL,Footwear,,GB LIGHT,,,component_or_equipment_unspecified,manufacturing_map,497
+NIKE:IN000285:o,NIKE:IN000285,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,498
+NIKE:BR003567:o,NIKE:BR003567,Nike,Tier 1/ATL,Apparel,,CLASSICO,,,finished_product,manufacturing_map,499
+NIKE:VN002417:o,NIKE:VN002417,Nike,Tier 1/ATL,Apparel,,LUCKY STAR,,,finished_product,manufacturing_map,500
+NIKE:VN000562:o,NIKE:VN000562,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,501
+NIKE:SV003514:o,NIKE:SV003514,Nike,Tier 1/ATL,Apparel,,INDUSTRIAS MERLET,,,finished_product,manufacturing_map,502
+NIKE:LK000650:o,NIKE:LK000650,Nike,Tier 1/ATL,Equipment,,INTERLOOP,,,component_or_equipment_unspecified,manufacturing_map,503
+NIKE:KR000869:o,NIKE:KR000869,Nike,Tier 2/BTL,Footwear,,DUCKSAN,,,component_or_equipment_unspecified,manufacturing_map,504
+NIKE:KR001510:o,NIKE:KR001510,Nike,Tier 2/BTL,Footwear,,JOONGANG TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,505
+NIKE:CN000577:o,NIKE:CN000577,Nike,Tier 1/ATL,Footwear,,SHOETOWN,,,finished_product,manufacturing_map,506
+NIKE:EG000508:o,NIKE:EG000508,Nike,Tier 1/ATL,Apparel,,TIE TEXTILES,,,finished_product,manufacturing_map,507
+NIKE:VN001036:o,NIKE:VN001036,Nike,Tier 2/BTL,Footwear,,KUO YUEN,,,component_or_equipment_unspecified,manufacturing_map,508
+NIKE:LK000442:o,NIKE:LK000442,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,509
+NIKE:IT000274:o,NIKE:IT000274,Converse,Tier 1/ATL,Footwear,,LIM,,,finished_product,manufacturing_map,510
+NIKE:VN001303:o,NIKE:VN001303,Nike,Tier 1/ATL,Footwear,,HUALI,,,finished_product,manufacturing_map,511
+NIKE:VN003238:o,NIKE:VN003238,Nike,Tier 2/BTL,Apparel,,WEIXING INDUSTRIAL DEVELOPMENT CO LTD,,,component_or_equipment_unspecified,manufacturing_map,512
+NIKE:VN001297:o,NIKE:VN001297,Nike,Tier 2/ATL,Footwear,,HUA FENG TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,513
+NIKE:VN000362:o,NIKE:VN000362,Nike,Tier 1/ATL,Apparel,,ORIENTAL GARMENT,,,finished_product,manufacturing_map,514
+NIKE:CN000936:o,NIKE:CN000936,Nike,Tier 2/ATL,Footwear,,GOLD LONG JOHN,,,component_or_equipment_unspecified,manufacturing_map,515
+NIKE:ID000226:o,NIKE:ID000226,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,516
+NIKE:SV003569:o,NIKE:SV003569,Nike,Tier 1/ATL,Apparel,,CYGNUS,,,finished_product,manufacturing_map,517
+NIKE:CN001381:o,NIKE:CN001381,Nike,Tier 2/BTL,Apparel,,YKK,,,component_or_equipment_unspecified,manufacturing_map,518
+NIKE:CN001004:o,NIKE:CN001004,Nike,Tier 2/BTL,Apparel,,MAXIM,,,component_or_equipment_unspecified,manufacturing_map,519
+NIKE:VN000457:o,NIKE:VN000457,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,520
+NIKE:AR000239:o,NIKE:AR000239,Converse,Tier 1/ATL,Apparel,,JDTEX INDUMENTARIA SA,,,finished_product,manufacturing_map,521
+NIKE:CN001332:o,NIKE:CN001332,Nike,Tier 1/ATL,Apparel,,FAR EASTERN,,,finished_product,manufacturing_map,522
+NIKE:MX002717:o,NIKE:MX002717,Nike,Tier 1/ATL,Apparel,,GRUPO,,,finished_product,manufacturing_map,523
+NIKE:ID000391:o,NIKE:ID000391,Converse,Tier 1/ATL,Apparel,,PT MAP,,,finished_product,manufacturing_map,524
+NIKE:VN001390:o,NIKE:VN001390,Nike,Tier 2/BTL,Apparel,,MAXIM,,,component_or_equipment_unspecified,manufacturing_map,525
+NIKE:GT002307:o,NIKE:GT002307,Nike,Tier 1/ATL,Apparel,,MARBELYS,,,finished_product,manufacturing_map,526
+NIKE:MX003527:o,NIKE:MX003527,Nike,Tier 1/ATL,Apparel,,RMC DE MEXICO,,,finished_product,manufacturing_map,527
+NIKE:VN003131:o,NIKE:VN003131,Converse,Tier 1/ATL,Apparel,,PROSPORTS FASHION,,,finished_product,manufacturing_map,528
+NIKE:VN002975:o,NIKE:VN002975,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,529
+NIKE:CN000585:o,NIKE:CN000585,Nike,Tier 2/ATL,Footwear,,DEAN SHOES,,,component_or_equipment_unspecified,manufacturing_map,530
+NIKE:US000747:o,NIKE:US000747,Nike,Tier 1/ATL,Equipment,,ZHEJIANG WALT,,,component_or_equipment_unspecified,manufacturing_map,531
+NIKE:CN001242:o,NIKE:CN001242,Nike,Tier 2/BTL,Footwear,,XIANG ZHOU LEATHER,,,component_or_equipment_unspecified,manufacturing_map,532
+NIKE:VN002318:o,NIKE:VN002318,Nike,Tier 2/BTL,Apparel,,RAMATEX,,,component_or_equipment_unspecified,manufacturing_map,533
+NIKE:ID000844:o,NIKE:ID000844,Nike,Tier 2/BTL,Footwear,,DAEHWA,,,component_or_equipment_unspecified,manufacturing_map,534
+NIKE:CN003404:o,NIKE:CN003404,Nike,Tier 1/ATL,Apparel,,XIAMEN XINDUOYU MANUFACTURING,,,finished_product,manufacturing_map,535
+NIKE:VN000413:o,NIKE:VN000413,Nike,Tier 2/ATL,Apparel,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,536
+NIKE:VN002654:o,NIKE:VN002654,Nike,Tier 1/ATL,Equipment,,TREMON,,,component_or_equipment_unspecified,manufacturing_map,537
+NIKE:CN002007:o,NIKE:CN002007,Converse,Tier 2/BTL,Footwear,,HUAJIN,,,component_or_equipment_unspecified,manufacturing_map,538
+NIKE:LK000281:o,NIKE:LK000281,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,539
+NIKE:HK000825:o,NIKE:HK000825,Nike,Tier 2/BTL,Apparel,,TRIMCO GROUP,,,component_or_equipment_unspecified,manufacturing_map,540
+NIKE:LK000487:o,NIKE:LK000487,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,541
+NIKE:ID001501:o,NIKE:ID001501,Nike,Tier 2/BTL,Footwear,,DAEWON,,,component_or_equipment_unspecified,manufacturing_map,542
+NIKE:VN000326:o,NIKE:VN000326,Nike,Tier 1/ATL,Apparel,,MAXPORT,,,finished_product,manufacturing_map,543
+NIKE:CO003496:o,NIKE:CO003496,Nike,Tier 1/ATL,Apparel,,SUPERTEX,,,finished_product,manufacturing_map,544
+NIKE:GE001478:o,NIKE:GE001478,Nike,Tier 1/ATL,Apparel,,MILTEKS,,,finished_product,manufacturing_map,545
+NIKE:VN003133:o,NIKE:VN003133,Nike,Tier 1/ATL,Apparel,,JOY VINA FASHION,,,finished_product,manufacturing_map,546
+NIKE:KH003552:o,NIKE:KH003552,Nike,Tier 1/ATL,Equipment,,SISHUN UMBRELLA GROUP,,,component_or_equipment_unspecified,manufacturing_map,547
+NIKE:CN000296:o,NIKE:CN000296,Nike,Tier 2/ATL,Footwear,,DEAN SHOES,,,component_or_equipment_unspecified,manufacturing_map,548
+NIKE:ID002662:o,NIKE:ID002662,Converse,Tier 1/ATL,Footwear,,LAI YIH,,,finished_product,manufacturing_map,549
+NIKE:CN000407:o,NIKE:CN000407,Nike,Tier 1/ATL,Apparel,,QUANG VIET,,,finished_product,manufacturing_map,550
+NIKE:VN000667:o,NIKE:VN000667,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,551
+NIKE:KH002823:o,NIKE:KH002823,Nike,Tier 1/ATL,Equipment,,WELLPOWER,,,component_or_equipment_unspecified,manufacturing_map,552
+NIKE:VN000050:o,NIKE:VN000050,Nike,Tier 1/ATL,Apparel,,CHUAN CHENG,,,finished_product,manufacturing_map,553
+NIKE:PK001377:o,NIKE:PK001377,Nike,Tier 1/ATL,Apparel,,STYLE TEXTILE,,,finished_product,manufacturing_map,554
+NIKE:EG000598:o,NIKE:EG000598,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,555
+NIKE:VN001089:o,NIKE:VN001089,Nike,Tier 2/BTL,Apparel,,SHENZHOU,,,component_or_equipment_unspecified,manufacturing_map,556
+NIKE:TW001107:o,NIKE:TW001107,Nike,Tier 2/BTL,Footwear,,PONY LEATHER CORPORATION,,,component_or_equipment_unspecified,manufacturing_map,557
+NIKE:ID000231:o,NIKE:ID000231,Nike,Tier 1/ATL,Footwear,,PRATAMA,,,finished_product,manufacturing_map,558
+NIKE:CN003244:o,NIKE:CN003244,Nike,Tier 1/ATL,Apparel,,ZHEJIANG TOP,,,finished_product,manufacturing_map,559
+NIKE:ID000501:o,NIKE:ID000501,Converse,Tier 1/ATL,Equipment,,PT MAP,,,component_or_equipment_unspecified,manufacturing_map,560
+NIKE:KH002926:o,NIKE:KH002926,Nike,Tier 1/ATL,Apparel,,GOODMATE,,,finished_product,manufacturing_map,561
+NIKE:CN002504:o,NIKE:CN002504,Nike,Tier 1/ATL,Apparel,,XIAMEN KAIYUAN,,,finished_product,manufacturing_map,562
+NIKE:VN001369:o,NIKE:VN001369,Nike,Tier 1/ATL,Footwear,,SPORTS GEAR,,,finished_product,manufacturing_map,563
+NIKE:IT000059:o,NIKE:IT000059,Nike,Tier 2/ATL,Footwear,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,564
+NIKE:HN000709:o,NIKE:HN000709,Nike,Tier 2/ATL,Apparel,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,565
+NIKE:CN000490:o,NIKE:CN000490,Nike,Tier 2/ATL,Footwear,,POU CHEN,,,component_or_equipment_unspecified,manufacturing_map,566
+NIKE:ID001486:o,NIKE:ID001486,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,567
+NIKE:CN000294:o,NIKE:CN000294,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,568
+NIKE:GE000615:o,NIKE:GE000615,Nike,Tier 1/ATL,Apparel,,MILTEKS,,,finished_product,manufacturing_map,569
+NIKE:ID002495:o,NIKE:ID002495,Nike,Tier 1/ATL,Footwear,,TAEKWANG,,,finished_product,manufacturing_map,570
+NIKE:CN001343:o,NIKE:CN001343,Nike,Tier 2/BTL,Apparel,,STRETCHLINE,,,component_or_equipment_unspecified,manufacturing_map,571
+NIKE:ID000052:o,NIKE:ID000052,Nike,Tier 1/ATL,Apparel,,CHUAN CHENG,,,finished_product,manufacturing_map,572
+NIKE:CN000529:o,NIKE:CN000529,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,573
+NIKE:TH001255:o,NIKE:TH001255,Nike,Tier 2/BTL,Apparel,,YKK,,,component_or_equipment_unspecified,manufacturing_map,574
+NIKE:TH000338:o,NIKE:TH000338,Nike,Tier 1/ATL,Apparel,,NAN YANG,,,finished_product,manufacturing_map,575
+NIKE:AR000063:o,NIKE:AR000063,Converse,Tier 1/ATL,Footwear,,COOPERSHOES,,,finished_product,manufacturing_map,576
+NIKE:ID000244:o,NIKE:ID000244,Nike,Tier 1/ATL,Footwear,,CHANGSHIN,,,finished_product,manufacturing_map,577
+NIKE:VN002821:o,NIKE:VN002821,Nike,Tier 1/ATL,Equipment,,SUN YUAN OPTICAL (VIETNAM) CO LTD,,,component_or_equipment_unspecified,manufacturing_map,578
+NIKE:VN002330:o,NIKE:VN002330,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,579
+NIKE:CN002793:o,NIKE:CN002793,Nike,Tier 1/ATL,Apparel,,SHISHI HONGTING,,,finished_product,manufacturing_map,580
+NIKE:KH002508:o,NIKE:KH002508,Nike,Tier 1/ATL,Equipment,,GUANG DER,,,component_or_equipment_unspecified,manufacturing_map,581
+NIKE:BR001444:o,NIKE:BR001444,Converse,Tier 1/ATL,Footwear,,COOPERSHOES,,,finished_product,manufacturing_map,582
+NIKE:CN002796:o,NIKE:CN002796,Nike,Tier 1/ATL,Equipment,,JOSH SHANGHAI INDUSTRIAL,,,component_or_equipment_unspecified,manufacturing_map,583
+NIKE:CN000730:o,NIKE:CN000730,Nike,Tier 1/ATL,Footwear,,STELLA,,,finished_product,manufacturing_map,584
+NIKE:CN000101:o,NIKE:CN000101,Nike,Tier 1/ATL,Apparel,,NINGBO EASTEX,,,finished_product,manufacturing_map,585
+NIKE:CN000414:o,NIKE:CN000414,Nike,Tier 1/ATL,Apparel,,REGINA MIRACLE,,,finished_product,manufacturing_map,586
+NIKE:TW000103:o,NIKE:TW000103,Nike,Tier 1/ATL,Equipment,,CHANG WONG INDUSTRIAL,,,component_or_equipment_unspecified,manufacturing_map,587
+NIKE:CN000192:o,NIKE:CN000192,Nike,Tier 1/ATL,Apparel,,HADDAD,,,finished_product,manufacturing_map,588
+NIKE:VN000563:o,NIKE:VN000563,Nike,Tier 1/ATL,Footwear,,POU CHEN,,,finished_product,manufacturing_map,589
+NIKE:US000014:o,NIKE:US000014,Nike,Tier 1/ATL,Apparel,,A & K DESIGNS,,,finished_product,manufacturing_map,590
+NIKE:JP000595:o,NIKE:JP000595,Nike,Tier 1/ATL,Apparel,,SEWING JONAH,,,finished_product,manufacturing_map,591
+NIKE:ID001490:o,NIKE:ID001490,Nike,Tier 1/ATL,Equipment,,PT SPORT,,,component_or_equipment_unspecified,manufacturing_map,592
+NIKE:VN003228:o,NIKE:VN003228,Nike,Tier 1/ATL,Apparel,,EAGLE NICE,,,finished_product,manufacturing_map,593
+NIKE:VN001111:o,NIKE:VN001111,Nike,Tier 2/BTL,Footwear,,PRIME ASIA,,,component_or_equipment_unspecified,manufacturing_map,594
+NIKE:VN000570:o,NIKE:VN000570,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,595
+NIKE:VN003590:o,NIKE:VN003590,Nike,Tier 1/ATL,Apparel,,CRYSTAL,,,finished_product,manufacturing_map,596
+NIKE:VN000560:o,NIKE:VN000560,Nike,Tier 1/ATL,Footwear,,TAEKWANG,,,finished_product,manufacturing_map,597
+NIKE:KH001334:o,NIKE:KH001334,Nike,Tier 1/ATL,Apparel,,TUNTEX,,,finished_product,manufacturing_map,598
+NIKE:CN002663:o,NIKE:CN002663,Nike,Tier 1/ATL,Apparel,,FUJIAN ZHUOJIAN,,,finished_product,manufacturing_map,599
+NIKE:KH002381:o,NIKE:KH002381,Nike,Tier 1/ATL,Apparel,,HIP KEUNG,,,finished_product,manufacturing_map,600
+NIKE:ID000235:o,NIKE:ID000235,Nike,Tier 1/ATL,Footwear,,POU CHEN,,,finished_product,manufacturing_map,601
+NIKE:SV000486:o,NIKE:SV000486,Nike,Tier 1/ATL,Apparel,,SUPERTEX,,,finished_product,manufacturing_map,602
+NIKE:CN002536:o,NIKE:CN002536,Nike,Tier 1/ATL,Apparel,,JINGNING XUANCHEN TECHNOLOGY,,,finished_product,manufacturing_map,603
+NIKE:CN002471:o,NIKE:CN002471,Nike,Tier 1/ATL,Equipment,,QINGDAO MAITE,,,component_or_equipment_unspecified,manufacturing_map,604
+NIKE:VN000077:o,NIKE:VN000077,Nike,Tier 1/ATL,Apparel,,HWASEUNG CROWN,,,finished_product,manufacturing_map,605
+NIKE:CN000843:o,NIKE:CN000843,Nike,Tier 2/BTL,Footwear,,DAE SUNG METAL,,,component_or_equipment_unspecified,manufacturing_map,606
+NIKE:KR001138:o,NIKE:KR001138,Nike,Tier 2/BTL,Footwear,,SAMBU FINE CHEMICAL,,,component_or_equipment_unspecified,manufacturing_map,607
+NIKE:TH003278:o,NIKE:TH003278,Nike,Tier 1/ATL,Equipment,,PRANDA JEWELRY,,,component_or_equipment_unspecified,manufacturing_map,608
+NIKE:ID000250:o,NIKE:ID000250,Nike,Tier 1/ATL,Footwear,,CHING LUH,,,finished_product,manufacturing_map,609
+NIKE:VN000550:o,NIKE:VN000550,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,610
+NIKE:CN000352:o,NIKE:CN000352,Nike,Tier 1/ATL,Apparel,,NINGBO BELL,,,finished_product,manufacturing_map,611
+NIKE:VN000450:o,NIKE:VN000450,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,612
+NIKE:CN000893:o,NIKE:CN000893,Nike,Tier 2/BTL,Apparel,,EVEREST TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,613
+NIKE:ID000251:o,NIKE:ID000251,Nike,Tier 1/ATL,Footwear,,PRATAMA,,,finished_product,manufacturing_map,614
+NIKE:VN001500:o,NIKE:VN001500,Nike,Tier 2/BTL,Footwear,,COSMOPOLITAN TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,615
+NIKE:CN003253:o,NIKE:CN003253,Converse,Tier 1/ATL,Apparel,,DONGGUAN RICHWAY,,,finished_product,manufacturing_map,616
+NIKE:VN000866:o,NIKE:VN000866,Nike,Tier 2/BTL,Footwear,,DONGJIN,,,component_or_equipment_unspecified,manufacturing_map,617
+NIKE:CN003257:o,NIKE:CN003257,Nike,Tier 1/ATL,Equipment,,NANJING 3H MEDICAL,,,component_or_equipment_unspecified,manufacturing_map,618
+NIKE:TR000599:o,NIKE:TR000599,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,619
+NIKE:TW000814:o,NIKE:TW000814,Nike,Tier 2/BTL,Apparel,,CHI YANG RIBBON,,,component_or_equipment_unspecified,manufacturing_map,620
+NIKE:IN003347:o,NIKE:IN003347,Nike,Tier 1/ATL,Equipment,,TANGERINE SKIES,,,component_or_equipment_unspecified,manufacturing_map,621
+NIKE:CN000154:o,NIKE:CN000154,Nike,Tier 1/ATL,Apparel,,ZHEJIANG WALT,,,finished_product,manufacturing_map,622
+NIKE:CN000276:o,NIKE:CN000276,Nike,Tier 1/ATL,Apparel,,PINGHU LIPAI,,,finished_product,manufacturing_map,623
+NIKE:LK000315:o,NIKE:LK000315,Nike,Tier 2/BTL,Footwear,,MAS HOLDINGS,,,component_or_equipment_unspecified,manufacturing_map,624
+NIKE:VN000029:o,NIKE:VN000029,Converse,Tier 1/ATL,Footwear,,HUALI,,,finished_product,manufacturing_map,625
+NIKE:CN000527:o,NIKE:CN000527,Nike,Tier 1/ATL,Apparel,,RAMATEX,,,finished_product,manufacturing_map,626
+NIKE:KR000248:o,NIKE:KR000248,Nike,Tier 2/ATL,Footwear,,TKG ECO MATERIAL,,,component_or_equipment_unspecified,manufacturing_map,627
+NIKE:CN001088:o,NIKE:CN001088,Nike,Tier 2/BTL,Apparel,,SHENZHOU,,,component_or_equipment_unspecified,manufacturing_map,628
+NIKE:BR000085:o,NIKE:BR000085,Nike,Tier 1/ATL,Footwear,,DASS,,,finished_product,manufacturing_map,629
+NIKE:CN000777:o,NIKE:CN000777,Nike,Tier 2/BTL,Apparel,,AVERY DENNISON,,,component_or_equipment_unspecified,manufacturing_map,630
+NIKE:VN000177:o,NIKE:VN000177,Nike,Tier 1/ATL,Apparel,,FAR EASTERN,,,finished_product,manufacturing_map,631
+NIKE:KH000424:o,NIKE:KH000424,Nike,Tier 1/ATL,Apparel,,SABRINA,,,finished_product,manufacturing_map,632
+NIKE:MD000022:o,NIKE:MD000022,Nike,Tier 1/ATL,Apparel,,YESIM,,,finished_product,manufacturing_map,633
+NIKE:PK002990:o,NIKE:PK002990,Nike,Tier 1/ATL,Equipment,,INTERLOOP,,,component_or_equipment_unspecified,manufacturing_map,634
+NIKE:CN002297:o,NIKE:CN002297,Nike,Tier 1/ATL,Apparel,,GUANGZHOU YISETONG,,,finished_product,manufacturing_map,635
+NIKE:BR000208:o,NIKE:BR000208,Nike,Tier 1/ATL,Apparel,,TEXTIL H.J. HERING,,,finished_product,manufacturing_map,636
+NIKE:TH000895:o,NIKE:TH000895,Nike,Tier 2/BTL,Apparel,,EVEREST TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,637
+NIKE:CN002574:o,NIKE:CN002574,Nike,Tier 1/ATL,Equipment,,"WUXI BROTHERS PACKAGING CO., LTD",,,component_or_equipment_unspecified,manufacturing_map,638
+NIKE:IN000299:o,NIKE:IN000299,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,639
+NIKE:TW001022:o,NIKE:TW001022,Nike,Tier 2/BTL,Footwear,,JUNMAY LABEL,,,component_or_equipment_unspecified,manufacturing_map,640
+NIKE:MX000556:o,NIKE:MX000556,Nike,Tier 1/ATL,Apparel,,VERTICAL KNITS,,,finished_product,manufacturing_map,641
+NIKE:MX002535:o,NIKE:MX002535,Nike,Tier 1/ATL,Apparel,,VERTICAL KNITS,,,finished_product,manufacturing_map,642
+NIKE:TW000591:o,NIKE:TW000591,Nike,Tier 1/ATL,Equipment,,YICHANE,,,component_or_equipment_unspecified,manufacturing_map,643
+NIKE:JP001038:o,NIKE:JP001038,Nike,Tier 2/BTL,Footwear,,KURARAY,,,component_or_equipment_unspecified,manufacturing_map,644
+NIKE:VN002910:o,NIKE:VN002910,Nike,Tier 1/ATL,Equipment,,VIET NAM ARGENT OPTICAL,,,component_or_equipment_unspecified,manufacturing_map,645
+NIKE:MX002323:o,NIKE:MX002323,Nike,Tier 1/ATL,Apparel,,ZENTRIX,,,finished_product,manufacturing_map,646
+NIKE:ID002932:o,NIKE:ID002932,Nike,Tier 2/BTL,Footwear,,DAH SHENG,,,component_or_equipment_unspecified,manufacturing_map,647
+NIKE:KR000497:o,NIKE:KR000497,Nike,Tier 1/ATL,Footwear,,TAEKWANG,,,finished_product,manufacturing_map,648
+NIKE:TW002115:o,NIKE:TW002115,Nike,Tier 2/BTL,Footwear,,TIONG LIONG GROUP,,,component_or_equipment_unspecified,manufacturing_map,649
+NIKE:VN000178:o,NIKE:VN000178,Nike,Tier 1/ATL,Apparel,,FAR EASTERN,,,finished_product,manufacturing_map,650
+NIKE:TH000138:o,NIKE:TH000138,Nike,Tier 1/ATL,Equipment,,THAI SOCKS,,,component_or_equipment_unspecified,manufacturing_map,651
+NIKE:GT002306:o,NIKE:GT002306,Nike,Tier 1/ATL,Apparel,,MARBELYS,,,finished_product,manufacturing_map,652
+NIKE:US003141:o,NIKE:US003141,Nike,Tier 1/ATL,Apparel,,FANATICS,,,finished_product,manufacturing_map,653
+NIKE:KH001445:o,NIKE:KH001445,Nike,Tier 2/ATL,Apparel,,SEC ACCESSORIES,,,component_or_equipment_unspecified,manufacturing_map,654
+NIKE:ID003011:o,NIKE:ID003011,Nike,Tier 2/ATL,Footwear,,DAE YOUNG RUBBER,,,component_or_equipment_unspecified,manufacturing_map,655
+NIKE:VN002377:o,NIKE:VN002377,Nike,Tier 1/ATL,Apparel,,FASHION GARMENTS,,,finished_product,manufacturing_map,656
+NIKE:VN001342:o,NIKE:VN001342,Nike,Tier 2/BTL,Apparel,,PROMAX TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,657
+NIKE:LA002826:o,NIKE:LA002826,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,658
+NIKE:TH000205:o,NIKE:TH000205,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,659
+NIKE:TW000875:o,NIKE:TW000875,Nike,Tier 2/ATL,Apparel,,ECI,,,component_or_equipment_unspecified,manufacturing_map,660
+NIKE:TH001277:o,NIKE:TH001277,Nike,Tier 2/BTL,Apparel,,YRC TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,661
+NIKE:VN000453:o,NIKE:VN000453,Nike,Tier 1/ATL,Apparel,,SOUTH ISLAND,,,finished_product,manufacturing_map,662
+NIKE:CN002650:o,NIKE:CN002650,Nike,Tier 2/BTL,Footwear,,SIMONA TANNING,,,component_or_equipment_unspecified,manufacturing_map,663
+NIKE:VN002928:o,NIKE:VN002928,Nike,Tier 2/BTL,Apparel,,JOV GARMENT ACCESSORIAL MATERIAL,,,component_or_equipment_unspecified,manufacturing_map,664
+NIKE:VN000641:o,NIKE:VN000641,Nike,Tier 1/ATL,Equipment,,LONGWAY,,,component_or_equipment_unspecified,manufacturing_map,665
+NIKE:TH001133:o,NIKE:TH001133,Nike,Tier 2/BTL,Footwear,,SADESA,,,component_or_equipment_unspecified,manufacturing_map,666
+NIKE:KH001440:o,NIKE:KH001440,Nike,Tier 1/ATL,Apparel,,SHENZHOU,,,finished_product,manufacturing_map,667
+NIKE:TH003223:o,NIKE:TH003223,Nike,Tier 1/ATL,Apparel,,ASIA CAPS,,,finished_product,manufacturing_map,668
+NIKE:ID001140:o,NIKE:ID001140,Nike,Tier 2/BTL,Footwear,,SAN FANG,,,component_or_equipment_unspecified,manufacturing_map,669
+NIKE:MY001184:o,NIKE:MY001184,Nike,Tier 2/BTL,Apparel,,RAMATEX,,,component_or_equipment_unspecified,manufacturing_map,670
+NIKE:ZA000548:o,NIKE:ZA000548,Nike,Tier 1/ATL,Apparel,,VIMAL CLOTHING,,,finished_product,manufacturing_map,671
+NIKE:VN000613:o,NIKE:VN000613,Nike,Tier 1/ATL,Footwear,,TAEKWANG,,,finished_product,manufacturing_map,672
+NIKE:HN000180:o,NIKE:HN000180,Nike,Tier 1/ATL,Equipment,,GILDAN,,,component_or_equipment_unspecified,manufacturing_map,673
+NIKE:BR000066:o,NIKE:BR000066,Converse,Tier 1/ATL,Footwear,,COOPERSHOES,,,finished_product,manufacturing_map,674
+NIKE:ID001502:o,NIKE:ID001502,Nike,Tier 2/BTL,Footwear,,DONGJIN,,,component_or_equipment_unspecified,manufacturing_map,675
+NIKE:MX003003:o,NIKE:MX003003,Nike,Tier 1/ATL,Equipment,,ZHEJIANG WALT,,,component_or_equipment_unspecified,manufacturing_map,676
+NIKE:VN000408:o,NIKE:VN000408,Nike,Tier 1/ATL,Apparel,,QUANG VIET,,,finished_product,manufacturing_map,677
+NIKE:VN003458:o,NIKE:VN003458,Nike,Tier 2/BTL,Apparel,,PROMAX TEXTILE,,,component_or_equipment_unspecified,manufacturing_map,678
+NIKE:IN000298:o,NIKE:IN000298,Nike,Tier 1/ATL,Footwear,,FENG TAY,,,finished_product,manufacturing_map,679
+NIKE:IT000083:o,NIKE:IT000083,Nike,Tier 1/ATL,Footwear,,DIAMANT,,,finished_product,manufacturing_map,680
+NIKE:CN001193:o,NIKE:CN001193,Nike,Tier 2/BTL,Footwear,,PAIHO GROUP,,,component_or_equipment_unspecified,manufacturing_map,681
+NIKE:US000418:o,NIKE:US000418,Nike,Tier 1/ATL,Apparel,,RIPON,,,finished_product,manufacturing_map,682
+NIKE:CN000471:o,NIKE:CN000471,Nike,Tier 2/ATL,Footwear,,STELLA,,,component_or_equipment_unspecified,manufacturing_map,683
+NIKE:JO003281:o,NIKE:JO003281,Converse,Tier 1/ATL,Apparel,,"JERASH GARMENTS & FASHIONS, AL-HASA UNIT APPAREL",,,finished_product,manufacturing_map,684
+NIKE:VN000899:o,NIKE:VN000899,Nike,Tier 2/BTL,Apparel,,FAR EASTERN,,,component_or_equipment_unspecified,manufacturing_map,685
+NIKE:ID000392:o,NIKE:ID000392,Nike,Tier 1/ATL,Apparel,,MAP,,,finished_product,manufacturing_map,686
+NIKE:MX002383:o,NIKE:MX002383,Nike,Tier 1/ATL,Equipment,,DOG STYLE SA,,,component_or_equipment_unspecified,manufacturing_map,687
+NIKE:TH000332:o,NIKE:TH000332,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,688
+NIKE:SV003535:o,NIKE:SV003535,Nike,Tier 1/ATL,Equipment,,GILDAN,,,component_or_equipment_unspecified,manufacturing_map,689
+NIKE:TH000203:o,NIKE:TH000203,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,690
+NIKE:VN002012:o,NIKE:VN002012,Converse,Tier 2/BTL,Footwear,,TING HENG,,,component_or_equipment_unspecified,manufacturing_map,691
+NIKE:TW000267:o,NIKE:TW000267,Nike,Tier 2/ATL,Footwear,,LI CHENG ENTERPRISE,,,component_or_equipment_unspecified,manufacturing_map,692
+NIKE:TH000204:o,NIKE:TH000204,Nike,Tier 1/ATL,Apparel,,HI TECH,,,finished_product,manufacturing_map,693
+NIKE:CN000405:o,NIKE:CN000405,Nike,Tier 1/ATL,Apparel,,QUANZHOU UNISON LIGHT INDUSTRIAL,,,finished_product,manufacturing_map,694
+NIKE:JP003233:o,NIKE:JP003233,Nike,Tier 1/ATL,Equipment,,CROSTER,,,component_or_equipment_unspecified,manufacturing_map,695
+NIKE:BR000395:o,NIKE:BR000395,Nike,Tier 1/ATL,Apparel,,PETTENATI,,,finished_product,manufacturing_map,696
+NIKE:BR000017:o,NIKE:BR000017,Nike,Tier 1/ATL,Footwear,,ANIGER,,,finished_product,manufacturing_map,697
+NIKE:VN000149:o,NIKE:VN000149,Nike,Tier 2/ATL,Footwear,,EVER TECH,,,component_or_equipment_unspecified,manufacturing_map,698
+NIKE:JO001493:o,NIKE:JO001493,Nike,Tier 1/ATL,Apparel,,MAS HOLDINGS,,,finished_product,manufacturing_map,699
+NIKE:VN003297:o,NIKE:VN003297,Nike,Tier 1/ATL,Equipment,,LOK WAH,,,component_or_equipment_unspecified,manufacturing_map,700
+NIKE:KR000611:o,NIKE:KR000611,Nike,Tier 2/ATL,Footwear,,DUCKSAN,,,component_or_equipment_unspecified,manufacturing_map,701
+NIKE:CN000482:o,NIKE:CN000482,Nike,Tier 1/ATL,Apparel,,SUNNY JET,,,finished_product,manufacturing_map,702
+NIKE:CN002426:o,NIKE:CN002426,Nike,Tier 2/ATL,Footwear,,LEE BOU LABEL ENTERPRISE,,,component_or_equipment_unspecified,manufacturing_map,703
+NIKE:IT000478:o,NIKE:IT000478,Converse,Tier 1/ATL,Footwear,,STYLDEA,,,finished_product,manufacturing_map,704
+NIKE:IN001485:o,NIKE:IN001485,Nike,Tier 1/ATL,Apparel,,SHAHI,,,finished_product,manufacturing_map,705
+NIKE:VN000423:o,NIKE:VN000423,Nike,Tier 2/ATL,Footwear,,FRAMAS,,,component_or_equipment_unspecified,manufacturing_map,706
+NIKE:VN001213:o,NIKE:VN001213,Nike,Tier 2/BTL,Footwear,,TONG HONG,,,component_or_equipment_unspecified,manufacturing_map,707
+NIKE:VN000934:o,NIKE:VN000934,Nike,Tier 2/ATL,Footwear,,GOLD LONG JOHN,,,component_or_equipment_unspecified,manufacturing_map,708
+NIKE:CN003415:o,NIKE:CN003415,Nike,Tier 1/ATL,Equipment,,SHENZHEN ALLWELL,,,component_or_equipment_unspecified,manufacturing_map,709
+NIKE:VN000616:o,NIKE:VN000616,Nike,Tier 1/ATL,Equipment,,GUANG DER,,,component_or_equipment_unspecified,manufacturing_map,710
+NIKE:BR000056:o,NIKE:BR000056,Nike,Tier 1/ATL,Apparel,,CLASSICO,,,finished_product,manufacturing_map,711
+NIKE:CN000909:o,NIKE:CN000909,Nike,Tier 2/BTL,Apparel,,FORMOSA TAFFETA,,,component_or_equipment_unspecified,manufacturing_map,712
+NIKE:TH000342:o,NIKE:TH000342,Nike,Tier 1/ATL,Apparel,,NICE APPAREL,,,finished_product,manufacturing_map,713
+NIKE:VN000874:o,NIKE:VN000874,Nike,Tier 2/BTL,Apparel,,ECI,,,component_or_equipment_unspecified,manufacturing_map,714
+NIKE:CN000584:o,NIKE:CN000584,Nike,Tier 1/ATL,Footwear,,SHOETOWN,,,finished_product,manufacturing_map,715
+NIKE:VN000848:o,NIKE:VN000848,Nike,Tier 2/BTL,Footwear,,DAEWON,,,component_or_equipment_unspecified,manufacturing_map,716
+NIKE:TW001351:o,NIKE:TW001351,Nike,Tier 2/BTL,Footwear,,YKK,,,component_or_equipment_unspecified,manufacturing_map,717
+NIKE:CN002403:o,NIKE:CN002403,Nike,Tier 2/ATL,Footwear,,"QINGDAO HONGTAISHENGDA TRADE CO., LTD.",,,component_or_equipment_unspecified,manufacturing_map,718
+NIKE:ID000530:o,NIKE:ID000530,Nike,Tier 1/ATL,Apparel,,TRIGOLDENSTAR,,,finished_product,manufacturing_map,719
+PUMA:202611-1:o,PUMA:202611-1,PUMA,Tier 1 - Product,Accessories,,,,1,component_or_equipment_unspecified,1,1
+PUMA:202611-2:o,PUMA:202611-2,PUMA,Tier 1 - Product,Accessories,,,,1,component_or_equipment_unspecified,1,2
+PUMA:202611-3:o,PUMA:202611-3,PUMA,Tier 1 - Product,Accessories,,,"Kanaan Co., Ltd.",1,component_or_equipment_unspecified,1,3
+PUMA:202611-4:o,PUMA:202611-4,PUMA,Tier 1 - Product,Accessories,,,"Shilla Glovis Co., Ltd.",1,component_or_equipment_unspecified,1,4
+PUMA:202611-5:o,PUMA:202611-5,PUMA,Tier 1 - Product,Accessories,,,"Summitop(HK) Idustrial Co.,LTD.",1,component_or_equipment_unspecified,1,5
+PUMA:202611-6:o,PUMA:202611-6,PUMA,Tier 1 - Product,Accessories,,,"FUSHENG PRECISION CO., LTD",1,component_or_equipment_unspecified,1,6
+PUMA:202611-7:o,PUMA:202611-7,PUMA,Tier 1 - Product,Accessories,,,HatQuarter INC.,1,component_or_equipment_unspecified,1,7
+PUMA:202611-8:o,PUMA:202611-8,PUMA,Tier 1 - Product,Accessories,,,Ali Trading Company (Pvt) Ltd.,1,component_or_equipment_unspecified,1,8
+PUMA:202611-9:o,PUMA:202611-9,PUMA,Tier 1 - Product,Accessories,,,Awan Sports Industries (Pt.) Ltd.,1,component_or_equipment_unspecified,1,9
+PUMA:202611-10:o,PUMA:202611-10,PUMA,Tier 1 - Product,Accessories,,,Long Way Enterprise Co Ltd,1,component_or_equipment_unspecified,1,10
+PUMA:202611-11:o,PUMA:202611-11,PUMA,Tier 1 - Product,Accessories,,,"Advanced International Multitech Co., Ltd",1,component_or_equipment_unspecified,1,11
+PUMA:202611-12:o,PUMA:202611-12,PUMA,Tier 1 - Product,Accessories,,,"Summitop(HK) Idustrial Co.,LTD.",1,component_or_equipment_unspecified,1,12
+PUMA:202611-13:o,PUMA:202611-13,PUMA,Tier 1 - Product,Accessories,,,MAIBOR CORPORATION,1,component_or_equipment_unspecified,2,13
+PUMA:202611-14:o,PUMA:202611-14,PUMA,Tier 1 - Product,Accessories,,,"Keyman Management Co.Ltd c/o Comax Sporting Goods Co., Ltd.",1,component_or_equipment_unspecified,2,14
+PUMA:202611-15:o,PUMA:202611-15,PUMA,Tier 1 - Product,Accessories,,,Ball Planet International Limited,1,component_or_equipment_unspecified,2,15
+PUMA:202611-16:o,PUMA:202611-16,PUMA,Tier 1 - Product,Accessories,,,ASI GLOBAL LIMITED,1,component_or_equipment_unspecified,2,16
+PUMA:202611-17:o,PUMA:202611-17,PUMA,Tier 1 - Product,Accessories,,,"Nantong Jackbeanie Headwear & Garment Co., Ltd.ntong Jackbeanie Headwear & Garment Co., Ltd.",1,component_or_equipment_unspecified,2,17
+PUMA:202611-18:o,PUMA:202611-18,PUMA,Tier 1 - Product,Accessories,,,,1,component_or_equipment_unspecified,2,18
+PUMA:202611-19:o,PUMA:202611-19,PUMA,Tier 1 - Product,Accessories,,,"FUSHENG PRECISION CO., LTD",1,component_or_equipment_unspecified,2,19
+PUMA:202611-20:o,PUMA:202611-20,PUMA,Tier 1 - Product,Apparel,,,WELLCORP HOLDINGS TRADING HK LTD.,1,finished_product,2,20
+PUMA:202611-21:o,PUMA:202611-21,PUMA,Tier 1 - Product,Apparel,,,BIHQ Pte Ltd.,1,finished_product,2,21
+PUMA:202611-22:o,PUMA:202611-22,PUMA,Tier 1 - Product,Apparel,,,Tung Mung International Pte Ltd,1,finished_product,2,22
+PUMA:202611-23:o,PUMA:202611-23,PUMA,Tier 1 - Product,Apparel,,,Tuntex Incorporation,1,finished_product,2,23
+PUMA:202611-24:o,PUMA:202611-24,PUMA,Tier 1 - Product,Apparel,,,Master Limited,1,finished_product,2,24
+PUMA:202611-25:o,PUMA:202611-25,PUMA,Tier 1 - Product,Apparel,,,SLN TEKSTIL VE MODA SAN.TIC. A.S.,1,finished_product,2,25
+PUMA:202611-26:o,PUMA:202611-26,PUMA,Tier 1 - Product,Apparel,,,Tuntex Incorporation,1,finished_product,3,26
+PUMA:202611-27:o,PUMA:202611-27,PUMA,Tier 1 - Product,Apparel,,,Gooddale Ltd.,1,finished_product,3,27
+PUMA:202611-28:o,PUMA:202611-28,PUMA,Tier 1 - Product,Apparel,,,Perusahaan Chan Choo Sing Sdn Bhd,1,finished_product,3,28
+PUMA:202611-29:o,PUMA:202611-29,PUMA,Tier 1 - Product,Apparel,,,Master Limited,1,finished_product,3,29
+PUMA:202611-30:o,PUMA:202611-30,PUMA,Tier 1 - Product,Apparel,,,Master Limited,1,finished_product,3,30
+PUMA:202611-31:o,PUMA:202611-31,PUMA,Tier 1 - Product,Apparel,,,CRYSTAL SL GLOBAL (HONG KONG) LIMITED,1,finished_product,3,31
+PUMA:202611-32:o,PUMA:202611-32,PUMA,Tier 1 - Product,Apparel,,,Perusahaan Chan Choo Sing Sdn Bhd,1,finished_product,3,32
+PUMA:202611-33:o,PUMA:202611-33,PUMA,Tier 1 - Product,Apparel,,,Crystal SL Global Pte Ltd.,1,finished_product,3,33
+PUMA:202611-34:o,PUMA:202611-34,PUMA,Tier 1 - Product,Apparel,,,Fakhruddin Textile Mills Limited,1,finished_product,3,34
+PUMA:202611-35:o,PUMA:202611-35,PUMA,Tier 1 - Product,Apparel,,,Jinnat Knitwears Limited,1,finished_product,3,35
+PUMA:202611-36:o,PUMA:202611-36,PUMA,Tier 1 - Product,Apparel,,,Jinnat Knitwears Limited,1,finished_product,3,36
+PUMA:202611-37:o,PUMA:202611-37,PUMA,Tier 1 - Product,Apparel,,,Jinnat Knitwears Limited,1,finished_product,3,37
+PUMA:202611-38:o,PUMA:202611-38,PUMA,Tier 1 - Product,Apparel,,,Square Fashions Ltd.,1,finished_product,3,38
+PUMA:202611-39:o,PUMA:202611-39,PUMA,Tier 1 - Product,Apparel,,,Square Fashions Ltd.,1,finished_product,4,39
+PUMA:202611-40:o,PUMA:202611-40,PUMA,Tier 1 - Product,Footwear,,,Nice Elite International Limited,1,finished_product,4,40
+PUMA:202611-41:o,PUMA:202611-41,PUMA,Tier 1 - Product,Footwear,,,"GOLDEN KNIGHT CO., LTD.",1,finished_product,4,41
+PUMA:202611-42:o,PUMA:202611-42,PUMA,Tier 1 - Product,Footwear,,,MATRIX HOLDINGS LIMITED (Dasheng),1,finished_product,4,42
+PUMA:202611-43:o,PUMA:202611-43,PUMA,Tier 1 - Product,Footwear,,,,1,finished_product,4,43
+PUMA:202611-44:o,PUMA:202611-44,PUMA,Tier 1 - Product,Footwear,,,Mega Star Industries Ltd.,1,finished_product,4,44
+PUMA:202611-45:o,PUMA:202611-45,PUMA,Tier 1 - Product,Footwear,,,Mega Star Industries Ltd.,1,finished_product,4,45
+PUMA:202611-46:o,PUMA:202611-46,PUMA,Tier 1 - Product,Footwear,,,"VIETNAM KIM VIET FOOTWEAR CO.,LTD",1,finished_product,4,46
+PUMA:202611-47:o,PUMA:202611-47,PUMA,Tier 1 - Product,Footwear,,,FOREVER TOGETHER (HONGKONG) INTERNATIONAL TRADING LIMITED,1,finished_product,4,47
+PUMA:202611-48:o,PUMA:202611-48,PUMA,Tier 1 - Product,Footwear,,,MATRIX HOLDINGS LIMITED (Dasheng),1,finished_product,4,48
+PUMA:202611-49:o,PUMA:202611-49,PUMA,Tier 1 - Product,Footwear,,,"NINGBO QIYUAN IMPORT&EXPORT CO.,LTD",1,finished_product,4,49
+PUMA:202611-50:o,PUMA:202611-50,PUMA,Tier 1 - Product,Footwear,,,"Fujian Province Good Brother Sports Equipment Co.,Ltd.",1,finished_product,4,50
+PUMA:202611-51:o,PUMA:202611-51,PUMA,Tier 1 - Product,Footwear,,,"Gold Emperor Group Co., Ltd.",1,finished_product,4,51
+PUMA:202611-52:o,PUMA:202611-52,PUMA,Tier 1 - Product,Footwear,,,"Putian Baiho Footwear Co., LTD.",1,finished_product,5,52
+PUMA:202611-53:o,PUMA:202611-53,PUMA,Tier 1 - Product,Footwear,,,"Putian Xinlong Footwear Co., Ltd.",1,finished_product,5,53
+PUMA:202611-54:o,PUMA:202611-54,PUMA,Tier 1 - Product,Footwear,,,Diamond Group International Ltd.,1,finished_product,5,54
+PUMA:202611-55:o,PUMA:202611-55,PUMA,Tier 1 - Product,Footwear,,,Diamond Group International Ltd.,1,finished_product,5,55
+PUMA:202611-56:o,PUMA:202611-56,PUMA,Tier 1 - Product,Footwear,,,,1,finished_product,5,56
+PUMA:202611-57:o,PUMA:202611-57,PUMA,Tier 1 - Product,Footwear,,,"NINGBO QIYUAN IMPORT&EXPORT CO.,LTD",1,finished_product,5,57
+PUMA:202611-58:o,PUMA:202611-58,PUMA,Tier 1 - Product,Footwear,,,,1,finished_product,5,58
+PUMA:202611-59:o,PUMA:202611-59,PUMA,Tier 2 - Material and Component,Accessories,Labeling,,,1,component_or_equipment_unspecified,5,59
+PUMA:202611-60:o,PUMA:202611-60,PUMA,Tier 2 - Material and Component,Accessories,Labeling,,,1,component_or_equipment_unspecified,5,60
+PUMA:202611-61:o,PUMA:202611-61,PUMA,Tier 2 - Material and Component,Accessories,Labeling,,,1,component_or_equipment_unspecified,5,61
+PUMA:202611-62:o,PUMA:202611-62,PUMA,Tier 2 - Material and Component,Accessories,Labeling,,,1,component_or_equipment_unspecified,5,62
+PUMA:202611-63:o,PUMA:202611-63,PUMA,Tier 2 - Material and Component,Accessories,Textile/Fabric,,,1,specified_textile,5,63
+PUMA:202611-64:o,PUMA:202611-64,PUMA,Tier 2 - Material and Component,Accessories,Textile/Fabric,,,1,specified_textile,5,64
+PUMA:202611-65:o,PUMA:202611-65,PUMA,Tier 2 - Material and Component,Accessories,Textile/Fabric,,,1,specified_textile,6,65
+PUMA:202611-66:o,PUMA:202611-66,PUMA,Tier 2 - Material and Component,Accessories,Textile/Fabric,,,1,specified_textile,6,66
+PUMA:202611-67:o,PUMA:202611-67,PUMA,Tier 2 - Material and Component,Accessories,Trims,,,1,component_or_equipment_unspecified,6,67
+PUMA:202611-68:o,PUMA:202611-68,PUMA,Tier 2 - Material and Component,Accessories,Trims,,,1,component_or_equipment_unspecified,6,68
+PUMA:202611-69:o,PUMA:202611-69,PUMA,Tier 2 - Material and Component,Accessories,Trims,,,1,component_or_equipment_unspecified,6,69
+PUMA:202611-70:o,PUMA:202611-70,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,6,70
+PUMA:202611-71:o,PUMA:202611-71,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,CRYSTAL SL GLOBAL (HONG KONG) LIMITED,1,specified_textile,6,71
+PUMA:202611-72:o,PUMA:202611-72,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,6,72
+PUMA:202611-73:o,PUMA:202611-73,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,6,73
+PUMA:202611-74:o,PUMA:202611-74,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,6,74
+PUMA:202611-75:o,PUMA:202611-75,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,6,75
+PUMA:202611-76:o,PUMA:202611-76,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,6,76
+PUMA:202611-77:o,PUMA:202611-77,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,6,77
+PUMA:202611-78:o,PUMA:202611-78,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,SLN TEKSTIL VE MODA SAN.TIC. A.S.,1,specified_textile,7,78
+PUMA:202611-79:o,PUMA:202611-79,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,7,79
+PUMA:202611-80:o,PUMA:202611-80,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,7,80
+PUMA:202611-81:o,PUMA:202611-81,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,7,81
+PUMA:202611-82:o,PUMA:202611-82,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,Master Limited,1,specified_textile,7,82
+PUMA:202611-83:o,PUMA:202611-83,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,7,83
+PUMA:202611-84:o,PUMA:202611-84,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,CRYSTAL SL GLOBAL (HONG KONG) LIMITED,1,specified_textile,7,84
+PUMA:202611-85:o,PUMA:202611-85,PUMA,Tier 2 - Material and Component,Apparel,Textile/Fabric,,,1,specified_textile,7,85
+PUMA:202611-86:o,PUMA:202611-86,PUMA,Tier 2 - Material and Component,Apparel,Trims,,,1,component_or_equipment_unspecified,7,86
+PUMA:202611-87:o,PUMA:202611-87,PUMA,Tier 2 - Material and Component,Apparel,Trims,,,1,component_or_equipment_unspecified,7,87
+PUMA:202611-88:o,PUMA:202611-88,PUMA,Tier 2 - Material and Component,Apparel,Trims,,,1,component_or_equipment_unspecified,7,88
+PUMA:202611-89:o,PUMA:202611-89,PUMA,Tier 2 - Material and Component,Apparel,Trims,,,1,component_or_equipment_unspecified,7,89
+PUMA:202611-90:o,PUMA:202611-90,PUMA,Tier 2 - Material and Component,Apparel,Trims,,,1,component_or_equipment_unspecified,7,90
+PUMA:202611-91:o,PUMA:202611-91,PUMA,Tier 2 - Material and Component,Apparel,Trims,,,1,component_or_equipment_unspecified,8,91
+PUMA:202611-92:o,PUMA:202611-92,PUMA,Tier 2 - Material and Component,Apparel,Trims,,,1,component_or_equipment_unspecified,8,92
+PUMA:202611-93:o,PUMA:202611-93,PUMA,Tier 2 - Material and Component,Footwear,Insock,,,1,footwear_component,8,93
+PUMA:202611-94:o,PUMA:202611-94,PUMA,Tier 2 - Material and Component,Footwear,Insock,,,1,footwear_component,8,94
+PUMA:202611-95:o,PUMA:202611-95,PUMA,Tier 2 - Material and Component,Footwear,Lace,,,1,footwear_component,8,95
+PUMA:202611-96:o,PUMA:202611-96,PUMA,Tier 2 - Material and Component,Footwear,Lace,,,1,footwear_component,8,96
+PUMA:202611-97:o,PUMA:202611-97,PUMA,Tier 2 - Material and Component,Footwear,Leather,,,1,component_or_equipment_unspecified,8,97
+PUMA:202611-98:o,PUMA:202611-98,PUMA,Tier 2 - Material and Component,Footwear,Leather,,,1,component_or_equipment_unspecified,8,98
+PUMA:202611-99:o,PUMA:202611-99,PUMA,Tier 2 - Material and Component,Footwear,Leather,,,1,component_or_equipment_unspecified,8,99
+PUMA:202611-100:o,PUMA:202611-100,PUMA,Tier 2 - Material and Component,Footwear,Midsole,,,1,footwear_component,8,100
+PUMA:202611-101:o,PUMA:202611-101,PUMA,Tier 2 - Material and Component,Footwear,Midsole,,,1,footwear_component,8,101
+PUMA:202611-102:o,PUMA:202611-102,PUMA,Tier 2 - Material and Component,Footwear,Outsole,,,1,footwear_component,8,102
+PUMA:202611-103:o,PUMA:202611-103,PUMA,Tier 2 - Material and Component,Footwear,Outsole,,,1,footwear_component,8,103
+PUMA:202611-104:o,PUMA:202611-104,PUMA,Tier 2 - Material and Component,Footwear,Packaging,,,1,component_or_equipment_unspecified,9,104
+PUMA:202611-105:o,PUMA:202611-105,PUMA,Tier 2 - Material and Component,Footwear,Synthetic/PU,,,1,component_or_equipment_unspecified,9,105
+PUMA:202611-106:o,PUMA:202611-106,PUMA,Tier 2 - Material and Component,Footwear,Synthetic/PU,,,1,component_or_equipment_unspecified,9,106
+PUMA:202611-107:o,PUMA:202611-107,PUMA,Tier 2 - Material and Component,Footwear,Synthetic/PU,,,1,component_or_equipment_unspecified,9,107
+PUMA:202611-108:o,PUMA:202611-108,PUMA,Tier 2 - Material and Component,Footwear,Synthetic/PU,,,1,component_or_equipment_unspecified,9,108
+PUMA:202611-109:o,PUMA:202611-109,PUMA,Tier 2 - Material and Component,Footwear,Textile/Fabric,,,1,specified_textile,9,109
+PUMA:202611-110:o,PUMA:202611-110,PUMA,Tier 2 - Material and Component,Footwear,Textile/Fabric,,,1,specified_textile,9,110
+PUMA:202611-111:o,PUMA:202611-111,PUMA,Tier 2 - Material and Component,Footwear,Textile/Fabric,,,1,specified_textile,9,111
+PUMA:202611-112:o,PUMA:202611-112,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,9,112
+PUMA:202611-113:o,PUMA:202611-113,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,9,113
+PUMA:202611-114:o,PUMA:202611-114,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,9,114
+PUMA:202611-115:o,PUMA:202611-115,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,9,115
+PUMA:202611-116:o,PUMA:202611-116,PUMA,Tier 1 - Product,Accessories,,,"Kanaan Co., Ltd.",,component_or_equipment_unspecified,9,116
+PUMA:202611-117:o,PUMA:202611-117,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,117
+PUMA:202611-118:o,PUMA:202611-118,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,118
+PUMA:202611-119:o,PUMA:202611-119,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,119
+PUMA:202611-120:o,PUMA:202611-120,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,120
+PUMA:202611-121:o,PUMA:202611-121,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,121
+PUMA:202611-122:o,PUMA:202611-122,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,122
+PUMA:202611-123:o,PUMA:202611-123,PUMA,Tier 1 - Product,Accessories,,,Yupoong Inc.,,component_or_equipment_unspecified,10,123
+PUMA:202611-124:o,PUMA:202611-124,PUMA,Tier 1 - Product,Accessories,,,Hochmuth GmbH & Co. KG,,component_or_equipment_unspecified,10,124
+PUMA:202611-125:o,PUMA:202611-125,PUMA,Tier 1 - Product,Accessories,,,Hochmuth GmbH & Co. KG,,component_or_equipment_unspecified,10,125
+PUMA:202611-126:o,PUMA:202611-126,PUMA,Tier 1 - Product,Accessories,,,Hochmuth GmbH & Co. KG,,component_or_equipment_unspecified,10,126
+PUMA:202611-127:o,PUMA:202611-127,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,127
+PUMA:202611-128:o,PUMA:202611-128,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,128
+PUMA:202611-129:o,PUMA:202611-129,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,10,129
+PUMA:202611-130:o,PUMA:202611-130,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,130
+PUMA:202611-131:o,PUMA:202611-131,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,131
+PUMA:202611-132:o,PUMA:202611-132,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,132
+PUMA:202611-133:o,PUMA:202611-133,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,133
+PUMA:202611-134:o,PUMA:202611-134,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,134
+PUMA:202611-135:o,PUMA:202611-135,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,135
+PUMA:202611-136:o,PUMA:202611-136,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,136
+PUMA:202611-137:o,PUMA:202611-137,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,137
+PUMA:202611-138:o,PUMA:202611-138,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,138
+PUMA:202611-139:o,PUMA:202611-139,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,139
+PUMA:202611-140:o,PUMA:202611-140,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,140
+PUMA:202611-141:o,PUMA:202611-141,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,141
+PUMA:202611-142:o,PUMA:202611-142,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,11,142
+PUMA:202611-143:o,PUMA:202611-143,PUMA,Tier 1 - Product,Accessories,,,THE NAIGAI CORPORATION,,component_or_equipment_unspecified,12,143
+PUMA:202611-144:o,PUMA:202611-144,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,144
+PUMA:202611-145:o,PUMA:202611-145,PUMA,Tier 1 - Product,Accessories,,,KORRUN INTERNATIONAL PTE. LTD,,component_or_equipment_unspecified,12,145
+PUMA:202611-146:o,PUMA:202611-146,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,146
+PUMA:202611-147:o,PUMA:202611-147,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,147
+PUMA:202611-148:o,PUMA:202611-148,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,148
+PUMA:202611-149:o,PUMA:202611-149,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,149
+PUMA:202611-150:o,PUMA:202611-150,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,150
+PUMA:202611-151:o,PUMA:202611-151,PUMA,Tier 1 - Product,Accessories,,,Soccer International Pvt. Ltd.,,component_or_equipment_unspecified,12,151
+PUMA:202611-152:o,PUMA:202611-152,PUMA,Tier 1 - Product,Accessories,,,SPENTA INTERNATIONAL LIMITED,,component_or_equipment_unspecified,12,152
+PUMA:202611-153:o,PUMA:202611-153,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,153
+PUMA:202611-154:o,PUMA:202611-154,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,154
+PUMA:202611-155:o,PUMA:202611-155,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,12,155
+PUMA:202611-156:o,PUMA:202611-156,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,156
+PUMA:202611-157:o,PUMA:202611-157,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,157
+PUMA:202611-158:o,PUMA:202611-158,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,158
+PUMA:202611-159:o,PUMA:202611-159,PUMA,Tier 1 - Product,Accessories,,,"HATHOR INTERNATIONAL CO.,LIMITED",,component_or_equipment_unspecified,13,159
+PUMA:202611-160:o,PUMA:202611-160,PUMA,Tier 1 - Product,Accessories,,,"Dongguan City Shuoke Plastic & Metal Production Co., LTD",,component_or_equipment_unspecified,13,160
+PUMA:202611-161:o,PUMA:202611-161,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,161
+PUMA:202611-162:o,PUMA:202611-162,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,162
+PUMA:202611-163:o,PUMA:202611-163,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,163
+PUMA:202611-164:o,PUMA:202611-164,PUMA,Tier 1 - Product,Accessories,,,ASI GLOBAL LIMITED,,component_or_equipment_unspecified,13,164
+PUMA:202611-165:o,PUMA:202611-165,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,165
+PUMA:202611-166:o,PUMA:202611-166,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,166
+PUMA:202611-167:o,PUMA:202611-167,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,167
+PUMA:202611-168:o,PUMA:202611-168,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,13,168
+PUMA:202611-169:o,PUMA:202611-169,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,169
+PUMA:202611-170:o,PUMA:202611-170,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,170
+PUMA:202611-171:o,PUMA:202611-171,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,171
+PUMA:202611-172:o,PUMA:202611-172,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,172
+PUMA:202611-173:o,PUMA:202611-173,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,173
+PUMA:202611-174:o,PUMA:202611-174,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,174
+PUMA:202611-175:o,PUMA:202611-175,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,175
+PUMA:202611-176:o,PUMA:202611-176,PUMA,Tier 1 - Product,Accessories,,,GRAND MARKET LIMITED,,component_or_equipment_unspecified,14,176
+PUMA:202611-177:o,PUMA:202611-177,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,177
+PUMA:202611-178:o,PUMA:202611-178,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,178
+PUMA:202611-179:o,PUMA:202611-179,PUMA,Tier 1 - Product,Accessories,,,"Summitop(HK) Idustrial Co.,LTD.",,component_or_equipment_unspecified,14,179
+PUMA:202611-180:o,PUMA:202611-180,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,180
+PUMA:202611-181:o,PUMA:202611-181,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,14,181
+PUMA:202611-182:o,PUMA:202611-182,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,182
+PUMA:202611-183:o,PUMA:202611-183,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,183
+PUMA:202611-184:o,PUMA:202611-184,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,184
+PUMA:202611-185:o,PUMA:202611-185,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,185
+PUMA:202611-186:o,PUMA:202611-186,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,186
+PUMA:202611-187:o,PUMA:202611-187,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,187
+PUMA:202611-188:o,PUMA:202611-188,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,188
+PUMA:202611-189:o,PUMA:202611-189,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,189
+PUMA:202611-190:o,PUMA:202611-190,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,190
+PUMA:202611-191:o,PUMA:202611-191,PUMA,Tier 1 - Product,Accessories,,,"HATHOR INTERNATIONAL CO.,LIMITED",,component_or_equipment_unspecified,15,191
+PUMA:202611-192:o,PUMA:202611-192,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,192
+PUMA:202611-193:o,PUMA:202611-193,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,193
+PUMA:202611-194:o,PUMA:202611-194,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,15,194
+PUMA:202611-195:o,PUMA:202611-195,PUMA,Tier 1 - Product,Accessories,,,,,component_or_equipment_unspecified,16,195
+PUMA:202611-196:o,PUMA:202611-196,PUMA,Tier 1 - Product,Accessories,,,Best Sox S.A.,,component_or_equipment_unspecified,16,196
+PUMA:202611-197:o,PUMA:202611-197,PUMA,Tier 1 - Product,Accessories,,,Best Sox S.A.,,component_or_equipment_unspecified,16,197
+PUMA:202611-198:o,PUMA:202611-198,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,16,198
+PUMA:202611-199:o,PUMA:202611-199,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,16,199
+PUMA:202611-200:o,PUMA:202611-200,PUMA,Tier 1 - Product,Apparel,,,TSG International Limited,,finished_product,16,200
+PUMA:202611-201:o,PUMA:202611-201,PUMA,Tier 1 - Product,Apparel,,,CRYSTAL MARTIN (HONG KONG) LIMITED,,finished_product,16,201
+PUMA:202611-202:o,PUMA:202611-202,PUMA,Tier 1 - Product,Apparel,,,Domex Company Ltd.,,finished_product,16,202
+PUMA:202611-203:o,PUMA:202611-203,PUMA,Tier 1 - Product,Apparel,,,Domex Company Ltd.,,finished_product,16,203
+PUMA:202611-204:o,PUMA:202611-204,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,16,204
+PUMA:202611-205:o,PUMA:202611-205,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,16,205
+PUMA:202611-206:o,PUMA:202611-206,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,16,206
+PUMA:202611-207:o,PUMA:202611-207,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,16,207
+PUMA:202611-208:o,PUMA:202611-208,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,208
+PUMA:202611-209:o,PUMA:202611-209,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,209
+PUMA:202611-210:o,PUMA:202611-210,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,210
+PUMA:202611-211:o,PUMA:202611-211,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,211
+PUMA:202611-212:o,PUMA:202611-212,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,212
+PUMA:202611-213:o,PUMA:202611-213,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,213
+PUMA:202611-214:o,PUMA:202611-214,PUMA,Tier 1 - Product,Apparel,,,TSG International Limited,,finished_product,17,214
+PUMA:202611-215:o,PUMA:202611-215,PUMA,Tier 1 - Product,Apparel,,,Tuntex Incorporation,,finished_product,17,215
+PUMA:202611-216:o,PUMA:202611-216,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,216
+PUMA:202611-217:o,PUMA:202611-217,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,217
+PUMA:202611-218:o,PUMA:202611-218,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,17,218
+PUMA:202611-219:o,PUMA:202611-219,PUMA,Tier 1 - Product,Apparel,,,Regina Miracle International (Group) Ltd.,,finished_product,17,219
+PUMA:202611-220:o,PUMA:202611-220,PUMA,Tier 1 - Product,Apparel,,,Regina Miracle International (Group) Ltd.,,finished_product,17,220
+PUMA:202611-221:o,PUMA:202611-221,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,221
+PUMA:202611-222:o,PUMA:202611-222,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,222
+PUMA:202611-223:o,PUMA:202611-223,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,223
+PUMA:202611-224:o,PUMA:202611-224,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,224
+PUMA:202611-225:o,PUMA:202611-225,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,225
+PUMA:202611-226:o,PUMA:202611-226,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,226
+PUMA:202611-227:o,PUMA:202611-227,PUMA,Tier 1 - Product,Apparel,,,TSG International Limited,,finished_product,18,227
+PUMA:202611-228:o,PUMA:202611-228,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,228
+PUMA:202611-229:o,PUMA:202611-229,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,229
+PUMA:202611-230:o,PUMA:202611-230,PUMA,Tier 1 - Product,Apparel,,,WELLCORP HOLDINGS TRADING HK LTD.,,finished_product,18,230
+PUMA:202611-231:o,PUMA:202611-231,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,231
+PUMA:202611-232:o,PUMA:202611-232,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,232
+PUMA:202611-233:o,PUMA:202611-233,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,18,233
+PUMA:202611-234:o,PUMA:202611-234,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,19,234
+PUMA:202611-235:o,PUMA:202611-235,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,19,235
+PUMA:202611-236:o,PUMA:202611-236,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,19,236
+PUMA:202611-237:o,PUMA:202611-237,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,19,237
+PUMA:202611-238:o,PUMA:202611-238,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,19,238
+PUMA:202611-239:o,PUMA:202611-239,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,19,239
+PUMA:202611-240:o,PUMA:202611-240,PUMA,Tier 1 - Product,Apparel,,,SLN TEKSTIL VE MODA SAN.TIC. A.S.,,finished_product,19,240
+PUMA:202611-241:o,PUMA:202611-241,PUMA,Tier 1 - Product,Apparel,,,Erateks Tekstil Sanayi Ve Ticaret A.S.,,finished_product,19,241
+PUMA:202611-242:o,PUMA:202611-242,PUMA,Tier 1 - Product,Apparel,,,Erateks Tekstil Sanayi Ve Ticaret A.S.,,finished_product,19,242
+PUMA:202611-243:o,PUMA:202611-243,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,19,243
+PUMA:202611-244:o,PUMA:202611-244,PUMA,Tier 1 - Product,Apparel,,,SLN TEKSTIL VE MODA SAN.TIC. A.S.,,finished_product,19,244
+PUMA:202611-245:o,PUMA:202611-245,PUMA,Tier 1 - Product,Apparel,,,SLN TEKSTIL VE MODA SAN.TIC. A.S.,,finished_product,19,245
+PUMA:202611-246:o,PUMA:202611-246,PUMA,Tier 1 - Product,Apparel,,,Erateks Tekstil Sanayi Ve Ticaret A.S.,,finished_product,19,246
+PUMA:202611-247:o,PUMA:202611-247,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,247
+PUMA:202611-248:o,PUMA:202611-248,PUMA,Tier 1 - Product,Apparel,,,WELLCORP HOLDINGS TRADING HK LTD.,,finished_product,20,248
+PUMA:202611-249:o,PUMA:202611-249,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,249
+PUMA:202611-250:o,PUMA:202611-250,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,250
+PUMA:202611-251:o,PUMA:202611-251,PUMA,Tier 1 - Product,Apparel,,,Damel Confeccao de Vestuario LDA,,finished_product,20,251
+PUMA:202611-252:o,PUMA:202611-252,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,252
+PUMA:202611-253:o,PUMA:202611-253,PUMA,Tier 1 - Product,Apparel,,,Kemsa C.I.S.A.,,finished_product,20,253
+PUMA:202611-254:o,PUMA:202611-254,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,254
+PUMA:202611-255:o,PUMA:202611-255,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,255
+PUMA:202611-256:o,PUMA:202611-256,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,256
+PUMA:202611-257:o,PUMA:202611-257,PUMA,Tier 1 - Product,Apparel,,,CONFECCIONES Y DISENOS DE PUEBLA SA DE CV,,finished_product,20,257
+PUMA:202611-258:o,PUMA:202611-258,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,20,258
+PUMA:202611-259:o,PUMA:202611-259,PUMA,Tier 1 - Product,Apparel,,,Industrias Manufactureras MyR,,finished_product,20,259
+PUMA:202611-260:o,PUMA:202611-260,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,260
+PUMA:202611-261:o,PUMA:202611-261,PUMA,Tier 1 - Product,Apparel,,,Texturerias S.A. de C.V.,,finished_product,21,261
+PUMA:202611-262:o,PUMA:202611-262,PUMA,Tier 1 - Product,Apparel,,,RT KNITS LTD,,finished_product,21,262
+PUMA:202611-263:o,PUMA:202611-263,PUMA,Tier 1 - Product,Apparel,,,TROPIC KNITS LTD,,finished_product,21,263
+PUMA:202611-264:o,PUMA:202611-264,PUMA,Tier 1 - Product,Apparel,,,World Knits Limited,,finished_product,21,264
+PUMA:202611-265:o,PUMA:202611-265,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,265
+PUMA:202611-266:o,PUMA:202611-266,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,266
+PUMA:202611-267:o,PUMA:202611-267,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,267
+PUMA:202611-268:o,PUMA:202611-268,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,268
+PUMA:202611-269:o,PUMA:202611-269,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,269
+PUMA:202611-270:o,PUMA:202611-270,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,270
+PUMA:202611-271:o,PUMA:202611-271,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,271
+PUMA:202611-272:o,PUMA:202611-272,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,21,272
+PUMA:202611-273:o,PUMA:202611-273,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,273
+PUMA:202611-274:o,PUMA:202611-274,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,274
+PUMA:202611-275:o,PUMA:202611-275,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,275
+PUMA:202611-276:o,PUMA:202611-276,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,276
+PUMA:202611-277:o,PUMA:202611-277,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,277
+PUMA:202611-278:o,PUMA:202611-278,PUMA,Tier 1 - Product,Apparel,,,KORRUN INTERNATIONAL PTE. LTD,,finished_product,22,278
+PUMA:202611-279:o,PUMA:202611-279,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,279
+PUMA:202611-280:o,PUMA:202611-280,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,280
+PUMA:202611-281:o,PUMA:202611-281,PUMA,Tier 1 - Product,Apparel,,,Tuntex Incorporation,,finished_product,22,281
+PUMA:202611-282:o,PUMA:202611-282,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,282
+PUMA:202611-283:o,PUMA:202611-283,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,283
+PUMA:202611-284:o,PUMA:202611-284,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,284
+PUMA:202611-285:o,PUMA:202611-285,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,22,285
+PUMA:202611-286:o,PUMA:202611-286,PUMA,Tier 1 - Product,Apparel,,,BVK EXPORTS INDIA PRIVATE LIMITED,,finished_product,23,286
+PUMA:202611-287:o,PUMA:202611-287,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,287
+PUMA:202611-288:o,PUMA:202611-288,PUMA,Tier 1 - Product,Apparel,,,C.R.GARMENTS,,finished_product,23,288
+PUMA:202611-289:o,PUMA:202611-289,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,289
+PUMA:202611-290:o,PUMA:202611-290,PUMA,Tier 1 - Product,Apparel,,,TKL KNITS (INDIA) PRIVATE LIMITED,,finished_product,23,290
+PUMA:202611-291:o,PUMA:202611-291,PUMA,Tier 1 - Product,Apparel,,,Gokaldas Exports Ltd,,finished_product,23,291
+PUMA:202611-292:o,PUMA:202611-292,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,292
+PUMA:202611-293:o,PUMA:202611-293,PUMA,Tier 1 - Product,Apparel,,,Gokaldas Exports Ltd,,finished_product,23,293
+PUMA:202611-294:o,PUMA:202611-294,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,294
+PUMA:202611-295:o,PUMA:202611-295,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,295
+PUMA:202611-296:o,PUMA:202611-296,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,296
+PUMA:202611-297:o,PUMA:202611-297,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,297
+PUMA:202611-298:o,PUMA:202611-298,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,23,298
+PUMA:202611-299:o,PUMA:202611-299,PUMA,Tier 1 - Product,Apparel,,,Pro Tec Tekstil d.o.o.,,finished_product,24,299
+PUMA:202611-300:o,PUMA:202611-300,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,300
+PUMA:202611-301:o,PUMA:202611-301,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,301
+PUMA:202611-302:o,PUMA:202611-302,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,302
+PUMA:202611-303:o,PUMA:202611-303,PUMA,Tier 1 - Product,Apparel,,,"CHANGZHOU HUALIDA GARMENTS GROUP CO.,LTD",,finished_product,24,303
+PUMA:202611-304:o,PUMA:202611-304,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,304
+PUMA:202611-305:o,PUMA:202611-305,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,305
+PUMA:202611-306:o,PUMA:202611-306,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,306
+PUMA:202611-307:o,PUMA:202611-307,PUMA,Tier 1 - Product,Apparel,,,Kent Knitters Ltd.,,finished_product,24,307
+PUMA:202611-308:o,PUMA:202611-308,PUMA,Tier 1 - Product,Apparel,,,CRYSTAL SL GLOBAL (HONG KONG) LIMITED,,finished_product,24,308
+PUMA:202611-309:o,PUMA:202611-309,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,309
+PUMA:202611-310:o,PUMA:202611-310,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,310
+PUMA:202611-311:o,PUMA:202611-311,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,24,311
+PUMA:202611-312:o,PUMA:202611-312,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,312
+PUMA:202611-313:o,PUMA:202611-313,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,313
+PUMA:202611-314:o,PUMA:202611-314,PUMA,Tier 1 - Product,Apparel,,,Gooddale Ltd.,,finished_product,25,314
+PUMA:202611-315:o,PUMA:202611-315,PUMA,Tier 1 - Product,Apparel,,,TSG International Limited,,finished_product,25,315
+PUMA:202611-316:o,PUMA:202611-316,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,316
+PUMA:202611-317:o,PUMA:202611-317,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,317
+PUMA:202611-318:o,PUMA:202611-318,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,318
+PUMA:202611-319:o,PUMA:202611-319,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,319
+PUMA:202611-320:o,PUMA:202611-320,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,320
+PUMA:202611-321:o,PUMA:202611-321,PUMA,Tier 1 - Product,Apparel,,,"SUZHOU TIANYUAN GARMENTS CO., LTD",,finished_product,25,321
+PUMA:202611-322:o,PUMA:202611-322,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,322
+PUMA:202611-323:o,PUMA:202611-323,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,323
+PUMA:202611-324:o,PUMA:202611-324,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,25,324
+PUMA:202611-325:o,PUMA:202611-325,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,325
+PUMA:202611-326:o,PUMA:202611-326,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,326
+PUMA:202611-327:o,PUMA:202611-327,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,327
+PUMA:202611-328:o,PUMA:202611-328,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,328
+PUMA:202611-329:o,PUMA:202611-329,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,329
+PUMA:202611-330:o,PUMA:202611-330,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,330
+PUMA:202611-331:o,PUMA:202611-331,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,331
+PUMA:202611-332:o,PUMA:202611-332,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,332
+PUMA:202611-333:o,PUMA:202611-333,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,333
+PUMA:202611-334:o,PUMA:202611-334,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,334
+PUMA:202611-335:o,PUMA:202611-335,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,335
+PUMA:202611-336:o,PUMA:202611-336,PUMA,Tier 1 - Product,Apparel,,,"Royne Co., Ltd",,finished_product,26,336
+PUMA:202611-337:o,PUMA:202611-337,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,26,337
+PUMA:202611-338:o,PUMA:202611-338,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,338
+PUMA:202611-339:o,PUMA:202611-339,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,339
+PUMA:202611-340:o,PUMA:202611-340,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,340
+PUMA:202611-341:o,PUMA:202611-341,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,341
+PUMA:202611-342:o,PUMA:202611-342,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,342
+PUMA:202611-343:o,PUMA:202611-343,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,343
+PUMA:202611-344:o,PUMA:202611-344,PUMA,Tier 1 - Product,Apparel,,,"SUZHOU TIANYUAN GARMENTS CO., LTD",,finished_product,27,344
+PUMA:202611-345:o,PUMA:202611-345,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,345
+PUMA:202611-346:o,PUMA:202611-346,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,346
+PUMA:202611-347:o,PUMA:202611-347,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,347
+PUMA:202611-348:o,PUMA:202611-348,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,348
+PUMA:202611-349:o,PUMA:202611-349,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,349
+PUMA:202611-350:o,PUMA:202611-350,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,27,350
+PUMA:202611-351:o,PUMA:202611-351,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,351
+PUMA:202611-352:o,PUMA:202611-352,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,352
+PUMA:202611-353:o,PUMA:202611-353,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,353
+PUMA:202611-354:o,PUMA:202611-354,PUMA,Tier 1 - Product,Apparel,,,Kam Loong Wong Garment Knitting Fty Ltd.,,finished_product,28,354
+PUMA:202611-355:o,PUMA:202611-355,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,355
+PUMA:202611-356:o,PUMA:202611-356,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,356
+PUMA:202611-357:o,PUMA:202611-357,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,357
+PUMA:202611-358:o,PUMA:202611-358,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,358
+PUMA:202611-359:o,PUMA:202611-359,PUMA,Tier 1 - Product,Apparel,,,"QMI Industrial Co., Ltd.",,finished_product,28,359
+PUMA:202611-360:o,PUMA:202611-360,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,360
+PUMA:202611-361:o,PUMA:202611-361,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,361
+PUMA:202611-362:o,PUMA:202611-362,PUMA,Tier 1 - Product,Apparel,,,TSG International Limited,,finished_product,28,362
+PUMA:202611-363:o,PUMA:202611-363,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,28,363
+PUMA:202611-364:o,PUMA:202611-364,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,364
+PUMA:202611-365:o,PUMA:202611-365,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,365
+PUMA:202611-366:o,PUMA:202611-366,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,366
+PUMA:202611-367:o,PUMA:202611-367,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,367
+PUMA:202611-368:o,PUMA:202611-368,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,368
+PUMA:202611-369:o,PUMA:202611-369,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,369
+PUMA:202611-370:o,PUMA:202611-370,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,370
+PUMA:202611-371:o,PUMA:202611-371,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,371
+PUMA:202611-372:o,PUMA:202611-372,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,372
+PUMA:202611-373:o,PUMA:202611-373,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,373
+PUMA:202611-374:o,PUMA:202611-374,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,374
+PUMA:202611-375:o,PUMA:202611-375,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,375
+PUMA:202611-376:o,PUMA:202611-376,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,29,376
+PUMA:202611-377:o,PUMA:202611-377,PUMA,Tier 1 - Product,Apparel,,,Fakhruddin Textile Mills Limited,,finished_product,30,377
+PUMA:202611-378:o,PUMA:202611-378,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,30,378
+PUMA:202611-379:o,PUMA:202611-379,PUMA,Tier 1 - Product,Apparel,,,,,finished_product,30,379
+PUMA:202611-380:o,PUMA:202611-380,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,30,380
+PUMA:202611-381:o,PUMA:202611-381,PUMA,Tier 1 - Product,Footwear,,,Diamond Group International Ltd.,,finished_product,30,381
+PUMA:202611-382:o,PUMA:202611-382,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,30,382
+PUMA:202611-383:o,PUMA:202611-383,PUMA,Tier 1 - Product,Footwear,,,Huey Chuen Shoes Group,,finished_product,30,383
+PUMA:202611-384:o,PUMA:202611-384,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,30,384
+PUMA:202611-385:o,PUMA:202611-385,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,30,385
+PUMA:202611-386:o,PUMA:202611-386,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,30,386
+PUMA:202611-387:o,PUMA:202611-387,PUMA,Tier 1 - Product,Footwear,,,Diamond Group International Ltd.,,finished_product,30,387
+PUMA:202611-388:o,PUMA:202611-388,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,30,388
+PUMA:202611-389:o,PUMA:202611-389,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,30,389
+PUMA:202611-390:o,PUMA:202611-390,PUMA,Tier 1 - Product,Footwear,,,Mochiko Shoes Pvt. Ltd.,,finished_product,31,390
+PUMA:202611-391:o,PUMA:202611-391,PUMA,Tier 1 - Product,Footwear,,,SOLTEC UNIT-II,,finished_product,31,391
+PUMA:202611-392:o,PUMA:202611-392,PUMA,Tier 1 - Product,Footwear,,,"NINGBO QIYUAN IMPORT&EXPORT CO.,LTD",,finished_product,31,392
+PUMA:202611-393:o,PUMA:202611-393,PUMA,Tier 1 - Product,Footwear,,,"Gold Emperor Group Co., Ltd.",,finished_product,31,393
+PUMA:202611-394:o,PUMA:202611-394,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,31,394
+PUMA:202611-395:o,PUMA:202611-395,PUMA,Tier 1 - Product,Footwear,,,"Putian Xinlong Footwear Co., Ltd.",,finished_product,31,395
+PUMA:202611-396:o,PUMA:202611-396,PUMA,Tier 1 - Product,Footwear,,,"Putian Xinlong Footwear Co., Ltd.",,finished_product,31,396
+PUMA:202611-397:o,PUMA:202611-397,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,31,397
+PUMA:202611-398:o,PUMA:202611-398,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,31,398
+PUMA:202611-399:o,PUMA:202611-399,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,31,399
+PUMA:202611-400:o,PUMA:202611-400,PUMA,Tier 1 - Product,Footwear,,,,,finished_product,31,400
+PUMA:202611-401:o,PUMA:202611-401,PUMA,Tier 1 - Product,Footwear,,,Huey Chuen Shoes Group,,finished_product,31,401
+PUMA:202611-402:o,PUMA:202611-402,PUMA,Tier 1 - Product,Footwear,,,DILLY NORDESTE INDUSTRIA DE CALCADOS LTDA,,finished_product,31,402

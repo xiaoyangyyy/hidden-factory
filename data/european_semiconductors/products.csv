@@ -1,0 +1,1018 @@
+product_id,operation_id,product,product_basis,source_id
+EFA:b:alter-technology-alter-t-livingston-scotl-backend:p1,EFA:b:alter-technology-alter-t-livingston-scotl-backend,"hermetic microelectronic/photonic packages (die attach, wire/ribbon bonding, hermetic sealing)",reported_technology_or_product_class,alter-technology-alter-t-livingston-scotl-backend
+EFA:b:alter-technology-alter-t-livingston-scotl-backend:p2,EFA:b:alter-technology-alter-t-livingston-scotl-backend,"plastic QFN (leadframe-based encapsulation, volume line)",reported_technology_or_product_class,alter-technology-alter-t-livingston-scotl-backend
+EFA:b:alter-technology-alter-t-livingston-scotl-backend:p3,EFA:b:alter-technology-alter-t-livingston-scotl-backend,MEMS packages,reported_technology_or_product_class,alter-technology-alter-t-livingston-scotl-backend
+EFA:b:alter-technology-alter-t-livingston-scotl-backend:p4,EFA:b:alter-technology-alter-t-livingston-scotl-backend,optoelectronic/laser diode and VCSEL modules,reported_technology_or_product_class,alter-technology-alter-t-livingston-scotl-backend
+EFA:b:alter-technology-alter-t-livingston-scotl-backend:p5,EFA:b:alter-technology-alter-t-livingston-scotl-backend,image sensor assemblies,reported_technology_or_product_class,alter-technology-alter-t-livingston-scotl-backend
+EFA:b:alter-technology-alter-t-livingston-scotl-backend:p6,EFA:b:alter-technology-alter-t-livingston-scotl-backend,LED chip-on-board,reported_technology_or_product_class,alter-technology-alter-t-livingston-scotl-backend
+EFA:b:amkor-technology-vila-do-conde-backend:p1,EFA:b:amkor-technology-vila-do-conde-backend,Wafer-Level Fan-Out (WLFO),reported_technology_or_product_class,amkor-technology-vila-do-conde-backend
+EFA:b:amkor-technology-vila-do-conde-backend:p2,EFA:b:amkor-technology-vila-do-conde-backend,WLCSP,reported_technology_or_product_class,amkor-technology-vila-do-conde-backend
+EFA:b:amkor-technology-vila-do-conde-backend:p3,EFA:b:amkor-technology-vila-do-conde-backend,SiP/WLSiP,reported_technology_or_product_class,amkor-technology-vila-do-conde-backend
+EFA:b:amkor-technology-vila-do-conde-backend:p4,EFA:b:amkor-technology-vila-do-conde-backend,WL3D,reported_technology_or_product_class,amkor-technology-vila-do-conde-backend
+EFA:b:aptasic-sa-boudry-backend:p1,EFA:b:aptasic-sa-boudry-backend,plastic package encapsulation,reported_technology_or_product_class,aptasic-sa-boudry-backend
+EFA:b:aptasic-sa-boudry-backend:p2,EFA:b:aptasic-sa-boudry-backend,ceramic package encapsulation,reported_technology_or_product_class,aptasic-sa-boudry-backend
+EFA:b:aptasic-sa-boudry-backend:p3,EFA:b:aptasic-sa-boudry-backend,prototype small-series (ProtoPack),reported_technology_or_product_class,aptasic-sa-boudry-backend
+EFA:b:cea-leti-grenoble-backend:p1,EFA:b:cea-leti-grenoble-backend,3D heterogeneous integration (FD-SOI-based),reported_technology_or_product_class,cea-leti-grenoble-backend
+EFA:b:cea-leti-grenoble-backend:p2,EFA:b:cea-leti-grenoble-backend,3D sequential integration,reported_technology_or_product_class,cea-leti-grenoble-backend
+EFA:b:compound-semiconductor-a-newport-backend:p1,EFA:b:compound-semiconductor-a-newport-backend,power modules (compound-semiconductor device packages),reported_technology_or_product_class,compound-semiconductor-a-newport-backend
+EFA:b:compound-semiconductor-a-newport-backend:p2,EFA:b:compound-semiconductor-a-newport-backend,3D-printed ceramic device packaging,reported_technology_or_product_class,compound-semiconductor-a-newport-backend
+EFA:b:custom-interconnect-ltd--andover-backend:p1,EFA:b:custom-interconnect-ltd--andover-backend,wire-bond microelectronics (die/ceramic/thick-thin-film),reported_technology_or_product_class,custom-interconnect-ltd--andover-backend
+EFA:b:custom-interconnect-ltd--andover-backend:p2,EFA:b:custom-interconnect-ltd--andover-backend,flip-chip with solder bumping,reported_technology_or_product_class,custom-interconnect-ltd--andover-backend
+EFA:b:custom-interconnect-ltd--andover-backend:p3,EFA:b:custom-interconnect-ltd--andover-backend,WLCSP / wafer-level packaging,reported_technology_or_product_class,custom-interconnect-ltd--andover-backend
+EFA:b:custom-interconnect-ltd--andover-backend:p4,EFA:b:custom-interconnect-ltd--andover-backend,interposer/BGA solder ball attach,reported_technology_or_product_class,custom-interconnect-ltd--andover-backend
+EFA:b:custom-interconnect-ltd--andover-backend:p5,EFA:b:custom-interconnect-ltd--andover-backend,"power modules (BEV/PHEV power electronics, package families not itemized)",reported_technology_or_product_class,custom-interconnect-ltd--andover-backend
+EFA:b:diodes-incorporated-neuhaus-backend:p1,EFA:b:diodes-incorporated-neuhaus-backend,assembly,reported_technology_or_product_class,diodes-incorporated-neuhaus-backend
+EFA:b:diodes-incorporated-neuhaus-backend:p2,EFA:b:diodes-incorporated-neuhaus-backend,test,reported_technology_or_product_class,diodes-incorporated-neuhaus-backend
+EFA:b:fraunhofer-enas-part-of--chemnitz-backend:p1,EFA:b:fraunhofer-enas-part-of--chemnitz-backend,2.5D/3D heterogeneous integration,reported_technology_or_product_class,fraunhofer-enas-part-of--chemnitz-backend
+EFA:b:fraunhofer-enas-part-of--chemnitz-backend:p2,EFA:b:fraunhofer-enas-part-of--chemnitz-backend,interposer/chiplet integration,reported_technology_or_product_class,fraunhofer-enas-part-of--chemnitz-backend
+EFA:b:fraunhofer-enas-part-of--chemnitz-backend:p3,EFA:b:fraunhofer-enas-part-of--chemnitz-backend,wafer-to-wafer bonding,reported_technology_or_product_class,fraunhofer-enas-part-of--chemnitz-backend
+EFA:b:fraunhofer-enas-part-of--chemnitz-backend:p4,EFA:b:fraunhofer-enas-part-of--chemnitz-backend,chip-to-wafer bonding,reported_technology_or_product_class,fraunhofer-enas-part-of--chemnitz-backend
+EFA:b:fraunhofer-enas-part-of--chemnitz-backend:p5,EFA:b:fraunhofer-enas-part-of--chemnitz-backend,quasi-monolithic integration (QMI),reported_technology_or_product_class,fraunhofer-enas-part-of--chemnitz-backend
+EFA:b:fraunhofer-ipms-dresden-backend:p1,EFA:b:fraunhofer-ipms-dresden-backend,chiplet/heterogeneous integration modules,reported_technology_or_product_class,fraunhofer-ipms-dresden-backend
+EFA:b:fraunhofer-ipms-dresden-backend:p2,EFA:b:fraunhofer-ipms-dresden-backend,hybrid-bonded stacks,reported_technology_or_product_class,fraunhofer-ipms-dresden-backend
+EFA:b:fraunhofer-ipms-dresden-backend:p3,EFA:b:fraunhofer-ipms-dresden-backend,fine-pitch µBump interconnect,reported_technology_or_product_class,fraunhofer-ipms-dresden-backend
+EFA:b:fraunhofer-ipms-dresden-backend:p4,EFA:b:fraunhofer-ipms-dresden-backend,interposer- and Si-bridge-based packages,reported_technology_or_product_class,fraunhofer-ipms-dresden-backend
+EFA:b:fraunhofer-ipms-dresden-backend:p5,EFA:b:fraunhofer-ipms-dresden-backend,TSV-integrated packages,reported_technology_or_product_class,fraunhofer-ipms-dresden-backend
+EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend:p1,EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend,Cu-TSV wafer-level 3D integration,reported_technology_or_product_class,fraunhofer-izm-assid-all-moritzburg-dresd-backend
+EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend:p2,EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend,silicon interposer (2.5D),reported_technology_or_product_class,fraunhofer-izm-assid-all-moritzburg-dresd-backend
+EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend:p3,EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend,wafer-level assembly/stacking,reported_technology_or_product_class,fraunhofer-izm-assid-all-moritzburg-dresd-backend
+EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend:p4,EFA:b:fraunhofer-izm-assid-all-moritzburg-dresd-backend,chiplet-oriented heterogeneous integration test vehicles,reported_technology_or_product_class,fraunhofer-izm-assid-all-moritzburg-dresd-backend
+EFA:b:fraunhofer-izm-fraunhofe-berlin-backend:p1,EFA:b:fraunhofer-izm-fraunhofe-berlin-backend,fan-out WLP (FOWLP),reported_technology_or_product_class,fraunhofer-izm-fraunhofe-berlin-backend
+EFA:b:fraunhofer-izm-fraunhofe-berlin-backend:p2,EFA:b:fraunhofer-izm-fraunhofe-berlin-backend,fan-in WLP,reported_technology_or_product_class,fraunhofer-izm-fraunhofe-berlin-backend
+EFA:b:fraunhofer-izm-fraunhofe-berlin-backend:p3,EFA:b:fraunhofer-izm-fraunhofe-berlin-backend,wafer-level CSP/SiP,reported_technology_or_product_class,fraunhofer-izm-fraunhofe-berlin-backend
+EFA:b:fraunhofer-izm-fraunhofe-berlin-backend:p4,EFA:b:fraunhofer-izm-fraunhofe-berlin-backend,Cu RDL,reported_technology_or_product_class,fraunhofer-izm-fraunhofe-berlin-backend
+EFA:b:fraunhofer-izm-fraunhofe-berlin-backend:p5,EFA:b:fraunhofer-izm-fraunhofe-berlin-backend,TSV-based 3D wafer-level integration,reported_technology_or_product_class,fraunhofer-izm-fraunhofe-berlin-backend
+EFA:b:globalfoundries-dresden-backend:p1,EFA:b:globalfoundries-dresden-backend,wafer bump/sort (zinc-silver contact bumps),reported_technology_or_product_class,globalfoundries-dresden-backend
+EFA:b:hitachi-energy-semicondu-lenzburg-backend:p1,EFA:b:hitachi-energy-semicondu-lenzburg-backend,IGBT power modules,reported_technology_or_product_class,hitachi-energy-semicondu-lenzburg-backend
+EFA:b:hitachi-energy-semicondu-lenzburg-backend:p2,EFA:b:hitachi-energy-semicondu-lenzburg-backend,MOSFET power modules,reported_technology_or_product_class,hitachi-energy-semicondu-lenzburg-backend
+EFA:b:hitachi-energy-semicondu-lenzburg-backend:p3,EFA:b:hitachi-energy-semicondu-lenzburg-backend,thyristor power modules,reported_technology_or_product_class,hitachi-energy-semicondu-lenzburg-backend
+EFA:b:hitachi-energy-semicondu-lenzburg-backend:p4,EFA:b:hitachi-energy-semicondu-lenzburg-backend,SiC power modules,reported_technology_or_product_class,hitachi-energy-semicondu-lenzburg-backend
+EFA:b:hitachi-energy-semicondu-prague-backend:p1,EFA:b:hitachi-energy-semicondu-prague-backend,"power modules (thyristors, diodes, GTOs, IGCTs, MOSFETs, IGBTs)",reported_technology_or_product_class,hitachi-energy-semicondu-prague-backend
+EFA:b:imec-leuven-heverlee-backend:p1,EFA:b:imec-leuven-heverlee-backend,RDL-based chiplet integration / fan-out redistribution layer,reported_technology_or_product_class,imec-leuven-heverlee-backend
+EFA:b:imec-leuven-heverlee-backend:p2,EFA:b:imec-leuven-heverlee-backend,heterogeneous integration / chiplet packaging demonstrators,reported_technology_or_product_class,imec-leuven-heverlee-backend
+EFA:b:infineon-technologies-cegled-backend:p1,EFA:b:infineon-technologies-cegled-backend,power modules (IGBT framed modules),reported_technology_or_product_class,infineon-technologies-cegled-backend
+EFA:b:infineon-technologies-cegled-backend:p2,EFA:b:infineon-technologies-cegled-backend,"bipolar high/medium-power semiconductors (pressure contact disc thyristors, disc diodes, bipolar modules)",reported_technology_or_product_class,infineon-technologies-cegled-backend
+EFA:b:infineon-technologies-regensburg-backend:p1,EFA:b:infineon-technologies-regensburg-backend,chip card modules (wirebond and FCOS),reported_technology_or_product_class,infineon-technologies-regensburg-backend
+EFA:b:infineon-technologies-regensburg-backend:p2,EFA:b:infineon-technologies-regensburg-backend,contactless modules (mold and flip-chip),reported_technology_or_product_class,infineon-technologies-regensburg-backend
+EFA:b:infineon-technologies-regensburg-backend:p3,EFA:b:infineon-technologies-regensburg-backend,RFID inlays,reported_technology_or_product_class,infineon-technologies-regensburg-backend
+EFA:b:infineon-technologies-regensburg-backend:p4,EFA:b:infineon-technologies-regensburg-backend,sensor packages (incl. pressure sensor / system-in-package),reported_technology_or_product_class,infineon-technologies-regensburg-backend
+EFA:b:infineon-technologies-regensburg-backend:p5,EFA:b:infineon-technologies-regensburg-backend,chip embedding modules,reported_technology_or_product_class,infineon-technologies-regensburg-backend
+EFA:b:infineon-technologies-warstein-backend:p1,EFA:b:infineon-technologies-warstein-backend,IGBT power modules,reported_technology_or_product_class,infineon-technologies-warstein-backend
+EFA:b:infineon-technologies-warstein-backend:p2,EFA:b:infineon-technologies-warstein-backend,MOSFET power modules,reported_technology_or_product_class,infineon-technologies-warstein-backend
+EFA:b:infineon-technologies-warstein-backend:p3,EFA:b:infineon-technologies-warstein-backend,power diode modules,reported_technology_or_product_class,infineon-technologies-warstein-backend
+EFA:b:infineon-technologies-warstein-backend:p4,EFA:b:infineon-technologies-warstein-backend,thyristor modules,reported_technology_or_product_class,infineon-technologies-warstein-backend
+EFA:b:infineon-technologies-warstein-backend:p5,EFA:b:infineon-technologies-warstein-backend,disc-type power devices,reported_technology_or_product_class,infineon-technologies-warstein-backend
+EFA:b:intel-vigasio-backend:p1,EFA:b:intel-vigasio-backend,assembly,reported_technology_or_product_class,intel-vigasio-backend
+EFA:b:intel-vigasio-backend:p2,EFA:b:intel-vigasio-backend,packaging,reported_technology_or_product_class,intel-vigasio-backend
+EFA:b:intel-wroc-aw-miekinia-backend:p1,EFA:b:intel-wroc-aw-miekinia-backend,assembly,reported_technology_or_product_class,intel-wroc-aw-miekinia-backend
+EFA:b:intel-wroc-aw-miekinia-backend:p2,EFA:b:intel-wroc-aw-miekinia-backend,test,reported_technology_or_product_class,intel-wroc-aw-miekinia-backend
+EFA:b:kdpof-kd-knowledge-devel-tres-cantos-madr-backend:p1,EFA:b:kdpof-kd-knowledge-devel-tres-cantos-madr-backend,optoelectronic transceiver IC packaging (encapsulation),reported_technology_or_product_class,kdpof-kd-knowledge-devel-tres-cantos-madr-backend
+EFA:b:melexis-ieper-ypres-backend:p1,EFA:b:melexis-ieper-ypres-backend,"automotive/industrial sensor ICs (Hall-effect position/current sensors, sensor interfaces)",reported_technology_or_product_class,melexis-ieper-ypres-backend
+EFA:b:melexis-nv-erfurt-backend:p1,EFA:b:melexis-nv-erfurt-backend,test,reported_technology_or_product_class,melexis-nv-erfurt-backend
+EFA:b:melexis-nv-erfurt-backend:p2,EFA:b:melexis-nv-erfurt-backend,packaging,reported_technology_or_product_class,melexis-nv-erfurt-backend
+EFA:b:melexis-sofia-backend:p1,EFA:b:melexis-sofia-backend,test,reported_technology_or_product_class,melexis-sofia-backend
+EFA:b:microchip-technology-caldicot-backend:p1,EFA:b:microchip-technology-caldicot-backend,custom high-reliability modules,reported_technology_or_product_class,microchip-technology-caldicot-backend
+EFA:b:microchip-technology-caldicot-backend:p2,EFA:b:microchip-technology-caldicot-backend,flip-chip,reported_technology_or_product_class,microchip-technology-caldicot-backend
+EFA:b:microchip-technology-caldicot-backend:p3,EFA:b:microchip-technology-caldicot-backend,wire-bond (wedge/ball),reported_technology_or_product_class,microchip-technology-caldicot-backend
+EFA:b:microchip-technology-caldicot-backend:p4,EFA:b:microchip-technology-caldicot-backend,SMT rigid and flex-rigid substrates,reported_technology_or_product_class,microchip-technology-caldicot-backend
+EFA:b:microchip-technology-caldicot-backend:p5,EFA:b:microchip-technology-caldicot-backend,glob top/overmold encapsulated modules,reported_technology_or_product_class,microchip-technology-caldicot-backend
+EFA:b:murata-electronics-oy-mu-vantaa-backend:p1,EFA:b:murata-electronics-oy-mu-vantaa-backend,MEMS sensor die/packages (capacitive silicon MEMS),reported_technology_or_product_class,murata-electronics-oy-mu-vantaa-backend
+EFA:b:onsemi-on-semiconductor-roznov-pod-radho-backend:p1,EFA:b:onsemi-on-semiconductor-roznov-pod-radho-backend,assembly,reported_technology_or_product_class,onsemi-on-semiconductor-roznov-pod-radho-backend
+EFA:b:onsemi-on-semiconductor-roznov-pod-radho-backend:p2,EFA:b:onsemi-on-semiconductor-roznov-pod-radho-backend,test,reported_technology_or_product_class,onsemi-on-semiconductor-roznov-pod-radho-backend
+EFA:b:onsemi-on-semiconductor-roznov-pod-radho-backend:p3,EFA:b:onsemi-on-semiconductor-roznov-pod-radho-backend,packaging,reported_technology_or_product_class,onsemi-on-semiconductor-roznov-pod-radho-backend
+EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend:p1,EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend,automotive ASICs,reported_technology_or_product_class,robert-bosch-gmbh-bosch--reutlingen-backend
+EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend:p2,EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend,MEMS sensors,reported_technology_or_product_class,robert-bosch-gmbh-bosch--reutlingen-backend
+EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend:p3,EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend,power MOSFETs,reported_technology_or_product_class,robert-bosch-gmbh-bosch--reutlingen-backend
+EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend:p4,EFA:b:robert-bosch-gmbh-bosch--reutlingen-backend,SiC power MOSFETs,reported_technology_or_product_class,robert-bosch-gmbh-bosch--reutlingen-backend
+EFA:b:robert-bosch-robert-bosc-hatvan-backend:p1,EFA:b:robert-bosch-robert-bosc-hatvan-backend,test,reported_technology_or_product_class,robert-bosch-robert-bosc-hatvan-backend
+EFA:b:sensata-technologies-botevgrad-backend:p1,EFA:b:sensata-technologies-botevgrad-backend,discrete high-temperature/exhaust automotive sensors,reported_technology_or_product_class,sensata-technologies-botevgrad-backend
+EFA:b:sensata-technologies-botevgrad-backend:p2,EFA:b:sensata-technologies-botevgrad-backend,mechatronic sensor modules,reported_technology_or_product_class,sensata-technologies-botevgrad-backend
+EFA:b:sensata-technologies-maritsa-municipa-backend:p1,EFA:b:sensata-technologies-maritsa-municipa-backend,automotive pressure sensors (packaged sensor modules),reported_technology_or_product_class,sensata-technologies-maritsa-municipa-backend
+EFA:b:sensirion-debrecen-backend:p1,EFA:b:sensirion-debrecen-backend,sensor modules (unspecified package format),reported_technology_or_product_class,sensirion-debrecen-backend
+EFA:b:sensonor-as-safran-sensi-horten-backend:p1,EFA:b:sensonor-as-safran-sensi-horten-backend,"hermetic MEMS sensor packages (gyroscopes, IMUs, pressure sensors)",reported_technology_or_product_class,sensonor-as-safran-sensi-horten-backend
+EFA:b:silicon-austria-labs-sal-villach-backend:p1,EFA:b:silicon-austria-labs-sal-villach-backend,fan-out wafer-level packaging (FOWLP),reported_technology_or_product_class,silicon-austria-labs-sal-villach-backend
+EFA:b:silicon-box-novara-agognate-backend:p1,EFA:b:silicon-box-novara-agognate-backend,panel-level packaging,reported_technology_or_product_class,silicon-box-novara-agognate-backend
+EFA:b:silicon-box-novara-agognate-backend:p2,EFA:b:silicon-box-novara-agognate-backend,chiplet/heterogeneous integration modules,reported_technology_or_product_class,silicon-box-novara-agognate-backend
+EFA:b:sivers-photonics-formerl-blantyre-south-l-backend:p1,EFA:b:sivers-photonics-formerl-blantyre-south-l-backend,III-V InP laser diode chip-on-carrier/TO-can packaging,reported_technology_or_product_class,sivers-photonics-formerl-blantyre-south-l-backend
+EFA:b:sivers-photonics-formerl-blantyre-south-l-backend:p2,EFA:b:sivers-photonics-formerl-blantyre-south-l-backend,die/chip packaging for DFB and gain-chip lasers,reported_technology_or_product_class,sivers-photonics-formerl-blantyre-south-l-backend
+EFA:b:sivers-photonics-formerl-blantyre-south-l-backend:p3,EFA:b:sivers-photonics-formerl-blantyre-south-l-backend,photonic device packaging (not conventional IC leadframe/BGA/WLP),reported_technology_or_product_class,sivers-photonics-formerl-blantyre-south-l-backend
+EFA:b:stmicroelectronics-catania-backend:p1,EFA:b:stmicroelectronics-catania-backend,SiC power discrete devices,reported_technology_or_product_class,stmicroelectronics-catania-backend
+EFA:b:stmicroelectronics-catania-backend:p2,EFA:b:stmicroelectronics-catania-backend,SiC power modules,reported_technology_or_product_class,stmicroelectronics-catania-backend
+EFA:b:stmicroelectronics-kirkop-backend:p1,EFA:b:stmicroelectronics-kirkop-backend,MEMS sensor packages,reported_technology_or_product_class,stmicroelectronics-kirkop-backend
+EFA:b:stmicroelectronics-kirkop-backend:p2,EFA:b:stmicroelectronics-kirkop-backend,"automotive-grade packages (generic term ""advanced chip packages""; no specific package family such as QFN/BGA/WLCSP disclosed)",reported_technology_or_product_class,stmicroelectronics-kirkop-backend
+EFA:b:stmicroelectronics-marcianise-backend:p1,EFA:b:stmicroelectronics-marcianise-backend,assembly,reported_technology_or_product_class,stmicroelectronics-marcianise-backend
+EFA:b:stmicroelectronics-marcianise-backend:p2,EFA:b:stmicroelectronics-marcianise-backend,test,reported_technology_or_product_class,stmicroelectronics-marcianise-backend
+EFA:b:stmicroelectronics-rennes-backend:p1,EFA:b:stmicroelectronics-rennes-backend,hermetic and space-grade packages,reported_technology_or_product_class,stmicroelectronics-rennes-backend
+EFA:b:stmicroelectronics-tours-backend:p1,EFA:b:stmicroelectronics-tours-backend,panel-level packaging (PLP),reported_technology_or_product_class,stmicroelectronics-tours-backend
+EFA:b:stmicroelectronics-tours-backend:p2,EFA:b:stmicroelectronics-tours-backend,system-in-package (SiP) direction,reported_technology_or_product_class,stmicroelectronics-tours-backend
+EFA:b:tampere-university-sipfa-tampere-backend:p1,EFA:b:tampere-university-sipfa-tampere-backend,System-in-Package (SiP),reported_technology_or_product_class,tampere-university-sipfa-tampere-backend
+EFA:b:tampere-university-sipfa-tampere-backend:p2,EFA:b:tampere-university-sipfa-tampere-backend,hybrid microelectronic/photonic integration,reported_technology_or_product_class,tampere-university-sipfa-tampere-backend
+EFA:b:tampere-university-sipfa-tampere-backend:p3,EFA:b:tampere-university-sipfa-tampere-backend,Wide Band Gap (SiC/GaN) power device packaging,reported_technology_or_product_class,tampere-university-sipfa-tampere-backend
+EFA:b:tyndall-national-institu-cork-backend:p1,EFA:b:tyndall-national-institu-cork-backend,photonic packaging (optical/electronic),reported_technology_or_product_class,tyndall-national-institu-cork-backend
+EFA:b:tyndall-national-institu-cork-backend:p2,EFA:b:tyndall-national-institu-cork-backend,MEMS packaging,reported_technology_or_product_class,tyndall-national-institu-cork-backend
+EFA:b:tyndall-national-institu-cork-backend:p3,EFA:b:tyndall-national-institu-cork-backend,sensor packaging,reported_technology_or_product_class,tyndall-national-institu-cork-backend
+EFA:b:tyndall-national-institu-cork-backend:p4,EFA:b:tyndall-national-institu-cork-backend,heterogeneous integration prototypes (CMOS/MEMS/III-V),reported_technology_or_product_class,tyndall-national-institu-cork-backend
+EFA:b:vtt-technical-research-c-espoo-backend:p1,EFA:b:vtt-technical-research-c-espoo-backend,RF integrated passive devices (IPD),reported_technology_or_product_class,vtt-technical-research-c-espoo-backend
+EFA:b:vtt-technical-research-c-espoo-backend:p2,EFA:b:vtt-technical-research-c-espoo-backend,BAW / RF transceiver packaging,reported_technology_or_product_class,vtt-technical-research-c-espoo-backend
+EFA:b:vtt-technical-research-c-espoo-backend:p3,EFA:b:vtt-technical-research-c-espoo-backend,optical microsystem packaging,reported_technology_or_product_class,vtt-technical-research-c-espoo-backend
+EFA:e:3d-micromac-ag-chemnitz-equip:p1,EFA:e:3d-micromac-ag-chemnitz-equip,laser_optics,reported_technology_or_product_class,3d-micromac-ag-chemnitz-equip
+EFA:e:3d-micromac-ag-chemnitz-equip:p2,EFA:e:3d-micromac-ag-chemnitz-equip,other,reported_technology_or_product_class,3d-micromac-ag-chemnitz-equip
+EFA:e:advantest-boblingen-equip:p1,EFA:e:advantest-boblingen-equip,test,reported_technology_or_product_class,advantest-boblingen-equip
+EFA:e:aixtron-cambridge-equip:p1,EFA:e:aixtron-cambridge-equip,deposition,reported_technology_or_product_class,aixtron-cambridge-equip
+EFA:e:aixtron-herzogenrath-equip:p1,EFA:e:aixtron-herzogenrath-equip,deposition,reported_technology_or_product_class,aixtron-herzogenrath-equip
+EFA:e:aixtron-turin-equip:p1,EFA:e:aixtron-turin-equip,deposition,reported_technology_or_product_class,aixtron-turin-equip
+EFA:e:annealsys-montpellier-equip:p1,EFA:e:annealsys-montpellier-equip,thermal,reported_technology_or_product_class,annealsys-montpellier-equip
+EFA:e:annealsys-montpellier-equip:p2,EFA:e:annealsys-montpellier-equip,deposition,reported_technology_or_product_class,annealsys-montpellier-equip
+EFA:e:asml-berlin-equip:p1,EFA:e:asml-berlin-equip,lithography,reported_technology_or_product_class,asml-berlin-equip
+EFA:e:asml-veldhoven-equip:p1,EFA:e:asml-veldhoven-equip,lithography,reported_technology_or_product_class,asml-veldhoven-equip
+EFA:e:attolight-sa-lausanne-ecublen-equip:p1,EFA:e:attolight-sa-lausanne-ecublen-equip,metrology_inspection,reported_technology_or_product_class,attolight-sa-lausanne-ecublen-equip
+EFA:e:busch-vacuum-solutions-b-maulburg-equip:p1,EFA:e:busch-vacuum-solutions-b-maulburg-equip,vacuum_rf_components,reported_technology_or_product_class,busch-vacuum-solutions-b-maulburg-equip
+EFA:e:carl-zeiss-smt-carl-zeis-zurich-equip:p1,EFA:e:carl-zeiss-smt-carl-zeis-zurich-equip,lithography,reported_technology_or_product_class,carl-zeiss-smt-carl-zeis-zurich-equip
+EFA:e:carl-zeiss-smt-carl-zeis-zurich-equip:p2,EFA:e:carl-zeiss-smt-carl-zeis-zurich-equip,other,reported_technology_or_product_class,carl-zeiss-smt-carl-zeis-zurich-equip
+EFA:e:carl-zeiss-smt-coswig-equip:p1,EFA:e:carl-zeiss-smt-coswig-equip,lithography,reported_technology_or_product_class,carl-zeiss-smt-coswig-equip
+EFA:e:carl-zeiss-smt-gmbh-oberkochen-equip:p1,EFA:e:carl-zeiss-smt-gmbh-oberkochen-equip,lithography,reported_technology_or_product_class,carl-zeiss-smt-gmbh-oberkochen-equip
+EFA:e:carl-zeiss-smt-gmbh-oberkochen-equip:p2,EFA:e:carl-zeiss-smt-gmbh-oberkochen-equip,laser_optics,reported_technology_or_product_class,carl-zeiss-smt-gmbh-oberkochen-equip
+EFA:e:carl-zeiss-smt-jena-equip:p1,EFA:e:carl-zeiss-smt-jena-equip,mask_writing,reported_technology_or_product_class,carl-zeiss-smt-jena-equip
+EFA:e:carl-zeiss-smt-jena-equip:p2,EFA:e:carl-zeiss-smt-jena-equip,metrology_inspection,reported_technology_or_product_class,carl-zeiss-smt-jena-equip
+EFA:e:carl-zeiss-smt-jena-equip:p3,EFA:e:carl-zeiss-smt-jena-equip,laser_optics,reported_technology_or_product_class,carl-zeiss-smt-jena-equip
+EFA:e:carl-zeiss-smt-wetzlar-equip:p1,EFA:e:carl-zeiss-smt-wetzlar-equip,lithography,reported_technology_or_product_class,carl-zeiss-smt-wetzlar-equip
+EFA:e:centrotherm-internationa-blaubeuren-equip:p1,EFA:e:centrotherm-internationa-blaubeuren-equip,thermal,reported_technology_or_product_class,centrotherm-internationa-blaubeuren-equip
+EFA:e:centrotherm-internationa-blaubeuren-equip:p2,EFA:e:centrotherm-internationa-blaubeuren-equip,deposition,reported_technology_or_product_class,centrotherm-internationa-blaubeuren-equip
+EFA:e:comet-group-comet-ag-com-wunnewil-flamatt-equip:p1,EFA:e:comet-group-comet-ag-com-wunnewil-flamatt-equip,vacuum_rf_components,reported_technology_or_product_class,comet-group-comet-ag-com-wunnewil-flamatt-equip
+EFA:e:comet-group-comet-ag-com-wunnewil-flamatt-equip:p2,EFA:e:comet-group-comet-ag-com-wunnewil-flamatt-equip,metrology_inspection,reported_technology_or_product_class,comet-group-comet-ag-com-wunnewil-flamatt-equip
+EFA:e:comet-group-comet-yxlon--aachen-equip:p1,EFA:e:comet-group-comet-yxlon--aachen-equip,other,reported_technology_or_product_class,comet-group-comet-yxlon--aachen-equip
+EFA:e:comet-group-comet-yxlon--hamburg-equip:p1,EFA:e:comet-group-comet-yxlon--hamburg-equip,metrology_inspection,reported_technology_or_product_class,comet-group-comet-yxlon--hamburg-equip
+EFA:e:comet-group-yxlon-intern-taastrup-equip:p1,EFA:e:comet-group-yxlon-intern-taastrup-equip,metrology_inspection,reported_technology_or_product_class,comet-group-yxlon-intern-taastrup-equip
+EFA:e:ers-electronic-gmbh-barbing-regensbu-equip:p1,EFA:e:ers-electronic-gmbh-barbing-regensbu-equip,bonding_packaging_equipment,reported_technology_or_product_class,ers-electronic-gmbh-barbing-regensbu-equip
+EFA:e:ers-electronic-gmbh-barbing-regensbu-equip:p2,EFA:e:ers-electronic-gmbh-barbing-regensbu-equip,test,reported_technology_or_product_class,ers-electronic-gmbh-barbing-regensbu-equip
+EFA:e:ers-electronic-gmbh-barbing-regensbu-equip:p3,EFA:e:ers-electronic-gmbh-barbing-regensbu-equip,metrology_inspection,reported_technology_or_product_class,ers-electronic-gmbh-barbing-regensbu-equip
+EFA:e:ers-electronic-gmbh-germering-equip:p1,EFA:e:ers-electronic-gmbh-germering-equip,thermal,reported_technology_or_product_class,ers-electronic-gmbh-germering-equip
+EFA:e:ers-electronic-gmbh-germering-equip:p2,EFA:e:ers-electronic-gmbh-germering-equip,test,reported_technology_or_product_class,ers-electronic-gmbh-germering-equip
+EFA:e:ev-group-evg-st-florian-am-in-equip:p1,EFA:e:ev-group-evg-st-florian-am-in-equip,bonding_packaging_equipment,reported_technology_or_product_class,ev-group-evg-st-florian-am-in-equip
+EFA:e:ev-group-evg-st-florian-am-in-equip:p2,EFA:e:ev-group-evg-st-florian-am-in-equip,lithography,reported_technology_or_product_class,ev-group-evg-st-florian-am-in-equip
+EFA:e:ev-group-evg-st-florian-am-in-equip:p3,EFA:e:ev-group-evg-st-florian-am-in-equip,metrology_inspection,reported_technology_or_product_class,ev-group-evg-st-florian-am-in-equip
+EFA:e:ev-group-evg-st-florian-am-in-equip:p4,EFA:e:ev-group-evg-st-florian-am-in-equip,wet_processing,reported_technology_or_product_class,ev-group-evg-st-florian-am-in-equip
+EFA:e:ev-group-evg-st-florian-am-in-equip:p5,EFA:e:ev-group-evg-st-florian-am-in-equip,other,reported_technology_or_product_class,ev-group-evg-st-florian-am-in-equip
+EFA:e:evatec-ag-trubbach-equip:p1,EFA:e:evatec-ag-trubbach-equip,deposition,reported_technology_or_product_class,evatec-ag-trubbach-equip
+EFA:e:f-k-delvotec-bondtechnik-ottobrunn-equip:p1,EFA:e:f-k-delvotec-bondtechnik-ottobrunn-equip,bonding_packaging_equipment,reported_technology_or_product_class,f-k-delvotec-bondtechnik-ottobrunn-equip
+EFA:e:finetech-gmbh-co-kg-berlin-equip:p1,EFA:e:finetech-gmbh-co-kg-berlin-equip,bonding_packaging_equipment,reported_technology_or_product_class,finetech-gmbh-co-kg-berlin-equip
+EFA:e:heidelberg-instruments-m-heidelberg-equip:p1,EFA:e:heidelberg-instruments-m-heidelberg-equip,mask_writing,reported_technology_or_product_class,heidelberg-instruments-m-heidelberg-equip
+EFA:e:heidelberg-instruments-m-heidelberg-equip:p2,EFA:e:heidelberg-instruments-m-heidelberg-equip,lithography,reported_technology_or_product_class,heidelberg-instruments-m-heidelberg-equip
+EFA:e:hesse-gmbh-hesse-mechatr-paderborn-equip:p1,EFA:e:hesse-gmbh-hesse-mechatr-paderborn-equip,bonding_packaging_equipment,reported_technology_or_product_class,hesse-gmbh-hesse-mechatr-paderborn-equip
+EFA:e:ims-nanofabrication-gmbh-brunn-am-gebirge-equip:p1,EFA:e:ims-nanofabrication-gmbh-brunn-am-gebirge-equip,mask_writing,reported_technology_or_product_class,ims-nanofabrication-gmbh-brunn-am-gebirge-equip
+EFA:e:jenoptik-ag-dresden-equip:p1,EFA:e:jenoptik-ag-dresden-equip,mask_writing,reported_technology_or_product_class,jenoptik-ag-dresden-equip
+EFA:e:jenoptik-ag-dresden-equip:p2,EFA:e:jenoptik-ag-dresden-equip,laser_optics,reported_technology_or_product_class,jenoptik-ag-dresden-equip
+EFA:e:jenoptik-ag-dresden-equip:p3,EFA:e:jenoptik-ag-dresden-equip,other,reported_technology_or_product_class,jenoptik-ag-dresden-equip
+EFA:e:kla-tencor-mie-gmbh-weilburg-equip:p1,EFA:e:kla-tencor-mie-gmbh-weilburg-equip,metrology_inspection,reported_technology_or_product_class,kla-tencor-mie-gmbh-weilburg-equip
+EFA:e:laser-systems-solutions--gennevilliers-equip:p1,EFA:e:laser-systems-solutions--gennevilliers-equip,thermal,reported_technology_or_product_class,laser-systems-solutions--gennevilliers-equip
+EFA:e:laytec-ag-berlin-equip:p1,EFA:e:laytec-ag-berlin-equip,metrology_inspection,reported_technology_or_product_class,laytec-ag-berlin-equip
+EFA:e:levitech-bv-almere-equip:p1,EFA:e:levitech-bv-almere-equip,deposition,reported_technology_or_product_class,levitech-bv-almere-equip
+EFA:e:leybold-gmbh-atlas-copco-cologne-equip:p1,EFA:e:leybold-gmbh-atlas-copco-cologne-equip,vacuum_rf_components,reported_technology_or_product_class,leybold-gmbh-atlas-copco-cologne-equip
+EFA:e:lpe-s-p-a-etc-baranzate-milan-equip:p1,EFA:e:lpe-s-p-a-etc-baranzate-milan-equip,deposition,reported_technology_or_product_class,lpe-s-p-a-etc-baranzate-milan-equip
+EFA:e:lpkf-laser-electronics-s-garbsen-equip:p1,EFA:e:lpkf-laser-electronics-s-garbsen-equip,laser_optics,reported_technology_or_product_class,lpkf-laser-electronics-s-garbsen-equip
+EFA:e:lpkf-laser-electronics-s-garbsen-equip:p2,EFA:e:lpkf-laser-electronics-s-garbsen-equip,etch,reported_technology_or_product_class,lpkf-laser-electronics-s-garbsen-equip
+EFA:e:lpkf-laser-electronics-s-garbsen-equip:p3,EFA:e:lpkf-laser-electronics-s-garbsen-equip,other,reported_technology_or_product_class,lpkf-laser-electronics-s-garbsen-equip
+EFA:e:memsstar-ltd-livingston-equip:p1,EFA:e:memsstar-ltd-livingston-equip,deposition,reported_technology_or_product_class,memsstar-ltd-livingston-equip
+EFA:e:memsstar-ltd-livingston-equip:p2,EFA:e:memsstar-ltd-livingston-equip,etch,reported_technology_or_product_class,memsstar-ltd-livingston-equip
+EFA:e:mks-instruments-micro-co-beaune-la-roland-equip:p1,EFA:e:mks-instruments-micro-co-beaune-la-roland-equip,laser_optics,reported_technology_or_product_class,mks-instruments-micro-co-beaune-la-roland-equip
+EFA:e:mks-instruments-micro-co-beaune-la-roland-equip:p2,EFA:e:mks-instruments-micro-co-beaune-la-roland-equip,metrology_inspection,reported_technology_or_product_class,mks-instruments-micro-co-beaune-la-roland-equip
+EFA:e:mks-instruments-micro-co-beaune-la-roland-equip:p3,EFA:e:mks-instruments-micro-co-beaune-la-roland-equip,other,reported_technology_or_product_class,mks-instruments-micro-co-beaune-la-roland-equip
+EFA:e:mks-instruments-micro-co-brigueuil-equip:p1,EFA:e:mks-instruments-micro-co-brigueuil-equip,other,reported_technology_or_product_class,mks-instruments-micro-co-brigueuil-equip
+EFA:e:multiphoton-optics-gmbh-wurzburg-equip:p1,EFA:e:multiphoton-optics-gmbh-wurzburg-equip,lithography,reported_technology_or_product_class,multiphoton-optics-gmbh-wurzburg-equip
+EFA:e:multitest-elektronische--rosenheim-equip:p1,EFA:e:multitest-elektronische--rosenheim-equip,test,reported_technology_or_product_class,multitest-elektronische--rosenheim-equip
+EFA:e:mycronic-ab-taby-equip:p1,EFA:e:mycronic-ab-taby-equip,mask_writing,reported_technology_or_product_class,mycronic-ab-taby-equip
+EFA:e:nanoscribe-gmbh-co-kg-eggenstein-leopo-equip:p1,EFA:e:nanoscribe-gmbh-co-kg-eggenstein-leopo-equip,lithography,reported_technology_or_product_class,nanoscribe-gmbh-co-kg-eggenstein-leopo-equip
+EFA:e:nanoscribe-gmbh-co-kg-eggenstein-leopo-equip:p2,EFA:e:nanoscribe-gmbh-co-kg-eggenstein-leopo-equip,mask_writing,reported_technology_or_product_class,nanoscribe-gmbh-co-kg-eggenstein-leopo-equip
+EFA:e:obducat-ab-lund-equip:p1,EFA:e:obducat-ab-lund-equip,lithography,reported_technology_or_product_class,obducat-ab-lund-equip
+EFA:e:oxford-instruments-plasm-yatton-equip:p1,EFA:e:oxford-instruments-plasm-yatton-equip,etch,reported_technology_or_product_class,oxford-instruments-plasm-yatton-equip
+EFA:e:oxford-instruments-plasm-yatton-equip:p2,EFA:e:oxford-instruments-plasm-yatton-equip,deposition,reported_technology_or_product_class,oxford-instruments-plasm-yatton-equip
+EFA:e:pfeiffer-vacuum-annecy-equip:p1,EFA:e:pfeiffer-vacuum-annecy-equip,vacuum_rf_components,reported_technology_or_product_class,pfeiffer-vacuum-annecy-equip
+EFA:e:pfeiffer-vacuum-annecy-equip:p2,EFA:e:pfeiffer-vacuum-annecy-equip,metrology_inspection,reported_technology_or_product_class,pfeiffer-vacuum-annecy-equip
+EFA:e:pfeiffer-vacuum-apahida-cluj-equip:p1,EFA:e:pfeiffer-vacuum-apahida-cluj-equip,vacuum_rf_components,reported_technology_or_product_class,pfeiffer-vacuum-apahida-cluj-equip
+EFA:e:pfeiffer-vacuum-dresden-equip:p1,EFA:e:pfeiffer-vacuum-dresden-equip,vacuum_rf_components,reported_technology_or_product_class,pfeiffer-vacuum-dresden-equip
+EFA:e:pfeiffer-vacuum-gmbh-a-lar-asslar-equip:p1,EFA:e:pfeiffer-vacuum-gmbh-a-lar-asslar-equip,vacuum_rf_components,reported_technology_or_product_class,pfeiffer-vacuum-gmbh-a-lar-asslar-equip
+EFA:e:pfeiffer-vacuum-gottingen-equip:p1,EFA:e:pfeiffer-vacuum-gottingen-equip,vacuum_rf_components,reported_technology_or_product_class,pfeiffer-vacuum-gottingen-equip
+EFA:e:plasma-therm-europe-sas--bernin-equip:p1,EFA:e:plasma-therm-europe-sas--bernin-equip,deposition,reported_technology_or_product_class,plasma-therm-europe-sas--bernin-equip
+EFA:e:plasma-therm-europe-sas--bernin-equip:p2,EFA:e:plasma-therm-europe-sas--bernin-equip,etch,reported_technology_or_product_class,plasma-therm-europe-sas--bernin-equip
+EFA:e:pva-tepla-analytical-sys-westhausen-equip:p1,EFA:e:pva-tepla-analytical-sys-westhausen-equip,metrology_inspection,reported_technology_or_product_class,pva-tepla-analytical-sys-westhausen-equip
+EFA:e:quantumdiamonds-gmbh-munich-equip:p1,EFA:e:quantumdiamonds-gmbh-munich-equip,metrology_inspection,reported_technology_or_product_class,quantumdiamonds-gmbh-munich-equip
+EFA:e:raith-gmbh-dortmund-equip:p1,EFA:e:raith-gmbh-dortmund-equip,lithography,reported_technology_or_product_class,raith-gmbh-dortmund-equip
+EFA:e:raith-gmbh-dortmund-equip:p2,EFA:e:raith-gmbh-dortmund-equip,mask_writing,reported_technology_or_product_class,raith-gmbh-dortmund-equip
+EFA:e:raith-gmbh-dortmund-equip:p3,EFA:e:raith-gmbh-dortmund-equip,metrology_inspection,reported_technology_or_product_class,raith-gmbh-dortmund-equip
+EFA:e:rasco-gmbh-cohu-cohu-gmb-kolbermoor-equip:p1,EFA:e:rasco-gmbh-cohu-cohu-gmb-kolbermoor-equip,test,reported_technology_or_product_class,rasco-gmbh-cohu-cohu-gmb-kolbermoor-equip
+EFA:e:rena-technologies-gmbh-gutenbach-equip:p1,EFA:e:rena-technologies-gmbh-gutenbach-equip,wet_processing,reported_technology_or_product_class,rena-technologies-gmbh-gutenbach-equip
+EFA:e:scia-systems-gmbh-chemnitz-equip:p1,EFA:e:scia-systems-gmbh-chemnitz-equip,etch,reported_technology_or_product_class,scia-systems-gmbh-chemnitz-equip
+EFA:e:scia-systems-gmbh-chemnitz-equip:p2,EFA:e:scia-systems-gmbh-chemnitz-equip,deposition,reported_technology_or_product_class,scia-systems-gmbh-chemnitz-equip
+EFA:e:semilab-semiconductor-ph-budapest-equip:p1,EFA:e:semilab-semiconductor-ph-budapest-equip,metrology_inspection,reported_technology_or_product_class,semilab-semiconductor-ph-budapest-equip
+EFA:e:sensofar-tech-s-l-sensof-terrassa-equip:p1,EFA:e:sensofar-tech-s-l-sensof-terrassa-equip,metrology_inspection,reported_technology_or_product_class,sensofar-tech-s-l-sensof-terrassa-equip
+EFA:e:sentech-instruments-gmbh-berlin-equip:p1,EFA:e:sentech-instruments-gmbh-berlin-equip,etch,reported_technology_or_product_class,sentech-instruments-gmbh-berlin-equip
+EFA:e:sentech-instruments-gmbh-berlin-equip:p2,EFA:e:sentech-instruments-gmbh-berlin-equip,deposition,reported_technology_or_product_class,sentech-instruments-gmbh-berlin-equip
+EFA:e:sentech-instruments-gmbh-berlin-equip:p3,EFA:e:sentech-instruments-gmbh-berlin-equip,metrology_inspection,reported_technology_or_product_class,sentech-instruments-gmbh-berlin-equip
+EFA:e:spea-s-p-a-volpiano-to-equip:p1,EFA:e:spea-s-p-a-volpiano-to-equip,test,reported_technology_or_product_class,spea-s-p-a-volpiano-to-equip
+EFA:e:spts-technologies-kla-co-newport-equip:p1,EFA:e:spts-technologies-kla-co-newport-equip,etch,reported_technology_or_product_class,spts-technologies-kla-co-newport-equip
+EFA:e:spts-technologies-kla-co-newport-equip:p2,EFA:e:spts-technologies-kla-co-newport-equip,deposition,reported_technology_or_product_class,spts-technologies-kla-co-newport-equip
+EFA:e:spts-technologies-kla-co-newport-equip:p3,EFA:e:spts-technologies-kla-co-newport-equip,bonding_packaging_equipment,reported_technology_or_product_class,spts-technologies-kla-co-newport-equip
+EFA:e:suss-microtec-garching-equip:p1,EFA:e:suss-microtec-garching-equip,lithography,reported_technology_or_product_class,suss-microtec-garching-equip
+EFA:e:suss-microtec-garching-equip:p2,EFA:e:suss-microtec-garching-equip,deposition,reported_technology_or_product_class,suss-microtec-garching-equip
+EFA:e:suss-microtec-garching-equip:p3,EFA:e:suss-microtec-garching-equip,wet_processing,reported_technology_or_product_class,suss-microtec-garching-equip
+EFA:e:suss-microtec-garching-equip:p4,EFA:e:suss-microtec-garching-equip,metrology_inspection,reported_technology_or_product_class,suss-microtec-garching-equip
+EFA:e:suss-microtec-garching-equip:p5,EFA:e:suss-microtec-garching-equip,bonding_packaging_equipment,reported_technology_or_product_class,suss-microtec-garching-equip
+EFA:e:suss-microtec-sternenfels-equip:p1,EFA:e:suss-microtec-sternenfels-equip,bonding_packaging_equipment,reported_technology_or_product_class,suss-microtec-sternenfels-equip
+EFA:e:suss-microtec-sternenfels-equip:p2,EFA:e:suss-microtec-sternenfels-equip,lithography,reported_technology_or_product_class,suss-microtec-sternenfels-equip
+EFA:e:suss-microtec-sternenfels-equip:p3,EFA:e:suss-microtec-sternenfels-equip,wet_processing,reported_technology_or_product_class,suss-microtec-sternenfels-equip
+EFA:e:trumpf-ditzingen-equip:p1,EFA:e:trumpf-ditzingen-equip,laser_optics,reported_technology_or_product_class,trumpf-ditzingen-equip
+EFA:e:trumpf-huttinger-gmbh-co-freiburg-im-brei-equip:p1,EFA:e:trumpf-huttinger-gmbh-co-freiburg-im-brei-equip,vacuum_rf_components,reported_technology_or_product_class,trumpf-huttinger-gmbh-co-freiburg-im-brei-equip
+EFA:e:trumpf-huttinger-gmbh-co-freiburg-im-brei-equip:p2,EFA:e:trumpf-huttinger-gmbh-co-freiburg-im-brei-equip,other,reported_technology_or_product_class,trumpf-huttinger-gmbh-co-freiburg-im-brei-equip
+EFA:e:trumpf-huttinger-koby-ka-equip:p1,EFA:e:trumpf-huttinger-koby-ka-equip,other,reported_technology_or_product_class,trumpf-huttinger-koby-ka-equip
+EFA:e:trumpf-huttinger-zielonka-equip:p1,EFA:e:trumpf-huttinger-zielonka-equip,vacuum_rf_components,reported_technology_or_product_class,trumpf-huttinger-zielonka-equip
+EFA:e:unitysc-unity-semiconduc-montbonnot-saint-equip:p1,EFA:e:unitysc-unity-semiconduc-montbonnot-saint-equip,metrology_inspection,reported_technology_or_product_class,unitysc-unity-semiconduc-montbonnot-saint-equip
+EFA:e:vat-group-ag-vat-romania-arad-equip:p1,EFA:e:vat-group-ag-vat-romania-arad-equip,vacuum_rf_components,reported_technology_or_product_class,vat-group-ag-vat-romania-arad-equip
+EFA:e:vat-group-ag-vat-vakuumv-haag-sennwald-equip:p1,EFA:e:vat-group-ag-vat-vakuumv-haag-sennwald-equip,vacuum_rf_components,reported_technology_or_product_class,vat-group-ag-vat-vakuumv-haag-sennwald-equip
+EFA:e:vistec-electron-beam-gmb-jena-equip:p1,EFA:e:vistec-electron-beam-gmb-jena-equip,mask_writing,reported_technology_or_product_class,vistec-electron-beam-gmb-jena-equip
+EFA:e:vistec-electron-beam-gmb-jena-equip:p2,EFA:e:vistec-electron-beam-gmb-jena-equip,lithography,reported_technology_or_product_class,vistec-electron-beam-gmb-jena-equip
+EFA:e:von-ardenne-gmbh-dresden-equip:p1,EFA:e:von-ardenne-gmbh-dresden-equip,deposition,reported_technology_or_product_class,von-ardenne-gmbh-dresden-equip
+EFA:f:ams-osram-premstaetten-unt-200mm:p1,EFA:f:ams-osram-premstaetten-unt-200mm,analog,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm
+EFA:f:ams-osram-premstaetten-unt-200mm:p2,EFA:f:ams-osram-premstaetten-unt-200mm,mixed-signal,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm
+EFA:f:ams-osram-premstaetten-unt-200mm:p3,EFA:f:ams-osram-premstaetten-unt-200mm,sensors,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm
+EFA:f:ams-osram-premstaetten-unt-200mm:p4,EFA:f:ams-osram-premstaetten-unt-200mm,optical sensors,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm
+EFA:f:ams-osram-premstaetten-unt-200mm:p5,EFA:f:ams-osram-premstaetten-unt-200mm,image sensors,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm
+EFA:f:ams-osram-premstaetten-unt-200mm:p6,EFA:f:ams-osram-premstaetten-unt-200mm,automotive,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm
+EFA:f:ams-osram-premstaetten-unt-200mm:p7,EFA:f:ams-osram-premstaetten-unt-200mm,medical,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm
+EFA:f:ams-osram-premstaetten-unt-200mm-2:p1,EFA:f:ams-osram-premstaetten-unt-200mm-2,optical sensors,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm-2
+EFA:f:ams-osram-premstaetten-unt-200mm-2:p2,EFA:f:ams-osram-premstaetten-unt-200mm-2,optoelectronic sensors,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm-2
+EFA:f:ams-osram-premstaetten-unt-200mm-2:p3,EFA:f:ams-osram-premstaetten-unt-200mm-2,analog,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm-2
+EFA:f:ams-osram-premstaetten-unt-200mm-2:p4,EFA:f:ams-osram-premstaetten-unt-200mm-2,power,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm-2
+EFA:f:ams-osram-premstaetten-unt-200mm-2:p5,EFA:f:ams-osram-premstaetten-unt-200mm-2,automotive,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm-2
+EFA:f:ams-osram-premstaetten-unt-200mm-2:p6,EFA:f:ams-osram-premstaetten-unt-200mm-2,medical,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm-2
+EFA:f:ams-osram-premstaetten-unt-200mm-2:p7,EFA:f:ams-osram-premstaetten-unt-200mm-2,industrial,reported_technology_or_product_class,ams-osram-premstaetten-unt-200mm-2
+EFA:f:ams-osram-regensburg-150mm-gan:p1,EFA:f:ams-osram-regensburg-150mm-gan,LED,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:ams-osram-regensburg-150mm-gan:p2,EFA:f:ams-osram-regensburg-150mm-gan,laser diodes,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:ams-osram-regensburg-150mm-gan:p3,EFA:f:ams-osram-regensburg-150mm-gan,optoelectronics,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:ams-osram-regensburg-150mm-gan:p4,EFA:f:ams-osram-regensburg-150mm-gan,compound semiconductor,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:ams-osram-regensburg-150mm-gan:p5,EFA:f:ams-osram-regensburg-150mm-gan,GaN,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:ams-osram-regensburg-150mm-gan:p6,EFA:f:ams-osram-regensburg-150mm-gan,InGaN,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:ams-osram-regensburg-150mm-gan:p7,EFA:f:ams-osram-regensburg-150mm-gan,GaAs,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:ams-osram-regensburg-150mm-gan:p8,EFA:f:ams-osram-regensburg-150mm-gan,AlInGaP,reported_technology_or_product_class,ams-osram-regensburg-150mm-gan
+EFA:f:analog-devices-limerick-200mm:p1,EFA:f:analog-devices-limerick-200mm,analog,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:analog-devices-limerick-200mm:p2,EFA:f:analog-devices-limerick-200mm,mixed-signal,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:analog-devices-limerick-200mm:p3,EFA:f:analog-devices-limerick-200mm,power,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:analog-devices-limerick-200mm:p4,EFA:f:analog-devices-limerick-200mm,power management,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:analog-devices-limerick-200mm:p5,EFA:f:analog-devices-limerick-200mm,RF,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:analog-devices-limerick-200mm:p6,EFA:f:analog-devices-limerick-200mm,MEMS,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:analog-devices-limerick-200mm:p7,EFA:f:analog-devices-limerick-200mm,sensors,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:analog-devices-limerick-200mm:p8,EFA:f:analog-devices-limerick-200mm,IPD,reported_technology_or_product_class,analog-devices-limerick-200mm
+EFA:f:azur-space-solar-power-heilbronn-150mm-gaas:p1,EFA:f:azur-space-solar-power-heilbronn-150mm-gaas,III-V multi-junction solar cells,reported_technology_or_product_class,azur-space-solar-power-heilbronn-150mm-gaas
+EFA:f:azur-space-solar-power-heilbronn-150mm-gaas:p2,EFA:f:azur-space-solar-power-heilbronn-150mm-gaas,space solar cells,reported_technology_or_product_class,azur-space-solar-power-heilbronn-150mm-gaas
+EFA:f:azur-space-solar-power-heilbronn-150mm-gaas:p3,EFA:f:azur-space-solar-power-heilbronn-150mm-gaas,CPV solar cells,reported_technology_or_product_class,azur-space-solar-power-heilbronn-150mm-gaas
+EFA:f:azur-space-solar-power-heilbronn-150mm-gaas:p4,EFA:f:azur-space-solar-power-heilbronn-150mm-gaas,GaAs,reported_technology_or_product_class,azur-space-solar-power-heilbronn-150mm-gaas
+EFA:f:azur-space-solar-power-heilbronn-150mm-gaas:p5,EFA:f:azur-space-solar-power-heilbronn-150mm-gaas,germanium substrate,reported_technology_or_product_class,azur-space-solar-power-heilbronn-150mm-gaas
+EFA:f:azur-space-solar-power-heilbronn-150mm-gaas:p6,EFA:f:azur-space-solar-power-heilbronn-150mm-gaas,Si bypass diodes,reported_technology_or_product_class,azur-space-solar-power-heilbronn-150mm-gaas
+EFA:f:belgan-oudenaarde-150mm-gan:p1,EFA:f:belgan-oudenaarde-150mm-gan,GaN power,reported_technology_or_product_class,belgan-oudenaarde-150mm-gan
+EFA:f:belgan-oudenaarde-150mm-gan:p2,EFA:f:belgan-oudenaarde-150mm-gan,GaN,reported_technology_or_product_class,belgan-oudenaarde-150mm-gan
+EFA:f:belgan-oudenaarde-150mm-gan:p3,EFA:f:belgan-oudenaarde-150mm-gan,analog,reported_technology_or_product_class,belgan-oudenaarde-150mm-gan
+EFA:f:belgan-oudenaarde-150mm-gan:p4,EFA:f:belgan-oudenaarde-150mm-gan,BCD,reported_technology_or_product_class,belgan-oudenaarde-150mm-gan
+EFA:f:belgan-oudenaarde-150mm-gan:p5,EFA:f:belgan-oudenaarde-150mm-gan,mixed-signal CMOS,reported_technology_or_product_class,belgan-oudenaarde-150mm-gan
+EFA:f:belgan-oudenaarde-150mm-gan:p6,EFA:f:belgan-oudenaarde-150mm-gan,automotive,reported_technology_or_product_class,belgan-oudenaarde-150mm-gan
+EFA:f:cea-leti-grenoble-200mm-soi:p1,EFA:f:cea-leti-grenoble-200mm-soi,logic,reported_technology_or_product_class,cea-leti-grenoble-200mm-soi
+EFA:f:cea-leti-grenoble-200mm-soi:p2,EFA:f:cea-leti-grenoble-200mm-soi,MEMS,reported_technology_or_product_class,cea-leti-grenoble-200mm-soi
+EFA:f:cea-leti-grenoble-200mm-soi:p3,EFA:f:cea-leti-grenoble-200mm-soi,sensors,reported_technology_or_product_class,cea-leti-grenoble-200mm-soi
+EFA:f:cea-leti-grenoble-200mm-soi:p4,EFA:f:cea-leti-grenoble-200mm-soi,power,reported_technology_or_product_class,cea-leti-grenoble-200mm-soi
+EFA:f:cea-leti-grenoble-200mm-soi:p5,EFA:f:cea-leti-grenoble-200mm-soi,analog,reported_technology_or_product_class,cea-leti-grenoble-200mm-soi
+EFA:f:cea-leti-grenoble-200mm-soi:p6,EFA:f:cea-leti-grenoble-200mm-soi,FD-SOI CMOS R&D,reported_technology_or_product_class,cea-leti-grenoble-200mm-soi
+EFA:f:cea-leti-grenoble-300mm-sic:p1,EFA:f:cea-leti-grenoble-300mm-sic,logic,reported_technology_or_product_class,cea-leti-grenoble-300mm-sic
+EFA:f:cea-leti-grenoble-300mm-sic:p2,EFA:f:cea-leti-grenoble-300mm-sic,FD-SOI,reported_technology_or_product_class,cea-leti-grenoble-300mm-sic
+EFA:f:cea-leti-grenoble-300mm-sic:p3,EFA:f:cea-leti-grenoble-300mm-sic,advanced CMOS,reported_technology_or_product_class,cea-leti-grenoble-300mm-sic
+EFA:f:cea-leti-grenoble-300mm-sic:p4,EFA:f:cea-leti-grenoble-300mm-sic,photonics,reported_technology_or_product_class,cea-leti-grenoble-300mm-sic
+EFA:f:cea-leti-grenoble-300mm-sic:p5,EFA:f:cea-leti-grenoble-300mm-sic,3D integration,reported_technology_or_product_class,cea-leti-grenoble-300mm-sic
+EFA:f:cea-leti-grenoble-300mm-sic:p6,EFA:f:cea-leti-grenoble-300mm-sic,sensors,reported_technology_or_product_class,cea-leti-grenoble-300mm-sic
+EFA:f:cea-leti-grenoble-300mm-sic:p7,EFA:f:cea-leti-grenoble-300mm-sic,SiC R&D,reported_technology_or_product_class,cea-leti-grenoble-300mm-sic
+EFA:f:cea-leti-grenoble-300mm-soi:p1,EFA:f:cea-leti-grenoble-300mm-soi,logic,reported_technology_or_product_class,cea-leti-grenoble-300mm-soi
+EFA:f:cea-leti-grenoble-300mm-soi:p2,EFA:f:cea-leti-grenoble-300mm-soi,FD-SOI,reported_technology_or_product_class,cea-leti-grenoble-300mm-soi
+EFA:f:cea-leti-grenoble-300mm-soi:p3,EFA:f:cea-leti-grenoble-300mm-soi,RF,reported_technology_or_product_class,cea-leti-grenoble-300mm-soi
+EFA:f:cea-leti-grenoble-300mm-soi:p4,EFA:f:cea-leti-grenoble-300mm-soi,embedded non-volatile memory,reported_technology_or_product_class,cea-leti-grenoble-300mm-soi
+EFA:f:cea-leti-grenoble-300mm-soi:p5,EFA:f:cea-leti-grenoble-300mm-soi,3D integration,reported_technology_or_product_class,cea-leti-grenoble-300mm-soi
+EFA:f:cea-leti-grenoble-300mm-soi:p6,EFA:f:cea-leti-grenoble-300mm-soi,power management IC,reported_technology_or_product_class,cea-leti-grenoble-300mm-soi
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p1,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,photonics,reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p2,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,InP lasers,reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p3,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,EML (electro-absorption modulated lasers),reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p4,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,DFB lasers,reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p5,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,DFB-MZ / Mach-Zehnder modulators,reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p6,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,high-speed photodetectors,reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p7,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,high-power CW lasers for silicon photonics,reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp:p8,EFA:f:coherent-ex-ii-vi-jarfalla-150mm-inp,coherent optics / AI transceivers,reported_technology_or_product_class,coherent-ex-ii-vi-jarfalla-150mm-inp
+EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic:p1,EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic,SiC,reported_technology_or_product_class,coherent-ex-ii-vi-kista-stockholm-200mm-sic
+EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic:p2,EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic,silicon carbide substrates,reported_technology_or_product_class,coherent-ex-ii-vi-kista-stockholm-200mm-sic
+EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic:p3,EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic,SiC epitaxial wafers,reported_technology_or_product_class,coherent-ex-ii-vi-kista-stockholm-200mm-sic
+EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic:p4,EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic,wide-bandgap power electronics,reported_technology_or_product_class,coherent-ex-ii-vi-kista-stockholm-200mm-sic
+EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic:p5,EFA:f:coherent-ex-ii-vi-kista-stockholm-200mm-sic,SiC power devices (prototype/development),reported_technology_or_product_class,coherent-ex-ii-vi-kista-stockholm-200mm-sic
+EFA:f:coherent-ex-ii-vi-zurich-150mm-inp:p1,EFA:f:coherent-ex-ii-vi-zurich-150mm-inp,VCSEL,reported_technology_or_product_class,coherent-ex-ii-vi-zurich-150mm-inp
+EFA:f:coherent-ex-ii-vi-zurich-150mm-inp:p2,EFA:f:coherent-ex-ii-vi-zurich-150mm-inp,edge-emitting lasers,reported_technology_or_product_class,coherent-ex-ii-vi-zurich-150mm-inp
+EFA:f:coherent-ex-ii-vi-zurich-150mm-inp:p3,EFA:f:coherent-ex-ii-vi-zurich-150mm-inp,980nm pump lasers,reported_technology_or_product_class,coherent-ex-ii-vi-zurich-150mm-inp
+EFA:f:coherent-ex-ii-vi-zurich-150mm-inp:p4,EFA:f:coherent-ex-ii-vi-zurich-150mm-inp,high-power laser diodes,reported_technology_or_product_class,coherent-ex-ii-vi-zurich-150mm-inp
+EFA:f:coherent-ex-ii-vi-zurich-150mm-inp:p5,EFA:f:coherent-ex-ii-vi-zurich-150mm-inp,GaAs optoelectronics,reported_technology_or_product_class,coherent-ex-ii-vi-zurich-150mm-inp
+EFA:f:coherent-ex-ii-vi-zurich-150mm-inp:p6,EFA:f:coherent-ex-ii-vi-zurich-150mm-inp,InP optoelectronics,reported_technology_or_product_class,coherent-ex-ii-vi-zurich-150mm-inp
+EFA:f:coherent-ex-ii-vi-zurich-150mm-inp:p7,EFA:f:coherent-ex-ii-vi-zurich-150mm-inp,photonics,reported_technology_or_product_class,coherent-ex-ii-vi-zurich-150mm-inp
+EFA:f:diodes-incorporated-greenock-200mm:p1,EFA:f:diodes-incorporated-greenock-200mm,analog,reported_technology_or_product_class,diodes-incorporated-greenock-200mm
+EFA:f:diodes-incorporated-greenock-200mm:p2,EFA:f:diodes-incorporated-greenock-200mm,discrete,reported_technology_or_product_class,diodes-incorporated-greenock-200mm
+EFA:f:diodes-incorporated-greenock-200mm:p3,EFA:f:diodes-incorporated-greenock-200mm,power,reported_technology_or_product_class,diodes-incorporated-greenock-200mm
+EFA:f:diodes-incorporated-greenock-200mm:p4,EFA:f:diodes-incorporated-greenock-200mm,analog IC,reported_technology_or_product_class,diodes-incorporated-greenock-200mm
+EFA:f:diodes-incorporated-greenock-200mm:p5,EFA:f:diodes-incorporated-greenock-200mm,mixed-signal CMOS,reported_technology_or_product_class,diodes-incorporated-greenock-200mm
+EFA:f:diodes-incorporated-greenock-200mm:p6,EFA:f:diodes-incorporated-greenock-200mm,BiCMOS,reported_technology_or_product_class,diodes-incorporated-greenock-200mm
+EFA:f:diodes-incorporated-oldham-150mm:p1,EFA:f:diodes-incorporated-oldham-150mm,discrete,reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:diodes-incorporated-oldham-150mm:p2,EFA:f:diodes-incorporated-oldham-150mm,power,reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:diodes-incorporated-oldham-150mm:p3,EFA:f:diodes-incorporated-oldham-150mm,analog,reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:diodes-incorporated-oldham-150mm:p4,EFA:f:diodes-incorporated-oldham-150mm,MOSFET,reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:diodes-incorporated-oldham-150mm:p5,EFA:f:diodes-incorporated-oldham-150mm,bipolar (BJT),reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:diodes-incorporated-oldham-150mm:p6,EFA:f:diodes-incorporated-oldham-150mm,TVS protection,reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:diodes-incorporated-oldham-150mm:p7,EFA:f:diodes-incorporated-oldham-150mm,SBR rectifiers,reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:diodes-incorporated-oldham-150mm:p8,EFA:f:diodes-incorporated-oldham-150mm,analog IC,reported_technology_or_product_class,diodes-incorporated-oldham-150mm
+EFA:f:element-3-5-baesweiler-sic:p1,EFA:f:element-3-5-baesweiler-sic,SiC epitaxial wafers,reported_technology_or_product_class,element-3-5-baesweiler-sic
+EFA:f:element-3-5-baesweiler-sic:p2,EFA:f:element-3-5-baesweiler-sic,power electronics,reported_technology_or_product_class,element-3-5-baesweiler-sic
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p1,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,ultra-low-power microcontrollers,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p2,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,analog,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p3,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,RFID/NFC,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p4,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,smart card ICs,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p5,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,LCD/display drivers,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p6,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,optical sensors,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p7,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,sensor interfaces,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p8,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,power management,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p9,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,energy harvesting,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm:p10,EFA:f:em-microelectronic-swatc-marin-epagnier-l-150mm,automotive,reported_technology_or_product_class,em-microelectronic-swatc-marin-epagnier-l-150mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p1,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,automotive logic,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p2,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,industrial logic,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p3,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,IoT logic,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p4,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,telecommunications,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p5,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,mixed-signal,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p6,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,RF,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p7,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,embedded NVM,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm:p8,EFA:f:esmc-tsmc-bosch-infineon-dresden-300mm,logic foundry,reported_technology_or_product_class,esmc-tsmc-bosch-infineon-dresden-300mm
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p1,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,RF/GaAs,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p2,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,GaN,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p3,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,InP,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p4,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,RF power amplifiers,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p5,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,MMICs,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p6,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,mm-wave/THz transistors,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p7,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,high-power diode lasers,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p8,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,diode laser bars,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p9,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,nitride/UV laser diodes,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p10,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,UV LEDs,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p11,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,GaN power electronics,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan:p12,EFA:f:ferdinand-braun-institut-berlin-adlershof-100mm-gan,photonics,reported_technology_or_product_class,ferdinand-braun-institut-berlin-adlershof-100mm-gan
+EFA:f:fraunhofer-berlin-76mm-inp:p1,EFA:f:fraunhofer-berlin-76mm-inp,photonics,reported_technology_or_product_class,fraunhofer-berlin-76mm-inp
+EFA:f:fraunhofer-berlin-76mm-inp:p2,EFA:f:fraunhofer-berlin-76mm-inp,InP photonic integrated circuits,reported_technology_or_product_class,fraunhofer-berlin-76mm-inp
+EFA:f:fraunhofer-berlin-76mm-inp:p3,EFA:f:fraunhofer-berlin-76mm-inp,lasers,reported_technology_or_product_class,fraunhofer-berlin-76mm-inp
+EFA:f:fraunhofer-berlin-76mm-inp:p4,EFA:f:fraunhofer-berlin-76mm-inp,modulators,reported_technology_or_product_class,fraunhofer-berlin-76mm-inp
+EFA:f:fraunhofer-berlin-76mm-inp:p5,EFA:f:fraunhofer-berlin-76mm-inp,photodiodes,reported_technology_or_product_class,fraunhofer-berlin-76mm-inp
+EFA:f:fraunhofer-berlin-76mm-inp:p6,EFA:f:fraunhofer-berlin-76mm-inp,SOAs,reported_technology_or_product_class,fraunhofer-berlin-76mm-inp
+EFA:f:fraunhofer-berlin-76mm-inp:p7,EFA:f:fraunhofer-berlin-76mm-inp,RF/InP,reported_technology_or_product_class,fraunhofer-berlin-76mm-inp
+EFA:f:fraunhofer-chemnitz-200mm:p1,EFA:f:fraunhofer-chemnitz-200mm,MEMS,reported_technology_or_product_class,fraunhofer-chemnitz-200mm
+EFA:f:fraunhofer-chemnitz-200mm:p2,EFA:f:fraunhofer-chemnitz-200mm,NEMS,reported_technology_or_product_class,fraunhofer-chemnitz-200mm
+EFA:f:fraunhofer-chemnitz-200mm:p3,EFA:f:fraunhofer-chemnitz-200mm,micro/nano integration,reported_technology_or_product_class,fraunhofer-chemnitz-200mm
+EFA:f:fraunhofer-chemnitz-200mm:p4,EFA:f:fraunhofer-chemnitz-200mm,wafer-level packaging,reported_technology_or_product_class,fraunhofer-chemnitz-200mm
+EFA:f:fraunhofer-chemnitz-200mm:p5,EFA:f:fraunhofer-chemnitz-200mm,sensors,reported_technology_or_product_class,fraunhofer-chemnitz-200mm
+EFA:f:fraunhofer-dresden-300mm:p1,EFA:f:fraunhofer-dresden-300mm,logic,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p2,EFA:f:fraunhofer-dresden-300mm,CMOS,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p3,EFA:f:fraunhofer-dresden-300mm,memory,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p4,EFA:f:fraunhofer-dresden-300mm,embedded NVM (FeRAM/MRAM/ReRAM),reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p5,EFA:f:fraunhofer-dresden-300mm,smart power,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p6,EFA:f:fraunhofer-dresden-300mm,quantum (Si qubits),reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p7,EFA:f:fraunhofer-dresden-300mm,ULSI test chips,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p8,EFA:f:fraunhofer-dresden-300mm,advanced/heterogeneous integration,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p9,EFA:f:fraunhofer-dresden-300mm,chiplets,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-300mm:p10,EFA:f:fraunhofer-dresden-300mm,interposers,reported_technology_or_product_class,fraunhofer-dresden-300mm
+EFA:f:fraunhofer-dresden-200mm:p1,EFA:f:fraunhofer-dresden-200mm,MEMS,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p2,EFA:f:fraunhofer-dresden-200mm,MOEMS,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p3,EFA:f:fraunhofer-dresden-200mm,sensors,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p4,EFA:f:fraunhofer-dresden-200mm,actuators,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p5,EFA:f:fraunhofer-dresden-200mm,microscanners / micro-mirrors,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p6,EFA:f:fraunhofer-dresden-200mm,microdisplays,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p7,EFA:f:fraunhofer-dresden-200mm,optical MEMS,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p8,EFA:f:fraunhofer-dresden-200mm,wafer bonding,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm:p9,EFA:f:fraunhofer-dresden-200mm,photonics,reported_technology_or_product_class,fraunhofer-dresden-200mm
+EFA:f:fraunhofer-dresden-200mm-2:p1,EFA:f:fraunhofer-dresden-200mm-2,microdisplays,reported_technology_or_product_class,fraunhofer-dresden-200mm-2
+EFA:f:fraunhofer-dresden-200mm-2:p2,EFA:f:fraunhofer-dresden-200mm-2,OLED-on-silicon,reported_technology_or_product_class,fraunhofer-dresden-200mm-2
+EFA:f:fraunhofer-dresden-200mm-2:p3,EFA:f:fraunhofer-dresden-200mm-2,image sensors,reported_technology_or_product_class,fraunhofer-dresden-200mm-2
+EFA:f:fraunhofer-dresden-200mm-2:p4,EFA:f:fraunhofer-dresden-200mm-2,thin-film devices,reported_technology_or_product_class,fraunhofer-dresden-200mm-2
+EFA:f:fraunhofer-dresden-200mm-2:p5,EFA:f:fraunhofer-dresden-200mm-2,photonics,reported_technology_or_product_class,fraunhofer-dresden-200mm-2
+EFA:f:fraunhofer-dresden-200mm-2:p6,EFA:f:fraunhofer-dresden-200mm-2,sensors,reported_technology_or_product_class,fraunhofer-dresden-200mm-2
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p1,EFA:f:fraunhofer-dresden-moritzbu-300mm,3D wafer-level integration,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p2,EFA:f:fraunhofer-dresden-moritzbu-300mm,TSV through-silicon-via,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p3,EFA:f:fraunhofer-dresden-moritzbu-300mm,RDL/silicon interposers,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p4,EFA:f:fraunhofer-dresden-moritzbu-300mm,wafer thinning / thin-wafer handling,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p5,EFA:f:fraunhofer-dresden-moritzbu-300mm,temporary bonding/debonding,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p6,EFA:f:fraunhofer-dresden-moritzbu-300mm,wafer-level assembly / 3D stacking,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p7,EFA:f:fraunhofer-dresden-moritzbu-300mm,system-in-package,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p8,EFA:f:fraunhofer-dresden-moritzbu-300mm,chiplet/heterogeneous integration,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-dresden-moritzbu-300mm:p9,EFA:f:fraunhofer-dresden-moritzbu-300mm,advanced packaging R&D,reported_technology_or_product_class,fraunhofer-dresden-moritzbu-300mm
+EFA:f:fraunhofer-duisburg-200mm-sic:p1,EFA:f:fraunhofer-duisburg-200mm-sic,CMOS image sensors,reported_technology_or_product_class,fraunhofer-duisburg-200mm-sic
+EFA:f:fraunhofer-duisburg-200mm-sic:p2,EFA:f:fraunhofer-duisburg-200mm-sic,mixed-signal/analog ASICs,reported_technology_or_product_class,fraunhofer-duisburg-200mm-sic
+EFA:f:fraunhofer-duisburg-200mm-sic:p3,EFA:f:fraunhofer-duisburg-200mm-sic,smart sensors,reported_technology_or_product_class,fraunhofer-duisburg-200mm-sic
+EFA:f:fraunhofer-duisburg-200mm-sic:p4,EFA:f:fraunhofer-duisburg-200mm-sic,smart-power,reported_technology_or_product_class,fraunhofer-duisburg-200mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic:p1,EFA:f:fraunhofer-erlangen-200mm-sic,logic,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic:p2,EFA:f:fraunhofer-erlangen-200mm-sic,power,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic:p3,EFA:f:fraunhofer-erlangen-200mm-sic,analog,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic:p4,EFA:f:fraunhofer-erlangen-200mm-sic,mixed-signal,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic:p5,EFA:f:fraunhofer-erlangen-200mm-sic,sensors,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic:p6,EFA:f:fraunhofer-erlangen-200mm-sic,MEMS,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic:p7,EFA:f:fraunhofer-erlangen-200mm-sic,ASIC prototyping,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic
+EFA:f:fraunhofer-erlangen-150mm-sic:p1,EFA:f:fraunhofer-erlangen-150mm-sic,SiC power devices,reported_technology_or_product_class,fraunhofer-erlangen-150mm-sic
+EFA:f:fraunhofer-erlangen-150mm-sic:p2,EFA:f:fraunhofer-erlangen-150mm-sic,power MOSFETs,reported_technology_or_product_class,fraunhofer-erlangen-150mm-sic
+EFA:f:fraunhofer-erlangen-150mm-sic:p3,EFA:f:fraunhofer-erlangen-150mm-sic,diodes,reported_technology_or_product_class,fraunhofer-erlangen-150mm-sic
+EFA:f:fraunhofer-erlangen-150mm-sic:p4,EFA:f:fraunhofer-erlangen-150mm-sic,SiC epitaxy,reported_technology_or_product_class,fraunhofer-erlangen-150mm-sic
+EFA:f:fraunhofer-erlangen-200mm-sic-2:p1,EFA:f:fraunhofer-erlangen-200mm-sic-2,SiC,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic-2
+EFA:f:fraunhofer-erlangen-200mm-sic-2:p2,EFA:f:fraunhofer-erlangen-200mm-sic-2,power,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic-2
+EFA:f:fraunhofer-erlangen-200mm-sic-2:p3,EFA:f:fraunhofer-erlangen-200mm-sic-2,SiC epitaxy,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic-2
+EFA:f:fraunhofer-erlangen-200mm-sic-2:p4,EFA:f:fraunhofer-erlangen-200mm-sic-2,implant annealing,reported_technology_or_product_class,fraunhofer-erlangen-200mm-sic-2
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p1,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,GaN RF/HEMT,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p2,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,GaN power,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p3,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,GaAs MMIC,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p4,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,InP,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p5,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,GaN-on-SiC,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p6,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,GaN-on-Si,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p7,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,InGaAs,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p8,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,RF/mmWave,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p9,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,infrared,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p10,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,diamond/quantum sensing,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-freiburg-im-brei-200mm-sic:p11,EFA:f:fraunhofer-freiburg-im-brei-200mm-sic,compound semiconductor,reported_technology_or_product_class,fraunhofer-freiburg-im-brei-200mm-sic
+EFA:f:fraunhofer-itzehoe-200mm:p1,EFA:f:fraunhofer-itzehoe-200mm,MEMS,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p2,EFA:f:fraunhofer-itzehoe-200mm,MOEMS,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p3,EFA:f:fraunhofer-itzehoe-200mm,NEMS,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p4,EFA:f:fraunhofer-itzehoe-200mm,power electronics,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p5,EFA:f:fraunhofer-itzehoe-200mm,power MOS / PowerMOS,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p6,EFA:f:fraunhofer-itzehoe-200mm,sensors,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p7,EFA:f:fraunhofer-itzehoe-200mm,inertial sensors,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p8,EFA:f:fraunhofer-itzehoe-200mm,micro-mirrors,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p9,EFA:f:fraunhofer-itzehoe-200mm,piezoelectric MEMS,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p10,EFA:f:fraunhofer-itzehoe-200mm,wafer-level packaging,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-itzehoe-200mm:p11,EFA:f:fraunhofer-itzehoe-200mm,lithium batteries,reported_technology_or_product_class,fraunhofer-itzehoe-200mm
+EFA:f:fraunhofer-munich-200mm:p1,EFA:f:fraunhofer-munich-200mm,MEMS,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p2,EFA:f:fraunhofer-munich-200mm,sensors,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p3,EFA:f:fraunhofer-munich-200mm,actuators,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p4,EFA:f:fraunhofer-munich-200mm,silicon sensors,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p5,EFA:f:fraunhofer-munich-200mm,CMOS,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p6,EFA:f:fraunhofer-munich-200mm,3D integration / TSV,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p7,EFA:f:fraunhofer-munich-200mm,wafer-level packaging,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p8,EFA:f:fraunhofer-munich-200mm,advanced packaging,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p9,EFA:f:fraunhofer-munich-200mm,flexible electronics,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p10,EFA:f:fraunhofer-munich-200mm,heterogeneous integration,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:fraunhofer-munich-200mm:p11,EFA:f:fraunhofer-munich-200mm,smart integration,reported_technology_or_product_class,fraunhofer-munich-200mm
+EFA:f:freiberger-compound-mate-freiberg-200mm-gan:p1,EFA:f:freiberger-compound-mate-freiberg-200mm-gan,GaAs,reported_technology_or_product_class,freiberger-compound-mate-freiberg-200mm-gan
+EFA:f:freiberger-compound-mate-freiberg-200mm-gan:p2,EFA:f:freiberger-compound-mate-freiberg-200mm-gan,InP,reported_technology_or_product_class,freiberger-compound-mate-freiberg-200mm-gan
+EFA:f:freiberger-compound-mate-freiberg-200mm-gan:p3,EFA:f:freiberger-compound-mate-freiberg-200mm-gan,GaN,reported_technology_or_product_class,freiberger-compound-mate-freiberg-200mm-gan
+EFA:f:freiberger-compound-mate-freiberg-200mm-gan:p4,EFA:f:freiberger-compound-mate-freiberg-200mm-gan,compound semiconductor substrates,reported_technology_or_product_class,freiberger-compound-mate-freiberg-200mm-gan
+EFA:f:freiberger-compound-mate-freiberg-200mm-gan:p5,EFA:f:freiberger-compound-mate-freiberg-200mm-gan,RF/GaAs,reported_technology_or_product_class,freiberger-compound-mate-freiberg-200mm-gan
+EFA:f:freiberger-compound-mate-freiberg-200mm-gan:p6,EFA:f:freiberger-compound-mate-freiberg-200mm-gan,photonics,reported_technology_or_product_class,freiberger-compound-mate-freiberg-200mm-gan
+EFA:f:freiberger-compound-mate-freiberg-200mm-gan:p7,EFA:f:freiberger-compound-mate-freiberg-200mm-gan,optoelectronics,reported_technology_or_product_class,freiberger-compound-mate-freiberg-200mm-gan
+EFA:f:globalfoundries-dresden-300mm-soi:p1,EFA:f:globalfoundries-dresden-300mm-soi,FD-SOI,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:globalfoundries-dresden-300mm-soi:p2,EFA:f:globalfoundries-dresden-300mm-soi,feature-rich CMOS,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:globalfoundries-dresden-300mm-soi:p3,EFA:f:globalfoundries-dresden-300mm-soi,RF / RF-SOI,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:globalfoundries-dresden-300mm-soi:p4,EFA:f:globalfoundries-dresden-300mm-soi,power,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:globalfoundries-dresden-300mm-soi:p5,EFA:f:globalfoundries-dresden-300mm-soi,automotive,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:globalfoundries-dresden-300mm-soi:p6,EFA:f:globalfoundries-dresden-300mm-soi,industrial,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:globalfoundries-dresden-300mm-soi:p7,EFA:f:globalfoundries-dresden-300mm-soi,IoT,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:globalfoundries-dresden-300mm-soi:p8,EFA:f:globalfoundries-dresden-300mm-soi,analog,reported_technology_or_product_class,globalfoundries-dresden-300mm-soi
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p1,EFA:f:hitachi-energy-lenzburg-150mm-sic,power,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p2,EFA:f:hitachi-energy-lenzburg-150mm-sic,IGBT,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p3,EFA:f:hitachi-energy-lenzburg-150mm-sic,MOSFET,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p4,EFA:f:hitachi-energy-lenzburg-150mm-sic,IGCT,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p5,EFA:f:hitachi-energy-lenzburg-150mm-sic,GTO,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p6,EFA:f:hitachi-energy-lenzburg-150mm-sic,thyristor,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p7,EFA:f:hitachi-energy-lenzburg-150mm-sic,diode,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p8,EFA:f:hitachi-energy-lenzburg-150mm-sic,BiMOS,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-150mm-sic:p9,EFA:f:hitachi-energy-lenzburg-150mm-sic,SiC,reported_technology_or_product_class,hitachi-energy-lenzburg-150mm-sic
+EFA:f:hitachi-energy-lenzburg-300mm:p1,EFA:f:hitachi-energy-lenzburg-300mm,power,reported_technology_or_product_class,hitachi-energy-lenzburg-300mm
+EFA:f:hitachi-energy-lenzburg-300mm:p2,EFA:f:hitachi-energy-lenzburg-300mm,IGBT,reported_technology_or_product_class,hitachi-energy-lenzburg-300mm
+EFA:f:ihp-leibniz-frankfurt-oder-200mm:p1,EFA:f:ihp-leibniz-frankfurt-oder-200mm,RF/mm-wave SiGe BiCMOS,reported_technology_or_product_class,ihp-leibniz-frankfurt-oder-200mm
+EFA:f:ihp-leibniz-frankfurt-oder-200mm:p2,EFA:f:ihp-leibniz-frankfurt-oder-200mm,mixed-signal,reported_technology_or_product_class,ihp-leibniz-frankfurt-oder-200mm
+EFA:f:ihp-leibniz-frankfurt-oder-200mm:p3,EFA:f:ihp-leibniz-frankfurt-oder-200mm,silicon photonics,reported_technology_or_product_class,ihp-leibniz-frankfurt-oder-200mm
+EFA:f:ihp-leibniz-frankfurt-oder-200mm:p4,EFA:f:ihp-leibniz-frankfurt-oder-200mm,photonic-electronic co-integration,reported_technology_or_product_class,ihp-leibniz-frankfurt-oder-200mm
+EFA:f:ihp-leibniz-frankfurt-oder-200mm:p5,EFA:f:ihp-leibniz-frankfurt-oder-200mm,chiplet heterointegration,reported_technology_or_product_class,ihp-leibniz-frankfurt-oder-200mm
+EFA:f:ihp-leibniz-frankfurt-oder-200mm:p6,EFA:f:ihp-leibniz-frankfurt-oder-200mm,high-frequency analog,reported_technology_or_product_class,ihp-leibniz-frankfurt-oder-200mm
+EFA:f:imec-leuven-300mm:p1,EFA:f:imec-leuven-300mm,logic,reported_technology_or_product_class,imec-leuven-300mm
+EFA:f:imec-leuven-300mm:p2,EFA:f:imec-leuven-300mm,advanced CMOS R&D,reported_technology_or_product_class,imec-leuven-300mm
+EFA:f:imec-leuven-300mm:p3,EFA:f:imec-leuven-300mm,memory,reported_technology_or_product_class,imec-leuven-300mm
+EFA:f:imec-leuven-300mm:p4,EFA:f:imec-leuven-300mm,3D integration,reported_technology_or_product_class,imec-leuven-300mm
+EFA:f:imec-leuven-300mm:p5,EFA:f:imec-leuven-300mm,photonics,reported_technology_or_product_class,imec-leuven-300mm
+EFA:f:imec-leuven-300mm:p6,EFA:f:imec-leuven-300mm,High-NA EUV pathfinding,reported_technology_or_product_class,imec-leuven-300mm
+EFA:f:imec-leuven-200mm-gan:p1,EFA:f:imec-leuven-200mm-gan,GaN-on-Si power/RF,reported_technology_or_product_class,imec-leuven-200mm-gan
+EFA:f:imec-leuven-200mm-gan:p2,EFA:f:imec-leuven-200mm-gan,silicon photonics,reported_technology_or_product_class,imec-leuven-200mm-gan
+EFA:f:imec-leuven-200mm-gan:p3,EFA:f:imec-leuven-200mm-gan,MEMS,reported_technology_or_product_class,imec-leuven-200mm-gan
+EFA:f:imec-leuven-200mm-gan:p4,EFA:f:imec-leuven-200mm-gan,image sensors,reported_technology_or_product_class,imec-leuven-200mm-gan
+EFA:f:imec-leuven-200mm-gan:p5,EFA:f:imec-leuven-200mm-gan,specialty prototyping,reported_technology_or_product_class,imec-leuven-200mm-gan
+EFA:f:imec-malaga-300mm:p1,EFA:f:imec-malaga-300mm,advanced CMOS R&D,reported_technology_or_product_class,imec-malaga-300mm
+EFA:f:imec-malaga-300mm:p2,EFA:f:imec-malaga-300mm,logic,reported_technology_or_product_class,imec-malaga-300mm
+EFA:f:imec-veldhoven-300mm:p1,EFA:f:imec-veldhoven-300mm,High-NA EUV lithography R&D,reported_technology_or_product_class,imec-veldhoven-300mm
+EFA:f:imec-veldhoven-300mm:p2,EFA:f:imec-veldhoven-300mm,advanced patterning,reported_technology_or_product_class,imec-veldhoven-300mm
+EFA:f:imec-veldhoven-300mm:p3,EFA:f:imec-veldhoven-300mm,logic/memory process development,reported_technology_or_product_class,imec-veldhoven-300mm
+EFA:f:infineon-technologies-dresden-300mm:p1,EFA:f:infineon-technologies-dresden-300mm,power,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p2,EFA:f:infineon-technologies-dresden-300mm,analog,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p3,EFA:f:infineon-technologies-dresden-300mm,logic,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p4,EFA:f:infineon-technologies-dresden-300mm,automotive microcontroller,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p5,EFA:f:infineon-technologies-dresden-300mm,power MOSFET,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p6,EFA:f:infineon-technologies-dresden-300mm,IGBT,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p7,EFA:f:infineon-technologies-dresden-300mm,power IC,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p8,EFA:f:infineon-technologies-dresden-300mm,smart power,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p9,EFA:f:infineon-technologies-dresden-300mm,sensors,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm:p10,EFA:f:infineon-technologies-dresden-300mm,security,reported_technology_or_product_class,infineon-technologies-dresden-300mm
+EFA:f:infineon-technologies-dresden-300mm-2:p1,EFA:f:infineon-technologies-dresden-300mm-2,power,reported_technology_or_product_class,infineon-technologies-dresden-300mm-2
+EFA:f:infineon-technologies-dresden-300mm-2:p2,EFA:f:infineon-technologies-dresden-300mm-2,smart power,reported_technology_or_product_class,infineon-technologies-dresden-300mm-2
+EFA:f:infineon-technologies-dresden-300mm-2:p3,EFA:f:infineon-technologies-dresden-300mm-2,analog,reported_technology_or_product_class,infineon-technologies-dresden-300mm-2
+EFA:f:infineon-technologies-dresden-300mm-2:p4,EFA:f:infineon-technologies-dresden-300mm-2,automotive power,reported_technology_or_product_class,infineon-technologies-dresden-300mm-2
+EFA:f:infineon-technologies-dresden-300mm-2:p5,EFA:f:infineon-technologies-dresden-300mm-2,industrial power,reported_technology_or_product_class,infineon-technologies-dresden-300mm-2
+EFA:f:infineon-technologies-dresden-300mm-2:p6,EFA:f:infineon-technologies-dresden-300mm-2,automotive MCU,reported_technology_or_product_class,infineon-technologies-dresden-300mm-2
+EFA:f:infineon-technologies-regensburg-200mm:p1,EFA:f:infineon-technologies-regensburg-200mm,power,reported_technology_or_product_class,infineon-technologies-regensburg-200mm
+EFA:f:infineon-technologies-regensburg-200mm:p2,EFA:f:infineon-technologies-regensburg-200mm,sensors,reported_technology_or_product_class,infineon-technologies-regensburg-200mm
+EFA:f:infineon-technologies-regensburg-200mm:p3,EFA:f:infineon-technologies-regensburg-200mm,analog,reported_technology_or_product_class,infineon-technologies-regensburg-200mm
+EFA:f:infineon-technologies-regensburg-200mm:p4,EFA:f:infineon-technologies-regensburg-200mm,discretes,reported_technology_or_product_class,infineon-technologies-regensburg-200mm
+EFA:f:infineon-technologies-regensburg-200mm:p5,EFA:f:infineon-technologies-regensburg-200mm,automotive microcontroller,reported_technology_or_product_class,infineon-technologies-regensburg-200mm
+EFA:f:infineon-technologies-regensburg-200mm:p6,EFA:f:infineon-technologies-regensburg-200mm,smart power IC,reported_technology_or_product_class,infineon-technologies-regensburg-200mm
+EFA:f:infineon-technologies-regensburg-200mm:p7,EFA:f:infineon-technologies-regensburg-200mm,mixed-signal,reported_technology_or_product_class,infineon-technologies-regensburg-200mm
+EFA:f:infineon-technologies-villach-300mm-gan:p1,EFA:f:infineon-technologies-villach-300mm-gan,power,reported_technology_or_product_class,infineon-technologies-villach-300mm-gan
+EFA:f:infineon-technologies-villach-300mm-gan:p2,EFA:f:infineon-technologies-villach-300mm-gan,automotive power MOSFET,reported_technology_or_product_class,infineon-technologies-villach-300mm-gan
+EFA:f:infineon-technologies-villach-300mm-gan:p3,EFA:f:infineon-technologies-villach-300mm-gan,IGBT,reported_technology_or_product_class,infineon-technologies-villach-300mm-gan
+EFA:f:infineon-technologies-villach-300mm-gan:p4,EFA:f:infineon-technologies-villach-300mm-gan,power IC,reported_technology_or_product_class,infineon-technologies-villach-300mm-gan
+EFA:f:infineon-technologies-villach-300mm-gan:p5,EFA:f:infineon-technologies-villach-300mm-gan,analog,reported_technology_or_product_class,infineon-technologies-villach-300mm-gan
+EFA:f:infineon-technologies-villach-300mm-gan:p6,EFA:f:infineon-technologies-villach-300mm-gan,GaN,reported_technology_or_product_class,infineon-technologies-villach-300mm-gan
+EFA:f:infineon-technologies-villach-200mm-sic:p1,EFA:f:infineon-technologies-villach-200mm-sic,SiC,reported_technology_or_product_class,infineon-technologies-villach-200mm-sic
+EFA:f:infineon-technologies-villach-200mm-sic:p2,EFA:f:infineon-technologies-villach-200mm-sic,power,reported_technology_or_product_class,infineon-technologies-villach-200mm-sic
+EFA:f:infineon-technologies-villach-200mm-sic:p3,EFA:f:infineon-technologies-villach-200mm-sic,CoolSiC MOSFET,reported_technology_or_product_class,infineon-technologies-villach-200mm-sic
+EFA:f:infineon-technologies-villach-200mm-sic:p4,EFA:f:infineon-technologies-villach-200mm-sic,SiC diode,reported_technology_or_product_class,infineon-technologies-villach-200mm-sic
+EFA:f:infineon-technologies-villach-200mm-sic:p5,EFA:f:infineon-technologies-villach-200mm-sic,EV power,reported_technology_or_product_class,infineon-technologies-villach-200mm-sic
+EFA:f:infineon-technologies-villach-200mm-sic:p6,EFA:f:infineon-technologies-villach-200mm-sic,industrial power,reported_technology_or_product_class,infineon-technologies-villach-200mm-sic
+EFA:f:infineon-technologies-villach-200mm:p1,EFA:f:infineon-technologies-villach-200mm,power,reported_technology_or_product_class,infineon-technologies-villach-200mm
+EFA:f:infineon-technologies-villach-200mm:p2,EFA:f:infineon-technologies-villach-200mm,analog,reported_technology_or_product_class,infineon-technologies-villach-200mm
+EFA:f:infineon-technologies-villach-200mm:p3,EFA:f:infineon-technologies-villach-200mm,automotive power MOSFET,reported_technology_or_product_class,infineon-technologies-villach-200mm
+EFA:f:infineon-technologies-villach-200mm:p4,EFA:f:infineon-technologies-villach-200mm,IGBT,reported_technology_or_product_class,infineon-technologies-villach-200mm
+EFA:f:infineon-technologies-villach-200mm:p5,EFA:f:infineon-technologies-villach-200mm,power IC,reported_technology_or_product_class,infineon-technologies-villach-200mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p1,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,MEMS,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p2,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,sensors,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p3,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,actuators,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p4,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,silicon radiation/particle detectors,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p5,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,power devices,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p6,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,microsystems,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p7,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,photonics,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm:p8,EFA:f:instituto-de-microelectr-cerdanyola-del-v-150mm,graphene microdevices,reported_technology_or_product_class,instituto-de-microelectr-cerdanyola-del-v-150mm
+EFA:f:intel-leixlip-300mm:p1,EFA:f:intel-leixlip-300mm,logic,reported_technology_or_product_class,intel-leixlip-300mm
+EFA:f:intel-leixlip-300mm:p2,EFA:f:intel-leixlip-300mm,client CPU,reported_technology_or_product_class,intel-leixlip-300mm
+EFA:f:intel-leixlip-300mm:p3,EFA:f:intel-leixlip-300mm,server CPU,reported_technology_or_product_class,intel-leixlip-300mm
+EFA:f:intel-leixlip-300mm:p4,EFA:f:intel-leixlip-300mm,CPU,reported_technology_or_product_class,intel-leixlip-300mm
+EFA:f:intel-leixlip-300mm:p5,EFA:f:intel-leixlip-300mm,SoC,reported_technology_or_product_class,intel-leixlip-300mm
+EFA:f:intel-leixlip-300mm:p6,EFA:f:intel-leixlip-300mm,foundry,reported_technology_or_product_class,intel-leixlip-300mm
+EFA:f:intel-leixlip-300mm-2:p1,EFA:f:intel-leixlip-300mm-2,logic,reported_technology_or_product_class,intel-leixlip-300mm-2
+EFA:f:intel-leixlip-300mm-2:p2,EFA:f:intel-leixlip-300mm-2,CPU,reported_technology_or_product_class,intel-leixlip-300mm-2
+EFA:f:intel-leixlip-300mm-2:p3,EFA:f:intel-leixlip-300mm-2,SoC,reported_technology_or_product_class,intel-leixlip-300mm-2
+EFA:f:intel-leixlip-300mm-2:p4,EFA:f:intel-leixlip-300mm-2,foundry,reported_technology_or_product_class,intel-leixlip-300mm-2
+EFA:f:intel-magdeburg-300mm:p1,EFA:f:intel-magdeburg-300mm,logic,reported_technology_or_product_class,intel-magdeburg-300mm
+EFA:f:intel-magdeburg-300mm:p2,EFA:f:intel-magdeburg-300mm,foundry,reported_technology_or_product_class,intel-magdeburg-300mm
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p1,EFA:f:iqe-cardiff-st-mello-200mm-gan,compound semiconductor epiwafers,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p2,EFA:f:iqe-cardiff-st-mello-200mm-gan,GaAs epitaxy,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p3,EFA:f:iqe-cardiff-st-mello-200mm-gan,GaN epitaxy,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p4,EFA:f:iqe-cardiff-st-mello-200mm-gan,InP epitaxy,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p5,EFA:f:iqe-cardiff-st-mello-200mm-gan,SiGe epitaxy,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p6,EFA:f:iqe-cardiff-st-mello-200mm-gan,VCSEL epi,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p7,EFA:f:iqe-cardiff-st-mello-200mm-gan,RF/GaAs,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p8,EFA:f:iqe-cardiff-st-mello-200mm-gan,photonics,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p9,EFA:f:iqe-cardiff-st-mello-200mm-gan,power,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-cardiff-st-mello-200mm-gan:p10,EFA:f:iqe-cardiff-st-mello-200mm-gan,microLED RGB epi,reported_technology_or_product_class,iqe-cardiff-st-mello-200mm-gan
+EFA:f:iqe-milton-keynes-to-150mm-inp:p1,EFA:f:iqe-milton-keynes-to-150mm-inp,compound semiconductor epiwafers,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p2,EFA:f:iqe-milton-keynes-to-150mm-inp,GaAs substrates,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p3,EFA:f:iqe-milton-keynes-to-150mm-inp,InP substrates,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p4,EFA:f:iqe-milton-keynes-to-150mm-inp,GaAs epitaxy,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p5,EFA:f:iqe-milton-keynes-to-150mm-inp,InP epitaxy,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p6,EFA:f:iqe-milton-keynes-to-150mm-inp,III-V epi,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p7,EFA:f:iqe-milton-keynes-to-150mm-inp,infrared,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p8,EFA:f:iqe-milton-keynes-to-150mm-inp,GaSb,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p9,EFA:f:iqe-milton-keynes-to-150mm-inp,InSb,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-milton-keynes-to-150mm-inp:p10,EFA:f:iqe-milton-keynes-to-150mm-inp,IR imaging materials,reported_technology_or_product_class,iqe-milton-keynes-to-150mm-inp
+EFA:f:iqe-newport-coedkern-200mm-sic:p1,EFA:f:iqe-newport-coedkern-200mm-sic,compound semiconductor epiwafers,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p2,EFA:f:iqe-newport-coedkern-200mm-sic,GaAs epitaxy,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p3,EFA:f:iqe-newport-coedkern-200mm-sic,InP,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p4,EFA:f:iqe-newport-coedkern-200mm-sic,GaN,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p5,EFA:f:iqe-newport-coedkern-200mm-sic,GaN-on-Si,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p6,EFA:f:iqe-newport-coedkern-200mm-sic,GaN-on-SiC,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p7,EFA:f:iqe-newport-coedkern-200mm-sic,VCSEL epi,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p8,EFA:f:iqe-newport-coedkern-200mm-sic,photonics,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p9,EFA:f:iqe-newport-coedkern-200mm-sic,RF,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p10,EFA:f:iqe-newport-coedkern-200mm-sic,power,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:iqe-newport-coedkern-200mm-sic:p11,EFA:f:iqe-newport-coedkern-200mm-sic,3D sensing optical epi,reported_technology_or_product_class,iqe-newport-coedkern-200mm-sic
+EFA:f:ketek-munich-150mm:p1,EFA:f:ketek-munich-150mm,silicon drift detectors,reported_technology_or_product_class,ketek-munich-150mm
+EFA:f:ketek-munich-150mm:p2,EFA:f:ketek-munich-150mm,X-ray detectors,reported_technology_or_product_class,ketek-munich-150mm
+EFA:f:lfoundry-avezzano-200mm:p1,EFA:f:lfoundry-avezzano-200mm,CMOS image sensors,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p2,EFA:f:lfoundry-avezzano-200mm,image sensors,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p3,EFA:f:lfoundry-avezzano-200mm,analog,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p4,EFA:f:lfoundry-avezzano-200mm,mixed-signal,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p5,EFA:f:lfoundry-avezzano-200mm,smart power,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p6,EFA:f:lfoundry-avezzano-200mm,power management,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p7,EFA:f:lfoundry-avezzano-200mm,SiPM,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p8,EFA:f:lfoundry-avezzano-200mm,photodiodes,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p9,EFA:f:lfoundry-avezzano-200mm,MEMS,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p10,EFA:f:lfoundry-avezzano-200mm,automotive,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:lfoundry-avezzano-200mm:p11,EFA:f:lfoundry-avezzano-200mm,power,reported_technology_or_product_class,lfoundry-avezzano-200mm
+EFA:f:ligentec-corbeil-essonnes-200mm:p1,EFA:f:ligentec-corbeil-essonnes-200mm,photonics,reported_technology_or_product_class,ligentec-corbeil-essonnes-200mm
+EFA:f:ligentec-corbeil-essonnes-200mm:p2,EFA:f:ligentec-corbeil-essonnes-200mm,silicon nitride PIC,reported_technology_or_product_class,ligentec-corbeil-essonnes-200mm
+EFA:f:ligentec-corbeil-essonnes-200mm:p3,EFA:f:ligentec-corbeil-essonnes-200mm,SiN photonic integrated circuits,reported_technology_or_product_class,ligentec-corbeil-essonnes-200mm
+EFA:f:ligentec-ecublens-lausann-200mm:p1,EFA:f:ligentec-ecublens-lausann-200mm,photonics,reported_technology_or_product_class,ligentec-ecublens-lausann-200mm
+EFA:f:ligentec-ecublens-lausann-200mm:p2,EFA:f:ligentec-ecublens-lausann-200mm,silicon nitride PIC,reported_technology_or_product_class,ligentec-ecublens-lausann-200mm
+EFA:f:ligentec-ecublens-lausann-200mm:p3,EFA:f:ligentec-ecublens-lausann-200mm,SiN photonic integrated circuits,reported_technology_or_product_class,ligentec-ecublens-lausann-200mm
+EFA:f:ligentec-ecublens-lausann-200mm:p4,EFA:f:ligentec-ecublens-lausann-200mm,TFLN photonics,reported_technology_or_product_class,ligentec-ecublens-lausann-200mm
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p1,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,RF/GaAs,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p2,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,GaN,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p3,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,MMIC,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p4,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,RF/microwave,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p5,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,mmWave,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p6,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,power amplifiers,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p7,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,LNA,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p8,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,space,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:macom-ommic-limeil-brevannes-150mm-gan:p9,EFA:f:macom-ommic-limeil-brevannes-150mm-gan,defense,reported_technology_or_product_class,macom-ommic-limeil-brevannes-150mm-gan
+EFA:f:memc-globalwafers-merano-300mm:p1,EFA:f:memc-globalwafers-merano-300mm,silicon ingots / crystal growth,reported_technology_or_product_class,memc-globalwafers-merano-300mm
+EFA:f:memc-globalwafers-merano-300mm:p2,EFA:f:memc-globalwafers-merano-300mm,monocrystalline silicon ingots,reported_technology_or_product_class,memc-globalwafers-merano-300mm
+EFA:f:memc-globalwafers-merano-300mm:p3,EFA:f:memc-globalwafers-merano-300mm,silicon substrates,reported_technology_or_product_class,memc-globalwafers-merano-300mm
+EFA:f:memc-globalwafers-novara-300mm:p1,EFA:f:memc-globalwafers-novara-300mm,polished silicon wafers,reported_technology_or_product_class,memc-globalwafers-novara-300mm
+EFA:f:memc-globalwafers-novara-300mm:p2,EFA:f:memc-globalwafers-novara-300mm,epitaxial silicon wafers,reported_technology_or_product_class,memc-globalwafers-novara-300mm
+EFA:f:memc-globalwafers-novara-300mm:p3,EFA:f:memc-globalwafers-novara-300mm,silicon substrates for logic/memory/power/MEMS/sensors,reported_technology_or_product_class,memc-globalwafers-novara-300mm
+EFA:f:mesa-institute-for-nanot-enschede-150mm:p1,EFA:f:mesa-institute-for-nanot-enschede-150mm,MEMS,reported_technology_or_product_class,mesa-institute-for-nanot-enschede-150mm
+EFA:f:mesa-institute-for-nanot-enschede-150mm:p2,EFA:f:mesa-institute-for-nanot-enschede-150mm,photonics,reported_technology_or_product_class,mesa-institute-for-nanot-enschede-150mm
+EFA:f:mesa-institute-for-nanot-enschede-150mm:p3,EFA:f:mesa-institute-for-nanot-enschede-150mm,SiN photonics,reported_technology_or_product_class,mesa-institute-for-nanot-enschede-150mm
+EFA:f:mesa-institute-for-nanot-enschede-150mm:p4,EFA:f:mesa-institute-for-nanot-enschede-150mm,microfluidics,reported_technology_or_product_class,mesa-institute-for-nanot-enschede-150mm
+EFA:f:mesa-institute-for-nanot-enschede-150mm:p5,EFA:f:mesa-institute-for-nanot-enschede-150mm,sensors,reported_technology_or_product_class,mesa-institute-for-nanot-enschede-150mm
+EFA:f:mesa-institute-for-nanot-enschede-150mm:p6,EFA:f:mesa-institute-for-nanot-enschede-150mm,nanostructures,reported_technology_or_product_class,mesa-institute-for-nanot-enschede-150mm
+EFA:f:mesa-institute-for-nanot-enschede-150mm:p7,EFA:f:mesa-institute-for-nanot-enschede-150mm,generic IC/electronics R&D,reported_technology_or_product_class,mesa-institute-for-nanot-enschede-150mm
+EFA:f:murata-caen-200mm:p1,EFA:f:murata-caen-200mm,silicon capacitors,reported_technology_or_product_class,murata-caen-200mm
+EFA:f:murata-caen-200mm:p2,EFA:f:murata-caen-200mm,integrated passive devices,reported_technology_or_product_class,murata-caen-200mm
+EFA:f:murata-caen-200mm:p3,EFA:f:murata-caen-200mm,passive integrated connecting substrates,reported_technology_or_product_class,murata-caen-200mm
+EFA:f:murata-caen-200mm:p4,EFA:f:murata-caen-200mm,silicon submounts,reported_technology_or_product_class,murata-caen-200mm
+EFA:f:murata-caen-200mm:p5,EFA:f:murata-caen-200mm,RF passives,reported_technology_or_product_class,murata-caen-200mm
+EFA:f:murata-caen-200mm:p6,EFA:f:murata-caen-200mm,passive component arrays,reported_technology_or_product_class,murata-caen-200mm
+EFA:f:murata-vantaa-150mm:p1,EFA:f:murata-vantaa-150mm,MEMS,reported_technology_or_product_class,murata-vantaa-150mm
+EFA:f:murata-vantaa-150mm:p2,EFA:f:murata-vantaa-150mm,accelerometers,reported_technology_or_product_class,murata-vantaa-150mm
+EFA:f:murata-vantaa-150mm:p3,EFA:f:murata-vantaa-150mm,gyroscopes,reported_technology_or_product_class,murata-vantaa-150mm
+EFA:f:murata-vantaa-150mm:p4,EFA:f:murata-vantaa-150mm,inclinometers,reported_technology_or_product_class,murata-vantaa-150mm
+EFA:f:murata-vantaa-150mm:p5,EFA:f:murata-vantaa-150mm,combined inertial sensors,reported_technology_or_product_class,murata-vantaa-150mm
+EFA:f:murata-vantaa-150mm:p6,EFA:f:murata-vantaa-150mm,automotive safety sensors,reported_technology_or_product_class,murata-vantaa-150mm
+EFA:f:murata-vantaa-150mm:p7,EFA:f:murata-vantaa-150mm,medical sensors,reported_technology_or_product_class,murata-vantaa-150mm
+EFA:f:nanophab-b-v-eindhoven-100mm:p1,EFA:f:nanophab-b-v-eindhoven-100mm,photonics,reported_technology_or_product_class,nanophab-b-v-eindhoven-100mm
+EFA:f:nanophab-b-v-eindhoven-100mm:p2,EFA:f:nanophab-b-v-eindhoven-100mm,photonic integrated circuits,reported_technology_or_product_class,nanophab-b-v-eindhoven-100mm
+EFA:f:nanophab-b-v-eindhoven-100mm:p3,EFA:f:nanophab-b-v-eindhoven-100mm,III-V photonics,reported_technology_or_product_class,nanophab-b-v-eindhoven-100mm
+EFA:f:nanophab-b-v-eindhoven-100mm:p4,EFA:f:nanophab-b-v-eindhoven-100mm,metasurfaces,reported_technology_or_product_class,nanophab-b-v-eindhoven-100mm
+EFA:f:nanophab-b-v-eindhoven-100mm:p5,EFA:f:nanophab-b-v-eindhoven-100mm,gratings,reported_technology_or_product_class,nanophab-b-v-eindhoven-100mm
+EFA:f:nanophab-b-v-eindhoven-100mm:p6,EFA:f:nanophab-b-v-eindhoven-100mm,nanophotonics,reported_technology_or_product_class,nanophab-b-v-eindhoven-100mm
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p1,EFA:f:nanoplus-nanosystems-gerbrunn-inp,photonics,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p2,EFA:f:nanoplus-nanosystems-gerbrunn-inp,DFB laser diodes,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p3,EFA:f:nanoplus-nanosystems-gerbrunn-inp,InP lasers,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p4,EFA:f:nanoplus-nanosystems-gerbrunn-inp,GaAs lasers,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p5,EFA:f:nanoplus-nanosystems-gerbrunn-inp,GaSb lasers,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p6,EFA:f:nanoplus-nanosystems-gerbrunn-inp,quantum cascade lasers,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p7,EFA:f:nanoplus-nanosystems-gerbrunn-inp,interband cascade lasers,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-gerbrunn-inp:p8,EFA:f:nanoplus-nanosystems-gerbrunn-inp,gas-sensing lasers,reported_technology_or_product_class,nanoplus-nanosystems-gerbrunn-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p1,EFA:f:nanoplus-nanosystems-meiningen-inp,photonics,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p2,EFA:f:nanoplus-nanosystems-meiningen-inp,DFB laser diodes,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p3,EFA:f:nanoplus-nanosystems-meiningen-inp,InP lasers,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p4,EFA:f:nanoplus-nanosystems-meiningen-inp,GaAs lasers,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p5,EFA:f:nanoplus-nanosystems-meiningen-inp,GaSb lasers,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p6,EFA:f:nanoplus-nanosystems-meiningen-inp,quantum cascade lasers,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p7,EFA:f:nanoplus-nanosystems-meiningen-inp,interband cascade lasers,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nanoplus-nanosystems-meiningen-inp:p8,EFA:f:nanoplus-nanosystems-meiningen-inp,gas-sensing lasers,reported_technology_or_product_class,nanoplus-nanosystems-meiningen-inp
+EFA:f:nexperia-hamburg-200mm-sic:p1,EFA:f:nexperia-hamburg-200mm-sic,power,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p2,EFA:f:nexperia-hamburg-200mm-sic,discretes,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p3,EFA:f:nexperia-hamburg-200mm-sic,diodes,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p4,EFA:f:nexperia-hamburg-200mm-sic,bipolar transistors,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p5,EFA:f:nexperia-hamburg-200mm-sic,small-signal,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p6,EFA:f:nexperia-hamburg-200mm-sic,ESD protection,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p7,EFA:f:nexperia-hamburg-200mm-sic,logic,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p8,EFA:f:nexperia-hamburg-200mm-sic,SiC,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-hamburg-200mm-sic:p9,EFA:f:nexperia-hamburg-200mm-sic,GaN,reported_technology_or_product_class,nexperia-hamburg-200mm-sic
+EFA:f:nexperia-stockport-hazel--200mm:p1,EFA:f:nexperia-stockport-hazel--200mm,power,reported_technology_or_product_class,nexperia-stockport-hazel--200mm
+EFA:f:nexperia-stockport-hazel--200mm:p2,EFA:f:nexperia-stockport-hazel--200mm,power MOSFET,reported_technology_or_product_class,nexperia-stockport-hazel--200mm
+EFA:f:nexperia-stockport-hazel--200mm:p3,EFA:f:nexperia-stockport-hazel--200mm,TrenchMOS power discrete,reported_technology_or_product_class,nexperia-stockport-hazel--200mm
+EFA:f:nexperia-stockport-hazel--200mm:p4,EFA:f:nexperia-stockport-hazel--200mm,discretes,reported_technology_or_product_class,nexperia-stockport-hazel--200mm
+EFA:f:nxp-semiconductors-nijmegen-200mm:p1,EFA:f:nxp-semiconductors-nijmegen-200mm,power,reported_technology_or_product_class,nxp-semiconductors-nijmegen-200mm
+EFA:f:nxp-semiconductors-nijmegen-200mm:p2,EFA:f:nxp-semiconductors-nijmegen-200mm,analog,reported_technology_or_product_class,nxp-semiconductors-nijmegen-200mm
+EFA:f:nxp-semiconductors-nijmegen-200mm:p3,EFA:f:nxp-semiconductors-nijmegen-200mm,mixed-signal,reported_technology_or_product_class,nxp-semiconductors-nijmegen-200mm
+EFA:f:nxp-semiconductors-nijmegen-200mm:p4,EFA:f:nxp-semiconductors-nijmegen-200mm,automotive,reported_technology_or_product_class,nxp-semiconductors-nijmegen-200mm
+EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas:p1,EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas,VCSEL,reported_technology_or_product_class,octric-semiconductors-newton-aycliffe--150mm-gaas
+EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas:p2,EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas,GaAs VCSELs,reported_technology_or_product_class,octric-semiconductors-newton-aycliffe--150mm-gaas
+EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas:p3,EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas,3D sensing VCSELs / optoelectronics,reported_technology_or_product_class,octric-semiconductors-newton-aycliffe--150mm-gaas
+EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas:p4,EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas,GaAs RF/defence,reported_technology_or_product_class,octric-semiconductors-newton-aycliffe--150mm-gaas
+EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas:p5,EFA:f:octric-semiconductors-newton-aycliffe--150mm-gaas,compound semiconductor wafer fab,reported_technology_or_product_class,octric-semiconductors-newton-aycliffe--150mm-gaas
+EFA:f:okmetic-vantaa-200mm-soi:p1,EFA:f:okmetic-vantaa-200mm-soi,specialty silicon,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p2,EFA:f:okmetic-vantaa-200mm-soi,SOI,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p3,EFA:f:okmetic-vantaa-200mm-soi,cavity SOI,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p4,EFA:f:okmetic-vantaa-200mm-soi,MEMS,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p5,EFA:f:okmetic-vantaa-200mm-soi,sensors,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p6,EFA:f:okmetic-vantaa-200mm-soi,RF,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p7,EFA:f:okmetic-vantaa-200mm-soi,power,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p8,EFA:f:okmetic-vantaa-200mm-soi,analog,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi:p9,EFA:f:okmetic-vantaa-200mm-soi,discrete,reported_technology_or_product_class,okmetic-vantaa-200mm-soi
+EFA:f:okmetic-vantaa-200mm-soi-2:p1,EFA:f:okmetic-vantaa-200mm-soi-2,specialty silicon,reported_technology_or_product_class,okmetic-vantaa-200mm-soi-2
+EFA:f:okmetic-vantaa-200mm-soi-2:p2,EFA:f:okmetic-vantaa-200mm-soi-2,SOI,reported_technology_or_product_class,okmetic-vantaa-200mm-soi-2
+EFA:f:okmetic-vantaa-200mm-soi-2:p3,EFA:f:okmetic-vantaa-200mm-soi-2,cavity SOI,reported_technology_or_product_class,okmetic-vantaa-200mm-soi-2
+EFA:f:okmetic-vantaa-200mm-soi-2:p4,EFA:f:okmetic-vantaa-200mm-soi-2,MEMS,reported_technology_or_product_class,okmetic-vantaa-200mm-soi-2
+EFA:f:okmetic-vantaa-200mm-soi-2:p5,EFA:f:okmetic-vantaa-200mm-soi-2,sensors,reported_technology_or_product_class,okmetic-vantaa-200mm-soi-2
+EFA:f:okmetic-vantaa-200mm-soi-2:p6,EFA:f:okmetic-vantaa-200mm-soi-2,RF,reported_technology_or_product_class,okmetic-vantaa-200mm-soi-2
+EFA:f:okmetic-vantaa-200mm-soi-2:p7,EFA:f:okmetic-vantaa-200mm-soi-2,power,reported_technology_or_product_class,okmetic-vantaa-200mm-soi-2
+EFA:f:onsemi-roznov-pod-radho-150mm:p1,EFA:f:onsemi-roznov-pod-radho-150mm,power,reported_technology_or_product_class,onsemi-roznov-pod-radho-150mm
+EFA:f:onsemi-roznov-pod-radho-150mm:p2,EFA:f:onsemi-roznov-pod-radho-150mm,analog,reported_technology_or_product_class,onsemi-roznov-pod-radho-150mm
+EFA:f:onsemi-roznov-pod-radho-150mm:p3,EFA:f:onsemi-roznov-pod-radho-150mm,discrete,reported_technology_or_product_class,onsemi-roznov-pod-radho-150mm
+EFA:f:onsemi-roznov-pod-radho-150mm:p4,EFA:f:onsemi-roznov-pod-radho-150mm,automotive MCU,reported_technology_or_product_class,onsemi-roznov-pod-radho-150mm
+EFA:f:onsemi-roznov-pod-radho-150mm:p5,EFA:f:onsemi-roznov-pod-radho-150mm,bipolar IC,reported_technology_or_product_class,onsemi-roznov-pod-radho-150mm
+EFA:f:onsemi-roznov-pod-radho-200mm-sic:p1,EFA:f:onsemi-roznov-pod-radho-200mm-sic,silicon crystal growth,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic
+EFA:f:onsemi-roznov-pod-radho-200mm-sic:p2,EFA:f:onsemi-roznov-pod-radho-200mm-sic,polished wafers,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic
+EFA:f:onsemi-roznov-pod-radho-200mm-sic:p3,EFA:f:onsemi-roznov-pod-radho-200mm-sic,epitaxial wafers,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic
+EFA:f:onsemi-roznov-pod-radho-200mm-sic:p4,EFA:f:onsemi-roznov-pod-radho-200mm-sic,SiC epi wafers,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic
+EFA:f:onsemi-roznov-pod-radho-200mm-sic:p5,EFA:f:onsemi-roznov-pod-radho-200mm-sic,SiC,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic
+EFA:f:onsemi-roznov-pod-radho-200mm-sic:p6,EFA:f:onsemi-roznov-pod-radho-200mm-sic,substrate,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic
+EFA:f:onsemi-roznov-pod-radho-200mm-sic:p7,EFA:f:onsemi-roznov-pod-radho-200mm-sic,epiwafer,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic
+EFA:f:onsemi-roznov-pod-radho-200mm-sic-2:p1,EFA:f:onsemi-roznov-pod-radho-200mm-sic-2,SiC,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic-2
+EFA:f:onsemi-roznov-pod-radho-200mm-sic-2:p2,EFA:f:onsemi-roznov-pod-radho-200mm-sic-2,power,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic-2
+EFA:f:onsemi-roznov-pod-radho-200mm-sic-2:p3,EFA:f:onsemi-roznov-pod-radho-200mm-sic-2,SiC MOSFET,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic-2
+EFA:f:onsemi-roznov-pod-radho-200mm-sic-2:p4,EFA:f:onsemi-roznov-pod-radho-200mm-sic-2,power devices,reported_technology_or_product_class,onsemi-roznov-pod-radho-200mm-sic-2
+EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan:p1,EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan,GaN microLED,reported_technology_or_product_class,plessey-semiconductors-plymouth-roborou-200mm-gan
+EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan:p2,EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan,microdisplays,reported_technology_or_product_class,plessey-semiconductors-plymouth-roborou-200mm-gan
+EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan:p3,EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan,AR/VR display engines,reported_technology_or_product_class,plessey-semiconductors-plymouth-roborou-200mm-gan
+EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan:p4,EFA:f:plessey-semiconductors-plymouth-roborou-200mm-gan,compound semiconductor,reported_technology_or_product_class,plessey-semiconductors-plymouth-roborou-200mm-gan
+EFA:f:pragmatic-semiconductor-durham-300mm:p1,EFA:f:pragmatic-semiconductor-durham-300mm,flexible thin-film ICs (FlexIC),reported_technology_or_product_class,pragmatic-semiconductor-durham-300mm
+EFA:f:pragmatic-semiconductor-durham-300mm:p2,EFA:f:pragmatic-semiconductor-durham-300mm,RFID,reported_technology_or_product_class,pragmatic-semiconductor-durham-300mm
+EFA:f:pragmatic-semiconductor-durham-300mm:p3,EFA:f:pragmatic-semiconductor-durham-300mm,NFC,reported_technology_or_product_class,pragmatic-semiconductor-durham-300mm
+EFA:f:pragmatic-semiconductor-durham-300mm:p4,EFA:f:pragmatic-semiconductor-durham-300mm,item-level ID,reported_technology_or_product_class,pragmatic-semiconductor-durham-300mm
+EFA:f:pragmatic-semiconductor-durham-300mm:p5,EFA:f:pragmatic-semiconductor-durham-300mm,smart packaging,reported_technology_or_product_class,pragmatic-semiconductor-durham-300mm
+EFA:f:pragmatic-semiconductor-durham-300mm:p6,EFA:f:pragmatic-semiconductor-durham-300mm,sensors,reported_technology_or_product_class,pragmatic-semiconductor-durham-300mm
+EFA:f:pragmatic-semiconductor-durham-300mm:p7,EFA:f:pragmatic-semiconductor-durham-300mm,simple logic,reported_technology_or_product_class,pragmatic-semiconductor-durham-300mm
+EFA:f:pragmatic-semiconductor-sedgefield-200mm:p1,EFA:f:pragmatic-semiconductor-sedgefield-200mm,flexible thin-film ICs (FlexIC),reported_technology_or_product_class,pragmatic-semiconductor-sedgefield-200mm
+EFA:f:pragmatic-semiconductor-sedgefield-200mm:p2,EFA:f:pragmatic-semiconductor-sedgefield-200mm,RFID,reported_technology_or_product_class,pragmatic-semiconductor-sedgefield-200mm
+EFA:f:pragmatic-semiconductor-sedgefield-200mm:p3,EFA:f:pragmatic-semiconductor-sedgefield-200mm,NFC,reported_technology_or_product_class,pragmatic-semiconductor-sedgefield-200mm
+EFA:f:pragmatic-semiconductor-sedgefield-200mm:p4,EFA:f:pragmatic-semiconductor-sedgefield-200mm,item-level ID,reported_technology_or_product_class,pragmatic-semiconductor-sedgefield-200mm
+EFA:f:pragmatic-semiconductor-sedgefield-200mm:p5,EFA:f:pragmatic-semiconductor-sedgefield-200mm,sensors,reported_technology_or_product_class,pragmatic-semiconductor-sedgefield-200mm
+EFA:f:pragmatic-semiconductor-sedgefield-200mm:p6,EFA:f:pragmatic-semiconductor-sedgefield-200mm,simple logic,reported_technology_or_product_class,pragmatic-semiconductor-sedgefield-200mm
+EFA:f:q-ant-stuttgart-200mm:p1,EFA:f:q-ant-stuttgart-200mm,photonics,reported_technology_or_product_class,q-ant-stuttgart-200mm
+EFA:f:q-ant-stuttgart-200mm:p2,EFA:f:q-ant-stuttgart-200mm,photonic AI processors,reported_technology_or_product_class,q-ant-stuttgart-200mm
+EFA:f:q-ant-stuttgart-200mm:p3,EFA:f:q-ant-stuttgart-200mm,thin-film lithium niobate (TFLN) photonic chips,reported_technology_or_product_class,q-ant-stuttgart-200mm
+EFA:f:robert-bosch-dresden-300mm:p1,EFA:f:robert-bosch-dresden-300mm,automotive ICs,reported_technology_or_product_class,robert-bosch-dresden-300mm
+EFA:f:robert-bosch-dresden-300mm:p2,EFA:f:robert-bosch-dresden-300mm,power,reported_technology_or_product_class,robert-bosch-dresden-300mm
+EFA:f:robert-bosch-dresden-300mm:p3,EFA:f:robert-bosch-dresden-300mm,power MOSFETs,reported_technology_or_product_class,robert-bosch-dresden-300mm
+EFA:f:robert-bosch-dresden-300mm:p4,EFA:f:robert-bosch-dresden-300mm,logic,reported_technology_or_product_class,robert-bosch-dresden-300mm
+EFA:f:robert-bosch-dresden-300mm:p5,EFA:f:robert-bosch-dresden-300mm,mixed-signal,reported_technology_or_product_class,robert-bosch-dresden-300mm
+EFA:f:robert-bosch-dresden-300mm:p6,EFA:f:robert-bosch-dresden-300mm,MEMS,reported_technology_or_product_class,robert-bosch-dresden-300mm
+EFA:f:robert-bosch-reutlingen-200mm-sic:p1,EFA:f:robert-bosch-reutlingen-200mm-sic,automotive ICs,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p2,EFA:f:robert-bosch-reutlingen-200mm-sic,automotive ASIC,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p3,EFA:f:robert-bosch-reutlingen-200mm-sic,automotive MCU,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p4,EFA:f:robert-bosch-reutlingen-200mm-sic,MEMS,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p5,EFA:f:robert-bosch-reutlingen-200mm-sic,power,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p6,EFA:f:robert-bosch-reutlingen-200mm-sic,power MOSFETs,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p7,EFA:f:robert-bosch-reutlingen-200mm-sic,SiC,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p8,EFA:f:robert-bosch-reutlingen-200mm-sic,analog,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p9,EFA:f:robert-bosch-reutlingen-200mm-sic,sensors,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:robert-bosch-reutlingen-200mm-sic:p10,EFA:f:robert-bosch-reutlingen-200mm-sic,image sensors,reported_technology_or_product_class,robert-bosch-reutlingen-200mm-sic
+EFA:f:safran-sensing-norway-as-horten-150mm:p1,EFA:f:safran-sensing-norway-as-horten-150mm,MEMS,reported_technology_or_product_class,safran-sensing-norway-as-horten-150mm
+EFA:f:safran-sensing-norway-as-horten-150mm:p2,EFA:f:safran-sensing-norway-as-horten-150mm,gyroscopes,reported_technology_or_product_class,safran-sensing-norway-as-horten-150mm
+EFA:f:safran-sensing-norway-as-horten-150mm:p3,EFA:f:safran-sensing-norway-as-horten-150mm,IMU,reported_technology_or_product_class,safran-sensing-norway-as-horten-150mm
+EFA:f:safran-sensing-norway-as-horten-150mm:p4,EFA:f:safran-sensing-norway-as-horten-150mm,inertial sensors,reported_technology_or_product_class,safran-sensing-norway-as-horten-150mm
+EFA:f:safran-sensing-norway-as-horten-150mm:p5,EFA:f:safran-sensing-norway-as-horten-150mm,pressure sensors,reported_technology_or_product_class,safran-sensing-norway-as-horten-150mm
+EFA:f:safran-timing-yverdon-les-bain-150mm:p1,EFA:f:safran-timing-yverdon-les-bain-150mm,MEMS,reported_technology_or_product_class,safran-timing-yverdon-les-bain-150mm
+EFA:f:safran-timing-yverdon-les-bain-150mm:p2,EFA:f:safran-timing-yverdon-les-bain-150mm,accelerometers,reported_technology_or_product_class,safran-timing-yverdon-les-bain-150mm
+EFA:f:safran-timing-yverdon-les-bain-150mm:p3,EFA:f:safran-timing-yverdon-les-bain-150mm,inertial sensors,reported_technology_or_product_class,safran-timing-yverdon-les-bain-150mm
+EFA:f:safran-timing-yverdon-les-bain-150mm:p4,EFA:f:safran-timing-yverdon-les-bain-150mm,vibration sensors,reported_technology_or_product_class,safran-timing-yverdon-les-bain-150mm
+EFA:f:safran-timing-yverdon-les-bain-150mm:p5,EFA:f:safran-timing-yverdon-les-bain-150mm,high-temperature sensors,reported_technology_or_product_class,safran-timing-yverdon-les-bain-150mm
+EFA:f:sicrystal-rohm-nuremberg-150mm-sic:p1,EFA:f:sicrystal-rohm-nuremberg-150mm-sic,SiC,reported_technology_or_product_class,sicrystal-rohm-nuremberg-150mm-sic
+EFA:f:sicrystal-rohm-nuremberg-150mm-sic:p2,EFA:f:sicrystal-rohm-nuremberg-150mm-sic,power,reported_technology_or_product_class,sicrystal-rohm-nuremberg-150mm-sic
+EFA:f:sicrystal-rohm-nuremberg-150mm-sic:p3,EFA:f:sicrystal-rohm-nuremberg-150mm-sic,SiC monocrystalline substrates,reported_technology_or_product_class,sicrystal-rohm-nuremberg-150mm-sic
+EFA:f:silex-microsystems-jarfalla-200mm:p1,EFA:f:silex-microsystems-jarfalla-200mm,MEMS,reported_technology_or_product_class,silex-microsystems-jarfalla-200mm
+EFA:f:silex-microsystems-jarfalla-200mm:p2,EFA:f:silex-microsystems-jarfalla-200mm,through-silicon vias,reported_technology_or_product_class,silex-microsystems-jarfalla-200mm
+EFA:f:silex-microsystems-jarfalla-200mm:p3,EFA:f:silex-microsystems-jarfalla-200mm,wafer bonding,reported_technology_or_product_class,silex-microsystems-jarfalla-200mm
+EFA:f:silex-microsystems-jarfalla-200mm:p4,EFA:f:silex-microsystems-jarfalla-200mm,wafer-level packaging,reported_technology_or_product_class,silex-microsystems-jarfalla-200mm
+EFA:f:siltronic-burghausen-300mm:p1,EFA:f:siltronic-burghausen-300mm,silicon wafers,reported_technology_or_product_class,siltronic-burghausen-300mm
+EFA:f:siltronic-burghausen-300mm:p2,EFA:f:siltronic-burghausen-300mm,polished silicon wafers,reported_technology_or_product_class,siltronic-burghausen-300mm
+EFA:f:siltronic-burghausen-300mm:p3,EFA:f:siltronic-burghausen-300mm,epitaxial silicon wafers,reported_technology_or_product_class,siltronic-burghausen-300mm
+EFA:f:siltronic-burghausen-300mm:p4,EFA:f:siltronic-burghausen-300mm,monocrystal ingots,reported_technology_or_product_class,siltronic-burghausen-300mm
+EFA:f:siltronic-freiberg-300mm:p1,EFA:f:siltronic-freiberg-300mm,silicon wafers,reported_technology_or_product_class,siltronic-freiberg-300mm
+EFA:f:siltronic-freiberg-300mm:p2,EFA:f:siltronic-freiberg-300mm,polished silicon wafers,reported_technology_or_product_class,siltronic-freiberg-300mm
+EFA:f:siltronic-freiberg-300mm:p3,EFA:f:siltronic-freiberg-300mm,epitaxial silicon wafers,reported_technology_or_product_class,siltronic-freiberg-300mm
+EFA:f:siltronic-freiberg-300mm:p4,EFA:f:siltronic-freiberg-300mm,monocrystal ingots,reported_technology_or_product_class,siltronic-freiberg-300mm
+EFA:f:sintef-oslo-150mm:p1,EFA:f:sintef-oslo-150mm,MEMS,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:sintef-oslo-150mm:p2,EFA:f:sintef-oslo-150mm,sensors,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:sintef-oslo-150mm:p3,EFA:f:sintef-oslo-150mm,piezoMEMS,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:sintef-oslo-150mm:p4,EFA:f:sintef-oslo-150mm,radiation detectors,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:sintef-oslo-150mm:p5,EFA:f:sintef-oslo-150mm,photonics,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:sintef-oslo-150mm:p6,EFA:f:sintef-oslo-150mm,micro-optics,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:sintef-oslo-150mm:p7,EFA:f:sintef-oslo-150mm,bioMEMS,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:sintef-oslo-150mm:p8,EFA:f:sintef-oslo-150mm,silicon actuators,reported_technology_or_product_class,sintef-oslo-150mm
+EFA:f:smart-photonics-eindhoven-100mm-inp:p1,EFA:f:smart-photonics-eindhoven-100mm-inp,photonics,reported_technology_or_product_class,smart-photonics-eindhoven-100mm-inp
+EFA:f:smart-photonics-eindhoven-100mm-inp:p2,EFA:f:smart-photonics-eindhoven-100mm-inp,InP photonic integrated circuits,reported_technology_or_product_class,smart-photonics-eindhoven-100mm-inp
+EFA:f:smart-photonics-eindhoven-100mm-inp:p3,EFA:f:smart-photonics-eindhoven-100mm-inp,datacom/telecom,reported_technology_or_product_class,smart-photonics-eindhoven-100mm-inp
+EFA:f:smart-photonics-eindhoven-100mm-inp:p4,EFA:f:smart-photonics-eindhoven-100mm-inp,sensing (LiDAR),reported_technology_or_product_class,smart-photonics-eindhoven-100mm-inp
+EFA:f:soitec-bernin-200mm-soi:p1,EFA:f:soitec-bernin-200mm-soi,RF-SOI substrates,reported_technology_or_product_class,soitec-bernin-200mm-soi
+EFA:f:soitec-bernin-200mm-soi:p2,EFA:f:soitec-bernin-200mm-soi,Power-SOI substrates,reported_technology_or_product_class,soitec-bernin-200mm-soi
+EFA:f:soitec-bernin-200mm-soi:p3,EFA:f:soitec-bernin-200mm-soi,Photonics-SOI substrates,reported_technology_or_product_class,soitec-bernin-200mm-soi
+EFA:f:soitec-bernin-300mm-soi:p1,EFA:f:soitec-bernin-300mm-soi,RF-SOI substrates,reported_technology_or_product_class,soitec-bernin-300mm-soi
+EFA:f:soitec-bernin-300mm-soi:p2,EFA:f:soitec-bernin-300mm-soi,FD-SOI substrates,reported_technology_or_product_class,soitec-bernin-300mm-soi
+EFA:f:soitec-bernin-300mm-soi:p3,EFA:f:soitec-bernin-300mm-soi,Photonics-SOI substrates,reported_technology_or_product_class,soitec-bernin-300mm-soi
+EFA:f:soitec-bernin-300mm-soi:p4,EFA:f:soitec-bernin-300mm-soi,Imager-SOI substrates,reported_technology_or_product_class,soitec-bernin-300mm-soi
+EFA:f:soitec-bernin-150mm:p1,EFA:f:soitec-bernin-150mm,POI (piezoelectric-on-insulator) substrates,reported_technology_or_product_class,soitec-bernin-150mm
+EFA:f:soitec-bernin-200mm-sic:p1,EFA:f:soitec-bernin-200mm-sic,SiC,reported_technology_or_product_class,soitec-bernin-200mm-sic
+EFA:f:soitec-bernin-200mm-sic:p2,EFA:f:soitec-bernin-200mm-sic,SmartSiC engineered SiC substrates,reported_technology_or_product_class,soitec-bernin-200mm-sic
+EFA:f:soitec-bernin-200mm-sic:p3,EFA:f:soitec-bernin-200mm-sic,power,reported_technology_or_product_class,soitec-bernin-200mm-sic
+EFA:f:soitec-bernin-200mm-sic:p4,EFA:f:soitec-bernin-200mm-sic,EV power,reported_technology_or_product_class,soitec-bernin-200mm-sic
+EFA:f:soitec-bernin-200mm-sic:p5,EFA:f:soitec-bernin-200mm-sic,automotive,reported_technology_or_product_class,soitec-bernin-200mm-sic
+EFA:f:soitec-hasselt-gan:p1,EFA:f:soitec-hasselt-gan,RF-GaN epitaxial wafers,reported_technology_or_product_class,soitec-hasselt-gan
+EFA:f:soitec-hasselt-gan:p2,EFA:f:soitec-hasselt-gan,Power-GaN epitaxial wafers,reported_technology_or_product_class,soitec-hasselt-gan
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p1,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,logic,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p2,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,FD-SOI,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p3,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,FD-SOI CMOS,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p4,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,automotive,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p5,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,automotive MCU,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p6,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,microcontroller,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p7,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,industrial,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p8,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,IoT,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p9,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,RF,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p10,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,analog,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p11,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,mixed-signal,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p12,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,power,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-globa-crolles-300mm-soi:p13,EFA:f:stmicroelectronics-globa-crolles-300mm-soi,communications infrastructure,reported_technology_or_product_class,stmicroelectronics-globa-crolles-300mm-soi
+EFA:f:stmicroelectronics-agrate-brianza-300mm:p1,EFA:f:stmicroelectronics-agrate-brianza-300mm,power,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm
+EFA:f:stmicroelectronics-agrate-brianza-300mm:p2,EFA:f:stmicroelectronics-agrate-brianza-300mm,smart power (BCD),reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm
+EFA:f:stmicroelectronics-agrate-brianza-300mm:p3,EFA:f:stmicroelectronics-agrate-brianza-300mm,analog,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm
+EFA:f:stmicroelectronics-agrate-brianza-300mm:p4,EFA:f:stmicroelectronics-agrate-brianza-300mm,mixed-signal,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm
+EFA:f:stmicroelectronics-agrate-brianza-300mm:p5,EFA:f:stmicroelectronics-agrate-brianza-300mm,automotive,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm
+EFA:f:stmicroelectronics-agrate-brianza-300mm:p6,EFA:f:stmicroelectronics-agrate-brianza-300mm,industrial,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm
+EFA:f:stmicroelectronics-agrate-brianza-300mm-soi:p1,EFA:f:stmicroelectronics-agrate-brianza-300mm-soi,RF SOI,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm-soi
+EFA:f:stmicroelectronics-agrate-brianza-300mm-soi:p2,EFA:f:stmicroelectronics-agrate-brianza-300mm-soi,analog,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm-soi
+EFA:f:stmicroelectronics-agrate-brianza-300mm-soi:p3,EFA:f:stmicroelectronics-agrate-brianza-300mm-soi,RF,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm-soi
+EFA:f:stmicroelectronics-agrate-brianza-300mm-soi:p4,EFA:f:stmicroelectronics-agrate-brianza-300mm-soi,mixed-signal,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm-soi
+EFA:f:stmicroelectronics-agrate-brianza-300mm-soi:p5,EFA:f:stmicroelectronics-agrate-brianza-300mm-soi,specialty foundry,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-300mm-soi
+EFA:f:stmicroelectronics-agrate-brianza-200mm:p1,EFA:f:stmicroelectronics-agrate-brianza-200mm,MEMS,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-200mm
+EFA:f:stmicroelectronics-agrate-brianza-200mm:p2,EFA:f:stmicroelectronics-agrate-brianza-200mm,sensors,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-200mm
+EFA:f:stmicroelectronics-agrate-brianza-200mm:p3,EFA:f:stmicroelectronics-agrate-brianza-200mm,actuators,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-200mm
+EFA:f:stmicroelectronics-agrate-brianza-200mm:p4,EFA:f:stmicroelectronics-agrate-brianza-200mm,analog,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-200mm
+EFA:f:stmicroelectronics-agrate-brianza-200mm:p5,EFA:f:stmicroelectronics-agrate-brianza-200mm,mixed-signal,reported_technology_or_product_class,stmicroelectronics-agrate-brianza-200mm
+EFA:f:stmicroelectronics-catania-200mm-sic:p1,EFA:f:stmicroelectronics-catania-200mm-sic,power,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic
+EFA:f:stmicroelectronics-catania-200mm-sic:p2,EFA:f:stmicroelectronics-catania-200mm-sic,smart power,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic
+EFA:f:stmicroelectronics-catania-200mm-sic:p3,EFA:f:stmicroelectronics-catania-200mm-sic,SiC devices,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic
+EFA:f:stmicroelectronics-catania-200mm-sic:p4,EFA:f:stmicroelectronics-catania-200mm-sic,GaN-on-silicon,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic
+EFA:f:stmicroelectronics-catania-200mm-sic:p5,EFA:f:stmicroelectronics-catania-200mm-sic,wide-bandgap,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic
+EFA:f:stmicroelectronics-catania-200mm-sic:p6,EFA:f:stmicroelectronics-catania-200mm-sic,discrete,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic
+EFA:f:stmicroelectronics-catania-200mm-sic:p7,EFA:f:stmicroelectronics-catania-200mm-sic,automotive,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic
+EFA:f:stmicroelectronics-catania-200mm-sic-2:p1,EFA:f:stmicroelectronics-catania-200mm-sic-2,SiC,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-2
+EFA:f:stmicroelectronics-catania-200mm-sic-2:p2,EFA:f:stmicroelectronics-catania-200mm-sic-2,power,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-2
+EFA:f:stmicroelectronics-catania-200mm-sic-2:p3,EFA:f:stmicroelectronics-catania-200mm-sic-2,automotive,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-2
+EFA:f:stmicroelectronics-catania-200mm-sic-2:p4,EFA:f:stmicroelectronics-catania-200mm-sic-2,EV power modules,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-2
+EFA:f:stmicroelectronics-catania-200mm-sic-2:p5,EFA:f:stmicroelectronics-catania-200mm-sic-2,industrial power,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-2
+EFA:f:stmicroelectronics-catania-200mm-sic-3:p1,EFA:f:stmicroelectronics-catania-200mm-sic-3,SiC,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-3
+EFA:f:stmicroelectronics-catania-200mm-sic-3:p2,EFA:f:stmicroelectronics-catania-200mm-sic-3,SiC bulk substrates,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-3
+EFA:f:stmicroelectronics-catania-200mm-sic-3:p3,EFA:f:stmicroelectronics-catania-200mm-sic-3,SiC boules,reported_technology_or_product_class,stmicroelectronics-catania-200mm-sic-3
+EFA:f:stmicroelectronics-crolles-300mm-soi:p1,EFA:f:stmicroelectronics-crolles-300mm-soi,logic,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p2,EFA:f:stmicroelectronics-crolles-300mm-soi,FD-SOI CMOS,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p3,EFA:f:stmicroelectronics-crolles-300mm-soi,automotive MCU,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p4,EFA:f:stmicroelectronics-crolles-300mm-soi,microcontroller,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p5,EFA:f:stmicroelectronics-crolles-300mm-soi,analog,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p6,EFA:f:stmicroelectronics-crolles-300mm-soi,mixed-signal,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p7,EFA:f:stmicroelectronics-crolles-300mm-soi,RF/SOI,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p8,EFA:f:stmicroelectronics-crolles-300mm-soi,image sensors,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-300mm-soi:p9,EFA:f:stmicroelectronics-crolles-300mm-soi,silicon photonics,reported_technology_or_product_class,stmicroelectronics-crolles-300mm-soi
+EFA:f:stmicroelectronics-crolles-200mm:p1,EFA:f:stmicroelectronics-crolles-200mm,logic,reported_technology_or_product_class,stmicroelectronics-crolles-200mm
+EFA:f:stmicroelectronics-crolles-200mm:p2,EFA:f:stmicroelectronics-crolles-200mm,analog,reported_technology_or_product_class,stmicroelectronics-crolles-200mm
+EFA:f:stmicroelectronics-crolles-200mm:p3,EFA:f:stmicroelectronics-crolles-200mm,RF,reported_technology_or_product_class,stmicroelectronics-crolles-200mm
+EFA:f:stmicroelectronics-crolles-200mm:p4,EFA:f:stmicroelectronics-crolles-200mm,SiGe BiCMOS,reported_technology_or_product_class,stmicroelectronics-crolles-200mm
+EFA:f:stmicroelectronics-crolles-200mm:p5,EFA:f:stmicroelectronics-crolles-200mm,silicon photonics,reported_technology_or_product_class,stmicroelectronics-crolles-200mm
+EFA:f:stmicroelectronics-crolles-200mm:p6,EFA:f:stmicroelectronics-crolles-200mm,optical sensing,reported_technology_or_product_class,stmicroelectronics-crolles-200mm
+EFA:f:stmicroelectronics-crolles-200mm:p7,EFA:f:stmicroelectronics-crolles-200mm,image sensors,reported_technology_or_product_class,stmicroelectronics-crolles-200mm
+EFA:f:stmicroelectronics-norrkoping-200mm-sic:p1,EFA:f:stmicroelectronics-norrkoping-200mm-sic,SiC,reported_technology_or_product_class,stmicroelectronics-norrkoping-200mm-sic
+EFA:f:stmicroelectronics-norrkoping-200mm-sic:p2,EFA:f:stmicroelectronics-norrkoping-200mm-sic,SiC substrates,reported_technology_or_product_class,stmicroelectronics-norrkoping-200mm-sic
+EFA:f:stmicroelectronics-norrkoping-200mm-sic:p3,EFA:f:stmicroelectronics-norrkoping-200mm-sic,SiC epiwafers,reported_technology_or_product_class,stmicroelectronics-norrkoping-200mm-sic
+EFA:f:stmicroelectronics-norrkoping-200mm-sic:p4,EFA:f:stmicroelectronics-norrkoping-200mm-sic,power,reported_technology_or_product_class,stmicroelectronics-norrkoping-200mm-sic
+EFA:f:stmicroelectronics-rousset-200mm:p1,EFA:f:stmicroelectronics-rousset-200mm,microcontroller,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p2,EFA:f:stmicroelectronics-rousset-200mm,STM32 MCU,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p3,EFA:f:stmicroelectronics-rousset-200mm,secure ICs,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p4,EFA:f:stmicroelectronics-rousset-200mm,smartcard ICs,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p5,EFA:f:stmicroelectronics-rousset-200mm,EEPROM,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p6,EFA:f:stmicroelectronics-rousset-200mm,NVM,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p7,EFA:f:stmicroelectronics-rousset-200mm,analog,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p8,EFA:f:stmicroelectronics-rousset-200mm,mixed-signal,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-rousset-200mm:p9,EFA:f:stmicroelectronics-rousset-200mm,automotive,reported_technology_or_product_class,stmicroelectronics-rousset-200mm
+EFA:f:stmicroelectronics-tours-200mm-gan:p1,EFA:f:stmicroelectronics-tours-200mm-gan,power,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:stmicroelectronics-tours-200mm-gan:p2,EFA:f:stmicroelectronics-tours-200mm-gan,advanced diodes,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:stmicroelectronics-tours-200mm-gan:p3,EFA:f:stmicroelectronics-tours-200mm-gan,rectifiers,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:stmicroelectronics-tours-200mm-gan:p4,EFA:f:stmicroelectronics-tours-200mm-gan,integrated passive devices,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:stmicroelectronics-tours-200mm-gan:p5,EFA:f:stmicroelectronics-tours-200mm-gan,GaN,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:stmicroelectronics-tours-200mm-gan:p6,EFA:f:stmicroelectronics-tours-200mm-gan,RF,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:stmicroelectronics-tours-200mm-gan:p7,EFA:f:stmicroelectronics-tours-200mm-gan,analog,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:stmicroelectronics-tours-200mm-gan:p8,EFA:f:stmicroelectronics-tours-200mm-gan,protection devices,reported_technology_or_product_class,stmicroelectronics-tours-200mm-gan
+EFA:f:tdk-micronas-freiburg-im-brei-200mm:p1,EFA:f:tdk-micronas-freiburg-im-brei-200mm,Hall-effect sensors,reported_technology_or_product_class,tdk-micronas-freiburg-im-brei-200mm
+EFA:f:tdk-micronas-freiburg-im-brei-200mm:p2,EFA:f:tdk-micronas-freiburg-im-brei-200mm,magnetic sensors,reported_technology_or_product_class,tdk-micronas-freiburg-im-brei-200mm
+EFA:f:tdk-micronas-freiburg-im-brei-200mm:p3,EFA:f:tdk-micronas-freiburg-im-brei-200mm,mixed-signal ICs,reported_technology_or_product_class,tdk-micronas-freiburg-im-brei-200mm
+EFA:f:tdk-micronas-freiburg-im-brei-200mm:p4,EFA:f:tdk-micronas-freiburg-im-brei-200mm,automotive sensor ICs,reported_technology_or_product_class,tdk-micronas-freiburg-im-brei-200mm
+EFA:f:tdk-micronas-freiburg-im-brei-200mm:p5,EFA:f:tdk-micronas-freiburg-im-brei-200mm,embedded motor-control ICs,reported_technology_or_product_class,tdk-micronas-freiburg-im-brei-200mm
+EFA:f:texas-instruments-freising-200mm:p1,EFA:f:texas-instruments-freising-200mm,analog,reported_technology_or_product_class,texas-instruments-freising-200mm
+EFA:f:texas-instruments-freising-200mm:p2,EFA:f:texas-instruments-freising-200mm,power,reported_technology_or_product_class,texas-instruments-freising-200mm
+EFA:f:texas-instruments-freising-200mm:p3,EFA:f:texas-instruments-freising-200mm,signal chain,reported_technology_or_product_class,texas-instruments-freising-200mm
+EFA:f:texas-instruments-freising-200mm:p4,EFA:f:texas-instruments-freising-200mm,mixed-signal,reported_technology_or_product_class,texas-instruments-freising-200mm
+EFA:f:thema-foundries-oudenaarde:p1,EFA:f:thema-foundries-oudenaarde,photonics,reported_technology_or_product_class,thema-foundries-oudenaarde
+EFA:f:thema-foundries-oudenaarde:p2,EFA:f:thema-foundries-oudenaarde,photonic integrated circuits,reported_technology_or_product_class,thema-foundries-oudenaarde
+EFA:f:smart-photonics-eindhoven-150mm-inp:p1,EFA:f:smart-photonics-eindhoven-150mm-inp,photonics,reported_technology_or_product_class,smart-photonics-eindhoven-150mm-inp
+EFA:f:smart-photonics-eindhoven-150mm-inp:p2,EFA:f:smart-photonics-eindhoven-150mm-inp,InP photonic integrated circuits,reported_technology_or_product_class,smart-photonics-eindhoven-150mm-inp
+EFA:f:smart-photonics-eindhoven-150mm-inp:p3,EFA:f:smart-photonics-eindhoven-150mm-inp,advanced InP photonic chips,reported_technology_or_product_class,smart-photonics-eindhoven-150mm-inp
+EFA:f:topsil-globalwafers-frederikssund-200mm:p1,EFA:f:topsil-globalwafers-frederikssund-200mm,power,reported_technology_or_product_class,topsil-globalwafers-frederikssund-200mm
+EFA:f:topsil-globalwafers-frederikssund-200mm:p2,EFA:f:topsil-globalwafers-frederikssund-200mm,RF,reported_technology_or_product_class,topsil-globalwafers-frederikssund-200mm
+EFA:f:topsil-globalwafers-frederikssund-200mm:p3,EFA:f:topsil-globalwafers-frederikssund-200mm,detectors/sensors,reported_technology_or_product_class,topsil-globalwafers-frederikssund-200mm
+EFA:f:topsil-globalwafers-frederikssund-200mm:p4,EFA:f:topsil-globalwafers-frederikssund-200mm,high-resistivity silicon,reported_technology_or_product_class,topsil-globalwafers-frederikssund-200mm
+EFA:f:topsil-globalwafers-frederikssund-200mm:p5,EFA:f:topsil-globalwafers-frederikssund-200mm,silicon substrates,reported_technology_or_product_class,topsil-globalwafers-frederikssund-200mm
+EFA:f:topsil-globalwafers-frederikssund-200mm:p6,EFA:f:topsil-globalwafers-frederikssund-200mm,float-zone (FZ) silicon wafers,reported_technology_or_product_class,topsil-globalwafers-frederikssund-200mm
+EFA:f:topsil-globalwafers-frederikssund-200mm:p7,EFA:f:topsil-globalwafers-frederikssund-200mm,ultrapure high-resistivity silicon for power electronics,reported_technology_or_product_class,topsil-globalwafers-frederikssund-200mm
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p1,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,VCSELs,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p2,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,photodiodes,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p3,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,GaAs III-V opto,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p4,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,InP SWIR VCSEL,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p5,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,3D sensing,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p6,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,LiDAR,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p7,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,datacom,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p8,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,automotive sensing,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p9,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,photonics,reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:trumpf-photonic-componen-ulm-150mm-inp:p10,EFA:f:trumpf-photonic-componen-ulm-150mm-inp,photonic quantum computing (Q.ANT),reported_technology_or_product_class,trumpf-photonic-componen-ulm-150mm-inp
+EFA:f:united-monolithic-semico-ulm-100mm-sic:p1,EFA:f:united-monolithic-semico-ulm-100mm-sic,RF/MMIC,reported_technology_or_product_class,united-monolithic-semico-ulm-100mm-sic
+EFA:f:united-monolithic-semico-ulm-100mm-sic:p2,EFA:f:united-monolithic-semico-ulm-100mm-sic,GaAs,reported_technology_or_product_class,united-monolithic-semico-ulm-100mm-sic
+EFA:f:united-monolithic-semico-ulm-100mm-sic:p3,EFA:f:united-monolithic-semico-ulm-100mm-sic,GaN,reported_technology_or_product_class,united-monolithic-semico-ulm-100mm-sic
+EFA:f:united-monolithic-semico-ulm-100mm-sic:p4,EFA:f:united-monolithic-semico-ulm-100mm-sic,RF power amplifiers,reported_technology_or_product_class,united-monolithic-semico-ulm-100mm-sic
+EFA:f:united-monolithic-semico-ulm-100mm-sic:p5,EFA:f:united-monolithic-semico-ulm-100mm-sic,low-noise amplifiers,reported_technology_or_product_class,united-monolithic-semico-ulm-100mm-sic
+EFA:f:united-monolithic-semico-ulm-100mm-sic:p6,EFA:f:united-monolithic-semico-ulm-100mm-sic,mm-wave,reported_technology_or_product_class,united-monolithic-semico-ulm-100mm-sic
+EFA:f:vigo-photonics-ozarow-mazowieck-gaas:p1,EFA:f:vigo-photonics-ozarow-mazowieck-gaas,infrared detectors,reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck-gaas
+EFA:f:vigo-photonics-ozarow-mazowieck-gaas:p2,EFA:f:vigo-photonics-ozarow-mazowieck-gaas,MWIR/LWIR photodiodes,reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck-gaas
+EFA:f:vigo-photonics-ozarow-mazowieck-gaas:p3,EFA:f:vigo-photonics-ozarow-mazowieck-gaas,HgCdTe (MCT) epitaxial wafers,reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck-gaas
+EFA:f:vigo-photonics-ozarow-mazowieck-gaas:p4,EFA:f:vigo-photonics-ozarow-mazowieck-gaas,III-V epitaxial wafers (InAs/InAsSb/InGaAs),reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck-gaas
+EFA:f:vigo-photonics-ozarow-mazowieck-gaas:p5,EFA:f:vigo-photonics-ozarow-mazowieck-gaas,detection modules,reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck-gaas
+EFA:f:vigo-photonics-ozarow-mazowieck-gaas:p6,EFA:f:vigo-photonics-ozarow-mazowieck-gaas,semiconductor lasers,reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck-gaas
+EFA:f:vigo-photonics-ozarow-mazowieck-gaas:p7,EFA:f:vigo-photonics-ozarow-mazowieck-gaas,mid-IR photonics (emerging MIRPIC),reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck-gaas
+EFA:f:vigo-photonics-ozarow-mazowieck:p1,EFA:f:vigo-photonics-ozarow-mazowieck,mid-IR photonic integrated circuits (MIRPIC),reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck
+EFA:f:vigo-photonics-ozarow-mazowieck:p2,EFA:f:vigo-photonics-ozarow-mazowieck,epitaxial wafers for mid-IR photonics,reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck
+EFA:f:vigo-photonics-ozarow-mazowieck:p3,EFA:f:vigo-photonics-ozarow-mazowieck,infrared detectors,reported_technology_or_product_class,vigo-photonics-ozarow-mazowieck
+EFA:f:vishay-intertechnology-borgaro-torinese-150mm:p1,EFA:f:vishay-intertechnology-borgaro-torinese-150mm,power,reported_technology_or_product_class,vishay-intertechnology-borgaro-torinese-150mm
+EFA:f:vishay-intertechnology-borgaro-torinese-150mm:p2,EFA:f:vishay-intertechnology-borgaro-torinese-150mm,diodes,reported_technology_or_product_class,vishay-intertechnology-borgaro-torinese-150mm
+EFA:f:vishay-intertechnology-borgaro-torinese-150mm:p3,EFA:f:vishay-intertechnology-borgaro-torinese-150mm,rectifiers,reported_technology_or_product_class,vishay-intertechnology-borgaro-torinese-150mm
+EFA:f:vishay-intertechnology-borgaro-torinese-150mm:p4,EFA:f:vishay-intertechnology-borgaro-torinese-150mm,Schottky,reported_technology_or_product_class,vishay-intertechnology-borgaro-torinese-150mm
+EFA:f:vishay-intertechnology-borgaro-torinese-150mm:p5,EFA:f:vishay-intertechnology-borgaro-torinese-150mm,MOSFET,reported_technology_or_product_class,vishay-intertechnology-borgaro-torinese-150mm
+EFA:f:vishay-intertechnology-borgaro-torinese-150mm:p6,EFA:f:vishay-intertechnology-borgaro-torinese-150mm,IGBT modules,reported_technology_or_product_class,vishay-intertechnology-borgaro-torinese-150mm
+EFA:f:vishay-intertechnology-heilbronn-150mm:p1,EFA:f:vishay-intertechnology-heilbronn-150mm,diodes,reported_technology_or_product_class,vishay-intertechnology-heilbronn-150mm
+EFA:f:vishay-intertechnology-heilbronn-150mm:p2,EFA:f:vishay-intertechnology-heilbronn-150mm,rectifiers,reported_technology_or_product_class,vishay-intertechnology-heilbronn-150mm
+EFA:f:vishay-intertechnology-heilbronn-150mm:p3,EFA:f:vishay-intertechnology-heilbronn-150mm,automotive,reported_technology_or_product_class,vishay-intertechnology-heilbronn-150mm
+EFA:f:vishay-intertechnology-heilbronn-150mm:p4,EFA:f:vishay-intertechnology-heilbronn-150mm,analog,reported_technology_or_product_class,vishay-intertechnology-heilbronn-150mm
+EFA:f:vishay-intertechnology-itzehoe-200mm:p1,EFA:f:vishay-intertechnology-itzehoe-200mm,power,reported_technology_or_product_class,vishay-intertechnology-itzehoe-200mm
+EFA:f:vishay-intertechnology-itzehoe-200mm:p2,EFA:f:vishay-intertechnology-itzehoe-200mm,discrete,reported_technology_or_product_class,vishay-intertechnology-itzehoe-200mm
+EFA:f:vishay-intertechnology-itzehoe-200mm:p3,EFA:f:vishay-intertechnology-itzehoe-200mm,MOSFET,reported_technology_or_product_class,vishay-intertechnology-itzehoe-200mm
+EFA:f:vishay-intertechnology-itzehoe-200mm:p4,EFA:f:vishay-intertechnology-itzehoe-200mm,IGBT,reported_technology_or_product_class,vishay-intertechnology-itzehoe-200mm
+EFA:f:vishay-intertechnology-itzehoe-200mm:p5,EFA:f:vishay-intertechnology-itzehoe-200mm,automotive,reported_technology_or_product_class,vishay-intertechnology-itzehoe-200mm
+EFA:f:vishay-intertechnology-itzehoe-300mm:p1,EFA:f:vishay-intertechnology-itzehoe-300mm,power,reported_technology_or_product_class,vishay-intertechnology-itzehoe-300mm
+EFA:f:vishay-intertechnology-itzehoe-300mm:p2,EFA:f:vishay-intertechnology-itzehoe-300mm,discrete,reported_technology_or_product_class,vishay-intertechnology-itzehoe-300mm
+EFA:f:vishay-intertechnology-itzehoe-300mm:p3,EFA:f:vishay-intertechnology-itzehoe-300mm,MOSFET,reported_technology_or_product_class,vishay-intertechnology-itzehoe-300mm
+EFA:f:vishay-intertechnology-itzehoe-300mm:p4,EFA:f:vishay-intertechnology-itzehoe-300mm,automotive,reported_technology_or_product_class,vishay-intertechnology-itzehoe-300mm
+EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic:p1,EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic,power,reported_technology_or_product_class,vishay-intertechnology-newport-duffryn--200mm-sic
+EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic:p2,EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic,automotive,reported_technology_or_product_class,vishay-intertechnology-newport-duffryn--200mm-sic
+EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic:p3,EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic,discretes,reported_technology_or_product_class,vishay-intertechnology-newport-duffryn--200mm-sic
+EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic:p4,EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic,MOSFET,reported_technology_or_product_class,vishay-intertechnology-newport-duffryn--200mm-sic
+EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic:p5,EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic,diodes,reported_technology_or_product_class,vishay-intertechnology-newport-duffryn--200mm-sic
+EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic:p6,EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic,SiC,reported_technology_or_product_class,vishay-intertechnology-newport-duffryn--200mm-sic
+EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic:p7,EFA:f:vishay-intertechnology-newport-duffryn--200mm-sic,GaN,reported_technology_or_product_class,vishay-intertechnology-newport-duffryn--200mm-sic
+EFA:f:vtt-micronova-espoo-otaniemi-300mm:p1,EFA:f:vtt-micronova-espoo-otaniemi-300mm,MEMS,reported_technology_or_product_class,vtt-micronova-espoo-otaniemi-300mm
+EFA:f:vtt-micronova-espoo-otaniemi-300mm:p2,EFA:f:vtt-micronova-espoo-otaniemi-300mm,photonics,reported_technology_or_product_class,vtt-micronova-espoo-otaniemi-300mm
+EFA:f:vtt-micronova-espoo-otaniemi-300mm:p3,EFA:f:vtt-micronova-espoo-otaniemi-300mm,sensors,reported_technology_or_product_class,vtt-micronova-espoo-otaniemi-300mm
+EFA:f:vtt-micronova-espoo-otaniemi-300mm:p4,EFA:f:vtt-micronova-espoo-otaniemi-300mm,III-V optoelectronics,reported_technology_or_product_class,vtt-micronova-espoo-otaniemi-300mm
+EFA:f:vtt-micronova-espoo-otaniemi-300mm:p5,EFA:f:vtt-micronova-espoo-otaniemi-300mm,superconducting/quantum devices,reported_technology_or_product_class,vtt-micronova-espoo-otaniemi-300mm
+EFA:f:vtt-micronova-espoo-otaniemi-300mm:p6,EFA:f:vtt-micronova-espoo-otaniemi-300mm,microelectronics,reported_technology_or_product_class,vtt-micronova-espoo-otaniemi-300mm
+EFA:f:vtt-micronova-espoo-otaniemi-300mm:p7,EFA:f:vtt-micronova-espoo-otaniemi-300mm,advanced packaging,reported_technology_or_product_class,vtt-micronova-espoo-otaniemi-300mm
+EFA:f:vtt-kvanttinova-espoo-otaniemi:p1,EFA:f:vtt-kvanttinova-espoo-otaniemi,microelectronics,reported_technology_or_product_class,vtt-kvanttinova-espoo-otaniemi
+EFA:f:vtt-kvanttinova-espoo-otaniemi:p2,EFA:f:vtt-kvanttinova-espoo-otaniemi,photonics,reported_technology_or_product_class,vtt-kvanttinova-espoo-otaniemi
+EFA:f:vtt-kvanttinova-espoo-otaniemi:p3,EFA:f:vtt-kvanttinova-espoo-otaniemi,quantum devices,reported_technology_or_product_class,vtt-kvanttinova-espoo-otaniemi
+EFA:f:wolfspeed-ensdorf-200mm-sic:p1,EFA:f:wolfspeed-ensdorf-200mm-sic,power,reported_technology_or_product_class,wolfspeed-ensdorf-200mm-sic
+EFA:f:wolfspeed-ensdorf-200mm-sic:p2,EFA:f:wolfspeed-ensdorf-200mm-sic,SiC,reported_technology_or_product_class,wolfspeed-ensdorf-200mm-sic
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p1,EFA:f:x-fab-corbeil-essonnes-200mm-soi,analog,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p2,EFA:f:x-fab-corbeil-essonnes-200mm-soi,mixed-signal CMOS,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p3,EFA:f:x-fab-corbeil-essonnes-200mm-soi,high-voltage CMOS,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p4,EFA:f:x-fab-corbeil-essonnes-200mm-soi,automotive,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p5,EFA:f:x-fab-corbeil-essonnes-200mm-soi,industrial,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p6,EFA:f:x-fab-corbeil-essonnes-200mm-soi,SOI,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p7,EFA:f:x-fab-corbeil-essonnes-200mm-soi,RF/RF-SOI,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p8,EFA:f:x-fab-corbeil-essonnes-200mm-soi,BCD-on-SOI,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p9,EFA:f:x-fab-corbeil-essonnes-200mm-soi,smart sensors,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-corbeil-essonnes-200mm-soi:p10,EFA:f:x-fab-corbeil-essonnes-200mm-soi,photonics,reported_technology_or_product_class,x-fab-corbeil-essonnes-200mm-soi
+EFA:f:x-fab-dresden-200mm-gan:p1,EFA:f:x-fab-dresden-200mm-gan,analog,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-dresden-200mm-gan:p2,EFA:f:x-fab-dresden-200mm-gan,mixed-signal CMOS,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-dresden-200mm-gan:p3,EFA:f:x-fab-dresden-200mm-gan,power,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-dresden-200mm-gan:p4,EFA:f:x-fab-dresden-200mm-gan,high-voltage CMOS,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-dresden-200mm-gan:p5,EFA:f:x-fab-dresden-200mm-gan,automotive,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-dresden-200mm-gan:p6,EFA:f:x-fab-dresden-200mm-gan,specialty CMOS,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-dresden-200mm-gan:p7,EFA:f:x-fab-dresden-200mm-gan,GaN,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-dresden-200mm-gan:p8,EFA:f:x-fab-dresden-200mm-gan,MEMS,reported_technology_or_product_class,x-fab-dresden-200mm-gan
+EFA:f:x-fab-erfurt-200mm-soi:p1,EFA:f:x-fab-erfurt-200mm-soi,analog,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p2,EFA:f:x-fab-erfurt-200mm-soi,mixed-signal CMOS,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p3,EFA:f:x-fab-erfurt-200mm-soi,power,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p4,EFA:f:x-fab-erfurt-200mm-soi,high-voltage,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p5,EFA:f:x-fab-erfurt-200mm-soi,automotive,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p6,EFA:f:x-fab-erfurt-200mm-soi,BiCMOS,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p7,EFA:f:x-fab-erfurt-200mm-soi,SOI,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p8,EFA:f:x-fab-erfurt-200mm-soi,MEMS,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt-200mm-soi:p9,EFA:f:x-fab-erfurt-200mm-soi,sensors,reported_technology_or_product_class,x-fab-erfurt-200mm-soi
+EFA:f:x-fab-erfurt:p1,EFA:f:x-fab-erfurt,MEMS,reported_technology_or_product_class,x-fab-erfurt
+EFA:f:x-fab-erfurt:p2,EFA:f:x-fab-erfurt,microsystems,reported_technology_or_product_class,x-fab-erfurt
+EFA:f:x-fab-erfurt:p3,EFA:f:x-fab-erfurt,photonics,reported_technology_or_product_class,x-fab-erfurt
+EFA:f:x-fab-erfurt:p4,EFA:f:x-fab-erfurt,advanced packaging and integration,reported_technology_or_product_class,x-fab-erfurt
+EFA:f:x-fab-itzehoe-200mm:p1,EFA:f:x-fab-itzehoe-200mm,MEMS,reported_technology_or_product_class,x-fab-itzehoe-200mm
+EFA:f:x-fab-itzehoe-200mm:p2,EFA:f:x-fab-itzehoe-200mm,sensors,reported_technology_or_product_class,x-fab-itzehoe-200mm
+EFA:f:x-fab-itzehoe-200mm:p3,EFA:f:x-fab-itzehoe-200mm,actuators,reported_technology_or_product_class,x-fab-itzehoe-200mm
+EFA:f:x-fab-itzehoe-200mm:p4,EFA:f:x-fab-itzehoe-200mm,microsystems,reported_technology_or_product_class,x-fab-itzehoe-200mm
+EFA:f:x-fab-itzehoe-200mm:p5,EFA:f:x-fab-itzehoe-200mm,glass-wafer processing,reported_technology_or_product_class,x-fab-itzehoe-200mm

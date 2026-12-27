@@ -1,0 +1,1122 @@
+observation_id,operation_id,site_id,observed_at,observation_type,status,industry_code,name_at_observation,source_id,evidence
+NIKE:ID003271:o,NIKE:ID003271,NIKE:ID003271:l,2026-10,published_supplier_disclosure,supplier_listed,100,BAIKSAN (INDONESIA),ID003271,NIKE:manufacturing_map/1
+NIKE:US000169:o,NIKE:US000169,NIKE:US000169:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Fjord, Ltd.",US000169,NIKE:manufacturing_map/2
+NIKE:VN001041:o,NIKE:VN001041,NIKE:VN001041:l,2026-10,published_supplier_disclosure,supplier_listed,100,"KURIM VIETNAM CO., LTD",VN001041,NIKE:manufacturing_map/3
+NIKE:CN002111:o,NIKE:CN002111,NIKE:CN002111:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Tiong Liong-Fuqing Hong Liong Textile Tech Co.,Ltd. (Dyeing)",CN002111,NIKE:manufacturing_map/4
+NIKE:KH000257:o,NIKE:KH000257,NIKE:KH000257:l,2026-10,published_supplier_disclosure,supplier_listed,107,"KKN Apparel Co.,ltd",KH000257,NIKE:manufacturing_map/5
+NIKE:KH000699:o,NIKE:KH000699,NIKE:KH000699:l,2026-10,published_supplier_disclosure,supplier_listed,107,Top Summit Garment Inc,KH000699,NIKE:manufacturing_map/6
+NIKE:BR000701:o,NIKE:BR000701,NIKE:BR000701:l,2026-10,published_supplier_disclosure,supplier_listed,107,COOPERSHOES-COOPERATIVA DE TRABALHO E INDUSTRIA DE CALCADOS JOANETENSE LTDA (Morada Nova).,BR000701,NIKE:manufacturing_map/7
+NIKE:VN001337:o,NIKE:VN001337,NIKE:VN001337:l,2026-10,published_supplier_disclosure,supplier_listed,100,"HESHENG CO., LTD.",VN001337,NIKE:manufacturing_map/8
+NIKE:VN000221:o,NIKE:VN000221,NIKE:VN000221:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Hi-Tech Viet Nam Apparel Co.,Ltd.",VN000221,NIKE:manufacturing_map/9
+NIKE:KH003245:o,NIKE:KH003245,NIKE:KH003245:l,2026-10,published_supplier_disclosure,supplier_listed,107,"SHCA GARMENT (CAMBODIA) CO., LTD",KH003245,NIKE:manufacturing_map/10
+NIKE:CN000300:o,NIKE:CN000300,NIKE:CN000300:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Longchuan Somona Footwear Co.,Ltd Wuhua Branch",CN000300,NIKE:manufacturing_map/11
+NIKE:TW000912:o,NIKE:TW000912,NIKE:TW000912:l,2026-10,published_supplier_disclosure,supplier_listed,100,FORMOSA TING SHO ENT CO LTD (TAIWAN),TW000912,NIKE:manufacturing_map/12
+NIKE:VN003240:o,NIKE:VN003240,NIKE:VN003240:l,2026-10,published_supplier_disclosure,supplier_listed,107,B'LAO SPORT COMPANY LIMITED,VN003240,NIKE:manufacturing_map/13
+NIKE:TH001504:o,NIKE:TH001504,NIKE:TH001504:l,2026-10,published_supplier_disclosure,supplier_listed,100,SADESA THAILAND Sena,TH001504,NIKE:manufacturing_map/14
+NIKE:MD000597:o,NIKE:MD000597,NIKE:MD000597:l,2026-10,published_supplier_disclosure,supplier_listed,107,YSA MOL,MD000597,NIKE:manufacturing_map/15
+NIKE:CN000579:o,NIKE:CN000579,NIKE:CN000579:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Long Fa Shoes Industrial Huizhou Co., Ltd.",CN000579,NIKE:manufacturing_map/16
+NIKE:US000047:o,NIKE:US000047,NIKE:US000047:l,2026-10,published_supplier_disclosure,supplier_listed,107,C.C. Creations,US000047,NIKE:manufacturing_map/17
+NIKE:VN002630:o,NIKE:VN002630,NIKE:VN002630:l,2026-10,published_supplier_disclosure,supplier_listed,107,TNG INVESTMENT AND TRADING JSC - DONG HY GARMENT,VN002630,NIKE:manufacturing_map/18
+NIKE:CN003467:o,NIKE:CN003467,NIKE:CN003467:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Meizhou Wanfeng Luggage Co., Ltd.",CN003467,NIKE:manufacturing_map/19
+NIKE:ID002713:o,NIKE:ID002713,NIKE:ID002713:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT.BERKAH KARYA JAYA SENTOSA,ID002713,NIKE:manufacturing_map/20
+NIKE:KR000610:o,NIKE:KR000610,NIKE:KR000610:l,2026-10,published_supplier_disclosure,supplier_listed,100,DONGJIN TEXTILE DYEING HOUSE,KR000610,NIKE:manufacturing_map/21
+NIKE:TH000339:o,NIKE:TH000339,NIKE:TH000339:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Nan Yang Garment Co., Ltd.",TH000339,NIKE:manufacturing_map/22
+NIKE:VN003235:o,NIKE:VN003235,NIKE:VN003235:l,2026-10,published_supplier_disclosure,supplier_listed,107,ELITE APPARATECH LLC,VN003235,NIKE:manufacturing_map/23
+NIKE:ID000110:o,NIKE:ID000110,NIKE:ID000110:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT. Formosa Bag Indonesia,ID000110,NIKE:manufacturing_map/24
+NIKE:VN000682:o,NIKE:VN000682,NIKE:VN000682:l,2026-10,published_supplier_disclosure,supplier_listed,107,"SNP CO.,LTD.",VN000682,NIKE:manufacturing_map/25
+NIKE:US000258:o,NIKE:US000258,NIKE:US000258:l,2026-10,published_supplier_disclosure,supplier_listed,107,"K-L MFG. CO., INC.",US000258,NIKE:manufacturing_map/26
+NIKE:CN000494:o,NIKE:CN000494,NIKE:CN000494:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Dongguan Stella Footwear Product Creation Co., LTD.",CN000494,NIKE:manufacturing_map/27
+NIKE:VN000625:o,NIKE:VN000625,NIKE:VN000625:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAXPORT LIMITED VIET NAM _ NAM DINH BRANCH MAXPORT 06,VN000625,NIKE:manufacturing_map/28
+NIKE:CN000193:o,NIKE:CN000193,NIKE:CN000193:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Haiyan Golden Gate Socks Industry Co., Ltd",CN000193,NIKE:manufacturing_map/29
+NIKE:US000043:o,NIKE:US000043,NIKE:US000043:l,2026-10,published_supplier_disclosure,supplier_listed,107,Blue Star Graphics,US000043,NIKE:manufacturing_map/30
+NIKE:VN003275:o,NIKE:VN003275,NIKE:VN003275:l,2026-10,published_supplier_disclosure,supplier_listed,107,Germton Development Company Limited,VN003275,NIKE:manufacturing_map/31
+NIKE:IN003232:o,NIKE:IN003232,NIKE:IN003232:l,2026-10,published_supplier_disclosure,supplier_listed,107,"SHAHI EXPORTS PVT LTD, UNIT 37",IN003232,NIKE:manufacturing_map/32
+NIKE:ID000422:o,NIKE:ID000422,NIKE:ID000422:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. POU YUEN INDONESIA,ID000422,NIKE:manufacturing_map/33
+NIKE:ID002799:o,NIKE:ID002799,NIKE:ID002799:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. Glorystar Wisesa,ID002799,NIKE:manufacturing_map/34
+NIKE:IN002914:o,NIKE:IN002914,NIKE:IN002914:l,2026-10,published_supplier_disclosure,supplier_listed,100,Bharath (INDIA),IN002914,NIKE:manufacturing_map/35
+NIKE:KH003563:o,NIKE:KH003563,NIKE:KH003563:l,2026-10,published_supplier_disclosure,supplier_listed,100,"DI SETA (CAMBODIA) INDUSTRIAL CO., LTD.",KH003563,NIKE:manufacturing_map/36
+NIKE:CN000495:o,NIKE:CN000495,NIKE:CN000495:l,2026-10,published_supplier_disclosure,supplier_listed,107,Long Chuan Simona Footwear Co. Ltd,CN000495,NIKE:manufacturing_map/37
+NIKE:TH000216:o,NIKE:TH000216,NIKE:TH000216:l,2026-10,published_supplier_disclosure,supplier_listed,107,Cassia Garment Company Limited,TH000216,NIKE:manufacturing_map/38
+NIKE:ES000232:o,NIKE:ES000232,NIKE:ES000232:l,2026-10,published_supplier_disclosure,supplier_listed,107,Iruna Comunicacion Textil - SERISUR,ES000232,NIKE:manufacturing_map/39
+NIKE:TH000710:o,NIKE:TH000710,NIKE:TH000710:l,2026-10,published_supplier_disclosure,supplier_listed,100,Minone Enterprises Co Ltd,TH000710,NIKE:manufacturing_map/40
+NIKE:LK002303:o,NIKE:LK002303,NIKE:LK002303:l,2026-10,published_supplier_disclosure,supplier_listed,100,MAS FABRICS (PRIVATE) LIMITED – INTIMO DIVISION,LK002303,NIKE:manufacturing_map/41
+NIKE:VN000658:o,NIKE:VN000658,NIKE:VN000658:l,2026-10,published_supplier_disclosure,supplier_listed,107,TUNTEX SOC TRANG VIETNAM CO.LTD,VN000658,NIKE:manufacturing_map/42
+NIKE:JP001195:o,NIKE:JP001195,NIKE:JP001195:l,2026-10,published_supplier_disclosure,supplier_listed,100,TEIJIN CORDLEY LTD (TAIWAN OKAHATA CO LTD) (JAPAN),JP001195,NIKE:manufacturing_map/43
+NIKE:ID000522:o,NIKE:ID000522,NIKE:ID000522:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. TKG TAEKWANG INDONESIA,ID000522,NIKE:manufacturing_map/44
+NIKE:TH000143:o,NIKE:TH000143,NIKE:TH000143:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Universal Sporting Goods (Thai) Co., Ltd.",TH000143,NIKE:manufacturing_map/45
+NIKE:VN002334:o,NIKE:VN002334,NIKE:VN002334:l,2026-10,published_supplier_disclosure,supplier_listed,107,"VIETNAM CHINGLUH SHOES CO.,LTD - VINH LONG BRANCH II",VN002334,NIKE:manufacturing_map/46
+NIKE:PK000480:o,NIKE:PK000480,NIKE:PK000480:l,2026-10,published_supplier_disclosure,supplier_listed,107,M S STYLE TEXTILE (PVT.) LIMITED (SUNDER) - unit VI,PK000480,NIKE:manufacturing_map/47
+NIKE:US000010:o,NIKE:US000010,NIKE:US000010:l,2026-10,published_supplier_disclosure,supplier_listed,107,ARTFX INC.,US000010,NIKE:manufacturing_map/48
+NIKE:VN000451:o,NIKE:VN000451,NIKE:VN000451:l,2026-10,published_supplier_disclosure,supplier_listed,107,VIET THINH GARMENT JOINT STOCK COMPANY,VN000451,NIKE:manufacturing_map/49
+NIKE:KH003287:o,NIKE:KH003287,NIKE:KH003287:l,2026-10,published_supplier_disclosure,supplier_listed,100,"MING YANG INDUSTRY (CAMBODIA) CO., LTD",KH003287,NIKE:manufacturing_map/50
+NIKE:ID000234:o,NIKE:ID000234,NIKE:ID000234:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. Feng Tay Indonesia Enterprises,ID000234,NIKE:manufacturing_map/51
+NIKE:CN002812:o,NIKE:CN002812,NIKE:CN002812:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Nantong Golden Yuelai Gym Equipment Co., Ltd",CN002812,NIKE:manufacturing_map/52
+NIKE:VN002659:o,NIKE:VN002659,NIKE:VN002659:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Haivina Co., Ltd.",VN002659,NIKE:manufacturing_map/53
+NIKE:GT002611:o,NIKE:GT002611,NIKE:GT002611:l,2026-10,published_supplier_disclosure,supplier_listed,107,Hoosier Manufacturing - HM4,GT002611,NIKE:manufacturing_map/54
+NIKE:VN002614:o,NIKE:VN002614,NIKE:VN002614:l,2026-10,published_supplier_disclosure,supplier_listed,107,"FASHION GARMENTS 2 CO., LTD. - TAN PHU BRANCH",VN002614,NIKE:manufacturing_map/55
+NIKE:NI000473:o,NIKE:NI000473,NIKE:NI000473:l,2026-10,published_supplier_disclosure,supplier_listed,107,ANNIC II S.A.,NI000473,NIKE:manufacturing_map/56
+NIKE:VN000166:o,NIKE:VN000166,NIKE:VN000166:l,2026-10,published_supplier_disclosure,supplier_listed,107,"FASHION GARMENTS 2 CO., LTD",VN000166,NIKE:manufacturing_map/57
+NIKE:ID000492:o,NIKE:ID000492,NIKE:ID000492:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. Grand Best Indonesia,ID000492,NIKE:manufacturing_map/58
+NIKE:CN002791:o,NIKE:CN002791,NIKE:CN002791:l,2026-10,published_supplier_disclosure,supplier_listed,100,"ENPING E-MART ENTERPRISE CO., LTD.,",CN002791,NIKE:manufacturing_map/59
+NIKE:CN000811:o,NIKE:CN000811,NIKE:CN000811:l,2026-10,published_supplier_disclosure,supplier_listed,100,Chang Tai Song Lin Woven Belt Co. LTD,CN000811,NIKE:manufacturing_map/60
+NIKE:TW001149:o,NIKE:TW001149,NIKE:TW001149:l,2026-10,published_supplier_disclosure,supplier_listed,100,SHAN BEEN JEOU INDUSTRIAL CO LTD (TAIWAN),TW001149,NIKE:manufacturing_map/61
+NIKE:VN001251:o,NIKE:VN001251,NIKE:VN001251:l,2026-10,published_supplier_disclosure,supplier_listed,100,"YKK VIETNAM CO., LTD",VN001251,NIKE:manufacturing_map/62
+NIKE:CN002474:o,NIKE:CN002474,NIKE:CN002474:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Qingdao Qien Sporting Goods Co.,Ltd",CN002474,NIKE:manufacturing_map/63
+NIKE:TW002497:o,NIKE:TW002497,NIKE:TW002497:l,2026-10,published_supplier_disclosure,supplier_listed,100,"YieChong Industrial Co., Ltd.",TW002497,NIKE:manufacturing_map/64
+NIKE:ID001299:o,NIKE:ID001299,NIKE:ID001299:l,2026-10,published_supplier_disclosure,supplier_listed,100,GOLD LONG JOHN (INDONESIA),ID001299,NIKE:manufacturing_map/65
+NIKE:MX002657:o,NIKE:MX002657,NIKE:MX002657:l,2026-10,published_supplier_disclosure,supplier_listed,100,Skytex Mexico S.A de C.V.,MX002657,NIKE:manufacturing_map/66
+NIKE:ID002322:o,NIKE:ID002322,NIKE:ID002322:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. Gelindo Garmentama,ID002322,NIKE:manufacturing_map/67
+NIKE:BR000419:o,NIKE:BR000419,NIKE:BR000419:l,2026-10,published_supplier_disclosure,supplier_listed,100,RS/Tupa Ind. De Plastico Ltda,BR000419,NIKE:manufacturing_map/68
+NIKE:CN000683:o,NIKE:CN000683,NIKE:CN000683:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Chuzhou Korrun Future Luggage Products Co., Ltd",CN000683,NIKE:manufacturing_map/69
+NIKE:VN000651:o,NIKE:VN000651,NIKE:VN000651:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Pro Kingtex Vietnam Co., Ltd",VN000651,NIKE:manufacturing_map/70
+NIKE:TH000340:o,NIKE:TH000340,NIKE:TH000340:l,2026-10,published_supplier_disclosure,supplier_listed,107,Nan Yang Garment,TH000340,NIKE:manufacturing_map/71
+NIKE:ID002304:o,NIKE:ID002304,NIKE:ID002304:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Batang Apparel Indonesia,ID002304,NIKE:manufacturing_map/72
+NIKE:CN000784:o,NIKE:CN000784,NIKE:CN000784:l,2026-10,published_supplier_disclosure,supplier_listed,100,BAIKSAN (CHINA),CN000784,NIKE:manufacturing_map/73
+NIKE:AR000412:o,NIKE:AR000412,NIKE:AR000412:l,2026-10,published_supplier_disclosure,supplier_listed,107,R. A. INTERTRADING S. A.,AR000412,NIKE:manufacturing_map/74
+NIKE:IN001335:o,NIKE:IN001335,NIKE:IN001335:l,2026-10,published_supplier_disclosure,supplier_listed,107,Fairway Enterprises Company Limited (India Branch) - Unit 2,IN001335,NIKE:manufacturing_map/75
+NIKE:VN000567:o,NIKE:VN000567,NIKE:VN000567:l,2026-10,published_supplier_disclosure,supplier_listed,107,TKG TAEKWANG VINA JOINT STOCK COMPANY BRANCH 2,VN000567,NIKE:manufacturing_map/76
+NIKE:CN000117:o,NIKE:CN000117,NIKE:CN000117:l,2026-10,published_supplier_disclosure,supplier_listed,100,PMI Joinease plastic & metal products,CN000117,NIKE:manufacturing_map/77
+NIKE:VN001005:o,NIKE:VN001005,NIKE:VN001005:l,2026-10,published_supplier_disclosure,supplier_listed,100,TKG ECO MATERIAL SYNTHETIC (VIETNAM),VN001005,NIKE:manufacturing_map/78
+NIKE:VN003594:o,NIKE:VN003594,NIKE:VN003594:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Domex (Quang Nam) Co., Ltd.",VN003594,NIKE:manufacturing_map/79
+NIKE:VN002920:o,NIKE:VN002920,NIKE:VN002920:l,2026-10,published_supplier_disclosure,supplier_listed,100,"LI CHENG ENTERPRISE VIET NAM CO., LTD",VN002920,NIKE:manufacturing_map/80
+NIKE:CN000348:o,NIKE:CN000348,NIKE:CN000348:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ningbo Shenzhou Knitting Co. Ltd,CN000348,NIKE:manufacturing_map/81
+NIKE:HN000194:o,NIKE:HN000194,NIKE:HN000194:l,2026-10,published_supplier_disclosure,supplier_listed,107,Southern Apparel Contractors S.A. The Arena,HN000194,NIKE:manufacturing_map/82
+NIKE:CN000123:o,NIKE:CN000123,NIKE:CN000123:l,2026-10,published_supplier_disclosure,supplier_listed,100,"JIAXING KANAAN BAG R&D CO.,LTD",CN000123,NIKE:manufacturing_map/83
+NIKE:KR000926:o,NIKE:KR000926,NIKE:KR000926:l,2026-10,published_supplier_disclosure,supplier_listed,100,GB LIGHT CO LTD,KR000926,NIKE:manufacturing_map/84
+NIKE:KH002507:o,NIKE:KH002507,NIKE:KH002507:l,2026-10,published_supplier_disclosure,supplier_listed,107,"AROMA SUCCESS GARMENT CO., LTD",KH002507,NIKE:manufacturing_map/85
+NIKE:TH000330:o,NIKE:TH000330,NIKE:TH000330:l,2026-10,published_supplier_disclosure,supplier_listed,107,"NB Apparel Co., Ltd",TH000330,NIKE:manufacturing_map/86
+NIKE:US000272:o,NIKE:US000272,NIKE:US000272:l,2026-10,published_supplier_disclosure,supplier_listed,107,RJ Liebe Athletic Lettering Co.,US000272,NIKE:manufacturing_map/87
+NIKE:VN003293:o,NIKE:VN003293,NIKE:VN003293:l,2026-10,published_supplier_disclosure,supplier_listed,100,"ESANG VINA CO., LTD",VN003293,NIKE:manufacturing_map/88
+NIKE:US003010:o,NIKE:US003010,NIKE:US003010:l,2026-10,published_supplier_disclosure,supplier_listed,107,Redwall,US003010,NIKE:manufacturing_map/89
+NIKE:IN002421:o,NIKE:IN002421,NIKE:IN002421:l,2026-10,published_supplier_disclosure,supplier_listed,100,Ortholite India Pvt Ltd.,IN002421,NIKE:manufacturing_map/90
+NIKE:MX003484:o,NIKE:MX003484,NIKE:MX003484:l,2026-10,published_supplier_disclosure,supplier_listed,107,Athletic Sewing S de RL de CV,MX003484,NIKE:manufacturing_map/91
+NIKE:CN000629:o,NIKE:CN000629,NIKE:CN000629:l,2026-10,published_supplier_disclosure,supplier_listed,100,"JiangSu HongBao Sporting Goods Co., Ltd.",CN000629,NIKE:manufacturing_map/92
+NIKE:VN001136:o,NIKE:VN001136,NIKE:VN001136:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAMBU FINE CHEMICAL CO LTD (VIETNAM),VN001136,NIKE:manufacturing_map/93
+NIKE:CN000024:o,NIKE:CN000024,NIKE:CN000024:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Jiangsu Asian Sourcing Headwear MFG. CO., Ltd",CN000024,NIKE:manufacturing_map/94
+NIKE:VN000704:o,NIKE:VN000704,NIKE:VN000704:l,2026-10,published_supplier_disclosure,supplier_listed,107,Regent Garment Factory Limited - Business location- Regent 2,VN000704,NIKE:manufacturing_map/95
+NIKE:LK000291:o,NIKE:LK000291,NIKE:LK000291:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAS KREEDA Vaanavil,LK000291,NIKE:manufacturing_map/96
+NIKE:IN002333:o,NIKE:IN002333,NIKE:IN002333:l,2026-10,published_supplier_disclosure,supplier_listed,107,AHP APPARELS PVT.LTD. UNIT 61,IN002333,NIKE:manufacturing_map/97
+NIKE:ID001304:o,NIKE:ID001304,NIKE:ID001304:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Lucky Textile Semarang Demak,ID001304,NIKE:manufacturing_map/98
+NIKE:CN000672:o,NIKE:CN000672,NIKE:CN000672:l,2026-10,published_supplier_disclosure,supplier_listed,107,HUBEI TOP EAGLE GARMENT LTD.,CN000672,NIKE:manufacturing_map/99
+NIKE:PK000479:o,NIKE:PK000479,NIKE:PK000479:l,2026-10,published_supplier_disclosure,supplier_listed,107,Style Textile (Pvt) Limited (QIE),PK000479,NIKE:manufacturing_map/100
+NIKE:ID001163:o,NIKE:ID001163,NIKE:ID001163:l,2026-10,published_supplier_disclosure,supplier_listed,100,SHINTA WOOSUNG PT (INDONESIA),ID001163,NIKE:manufacturing_map/101
+NIKE:FR002658:o,NIKE:FR002658,NIKE:FR002658:l,2026-10,published_supplier_disclosure,supplier_listed,107,LELABPLUS,FR002658,NIKE:manufacturing_map/102
+NIKE:CN002384:o,NIKE:CN002384,NIKE:CN002384:l,2026-10,published_supplier_disclosure,supplier_listed,107,Dongguan Crystal Knitting & Garment Co Ltd,CN002384,NIKE:manufacturing_map/103
+NIKE:VN003483:o,NIKE:VN003483,NIKE:VN003483:l,2026-10,published_supplier_disclosure,supplier_listed,100,VIET DAT VIETNAM SMART MANUFACTURING COMPANY LIMITED,VN003483,NIKE:manufacturing_map/104
+NIKE:CA000464:o,NIKE:CA000464,NIKE:CA000464:l,2026-10,published_supplier_disclosure,supplier_listed,107,SP Apparel Inc.,CA000464,NIKE:manufacturing_map/105
+NIKE:KR000601:o,NIKE:KR000601,NIKE:KR000601:l,2026-10,published_supplier_disclosure,supplier_listed,100,You Young,KR000601,NIKE:manufacturing_map/106
+NIKE:VN001014:o,NIKE:VN001014,NIKE:VN001014:l,2026-10,published_supplier_disclosure,supplier_listed,100,"JOOWON VINA CO., LTD.",VN001014,NIKE:manufacturing_map/107
+NIKE:VN000008:o,NIKE:VN000008,NIKE:VN000008:l,2026-10,published_supplier_disclosure,supplier_listed,107,ADORA FOOTWEAR LIMITED,VN000008,NIKE:manufacturing_map/108
+NIKE:CN001338:o,NIKE:CN001338,NIKE:CN001338:l,2026-10,published_supplier_disclosure,supplier_listed,100,League Optical(Zhongshan) Workshop Limited,CN001338,NIKE:manufacturing_map/109
+NIKE:CN003475:o,NIKE:CN003475,NIKE:CN003475:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Nanjing Guotai Shengyang Garment Co.,Ltd.",CN003475,NIKE:manufacturing_map/110
+NIKE:US000366:o,NIKE:US000366,NIKE:US000366:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Oregon Screen Impressions, Inc.",US000366,NIKE:manufacturing_map/111
+NIKE:CN000465:o,NIKE:CN000465,NIKE:CN000465:l,2026-10,published_supplier_disclosure,supplier_listed,107,"SHENZHEN PENGYIFA INDUSTRIAL CO, LTD",CN000465,NIKE:manufacturing_map/112
+NIKE:CN000602:o,NIKE:CN000602,NIKE:CN000602:l,2026-10,published_supplier_disclosure,supplier_listed,107,"ZheJiang Clis Fashion Co., Ltd.",CN000602,NIKE:manufacturing_map/113
+NIKE:VN000504:o,NIKE:VN000504,NIKE:VN000504:l,2026-10,published_supplier_disclosure,supplier_listed,107,TNG Investment and Trading JSC - Dai Tu Garment Branch,VN000504,NIKE:manufacturing_map/114
+NIKE:CN000199:o,NIKE:CN000199,NIKE:CN000199:l,2026-10,published_supplier_disclosure,supplier_listed,100,HUAFENG HAPTIC,CN000199,NIKE:manufacturing_map/115
+NIKE:IN002067:o,NIKE:IN002067,NIKE:IN002067:l,2026-10,published_supplier_disclosure,supplier_listed,100,SPRINGFEEL POLYURETHANE FOAMS PVT LTD,IN002067,NIKE:manufacturing_map/116
+NIKE:CN000605:o,NIKE:CN000605,NIKE:CN000605:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Zao Zhuang RuiXing Shoes Co., Ltd",CN000605,NIKE:manufacturing_map/117
+NIKE:MX003284:o,NIKE:MX003284,NIKE:MX003284:l,2026-10,published_supplier_disclosure,supplier_listed,107,Farvision MFG,MX003284,NIKE:manufacturing_map/118
+NIKE:VN001099:o,NIKE:VN001099,NIKE:VN001099:l,2026-10,published_supplier_disclosure,supplier_listed,100,ORTHOLITE VIETNAM CO LTD (VIETNAM),VN001099,NIKE:manufacturing_map/119
+NIKE:CN001432:o,NIKE:CN001432,NIKE:CN001432:l,2026-10,published_supplier_disclosure,supplier_listed,100,TRIMCO GROUP (ZHEJIANG) CO LTD,CN001432,NIKE:manufacturing_map/120
+NIKE:TH000734:o,NIKE:TH000734,NIKE:TH000734:l,2026-10,published_supplier_disclosure,supplier_listed,107,"HI-TECH APPAREL CO.,LTD. (SUPANBURI BRANCH)",TH000734,NIKE:manufacturing_map/121
+NIKE:CN000581:o,NIKE:CN000581,NIKE:CN000581:l,2026-10,published_supplier_disclosure,supplier_listed,100,"YongZhou Kaixiang Shoetown Footwear Co., Ltd. NOT A FINISHED GOODS FACILITY",CN000581,NIKE:manufacturing_map/122
+NIKE:LK003397:o,NIKE:LK003397,NIKE:LK003397:l,2026-10,published_supplier_disclosure,supplier_listed,100,Sarasavi Exports (Pvt) Ltd,LK003397,NIKE:manufacturing_map/123
+NIKE:US002643:o,NIKE:US002643,NIKE:US002643:l,2026-10,published_supplier_disclosure,supplier_listed,107,Blue Ridge Designs LLC,US002643,NIKE:manufacturing_map/124
+NIKE:LK000722:o,NIKE:LK000722,NIKE:LK000722:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Brandix Apparel Solutions (Pvt) Limited – Essentials, Batticaloa",LK000722,NIKE:manufacturing_map/125
+NIKE:KH000640:o,NIKE:KH000640,NIKE:KH000640:l,2026-10,published_supplier_disclosure,supplier_listed,107,FOOTMARK CAMBODIA CORPORATION,KH000640,NIKE:manufacturing_map/126
+NIKE:VN000739:o,NIKE:VN000739,NIKE:VN000739:l,2026-10,published_supplier_disclosure,supplier_listed,107,WEILINA VIET NAM FOOTWEAR COMPANY LIMITED,VN000739,NIKE:manufacturing_map/127
+NIKE:VN401161:o,NIKE:VN401161,NIKE:VN401161:l,2026-10,published_supplier_disclosure,supplier_listed,107,SEYANG CORPORATION VIETNAM,VN401161,NIKE:manufacturing_map/128
+NIKE:KR002300:o,NIKE:KR002300,NIKE:KR002300:l,2026-10,published_supplier_disclosure,supplier_listed,100,"SeoHeung Co., Ltd. (3D Printer Center)",KR002300,NIKE:manufacturing_map/129
+NIKE:US000686:o,NIKE:US000686,NIKE:US000686:l,2026-10,published_supplier_disclosure,supplier_listed,107,Fanatics Licensed Sports Group,US000686,NIKE:manufacturing_map/130
+NIKE:VN000098:o,NIKE:VN000098,NIKE:VN000098:l,2026-10,published_supplier_disclosure,supplier_listed,107,"All Wells International Co., Ltd.",VN000098,NIKE:manufacturing_map/131
+NIKE:VN401101:o,NIKE:VN401101,NIKE:VN401101:l,2026-10,published_supplier_disclosure,supplier_listed,107,Germton Industrial Company Ltd.,VN401101,NIKE:manufacturing_map/132
+NIKE:TH000201:o,NIKE:TH000201,NIKE:TH000201:l,2026-10,published_supplier_disclosure,supplier_listed,107,"HI TECH APPAREL CO LTD, BRANCH 70",TH000201,NIKE:manufacturing_map/133
+NIKE:VN002709:o,NIKE:VN002709,NIKE:VN002709:l,2026-10,published_supplier_disclosure,supplier_listed,100,Tiong Liong Vietnam (VIETNAM ZHONGJU INDUSTRIAL COMPANY LIMITED),VN002709,NIKE:manufacturing_map/134
+NIKE:US003280:o,NIKE:US003280,NIKE:US003280:l,2026-10,published_supplier_disclosure,supplier_listed,107,Marco Fine Art,US003280,NIKE:manufacturing_map/135
+NIKE:TW000813:o,NIKE:TW000813,NIKE:TW000813:l,2026-10,published_supplier_disclosure,supplier_listed,100,CHI YANG RIBBON,TW000813,NIKE:manufacturing_map/136
+NIKE:VN000374:o,NIKE:VN000374,NIKE:VN000374:l,2026-10,published_supplier_disclosure,supplier_listed,107,HUNG LONG GARMENT AND SERVICE JOINT STOCK COMPANY,VN000374,NIKE:manufacturing_map/137
+NIKE:CN002466:o,NIKE:CN002466,NIKE:CN002466:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Nantong Nafung Gym Equipment Co.,Ltd",CN002466,NIKE:manufacturing_map/138
+NIKE:VN003472:o,NIKE:VN003472,NIKE:VN003472:l,2026-10,published_supplier_disclosure,supplier_listed,107,Viet Duc Garment Branch - TNG Investment and Trading JSC,VN003472,NIKE:manufacturing_map/139
+NIKE:KH003572:o,NIKE:KH003572,NIKE:KH003572:l,2026-10,published_supplier_disclosure,supplier_listed,107,"GREAT MEIBANG INTERNATIONAL (CAMBODIA) CO., LTD.",KH003572,NIKE:manufacturing_map/140
+NIKE:IN001395:o,NIKE:IN001395,NIKE:IN001395:l,2026-10,published_supplier_disclosure,supplier_listed,100,MAXIM LABEL & PACKAGING (INDIA) PVT LTD,IN001395,NIKE:manufacturing_map/141
+NIKE:LK001344:o,NIKE:LK001344,NIKE:LK001344:l,2026-10,published_supplier_disclosure,supplier_listed,100,Trischel Fabric (PVT) Ltd,LK001344,NIKE:manufacturing_map/142
+NIKE:LK000919:o,NIKE:LK000919,NIKE:LK000919:l,2026-10,published_supplier_disclosure,supplier_listed,100,STRETCHLINE,LK000919,NIKE:manufacturing_map/143
+NIKE:VN000639:o,NIKE:VN000639,NIKE:VN000639:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Yegin Industry (Vietnam) Co., Ltd",VN000639,NIKE:manufacturing_map/144
+NIKE:TW000881:o,NIKE:TW000881,NIKE:TW000881:l,2026-10,published_supplier_disclosure,supplier_listed,100,"ECLAT TEXTILE CO., LTD. - DA YUAN FACTORY",TW000881,NIKE:manufacturing_map/145
+NIKE:IN001371:o,NIKE:IN001371,NIKE:IN001371:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Brandix Apparel India Pvt Ltd, Unit-2",IN001371,NIKE:manufacturing_map/146
+NIKE:MY000524:o,NIKE:MY000524,NIKE:MY000524:l,2026-10,published_supplier_disclosure,supplier_listed,107,Tai Wah Garments Industry Sdn Bhd Kulai Jaya,MY000524,NIKE:manufacturing_map/147
+NIKE:VN000571:o,NIKE:VN000571,NIKE:VN000571:l,2026-10,published_supplier_disclosure,supplier_listed,107,Vietnam Pou Sung Co. Ltd.,VN000571,NIKE:manufacturing_map/148
+NIKE:AR000074:o,NIKE:AR000074,NIKE:AR000074:l,2026-10,published_supplier_disclosure,supplier_listed,107,DASS ELDORADO SRL,AR000074,NIKE:manufacturing_map/149
+NIKE:ID000253:o,NIKE:ID000253,NIKE:ID000253:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT KMK Global Sports / K1,ID000253,NIKE:manufacturing_map/150
+NIKE:CN001017:o,NIKE:CN001017,NIKE:CN001017:l,2026-10,published_supplier_disclosure,supplier_listed,100,"JOV GARMENT ACCESSORIAL MATERIAL CO., LTD",CN001017,NIKE:manufacturing_map/151
+NIKE:CN000426:o,NIKE:CN000426,NIKE:CN000426:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Kunshan Sabrina Clothes-Making Co., Ltd.",CN000426,NIKE:manufacturing_map/152
+NIKE:SV003007:o,NIKE:SV003007,NIKE:SV003007:l,2026-10,published_supplier_disclosure,supplier_listed,107,Celeritas Manufacturing S.A. de C.V.,SV003007,NIKE:manufacturing_map/153
+NIKE:MY000212:o,NIKE:MY000212,NIKE:MY000212:l,2026-10,published_supplier_disclosure,supplier_listed,107,HONSIN APPAREL SDN. BHD.,MY000212,NIKE:manufacturing_map/154
+NIKE:KH003457:o,NIKE:KH003457,NIKE:KH003457:l,2026-10,published_supplier_disclosure,supplier_listed,107,"S-YOLO APPAREL (CAMBODIA) CO., LTD",KH003457,NIKE:manufacturing_map/155
+NIKE:LK000280:o,NIKE:LK000280,NIKE:LK000280:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAS KREEDA Balangoda,LK000280,NIKE:manufacturing_map/156
+NIKE:KH000638:o,NIKE:KH000638,NIKE:KH000638:l,2026-10,published_supplier_disclosure,supplier_listed,107,Dewhirst Cambodia,KH000638,NIKE:manufacturing_map/157
+NIKE:EG000186:o,NIKE:EG000186,NIKE:EG000186:l,2026-10,published_supplier_disclosure,supplier_listed,107,Jade Textile Cairo,EG000186,NIKE:manufacturing_map/158
+NIKE:CN000197:o,NIKE:CN000197,NIKE:CN000197:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Zhuji Hengtai Knitting & Textile Co., Ltd.",CN000197,NIKE:manufacturing_map/159
+NIKE:CN000670:o,NIKE:CN000670,NIKE:CN000670:l,2026-10,published_supplier_disclosure,supplier_listed,107,EAGLE NICE JINGMEN GARMENTS CO LTD,CN000670,NIKE:manufacturing_map/160
+NIKE:ID000619:o,NIKE:ID000619,NIKE:ID000619:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT SELALU CINTA INDONESIA,ID000619,NIKE:manufacturing_map/161
+NIKE:BR000306:o,NIKE:BR000306,NIKE:BR000306:l,2026-10,published_supplier_disclosure,supplier_listed,107,W.S. Calcados Ltda.,BR000306,NIKE:manufacturing_map/162
+NIKE:TW001244:o,NIKE:TW001244,NIKE:TW001244:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Summitex Enterprise Co., Ltd",TW001244,NIKE:manufacturing_map/163
+NIKE:VN000072:o,NIKE:VN000072,NIKE:VN000072:l,2026-10,published_supplier_disclosure,supplier_listed,107,"E-Top (Vietnam) Co.,Ltd",VN000072,NIKE:manufacturing_map/164
+NIKE:TR000179:o,NIKE:TR000179,NIKE:TR000179:l,2026-10,published_supplier_disclosure,supplier_listed,100,Delta Alfa Corap Ve Tekstil Sanayi Tic Ltd Sti,TR000179,NIKE:manufacturing_map/165
+NIKE:CN002287:o,NIKE:CN002287,NIKE:CN002287:l,2026-10,published_supplier_disclosure,supplier_listed,107,Zhuji Hengan Socks Co Ltd,CN002287,NIKE:manufacturing_map/166
+NIKE:VN000557:o,NIKE:VN000557,NIKE:VN000557:l,2026-10,published_supplier_disclosure,supplier_listed,107,"FREETREND INDUSTRIAL (VIETNAM) CO., LTD",VN000557,NIKE:manufacturing_map/167
+NIKE:TH000202:o,NIKE:TH000202,NIKE:TH000202:l,2026-10,published_supplier_disclosure,supplier_listed,107,Hi-Tech Apparel Co. Ltd.,TH000202,NIKE:manufacturing_map/168
+NIKE:IN001354:o,NIKE:IN001354,NIKE:IN001354:l,2026-10,published_supplier_disclosure,supplier_listed,100,SHAHI EXPORTS PVT LTD,IN001354,NIKE:manufacturing_map/169
+NIKE:VN003304:o,NIKE:VN003304,NIKE:VN003304:l,2026-10,published_supplier_disclosure,supplier_listed,107,"B & D Lingerie Viet Nam Co., Ltd",VN003304,NIKE:manufacturing_map/170
+NIKE:CN002473:o,NIKE:CN002473,NIKE:CN002473:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Qingdao Licheng Health Technology Co., Ltd.",CN002473,NIKE:manufacturing_map/171
+NIKE:CN000687:o,NIKE:CN000687,NIKE:CN000687:l,2026-10,published_supplier_disclosure,supplier_listed,107,NINGBO SHENZHOU KNITTING CO. LTD. (PRINTING MILL & MC),CN000687,NIKE:manufacturing_map/172
+NIKE:CN000995:o,NIKE:CN000995,NIKE:CN000995:l,2026-10,published_supplier_disclosure,supplier_listed,100,ISA INDUSTRIAL CO LTD (HESHAN) (CHINA),CN000995,NIKE:manufacturing_map/173
+NIKE:US000416:o,NIKE:US000416,NIKE:US000416:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Robinson Manufacturing Company, Dayton",US000416,NIKE:manufacturing_map/174
+NIKE:VN002015:o,NIKE:VN002015,NIKE:VN002015:l,2026-10,published_supplier_disclosure,supplier_listed,100,"DONGJIN TEXTILE VINA Co., Ltd",VN002015,NIKE:manufacturing_map/175
+NIKE:TW001287:o,NIKE:TW001287,NIKE:TW001287:l,2026-10,published_supplier_disclosure,supplier_listed,107,Dah Jeng Embroidery,TW001287,NIKE:manufacturing_map/176
+NIKE:VN000644:o,NIKE:VN000644,NIKE:VN000644:l,2026-10,published_supplier_disclosure,supplier_listed,100,PAIHO (VIETNAM),VN000644,NIKE:manufacturing_map/177
+NIKE:GB002627:o,NIKE:GB002627,NIKE:GB002627:l,2026-10,published_supplier_disclosure,supplier_listed,107,Tower Garments (London) Ltd,GB002627,NIKE:manufacturing_map/178
+NIKE:NL000421:o,NIKE:NL000421,NIKE:NL000421:l,2026-10,published_supplier_disclosure,supplier_listed,107,RIETVELD SERIGRAFIE BV,NL000421,NIKE:manufacturing_map/179
+NIKE:CN001112:o,NIKE:CN001112,NIKE:CN001112:l,2026-10,published_supplier_disclosure,supplier_listed,100,PRIME ASIA (CHINA),CN001112,NIKE:manufacturing_map/180
+NIKE:KR000069:o,NIKE:KR000069,NIKE:KR000069:l,2026-10,published_supplier_disclosure,supplier_listed,107,ChangShin Inc.,KR000069,NIKE:manufacturing_map/181
+NIKE:CN000586:o,NIKE:CN000586,NIKE:CN000586:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Yantai NE Apparel CO.,LTD",CN000586,NIKE:manufacturing_map/182
+NIKE:CN002295:o,NIKE:CN002295,NIKE:CN002295:l,2026-10,published_supplier_disclosure,supplier_listed,107,Beijing Our Clothing and Apparel Ltd,CN002295,NIKE:manufacturing_map/183
+NIKE:VN000785:o,NIKE:VN000785,NIKE:VN000785:l,2026-10,published_supplier_disclosure,supplier_listed,100,BAIKSAN (VIETNAM),VN000785,NIKE:manufacturing_map/184
+NIKE:LK002985:o,NIKE:LK002985,NIKE:LK002985:l,2026-10,published_supplier_disclosure,supplier_listed,107,Jay Jay Mills Lanka (Pvt) Ltd - Expansion Unit T01,LK002985,NIKE:manufacturing_map/185
+NIKE:US000600:o,NIKE:US000600,NIKE:US000600:l,2026-10,published_supplier_disclosure,supplier_listed,107,Evergreen Apparel Mfg.,US000600,NIKE:manufacturing_map/186
+NIKE:VN001346:o,NIKE:VN001346,NIKE:VN001346:l,2026-10,published_supplier_disclosure,supplier_listed,100,"FORMOSA TAFFETA DONG NAI CO., LTD.",VN001346,NIKE:manufacturing_map/187
+NIKE:US000436:o,NIKE:US000436,NIKE:US000436:l,2026-10,published_supplier_disclosure,supplier_listed,107,SFO Apparel Inc. (Sewing & Cutting),US000436,NIKE:manufacturing_map/188
+NIKE:TW001350:o,NIKE:TW001350,NIKE:TW001350:l,2026-10,published_supplier_disclosure,supplier_listed,100,YKK Taiwan Chung Li 2nd Factory,TW001350,NIKE:manufacturing_map/189
+NIKE:CN002340:o,NIKE:CN002340,NIKE:CN002340:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Longhui Stella Footwear Co., Ltd",CN002340,NIKE:manufacturing_map/190
+NIKE:AR002408:o,NIKE:AR002408,NIKE:AR002408:l,2026-10,published_supplier_disclosure,supplier_listed,107,WILL DER,AR002408,NIKE:manufacturing_map/191
+NIKE:CN000025:o,NIKE:CN000025,NIKE:CN000025:l,2026-10,published_supplier_disclosure,supplier_listed,100,Huaian Yuantong Headwear Mfg Co Ltd,CN000025,NIKE:manufacturing_map/192
+NIKE:LK000045:o,NIKE:LK000045,NIKE:LK000045:l,2026-10,published_supplier_disclosure,supplier_listed,107,BODYLINE PVT LIMITED,LK000045,NIKE:manufacturing_map/193
+NIKE:VN001443:o,NIKE:VN001443,NIKE:VN001443:l,2026-10,published_supplier_disclosure,supplier_listed,107,BUSINESS LOCATION IN VUNG LIEM - TY XUAN COMPANY LIMITED,VN001443,NIKE:manufacturing_map/194
+NIKE:TR000323:o,NIKE:TR000323,NIKE:TR000323:l,2026-10,published_supplier_disclosure,supplier_listed,107,Milteks Tekstil Sanayi ve Ticaret A S,TR000323,NIKE:manufacturing_map/195
+NIKE:KH003009:o,NIKE:KH003009,NIKE:KH003009:l,2026-10,published_supplier_disclosure,supplier_listed,107,SUPER KNITTING CAMBODIA,KH003009,NIKE:manufacturing_map/196
+NIKE:TR000675:o,NIKE:TR000675,NIKE:TR000675:l,2026-10,published_supplier_disclosure,supplier_listed,107,FITA TEKSTIL KONF.LTD.STI,TR000675,NIKE:manufacturing_map/197
+NIKE:ID000677:o,NIKE:ID000677,NIKE:ID000677:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. CHING LUH INDONESIA,ID000677,NIKE:manufacturing_map/198
+NIKE:VN003236:o,NIKE:VN003236,NIKE:VN003236:l,2026-10,published_supplier_disclosure,supplier_listed,107,"DONGSHIN VINA CO.,LTD",VN003236,NIKE:manufacturing_map/199
+NIKE:US002646:o,NIKE:US002646,NIKE:US002646:l,2026-10,published_supplier_disclosure,supplier_listed,107,"G&G Outfitters, Inc.",US002646,NIKE:manufacturing_map/200
+NIKE:CN000738:o,NIKE:CN000738,NIKE:CN000738:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Zhijie Footwear Technical Service (Zhongshan) CO.,Ltd",CN000738,NIKE:manufacturing_map/201
+NIKE:CN003506:o,NIKE:CN003506,NIKE:CN003506:l,2026-10,published_supplier_disclosure,supplier_listed,100,"TengEdge Apparel Co., Ltd.",CN003506,NIKE:manufacturing_map/202
+NIKE:VN003476:o,NIKE:VN003476,NIKE:VN003476:l,2026-10,published_supplier_disclosure,supplier_listed,107,Phu Hung Joint Stock Company,VN003476,NIKE:manufacturing_map/203
+NIKE:VN000554:o,NIKE:VN000554,NIKE:VN000554:l,2026-10,published_supplier_disclosure,supplier_listed,107,"VINH LONG FOOTWEAR CO., LTD.",VN000554,NIKE:manufacturing_map/204
+NIKE:CN003396:o,NIKE:CN003396,NIKE:CN003396:l,2026-10,published_supplier_disclosure,supplier_listed,107,"SI HAN MANUFACTURING CO.,LTD.",CN003396,NIKE:manufacturing_map/205
+NIKE:LK003134:o,NIKE:LK003134,NIKE:LK003134:l,2026-10,published_supplier_disclosure,supplier_listed,107,Brandix Apparel Solutions (PVT) LTD,LK003134,NIKE:manufacturing_map/206
+NIKE:ID001400:o,NIKE:ID001400,NIKE:ID001400:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT PAXAR INDONESIA (AVERY DENNISON GROUP),ID001400,NIKE:manufacturing_map/207
+NIKE:VN000454:o,NIKE:VN000454,NIKE:VN000454:l,2026-10,published_supplier_disclosure,supplier_listed,107,CONG TIEN GARMENT JOINT STOCK COMPANY,VN000454,NIKE:manufacturing_map/208
+NIKE:JP000559:o,NIKE:JP000559,NIKE:JP000559:l,2026-10,published_supplier_disclosure,supplier_listed,107,"KITAI CO., LTD",JP000559,NIKE:manufacturing_map/209
+NIKE:CN002511:o,NIKE:CN002511,NIKE:CN002511:l,2026-10,published_supplier_disclosure,supplier_listed,100,Ramatex Printing Garment (Suzhou) Ltd,CN002511,NIKE:manufacturing_map/210
+NIKE:ID002395:o,NIKE:ID002395,NIKE:ID002395:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT.WONEEL MIDAS LEATHERS,ID002395,NIKE:manufacturing_map/211
+NIKE:KR000845:o,NIKE:KR000845,NIKE:KR000845:l,2026-10,published_supplier_disclosure,supplier_listed,100,DAERIM TEXTILE CO LTD (KOREA),KR000845,NIKE:manufacturing_map/212
+NIKE:ID001212:o,NIKE:ID001212,NIKE:ID001212:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT Tong Hong Tannery,ID001212,NIKE:manufacturing_map/213
+NIKE:TW000593:o,NIKE:TW000593,NIKE:TW000593:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Yuan Ling Knitting Industrial CO., LTD.",TW000593,NIKE:manufacturing_map/214
+NIKE:VN000167:o,NIKE:VN000167,NIKE:VN000167:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Fashion Garments 2 Co., Ltd - Xuan Tay",VN000167,NIKE:manufacturing_map/215
+NIKE:CN002989:o,NIKE:CN002989,NIKE:CN002989:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Fujian Xingxun New Materials Technology Co., Ltd.-II",CN002989,NIKE:manufacturing_map/216
+NIKE:VN000743:o,NIKE:VN000743,NIKE:VN000743:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Vung Tau Orient Co., Ltd - unit 02",VN000743,NIKE:manufacturing_map/217
+NIKE:TH000354:o,NIKE:TH000354,NIKE:TH000354:l,2026-10,published_supplier_disclosure,supplier_listed,107,NICE APPAREL COMPANY LIMITED,TH000354,NIKE:manufacturing_map/218
+NIKE:ID000434:o,NIKE:ID000434,NIKE:ID000434:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Chang Shin Indonesia,ID000434,NIKE:manufacturing_map/219
+NIKE:VN401091:o,NIKE:VN401091,NIKE:VN401091:l,2026-10,published_supplier_disclosure,supplier_listed,107,Branch of Thuan Phuong Embroideries Garments Company Limited - Thuan Phuong Long An Factory,VN401091,NIKE:manufacturing_map/220
+NIKE:IT003538:o,NIKE:IT003538,NIKE:IT003538:l,2026-10,published_supplier_disclosure,supplier_listed,100,O.B.I. Officina Bigiotterie Italiana S.r.l.,IT003538,NIKE:manufacturing_map/221
+NIKE:CN002789:o,NIKE:CN002789,NIKE:CN002789:l,2026-10,published_supplier_disclosure,supplier_listed,107,"JIANGSU NINGSHENG GARMENT CO.,LTD",CN002789,NIKE:manufacturing_map/222
+NIKE:HN002979:o,NIKE:HN002979,NIKE:HN002979:l,2026-10,published_supplier_disclosure,supplier_listed,100,GILDAN TEXTILES DE SULA S DE R L RIO NANCE 6,HN002979,NIKE:manufacturing_map/223
+NIKE:TW001430:o,NIKE:TW001430,NIKE:TW001430:l,2026-10,published_supplier_disclosure,supplier_listed,100,BUTTON INTERNATIONAL CO LTD (TAIWAN),TW001430,NIKE:manufacturing_map/224
+NIKE:VN003313:o,NIKE:VN003313,NIKE:VN003313:l,2026-10,published_supplier_disclosure,supplier_listed,100,PROMAX TEXTILE (VIETNAM) CO. LTD – FTY3,VN003313,NIKE:manufacturing_map/225
+NIKE:VN000353:o,NIKE:VN000353,NIKE:VN000353:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Worldon Vietnam Co., Ltd.",VN000353,NIKE:manufacturing_map/226
+NIKE:CN000222:o,NIKE:CN000222,NIKE:CN000222:l,2026-10,published_supplier_disclosure,supplier_listed,107,"HUIZHOU YANGMING INDUSTRIAL CO., LTD.",CN000222,NIKE:manufacturing_map/227
+NIKE:CN002294:o,NIKE:CN002294,NIKE:CN002294:l,2026-10,published_supplier_disclosure,supplier_listed,107,Shanghai Shengaoyu Costume Ltd.,CN002294,NIKE:manufacturing_map/228
+NIKE:EG000702:o,NIKE:EG000702,NIKE:EG000702:l,2026-10,published_supplier_disclosure,supplier_listed,107,Jade textile Ismailia S.A.E,EG000702,NIKE:manufacturing_map/229
+NIKE:VN000568:o,NIKE:VN000568,NIKE:VN000568:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Thuan Phuong Embroideries Garments Co., Ltd.",VN000568,NIKE:manufacturing_map/230
+NIKE:TW000897:o,NIKE:TW000897,NIKE:TW000897:l,2026-10,published_supplier_disclosure,supplier_listed,100,FAR EASTERN,TW000897,NIKE:manufacturing_map/231
+NIKE:TR002792:o,NIKE:TR002792,NIKE:TR002792:l,2026-10,published_supplier_disclosure,supplier_listed,107,Eren Perakende ve Tekstil AS (Corlu),TR002792,NIKE:manufacturing_map/232
+NIKE:ID000106:o,NIKE:ID000106,NIKE:ID000106:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT Dayup Indo,ID000106,NIKE:manufacturing_map/233
+NIKE:KH000200:o,NIKE:KH000200,NIKE:KH000200:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Hi-Tech Apparel Cambodia Co., Ltd.",KH000200,NIKE:manufacturing_map/234
+NIKE:ID003321:o,NIKE:ID003321,NIKE:ID003321:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT CHENG ZHAN WANG,ID003321,NIKE:manufacturing_map/235
+NIKE:VN000626:o,NIKE:VN000626,NIKE:VN000626:l,2026-10,published_supplier_disclosure,supplier_listed,107,NV Apparel Company Limited,VN000626,NIKE:manufacturing_map/236
+NIKE:VN000879:o,NIKE:VN000879,NIKE:VN000879:l,2026-10,published_supplier_disclosure,supplier_listed,100,"ECLAT FABRIC CO., LTD.",VN000879,NIKE:manufacturing_map/237
+NIKE:VN002002:o,NIKE:VN002002,NIKE:VN002002:l,2026-10,published_supplier_disclosure,supplier_listed,100,"COSMO VIETNAM CO.,LTD",VN002002,NIKE:manufacturing_map/238
+NIKE:VN002571:o,NIKE:VN002571,NIKE:VN002571:l,2026-10,published_supplier_disclosure,supplier_listed,107,UN-AVAILABLE CO. LTD,VN002571,NIKE:manufacturing_map/239
+NIKE:SV001103:o,NIKE:SV001103,NIKE:SV001103:l,2026-10,published_supplier_disclosure,supplier_listed,100,PETTENATI CENTRO AMERICA S.A. DE C.V.,SV001103,NIKE:manufacturing_map/240
+NIKE:TH000146:o,NIKE:TH000146,NIKE:TH000146:l,2026-10,published_supplier_disclosure,supplier_listed,100,VEGA BALLS MANUFACTURING,TH000146,NIKE:manufacturing_map/241
+NIKE:VN000671:o,NIKE:VN000671,NIKE:VN000671:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAPLE COMPANY LIMITED,VN000671,NIKE:manufacturing_map/242
+NIKE:GT000731:o,NIKE:GT000731,NIKE:GT000731:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Hoosier Manufacturing, Compania Limitada (HM3)",GT000731,NIKE:manufacturing_map/243
+NIKE:CN001182:o,NIKE:CN001182,NIKE:CN001182:l,2026-10,published_supplier_disclosure,supplier_listed,100,TAG TIME,CN001182,NIKE:manufacturing_map/244
+NIKE:TW000476:o,NIKE:TW000476,NIKE:TW000476:l,2026-10,published_supplier_disclosure,supplier_listed,100,STANWELL-EXPAN CO. LTD,TW000476,NIKE:manufacturing_map/245
+NIKE:CN000596:o,NIKE:CN000596,NIKE:CN000596:l,2026-10,published_supplier_disclosure,supplier_listed,107,ShangGao Yisen Industry Co. Ltd.,CN000596,NIKE:manufacturing_map/246
+NIKE:TH003286:o,NIKE:TH003286,NIKE:TH003286:l,2026-10,published_supplier_disclosure,supplier_listed,100,99 Embroidery (1999) Co.Ltd. (Chumphae branch),TH003286,NIKE:manufacturing_map/247
+NIKE:ID001137:o,NIKE:ID001137,NIKE:ID001137:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAMBU FINE CHEMICAL CO LTD (INDONESIA),ID001137,NIKE:manufacturing_map/248
+NIKE:CN000099:o,NIKE:CN000099,NIKE:CN000099:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Yumei (Shantou) Garments Co., Ltd",CN000099,NIKE:manufacturing_map/249
+NIKE:TW000935:o,NIKE:TW000935,NIKE:TW000935:l,2026-10,published_supplier_disclosure,supplier_listed,100,GOLD LONG JOHN (TR1) (TAIWAN),TW000935,NIKE:manufacturing_map/250
+NIKE:VN001474:o,NIKE:VN001474,NIKE:VN001474:l,2026-10,published_supplier_disclosure,supplier_listed,107,"LUCKYTEX SOC TRANG VIETNAM CO., LTD",VN001474,NIKE:manufacturing_map/251
+NIKE:CN000727:o,NIKE:CN000727,NIKE:CN000727:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Zhangjiagang New HuaYuan Accessones Co., Ltd",CN000727,NIKE:manufacturing_map/252
+NIKE:LK003519:o,NIKE:LK003519,NIKE:LK003519:l,2026-10,published_supplier_disclosure,supplier_listed,100,Dipped Products PLC,LK003519,NIKE:manufacturing_map/253
+NIKE:PK000703:o,NIKE:PK000703,NIKE:PK000703:l,2026-10,published_supplier_disclosure,supplier_listed,107,Style Raiwind,PK000703,NIKE:manufacturing_map/254
+NIKE:VN000706:o,NIKE:VN000706,NIKE:VN000706:l,2026-10,published_supplier_disclosure,supplier_listed,100,TKG TAEKWNG BINH PHUOC COMPANY LIMITED,VN000706,NIKE:manufacturing_map/255
+NIKE:JO000531:o,NIKE:JO000531,NIKE:JO000531:l,2026-10,published_supplier_disclosure,supplier_listed,107,Pine Tree Company for Textile Manufacturing PSC,JO000531,NIKE:manufacturing_map/256
+NIKE:VN001275:o,NIKE:VN001275,NIKE:VN001275:l,2026-10,published_supplier_disclosure,supplier_listed,100,YOUNGIL (VIETNAM),VN001275,NIKE:manufacturing_map/257
+NIKE:TW002621:o,NIKE:TW002621,NIKE:TW002621:l,2026-10,published_supplier_disclosure,supplier_listed,100,"ACE Accessories Co., Ltd.",TW002621,NIKE:manufacturing_map/258
+NIKE:IT000460:o,NIKE:IT000460,NIKE:IT000460:l,2026-10,published_supplier_disclosure,supplier_listed,107,SELF MAGLIERIA SRL,IT000460,NIKE:manufacturing_map/259
+NIKE:LK000445:o,NIKE:LK000445,NIKE:LK000445:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAS Active Pvt Ltd. - Shadowline Division,LK000445,NIKE:manufacturing_map/260
+NIKE:CN000470:o,NIKE:CN000470,NIKE:CN000470:l,2026-10,published_supplier_disclosure,supplier_listed,107,Shao Yang County SteIIa Footwear LTD,CN000470,NIKE:manufacturing_map/261
+NIKE:CN002316:o,NIKE:CN002316,NIKE:CN002316:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Zhangpu Hengxin Bags Co., Ltd",CN002316,NIKE:manufacturing_map/262
+NIKE:LK001366:o,NIKE:LK001366,NIKE:LK001366:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Brandix Apparel Solutions (Pvt) Limited – Essentials, Koggala",LK001366,NIKE:manufacturing_map/263
+NIKE:VN401121:o,NIKE:VN401121,NIKE:VN401121:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Song Hong Garment JSC - Song Hong Nghia Hung Branch: Factory 15,16,17,18",VN401121,NIKE:manufacturing_map/264
+NIKE:CN000835:o,NIKE:CN000835,NIKE:CN000835:l,2026-10,published_supplier_disclosure,supplier_listed,100,"FOSHAN COSMO HUAZHOU TEXTILE CO.,LTD.",CN000835,NIKE:manufacturing_map/265
+NIKE:CN001216:o,NIKE:CN001216,NIKE:CN001216:l,2026-10,published_supplier_disclosure,supplier_listed,100,TORAY SAKAI CO. LTD.,CN001216,NIKE:manufacturing_map/266
+NIKE:VN002986:o,NIKE:VN002986,NIKE:VN002986:l,2026-10,published_supplier_disclosure,supplier_listed,107,Maxturn Apparel Company Limited,VN002986,NIKE:manufacturing_map/267
+NIKE:ID003314:o,NIKE:ID003314,NIKE:ID003314:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT. AGUNG PELITA INDUSTRINDO,ID003314,NIKE:manufacturing_map/268
+NIKE:LK001345:o,NIKE:LK001345,NIKE:LK001345:l,2026-10,published_supplier_disclosure,supplier_listed,100,HAYLEYS FABRIC PLC,LK001345,NIKE:manufacturing_map/269
+NIKE:KH003199:o,NIKE:KH003199,NIKE:KH003199:l,2026-10,published_supplier_disclosure,supplier_listed,100,United Creation Optical (Cambodia) Co. Ltd.,KH003199,NIKE:manufacturing_map/270
+NIKE:VN003565:o,NIKE:VN003565,NIKE:VN003565:l,2026-10,published_supplier_disclosure,supplier_listed,107,THAGACO INTERNATIONAL INVESTMENT JOINT STOCK COMPANY– THAGACO SMART GREEN DINH HOA GARMENT BRANCH,VN003565,NIKE:manufacturing_map/271
+NIKE:CN000129:o,NIKE:CN000129,NIKE:CN000129:l,2026-10,published_supplier_disclosure,supplier_listed,100,ANHUI COSMO SPORTING GOODS COMPANY LIMITED,CN000129,NIKE:manufacturing_map/272
+NIKE:CN001327:o,NIKE:CN001327,NIKE:CN001327:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Dongguan Ye Ji Industrial Co., Ltd.",CN001327,NIKE:manufacturing_map/273
+NIKE:IN001435:o,NIKE:IN001435,NIKE:IN001435:l,2026-10,published_supplier_disclosure,supplier_listed,100,TRIMCO GROUP (INDIA) PVT LTD,IN001435,NIKE:manufacturing_map/274
+NIKE:VN001331:o,NIKE:VN001331,NIKE:VN001331:l,2026-10,published_supplier_disclosure,supplier_listed,107,"TMVN MANUFACTURING CO.,LTD.",VN001331,NIKE:manufacturing_map/275
+NIKE:TH000337:o,NIKE:TH000337,NIKE:TH000337:l,2026-10,published_supplier_disclosure,supplier_listed,107,"NAN YANG GARMENT CO., LTD.",TH000337,NIKE:manufacturing_map/276
+NIKE:PH002644:o,NIKE:PH002644,NIKE:PH002644:l,2026-10,published_supplier_disclosure,supplier_listed,100,Maxpro Sports Manufacturing Inc.,PH002644,NIKE:manufacturing_map/277
+NIKE:GT000227:o,NIKE:GT000227,NIKE:GT000227:l,2026-10,published_supplier_disclosure,supplier_listed,107,Hoosier Manufacturing,GT000227,NIKE:manufacturing_map/278
+NIKE:US003502:o,NIKE:US003502,NIKE:US003502:l,2026-10,published_supplier_disclosure,supplier_listed,107,Zellerfeld Shoe Company,US003502,NIKE:manufacturing_map/279
+NIKE:VN000502:o,NIKE:VN000502,NIKE:VN000502:l,2026-10,published_supplier_disclosure,supplier_listed,107,Business Location of MDK Embroideries Garments Company Limited - Binh Chanh Factory,VN000502,NIKE:manufacturing_map/280
+NIKE:EG002335:o,NIKE:EG002335,NIKE:EG002335:l,2026-10,published_supplier_disclosure,supplier_listed,107,MILTEKS TEXTILE EGYPT,EG002335,NIKE:manufacturing_map/281
+NIKE:CN000198:o,NIKE:CN000198,NIKE:CN000198:l,2026-10,published_supplier_disclosure,supplier_listed,100,Dong Guan New Prosperity Optical Mfy Ltd. Chang An Branch,CN000198,NIKE:manufacturing_map/282
+NIKE:VN001508:o,NIKE:VN001508,NIKE:VN001508:l,2026-10,published_supplier_disclosure,supplier_listed,100,Gold Long John (Vietnam 2nd location),VN001508,NIKE:manufacturing_map/283
+NIKE:TW000048:o,NIKE:TW000048,NIKE:TW000048:l,2026-10,published_supplier_disclosure,supplier_listed,107,"CHUAN CHENG HAT CO., LTD.",TW000048,NIKE:manufacturing_map/284
+NIKE:IN003322:o,NIKE:IN003322,NIKE:IN003322:l,2026-10,published_supplier_disclosure,supplier_listed,100,Rembrandt Leatherworks Private Limited,IN003322,NIKE:manufacturing_map/285
+NIKE:GE001319:o,NIKE:GE001319,NIKE:GE001319:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ajara Textile Ltd (Bobokvati),GE001319,NIKE:manufacturing_map/286
+NIKE:TW000921:o,NIKE:TW000921,NIKE:TW000921:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Fulltide Enterprise Co., Ltd.",TW000921,NIKE:manufacturing_map/287
+NIKE:MX002995:o,NIKE:MX002995,NIKE:MX002995:l,2026-10,published_supplier_disclosure,supplier_listed,107,Skyrina.SA de C.V,MX002995,NIKE:manufacturing_map/288
+NIKE:VN003234:o,NIKE:VN003234,NIKE:VN003234:l,2026-10,published_supplier_disclosure,supplier_listed,107,LEADING STAR THANH HOA GARMENT COMPANY LIMITED,VN003234,NIKE:manufacturing_map/289
+NIKE:VN000210:o,NIKE:VN000210,NIKE:VN000210:l,2026-10,published_supplier_disclosure,supplier_listed,107,"H&L APPAREL(VIETNAM) CO.,LTD",VN000210,NIKE:manufacturing_map/290
+NIKE:ID000411:o,NIKE:ID000411,NIKE:ID000411:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Rodeo Prima Jaya,ID000411,NIKE:manufacturing_map/291
+NIKE:TR002992:o,NIKE:TR002992,NIKE:TR002992:l,2026-10,published_supplier_disclosure,supplier_listed,107,Eren Perakende ve Tekstil AS (Misinli),TR002992,NIKE:manufacturing_map/292
+NIKE:LK002998:o,NIKE:LK002998,NIKE:LK002998:l,2026-10,published_supplier_disclosure,supplier_listed,107,Hirdaramani Fashions (Pvt) Ltd - Vavuniya,LK002998,NIKE:manufacturing_map/293
+NIKE:IN001259:o,NIKE:IN001259,NIKE:IN001259:l,2026-10,published_supplier_disclosure,supplier_listed,100,YKK INDIA PVT. LTD.,IN001259,NIKE:manufacturing_map/294
+NIKE:CN001506:o,NIKE:CN001506,NIKE:CN001506:l,2026-10,published_supplier_disclosure,supplier_listed,100,FUQING TIONGLIONG XINYE SHOES MATERIAL CO LTD,CN001506,NIKE:manufacturing_map/295
+NIKE:CN000318:o,NIKE:CN000318,NIKE:CN000318:l,2026-10,published_supplier_disclosure,supplier_listed,107,"NINGBO MITSUBANA APPERAL CO., LTD",CN000318,NIKE:manufacturing_map/296
+NIKE:TH001221:o,NIKE:TH001221,NIKE:TH001221:l,2026-10,published_supplier_disclosure,supplier_listed,100,"TRANSFER TECH CO., LTD",TH001221,NIKE:manufacturing_map/297
+NIKE:CN000162:o,NIKE:CN000162,NIKE:CN000162:l,2026-10,published_supplier_disclosure,supplier_listed,107,Far Eastern Apparal Suzhou Ltd. Co,CN000162,NIKE:manufacturing_map/298
+NIKE:VN003283:o,NIKE:VN003283,NIKE:VN003283:l,2026-10,published_supplier_disclosure,supplier_listed,100,OUTLOOK INTERNATIONAL GROUP (VIETNAM) COMPANY LIMITED,VN003283,NIKE:manufacturing_map/299
+NIKE:CN002278:o,NIKE:CN002278,NIKE:CN002278:l,2026-10,published_supplier_disclosure,supplier_listed,100,TAYIN R&D CO LTD (CHINA),CN002278,NIKE:manufacturing_map/300
+NIKE:CN000396:o,NIKE:CN000396,NIKE:CN000396:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Qingdao Changshin Shoes Co., Ltd.",CN000396,NIKE:manufacturing_map/301
+NIKE:VN000732:o,NIKE:VN000732,NIKE:VN000732:l,2026-10,published_supplier_disclosure,supplier_listed,100,"MANUFACTURE OF ARTISTIC BELT & ACCESSORIES CO., LTD.",VN000732,NIKE:manufacturing_map/302
+NIKE:CN003522:o,NIKE:CN003522,NIKE:CN003522:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Youshun Garments (Quanzhou) Co., Ltd.",CN003522,NIKE:manufacturing_map/303
+NIKE:VN000653:o,NIKE:VN000653,NIKE:VN000653:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Regina Miracle International Vietnam Co., Ltd",VN000653,NIKE:manufacturing_map/304
+NIKE:LK001394:o,NIKE:LK001394,NIKE:LK001394:l,2026-10,published_supplier_disclosure,supplier_listed,100,MAXIM IMPRESSION LANKA (PVT) LTD,LK001394,NIKE:manufacturing_map/305
+NIKE:ID000223:o,NIKE:ID000223,NIKE:ID000223:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Adis Dimension Footwear,ID000223,NIKE:manufacturing_map/306
+NIKE:KH001316:o,NIKE:KH001316,NIKE:KH001316:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Gifted Hosiery (Cambodia) Co., Ltd.",KH001316,NIKE:manufacturing_map/307
+NIKE:VN002999:o,NIKE:VN002999,NIKE:VN002999:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Worldon Vietnam Co., Ltd. (Flyknit)",VN002999,NIKE:manufacturing_map/308
+NIKE:MY001487:o,NIKE:MY001487,NIKE:MY001487:l,2026-10,published_supplier_disclosure,supplier_listed,107,Song Lin Garment Sdn Bhd,MY001487,NIKE:manufacturing_map/309
+NIKE:VN000071:o,NIKE:VN000071,NIKE:VN000071:l,2026-10,published_supplier_disclosure,supplier_listed,107,"ECLAT TEXTILE CO., LTD. (VIETNAM)",VN000071,NIKE:manufacturing_map/310
+NIKE:EG000627:o,NIKE:EG000627,NIKE:EG000627:l,2026-10,published_supplier_disclosure,supplier_listed,107,Delta Galil Industries LTD Egypt,EG000627,NIKE:manufacturing_map/311
+NIKE:VN000684:o,NIKE:VN000684,NIKE:VN000684:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Acode Sporting Goods Co., Ltd.",VN000684,NIKE:manufacturing_map/312
+NIKE:ID002911:o,NIKE:ID002911,NIKE:ID002911:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT. Shinjin Tex Indonesia,ID002911,NIKE:manufacturing_map/313
+NIKE:CN002296:o,NIKE:CN002296,NIKE:CN002296:l,2026-10,published_supplier_disclosure,supplier_listed,107,Sheyang Zhixiang Knitting Clothing Factory,CN002296,NIKE:manufacturing_map/314
+NIKE:VN000618:o,NIKE:VN000618,NIKE:VN000618:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Delta Galil Vietnam Co., Ltd",VN000618,NIKE:manufacturing_map/315
+NIKE:MX003474:o,NIKE:MX003474,NIKE:MX003474:l,2026-10,published_supplier_disclosure,supplier_listed,107,Augusta Sportswear de Mexico S. de R.L. de C.V.,MX003474,NIKE:manufacturing_map/316
+NIKE:CN000406:o,NIKE:CN000406,NIKE:CN000406:l,2026-10,published_supplier_disclosure,supplier_listed,107,Quanzhou Fengze Yisheng Leather Co,CN000406,NIKE:manufacturing_map/317
+NIKE:LT000735:o,NIKE:LT000735,NIKE:LT000735:l,2026-10,published_supplier_disclosure,supplier_listed,107,UAB Haltex,LT000735,NIKE:manufacturing_map/318
+NIKE:CN001340:o,NIKE:CN001340,NIKE:CN001340:l,2026-10,published_supplier_disclosure,supplier_listed,100,Paxar Packaging Guangzhou Ltd.,CN001340,NIKE:manufacturing_map/319
+NIKE:ID003229:o,NIKE:ID003229,NIKE:ID003229:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT. Tayin Footwear Indonesia,ID003229,NIKE:manufacturing_map/320
+NIKE:VN000311:o,NIKE:VN000311,NIKE:VN000311:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Business Location - MDK Embroideries Garments Co., Ltd",VN000311,NIKE:manufacturing_map/321
+NIKE:LK002797:o,NIKE:LK002797,NIKE:LK002797:l,2026-10,published_supplier_disclosure,supplier_listed,107,Q Collection (LK ) ( Private ) Limited,LK002797,NIKE:manufacturing_map/322
+NIKE:VN002512:o,NIKE:VN002512,NIKE:VN002512:l,2026-10,published_supplier_disclosure,supplier_listed,100,"SIGMA VIETNAM INDUSTRIAL CO.,LTD",VN002512,NIKE:manufacturing_map/323
+NIKE:CN001389:o,NIKE:CN001389,NIKE:CN001389:l,2026-10,published_supplier_disclosure,supplier_listed,100,PAIHO (WUXI 1),CN001389,NIKE:manufacturing_map/324
+NIKE:ID002313:o,NIKE:ID002313,NIKE:ID002313:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT Mercindo Global Manufaktur,ID002313,NIKE:manufacturing_map/325
+NIKE:CN003277:o,NIKE:CN003277,NIKE:CN003277:l,2026-10,published_supplier_disclosure,supplier_listed,100,Smart Home Branch of Zhangzhou Easepal Industrial Corporation,CN003277,NIKE:manufacturing_map/326
+NIKE:TW000576:o,NIKE:TW000576,NIKE:TW000576:l,2026-10,published_supplier_disclosure,supplier_listed,100,Wan Way,TW000576,NIKE:manufacturing_map/327
+NIKE:VN000746:o,NIKE:VN000746,NIKE:VN000746:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Colltex Garment Mfy Co., Ltd.(VN)",VN000746,NIKE:manufacturing_map/328
+NIKE:CN000898:o,NIKE:CN000898,NIKE:CN000898:l,2026-10,published_supplier_disclosure,supplier_listed,100,Oriental Industries (Suzhou) LTD,CN000898,NIKE:manufacturing_map/329
+NIKE:IN001330:o,NIKE:IN001330,NIKE:IN001330:l,2026-10,published_supplier_disclosure,supplier_listed,107,SHAHI EXPORTS PVT LTD UNIT 26,IN001330,NIKE:manufacturing_map/330
+NIKE:ID000238:o,NIKE:ID000238,NIKE:ID000238:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT Shoetown Kasokandel Indonesia,ID000238,NIKE:manufacturing_map/331
+NIKE:CN000191:o,NIKE:CN000191,NIKE:CN000191:l,2026-10,published_supplier_disclosure,supplier_listed,107,Honways Apparel Shuyang Limited,CN000191,NIKE:manufacturing_map/332
+NIKE:CN002896:o,NIKE:CN002896,NIKE:CN002896:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Weifang Aoxiang Sports Products Co., Ltd",CN002896,NIKE:manufacturing_map/333
+NIKE:CN002001:o,NIKE:CN002001,NIKE:CN002001:l,2026-10,published_supplier_disclosure,supplier_listed,100,"COSMO TEXTILE CO.,LTD(ZHONGSHAN)",CN002001,NIKE:manufacturing_map/334
+NIKE:LK001317:o,NIKE:LK001317,NIKE:LK001317:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Unichela (Pvt)Ltd, Vidiyal Division",LK001317,NIKE:manufacturing_map/335
+NIKE:KR001505:o,NIKE:KR001505,NIKE:KR001505:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAMIL TEXTILE CO LTD (Korea),KR001505,NIKE:manufacturing_map/336
+NIKE:KH003456:o,NIKE:KH003456,NIKE:KH003456:l,2026-10,published_supplier_disclosure,supplier_listed,100,"TIANCHEN (CAMBODIA) LUGGAGE CO., LTD.",KH003456,NIKE:manufacturing_map/337
+NIKE:US002822:o,NIKE:US002822,NIKE:US002822:l,2026-10,published_supplier_disclosure,supplier_listed,107,RJ Liebe Athletic Lettering Co. (Downtown),US002822,NIKE:manufacturing_map/338
+NIKE:US003140:o,NIKE:US003140,NIKE:US003140:l,2026-10,published_supplier_disclosure,supplier_listed,107,The Emblem Source,US003140,NIKE:manufacturing_map/339
+NIKE:VN000148:o,NIKE:VN000148,NIKE:VN000148:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Vung Tau Orient Co., Ltd",VN000148,NIKE:manufacturing_map/340
+NIKE:CN001043:o,NIKE:CN001043,NIKE:CN001043:l,2026-10,published_supplier_disclosure,supplier_listed,100,DONGGUAN JUN SHENG FOOTWEAR PARTS CO LTD (KURIM DONGGUAN) (CHINA),CN001043,NIKE:manufacturing_map/341
+NIKE:VN000552:o,NIKE:VN000552,NIKE:VN000552:l,2026-10,published_supplier_disclosure,supplier_listed,107,VIETNAM CHINGLUH SHOES CO. Ltd.,VN000552,NIKE:manufacturing_map/342
+NIKE:CN000978:o,NIKE:CN000978,NIKE:CN000978:l,2026-10,published_supplier_disclosure,supplier_listed,100,HUA FENG (CHINA),CN000978,NIKE:manufacturing_map/343
+NIKE:CN000397:o,NIKE:CN000397,NIKE:CN000397:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Qingdao Changshin Shoes Co., LTD. Jimo Factory",CN000397,NIKE:manufacturing_map/344
+NIKE:CN000539:o,NIKE:CN000539,NIKE:CN000539:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Dongguan Youkai Industrial Co., Ltd",CN000539,NIKE:manufacturing_map/345
+NIKE:PK003488:o,NIKE:PK003488,NIKE:PK003488:l,2026-10,published_supplier_disclosure,supplier_listed,107,INTERLOOP LIMITED DENIM,PK003488,NIKE:manufacturing_map/346
+NIKE:CN001267:o,NIKE:CN001267,NIKE:CN001267:l,2026-10,published_supplier_disclosure,supplier_listed,100,SHANGHAI YKK ZIPPER CO LTD (MINGHANG BRANCH),CN001267,NIKE:manufacturing_map/347
+NIKE:CN000766:o,NIKE:CN000766,NIKE:CN000766:l,2026-10,published_supplier_disclosure,supplier_listed,100,ASIATAN (CHINA),CN000766,NIKE:manufacturing_map/348
+NIKE:VN001368:o,NIKE:VN001368,NIKE:VN001368:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Vietnam Chingluh Shoes Co., Ltd - Vinh Long Branch",VN001368,NIKE:manufacturing_map/349
+NIKE:VN001367:o,NIKE:VN001367,NIKE:VN001367:l,2026-10,published_supplier_disclosure,supplier_listed,107,CHANG SHIN DONG NAI COMPANY LTD,VN001367,NIKE:manufacturing_map/350
+NIKE:SV000080:o,NIKE:SV000080,NIKE:SV000080:l,2026-10,published_supplier_disclosure,supplier_listed,107,"DECOTEX INTERNATIONAL, Ldta de C.V.",SV000080,NIKE:manufacturing_map/351
+NIKE:CN001484:o,NIKE:CN001484,NIKE:CN001484:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Shaanxi White River Apparel CO., LTD.",CN001484,NIKE:manufacturing_map/352
+NIKE:CN002991:o,NIKE:CN002991,NIKE:CN002991:l,2026-10,published_supplier_disclosure,supplier_listed,107,RAMATEX TEXTILES (NANTONG) LTD,CN002991,NIKE:manufacturing_map/353
+NIKE:CN000578:o,NIKE:CN000578,NIKE:CN000578:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Shoetown Footwear Co.,Ltd",CN000578,NIKE:manufacturing_map/354
+NIKE:TW000910:o,NIKE:TW000910,NIKE:TW000910:l,2026-10,published_supplier_disclosure,supplier_listed,100,"FORMOSA TAFFETA CO., LTD.",TW000910,NIKE:manufacturing_map/355
+NIKE:AR000079:o,NIKE:AR000079,NIKE:AR000079:l,2026-10,published_supplier_disclosure,supplier_listed,100,Der Will S.A.,AR000079,NIKE:manufacturing_map/356
+NIKE:VN001507:o,NIKE:VN001507,NIKE:VN001507:l,2026-10,published_supplier_disclosure,supplier_listed,100,KUO YUEN (VIETNAM) TAY NINH,VN001507,NIKE:manufacturing_map/357
+NIKE:VN002411:o,NIKE:VN002411,NIKE:VN002411:l,2026-10,published_supplier_disclosure,supplier_listed,100,HUA FENG (VIETNAM),VN002411,NIKE:manufacturing_map/358
+NIKE:VN001450:o,NIKE:VN001450,NIKE:VN001450:l,2026-10,published_supplier_disclosure,supplier_listed,100,WILSON (VIETNAM) LTD,VN001450,NIKE:manufacturing_map/359
+NIKE:VN000551:o,NIKE:VN000551,NIKE:VN000551:l,2026-10,published_supplier_disclosure,supplier_listed,107,"CAN SPORTS VIETNAM CO., LTD",VN000551,NIKE:manufacturing_map/360
+NIKE:ID000243:o,NIKE:ID000243,NIKE:ID000243:l,2026-10,published_supplier_disclosure,supplier_listed,107,CHANG SHIN INDONESIA,ID000243,NIKE:manufacturing_map/361
+NIKE:VN002819:o,NIKE:VN002819,NIKE:VN002819:l,2026-10,published_supplier_disclosure,supplier_listed,100,"TREMON SPORTING GOODS ENTERPRISE CO.,LTD (A STRIKER)",VN002819,NIKE:manufacturing_map/362
+NIKE:CN001347:o,NIKE:CN001347,NIKE:CN001347:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Dalian YKK Zipper Co.,Ltd.",CN001347,NIKE:manufacturing_map/363
+NIKE:US000378:o,NIKE:US000378,NIKE:US000378:l,2026-10,published_supplier_disclosure,supplier_listed,107,Imperial Winona,US000378,NIKE:manufacturing_map/364
+NIKE:ID000589:o,NIKE:ID000589,NIKE:ID000589:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT YC TEC INDONESIA,ID000589,NIKE:manufacturing_map/365
+NIKE:CN000580:o,NIKE:CN000580,NIKE:CN000580:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Shoetown Hunan FOOTWEAR CO.,LTD",CN000580,NIKE:manufacturing_map/366
+NIKE:TH000218:o,NIKE:TH000218,NIKE:TH000218:l,2026-10,published_supplier_disclosure,supplier_listed,107,"VERTEX APPAREL 2022 CO.,LTD.",TH000218,NIKE:manufacturing_map/367
+NIKE:KH000669:o,NIKE:KH000669,NIKE:KH000669:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Berry Apparel (Cambodia) Co., Ltd.",KH000669,NIKE:manufacturing_map/368
+NIKE:VN001503:o,NIKE:VN001503,NIKE:VN001503:l,2026-10,published_supplier_disclosure,supplier_listed,100,DUCKSAN CO LTD (Vietnam),VN001503,NIKE:manufacturing_map/369
+NIKE:VN001379:o,NIKE:VN001379,NIKE:VN001379:l,2026-10,published_supplier_disclosure,supplier_listed,107,"UNIPAX VI THANH CO., LTD.",VN001379,NIKE:manufacturing_map/370
+NIKE:US000467:o,NIKE:US000467,NIKE:US000467:l,2026-10,published_supplier_disclosure,supplier_listed,107,Staples Promotional Products,US000467,NIKE:manufacturing_map/371
+NIKE:CN001211:o,NIKE:CN001211,NIKE:CN001211:l,2026-10,published_supplier_disclosure,supplier_listed,100,TONG HONG TANNERY CO LTD (CHINA),CN001211,NIKE:manufacturing_map/372
+NIKE:JO000283:o,NIKE:JO000283,NIKE:JO000283:l,2026-10,published_supplier_disclosure,supplier_listed,107,Sterling Apparel Manufacturing L.L.C. Sahab,JO000283,NIKE:manufacturing_map/373
+NIKE:ID000659:o,NIKE:ID000659,NIKE:ID000659:l,2026-10,published_supplier_disclosure,supplier_listed,107,"SUMBER MASANDA JAYA, PT",ID000659,NIKE:manufacturing_map/374
+NIKE:IT000431:o,NIKE:IT000431,NIKE:IT000431:l,2026-10,published_supplier_disclosure,supplier_listed,100,Sarno Display S.r.l. SOCIETA' BENEFIT,IT000431,NIKE:manufacturing_map/375
+NIKE:JP000430:o,NIKE:JP000430,NIKE:JP000430:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Sato knit Co., Ltd",JP000430,NIKE:manufacturing_map/376
+NIKE:CN000275:o,NIKE:CN000275,NIKE:CN000275:l,2026-10,published_supplier_disclosure,supplier_listed,100,LION BROTHERS (SHENZHEN) CO. LTD.,CN000275,NIKE:manufacturing_map/377
+NIKE:TW000174:o,NIKE:TW000174,NIKE:TW000174:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Feng Tay Enterprises Co., Ltd",TW000174,NIKE:manufacturing_map/378
+NIKE:VN000665:o,NIKE:VN000665,NIKE:VN000665:l,2026-10,published_supplier_disclosure,supplier_listed,107,Far Eastern Apparel Limited Vietnam,VN000665,NIKE:manufacturing_map/379
+NIKE:IL000090:o,NIKE:IL000090,NIKE:IL000090:l,2026-10,published_supplier_disclosure,supplier_listed,100,Delta Socks Ltd.,IL000090,NIKE:manufacturing_map/380
+NIKE:IN003416:o,NIKE:IN003416,NIKE:IN003416:l,2026-10,published_supplier_disclosure,supplier_listed,107,East Wind Footwear Company Limited (India Branch) - Unit 2,IN003416,NIKE:manufacturing_map/381
+NIKE:CN002605:o,NIKE:CN002605,NIKE:CN002605:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Xiamen Goge Garment Co., LTD",CN002605,NIKE:manufacturing_map/382
+NIKE:VN000458:o,NIKE:VN000458,NIKE:VN000458:l,2026-10,published_supplier_disclosure,supplier_listed,107,Viet Khanh Company Limited,VN000458,NIKE:manufacturing_map/383
+NIKE:JP000343:o,NIKE:JP000343,NIKE:JP000343:l,2026-10,published_supplier_disclosure,supplier_listed,107,HAYAFUJI,JP000343,NIKE:manufacturing_map/384
+NIKE:CN001401:o,NIKE:CN001401,NIKE:CN001401:l,2026-10,published_supplier_disclosure,supplier_listed,100,AVERY DENNISON (GUANGZHOU) CONVERTED PRODUCTS LTD.,CN001401,NIKE:manufacturing_map/385
+NIKE:LK000369:o,NIKE:LK000369,NIKE:LK000369:l,2026-10,published_supplier_disclosure,supplier_listed,107,JK GARMENTS (PRIVATE) LIMITED,LK000369,NIKE:manufacturing_map/386
+NIKE:CN000673:o,NIKE:CN000673,NIKE:CN000673:l,2026-10,published_supplier_disclosure,supplier_listed,107,HESHAN TOP EAGLE GARMENT LTD.,CN000673,NIKE:manufacturing_map/387
+NIKE:CN003606:o,NIKE:CN003606,NIKE:CN003606:l,2026-10,published_supplier_disclosure,supplier_listed,100,Dongguan Kenxin Plastic & Metal Products Company Limited,CN003606,NIKE:manufacturing_map/388
+NIKE:TH000382:o,NIKE:TH000382,NIKE:TH000382:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Pilotknit Sport Wear Co.,ltd.",TH000382,NIKE:manufacturing_map/389
+NIKE:ID000317:o,NIKE:ID000317,NIKE:ID000317:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Morich Indo Fashion,ID000317,NIKE:manufacturing_map/390
+NIKE:MX000259:o,NIKE:MX000259,NIKE:MX000259:l,2026-10,published_supplier_disclosure,supplier_listed,107,Vertical Knits S.A. de C.V.,MX000259,NIKE:manufacturing_map/391
+NIKE:SV000176:o,NIKE:SV000176,NIKE:SV000176:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Textiles La Paz, L.L.C.",SV000176,NIKE:manufacturing_map/392
+NIKE:KR001011:o,NIKE:KR001011,NIKE:KR001011:l,2026-10,published_supplier_disclosure,supplier_listed,100,"JOONGANG DYEING FABRIC CO., LTD",KR001011,NIKE:manufacturing_map/393
+NIKE:KH002810:o,NIKE:KH002810,NIKE:KH002810:l,2026-10,published_supplier_disclosure,supplier_listed,107,SUNNY JET HOSIERY (CAMBODIA) CO.LTD,KH002810,NIKE:manufacturing_map/394
+NIKE:TW001192:o,NIKE:TW001192,NIKE:TW001192:l,2026-10,published_supplier_disclosure,supplier_listed,100,PAIHO (TAIWAN)- Knitting,TW001192,NIKE:manufacturing_map/395
+NIKE:VN000444:o,NIKE:VN000444,NIKE:VN000444:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Song Hong Garment JSC - Song Hong 7 Branch: Factory 11,12,13,14",VN000444,NIKE:manufacturing_map/396
+NIKE:US000377:o,NIKE:US000377,NIKE:US000377:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Paramount Apparel International, LLC.",US000377,NIKE:manufacturing_map/397
+NIKE:CN000526:o,NIKE:CN000526,NIKE:CN000526:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ramatex Apparel Suzhou Ltd.,CN000526,NIKE:manufacturing_map/398
+NIKE:VN002534:o,NIKE:VN002534,NIKE:VN002534:l,2026-10,published_supplier_disclosure,supplier_listed,107,Vo Nhai Garment Branch – TNG Investment and Trading JSC,VN002534,NIKE:manufacturing_map/399
+NIKE:TW001142:o,NIKE:TW001142,NIKE:TW001142:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAN FANG (TR1) (TAIWAN),TW001142,NIKE:manufacturing_map/400
+NIKE:LK003610:o,NIKE:LK003610,NIKE:LK003610:l,2026-10,published_supplier_disclosure,supplier_listed,107,Q Collection (LK) Private Limited - Narammala,LK003610,NIKE:manufacturing_map/401
+NIKE:BR000086:o,NIKE:BR000086,NIKE:BR000086:l,2026-10,published_supplier_disclosure,supplier_listed,107,DASS Nordeste Calcados e Artigos Esportivos LTDA.,BR000086,NIKE:manufacturing_map/402
+NIKE:IN001406:o,NIKE:IN001406,NIKE:IN001406:l,2026-10,published_supplier_disclosure,supplier_listed,100,AVERY DENNISON INDIA PVT LTD,IN001406,NIKE:manufacturing_map/403
+NIKE:CN001333:o,NIKE:CN001333,NIKE:CN001333:l,2026-10,published_supplier_disclosure,supplier_listed,100,"XingNing City XinChang Shoes Co., LTD. YeTang Branch",CN001333,NIKE:manufacturing_map/404
+NIKE:US000371:o,NIKE:US000371,NIKE:US000371:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Pacific Athletic Wear, Inc.",US000371,NIKE:manufacturing_map/405
+NIKE:KR000782:o,NIKE:KR000782,NIKE:KR000782:l,2026-10,published_supplier_disclosure,supplier_listed,100,BAIKSAN (KOREA),KR000782,NIKE:manufacturing_map/406
+NIKE:TR000780:o,NIKE:TR000780,NIKE:TR000780:l,2026-10,published_supplier_disclosure,supplier_listed,100,Avery Dennison Tekstil Urunleri Sanayi ve Ticaret Ltd. Sti.,TR000780,NIKE:manufacturing_map/407
+NIKE:CN000131:o,NIKE:CN000131,NIKE:CN000131:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Dong Guan Goldenprene Sporting Goods Co., Ltd.",CN000131,NIKE:manufacturing_map/408
+NIKE:ID001276:o,NIKE:ID001276,NIKE:ID001276:l,2026-10,published_supplier_disclosure,supplier_listed,100,YOUNGIL (INDONESIA),ID001276,NIKE:manufacturing_map/409
+NIKE:ID003482:o,NIKE:ID003482,NIKE:ID003482:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT Multi Karya Usaha,ID003482,NIKE:manufacturing_map/410
+NIKE:CN000242:o,NIKE:CN000242,NIKE:CN000242:l,2026-10,published_supplier_disclosure,supplier_listed,107,"JIANGSU JINHUBAO GARMENT CO., LTD",CN000242,NIKE:manufacturing_map/411
+NIKE:ID001481:o,NIKE:ID001481,NIKE:ID001481:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT PRATAMA ABADI INDUSTRI,ID001481,NIKE:manufacturing_map/412
+NIKE:VN001399:o,NIKE:VN001399,NIKE:VN001399:l,2026-10,published_supplier_disclosure,supplier_listed,100,"LEE BOU INTERNATIONAL BINH DUONG CO., LTD",VN001399,NIKE:manufacturing_map/413
+NIKE:KH002616:o,NIKE:KH002616,NIKE:KH002616:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Evermax Garment Accessories (Cambodia)Co., LTD",KH002616,NIKE:manufacturing_map/414
+NIKE:VN000666:o,NIKE:VN000666,NIKE:VN000666:l,2026-10,published_supplier_disclosure,supplier_listed,107,"BRANCH 1 OF GREENTECH HEADGEAR CO., LTD IN DONG NAI",VN000666,NIKE:manufacturing_map/415
+NIKE:VN000452:o,NIKE:VN000452,NIKE:VN000452:l,2026-10,published_supplier_disclosure,supplier_listed,107,VINH TIEN GARMENT JOINT STOCK COMPANY,VN000452,NIKE:manufacturing_map/416
+NIKE:ID002993:o,NIKE:ID002993,NIKE:ID002993:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT Jinlin Luggage Indonesia,ID002993,NIKE:manufacturing_map/417
+NIKE:VN000555:o,NIKE:VN000555,NIKE:VN000555:l,2026-10,published_supplier_disclosure,supplier_listed,107,"CHANG SHIN VIETNAM COMPANY, LTD.",VN000555,NIKE:manufacturing_map/418
+NIKE:BR000058:o,NIKE:BR000058,NIKE:BR000058:l,2026-10,published_supplier_disclosure,supplier_listed,107,COCALQUI COOPERATIVA DE TRABALHO DA INDUSTRIA DE CALCADOS DE QUIXERAMOBIM LTDA.,BR000058,NIKE:manufacturing_map/419
+NIKE:IT000385:o,NIKE:IT000385,NIKE:IT000385:l,2026-10,published_supplier_disclosure,supplier_listed,107,POVOLO SRL,IT000385,NIKE:manufacturing_map/420
+NIKE:VN002407:o,NIKE:VN002407,NIKE:VN002407:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Men-Chuen Viet Nam Co., Ltd. (Nhon Trach VI)",VN002407,NIKE:manufacturing_map/421
+NIKE:ID001492:o,NIKE:ID001492,NIKE:ID001492:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Victory Chingluh Indonesia,ID001492,NIKE:manufacturing_map/422
+NIKE:KH000533:o,NIKE:KH000533,NIKE:KH000533:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Olive Apparel (Cambodia) Co., Ltd.",KH000533,NIKE:manufacturing_map/423
+NIKE:ID000120:o,NIKE:ID000120,NIKE:ID000120:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT. Kanindo Makmur Jaya,ID000120,NIKE:manufacturing_map/424
+NIKE:TW001061:o,NIKE:TW001061,NIKE:TW001061:l,2026-10,published_supplier_disclosure,supplier_listed,100,MEN CHUEN FIBRE INDUSTRY CO LTD (LUZHU),TW001061,NIKE:manufacturing_map/425
+NIKE:MY000446:o,NIKE:MY000446,NIKE:MY000446:l,2026-10,published_supplier_disclosure,supplier_listed,107,South Island Garment Sdn Bhd,MY000446,NIKE:manufacturing_map/426
+NIKE:TW000894:o,NIKE:TW000894,NIKE:TW000894:l,2026-10,published_supplier_disclosure,supplier_listed,100,EVEREST TEXTILE CO LTD,TW000894,NIKE:manufacturing_map/427
+NIKE:JO003282:o,NIKE:JO003282,NIKE:JO003282:l,2026-10,published_supplier_disclosure,supplier_listed,107,JERASH GARMENTS AND FASHION MANUFACTURING CO LTD - UNIT 4,JO003282,NIKE:manufacturing_map/428
+NIKE:US000503:o,NIKE:US000503,NIKE:US000503:l,2026-10,published_supplier_disclosure,supplier_listed,100,Big Game Sports,US000503,NIKE:manufacturing_map/429
+NIKE:ID000381:o,NIKE:ID000381,NIKE:ID000381:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Semarang Garment,ID000381,NIKE:manufacturing_map/430
+NIKE:KH002414:o,NIKE:KH002414,NIKE:KH002414:l,2026-10,published_supplier_disclosure,supplier_listed,107,Charmgo (Cambodia) Co. Ltd,KH002414,NIKE:manufacturing_map/431
+NIKE:CN001143:o,NIKE:CN001143,NIKE:CN001143:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAN FANG (TR1) (CHINA),CN001143,NIKE:manufacturing_map/432
+NIKE:VN002506:o,NIKE:VN002506,NIKE:VN002506:l,2026-10,published_supplier_disclosure,supplier_listed,107,Song Hong - Nghia Hung Garment Joint Stock Company,VN002506,NIKE:manufacturing_map/433
+NIKE:VN000624:o,NIKE:VN000624,NIKE:VN000624:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAXPORT LIMITED VIET NAM NAM DINH BRANCH MAXPORT 05,VN000624,NIKE:manufacturing_map/434
+NIKE:VN000546:o,NIKE:VN000546,NIKE:VN000546:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Fu-Luh Shoes Co., LTD",VN000546,NIKE:manufacturing_map/435
+NIKE:TW001074:o,NIKE:TW001074,NIKE:TW001074:l,2026-10,published_supplier_disclosure,supplier_listed,100,"TIONG LIONG-Tiong Liong Industrial Co., Ltd. (Lamination)",TW001074,NIKE:manufacturing_map/436
+NIKE:VN000070:o,NIKE:VN000070,NIKE:VN000070:l,2026-10,published_supplier_disclosure,supplier_listed,107,"CHANG SHIN VIETNAM CO., LTD",VN000070,NIKE:manufacturing_map/437
+NIKE:VN003013:o,NIKE:VN003013,NIKE:VN003013:l,2026-10,published_supplier_disclosure,supplier_listed,107,BRANCH OF MDK EMBROIDERIES GARMENTS COMPANY LIMITED - BINH CHANH 2 FACTORY,VN003013,NIKE:manufacturing_map/438
+NIKE:TH000207:o,NIKE:TH000207,NIKE:TH000207:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Future Garment Co., Ltd.",TH000207,NIKE:manufacturing_map/439
+NIKE:LK003571:o,NIKE:LK003571,NIKE:LK003571:l,2026-10,published_supplier_disclosure,supplier_listed,107,Unichela Private Limited - Koggala Division,LK003571,NIKE:manufacturing_map/440
+NIKE:US002988:o,NIKE:US002988,NIKE:US002988:l,2026-10,published_supplier_disclosure,supplier_listed,107,ELITE SPORTSWEAR L.P.,US002988,NIKE:manufacturing_map/441
+NIKE:CN001302:o,NIKE:CN001302,NIKE:CN001302:l,2026-10,published_supplier_disclosure,supplier_listed,107,Qingyuan City Liannan Yao Nationality Autonomous County Rongfang Footwear,CN001302,NIKE:manufacturing_map/442
+NIKE:TW001341:o,NIKE:TW001341,NIKE:TW001341:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Cheng Horng Industrial Co., Ltd.",TW001341,NIKE:manufacturing_map/443
+NIKE:CN003252:o,NIKE:CN003252,NIKE:CN003252:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Dongguan Dingjia Sporting Goods Co.,Ltd.",CN003252,NIKE:manufacturing_map/444
+NIKE:VN001467:o,NIKE:VN001467,NIKE:VN001467:l,2026-10,published_supplier_disclosure,supplier_listed,107,GreenTech Headgear Company Limited,VN001467,NIKE:manufacturing_map/445
+NIKE:IT000680:o,NIKE:IT000680,NIKE:IT000680:l,2026-10,published_supplier_disclosure,supplier_listed,107,Gianel Shoes srl,IT000680,NIKE:manufacturing_map/446
+NIKE:KH001480:o,NIKE:KH001480,NIKE:KH001480:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Apple Apparel (Cambodia) Co., Ltd.",KH001480,NIKE:manufacturing_map/447
+NIKE:CN001232:o,NIKE:CN001232,NIKE:CN001232:l,2026-10,published_supplier_disclosure,supplier_listed,100,"WEIXING INDUSTRIAL DEVELOPMENT CO., LTD. LINHAI ZIPPER BRANCH",CN001232,NIKE:manufacturing_map/448
+NIKE:VN000564:o,NIKE:VN000564,NIKE:VN000564:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Annora Vietnam Footwear Co.,Ltd",VN000564,NIKE:manufacturing_map/449
+NIKE:VN000566:o,NIKE:VN000566,NIKE:VN000566:l,2026-10,published_supplier_disclosure,supplier_listed,100,TKG TAEKWANG VINA JOINT STOCK COMPANY-MY THO BRANCH,VN000566,NIKE:manufacturing_map/450
+NIKE:PH003225:o,NIKE:PH003225,NIKE:PH003225:l,2026-10,published_supplier_disclosure,supplier_listed,107,ALSTON APPAREL INC.,PH003225,NIKE:manufacturing_map/451
+NIKE:TW000373:o,NIKE:TW000373,NIKE:TW000373:l,2026-10,published_supplier_disclosure,supplier_listed,107,Pou Chen Corporation,TW000373,NIKE:manufacturing_map/452
+NIKE:VN000547:o,NIKE:VN000547,NIKE:VN000547:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Vietnam Golden Victory Co., Ltd.",VN000547,NIKE:manufacturing_map/453
+NIKE:CN000095:o,NIKE:CN000095,NIKE:CN000095:l,2026-10,published_supplier_disclosure,supplier_listed,100,Zhejiang Guangtai Delta Socks Co. Ltd.,CN000095,NIKE:manufacturing_map/454
+NIKE:TH000364:o,NIKE:TH000364,NIKE:TH000364:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Oriental Garment Co., Ltd – Nongbuadang",TH000364,NIKE:manufacturing_map/455
+NIKE:KR000889:o,NIKE:KR000889,NIKE:KR000889:l,2026-10,published_supplier_disclosure,supplier_listed,100,EUN SUNG GLOBAL CO LTD (KOREA),KR000889,NIKE:manufacturing_map/456
+NIKE:VN003226:o,NIKE:VN003226,NIKE:VN003226:l,2026-10,published_supplier_disclosure,supplier_listed,100,Dae Young Vina,VN003226,NIKE:manufacturing_map/457
+NIKE:PK000115:o,NIKE:PK000115,NIKE:PK000115:l,2026-10,published_supplier_disclosure,supplier_listed,100,Interloop Limited,PK000115,NIKE:manufacturing_map/458
+NIKE:MX003307:o,NIKE:MX003307,NIKE:MX003307:l,2026-10,published_supplier_disclosure,supplier_listed,100,Textivision,MX003307,NIKE:manufacturing_map/459
+NIKE:VN000565:o,NIKE:VN000565,NIKE:VN000565:l,2026-10,published_supplier_disclosure,supplier_listed,107,TKG TAEKWANG VINA JOINT STOCK COMPANY,VN000565,NIKE:manufacturing_map/460
+NIKE:BA000363:o,NIKE:BA000363,NIKE:BA000363:l,2026-10,published_supplier_disclosure,supplier_listed,107,Sportek,BA000363,NIKE:manufacturing_map/461
+NIKE:CN001039:o,NIKE:CN001039,NIKE:CN001039:l,2026-10,published_supplier_disclosure,supplier_listed,100,KURARAY CO LTD (CLARINO) (TR1) (TR1) (CHINA),CN001039,NIKE:manufacturing_map/462
+NIKE:BR000057:o,NIKE:BR000057,NIKE:BR000057:l,2026-10,published_supplier_disclosure,supplier_listed,107,Dass Sul Calcados e Artigos Esportivos Ltda,BR000057,NIKE:manufacturing_map/463
+NIKE:CN000292:o,NIKE:CN000292,NIKE:CN000292:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Fujian Xiefeng Footwear Co.,Ltd.",CN000292,NIKE:manufacturing_map/464
+NIKE:ID000608:o,NIKE:ID000608,NIKE:ID000608:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. SHOETOWN LIGUNG INDONESIA,ID000608,NIKE:manufacturing_map/465
+NIKE:VN001141:o,NIKE:VN001141,NIKE:VN001141:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAN FANG (TR1) (VIETNAM),VN001141,NIKE:manufacturing_map/466
+NIKE:CN000100:o,NIKE:CN000100,NIKE:CN000100:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Eagle Nice (Yifeng) Garments Co., Ltd",CN000100,NIKE:manufacturing_map/467
+NIKE:US003585:o,NIKE:US003585,NIKE:US003585:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Meridian Footwear Company, Inc.",US003585,NIKE:manufacturing_map/468
+NIKE:ID002293:o,NIKE:ID002293,NIKE:ID002293:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT ECLAT TEXTILE INTERNATIONAL,ID002293,NIKE:manufacturing_map/469
+NIKE:CN000188:o,NIKE:CN000188,NIKE:CN000188:l,2026-10,published_supplier_disclosure,supplier_listed,100,Pingxiang City Guangxuan Footwear Co. Ltd.,CN000188,NIKE:manufacturing_map/470
+NIKE:VN000628:o,NIKE:VN000628,NIKE:VN000628:l,2026-10,published_supplier_disclosure,supplier_listed,107,Viet Long Hung Garment Company Limited,VN000628,NIKE:manufacturing_map/471
+NIKE:VN001272:o,NIKE:VN001272,NIKE:VN001272:l,2026-10,published_supplier_disclosure,supplier_listed,100,YOU YOUNG (VIETNAM),VN001272,NIKE:manufacturing_map/472
+NIKE:SV003295:o,NIKE:SV003295,NIKE:SV003295:l,2026-10,published_supplier_disclosure,supplier_listed,107,Supertex El Salvador SA DE CV - Lourdes,SV003295,NIKE:manufacturing_map/473
+NIKE:VN002385:o,NIKE:VN002385,NIKE:VN002385:l,2026-10,published_supplier_disclosure,supplier_listed,100,ROLLSPORT VIETNAM FOOTWEAR LIMTED,VN002385,NIKE:manufacturing_map/474
+NIKE:VN000455:o,NIKE:VN000455,NIKE:VN000455:l,2026-10,published_supplier_disclosure,supplier_listed,107,NAM THIEN COMPANY LIMITED,VN000455,NIKE:manufacturing_map/475
+NIKE:VN002815:o,NIKE:VN002815,NIKE:VN002815:l,2026-10,published_supplier_disclosure,supplier_listed,107,KWAN TAT VIET NAM INDUSTRIAL LIMITED,VN002815,NIKE:manufacturing_map/476
+NIKE:CN001037:o,NIKE:CN001037,NIKE:CN001037:l,2026-10,published_supplier_disclosure,supplier_listed,100,KUO YUEN (TR1) (CHINA),CN001037,NIKE:manufacturing_map/477
+NIKE:CN001339:o,NIKE:CN001339,NIKE:CN001339:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Boling Digital (Xiamen) Technology Co.,Ltd",CN001339,NIKE:manufacturing_map/478
+NIKE:VN003478:o,NIKE:VN003478,NIKE:VN003478:l,2026-10,published_supplier_disclosure,supplier_listed,107,TDT Investment and Development JSC,VN003478,NIKE:manufacturing_map/479
+NIKE:IT002346:o,NIKE:IT002346,NIKE:IT002346:l,2026-10,published_supplier_disclosure,supplier_listed,107,TIGAMARO SRL,IT002346,NIKE:manufacturing_map/480
+NIKE:VN000661:o,NIKE:VN000661,NIKE:VN000661:l,2026-10,published_supplier_disclosure,supplier_listed,107,Maxport Limited (Viet Nam) - Thai Binh Branch,VN000661,NIKE:manufacturing_map/481
+NIKE:BR000087:o,NIKE:BR000087,NIKE:BR000087:l,2026-10,published_supplier_disclosure,supplier_listed,107,Dass Nordeste Calcados e Artigos Esportivos Ltda,BR000087,NIKE:manufacturing_map/482
+NIKE:JO000282:o,NIKE:JO000282,NIKE:JO000282:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAS Al Safi Apparel Manufacturing LLC - Madaba,JO000282,NIKE:manufacturing_map/483
+NIKE:CN000582:o,NIKE:CN000582,NIKE:CN000582:l,2026-10,published_supplier_disclosure,supplier_listed,107,YANCHENG XINBO GARMENTS CO LTD,CN000582,NIKE:manufacturing_map/484
+NIKE:IT000082:o,NIKE:IT000082,NIKE:IT000082:l,2026-10,published_supplier_disclosure,supplier_listed,107,Diamant srl,IT000082,NIKE:manufacturing_map/485
+NIKE:EG002317:o,NIKE:EG002317,NIKE:EG002317:l,2026-10,published_supplier_disclosure,supplier_listed,107,ENVA TEXTILE GROUP FOR SOCKS PRODUCTION S.A.E,EG002317,NIKE:manufacturing_map/486
+NIKE:IN000297:o,NIKE:IN000297,NIKE:IN000297:l,2026-10,published_supplier_disclosure,supplier_listed,107,Lotus Footwear Enterprises Private Ltd. (India Branch) - Unit 1,IN000297,NIKE:manufacturing_map/487
+NIKE:VN003558:o,NIKE:VN003558,NIKE:VN003558:l,2026-10,published_supplier_disclosure,supplier_listed,107,Pro Sports Nghi Xuan Joint Stock Company,VN003558,NIKE:manufacturing_map/488
+NIKE:TR003462:o,NIKE:TR003462,NIKE:TR003462:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ev-kon Tekstil San. Ve Tic. A.S.,TR003462,NIKE:manufacturing_map/489
+NIKE:VN003255:o,NIKE:VN003255,NIKE:VN003255:l,2026-10,published_supplier_disclosure,supplier_listed,107,Tho Xuan Corporation Company Limited,VN003255,NIKE:manufacturing_map/490
+NIKE:VN000994:o,NIKE:VN000994,NIKE:VN000994:l,2026-10,published_supplier_disclosure,supplier_listed,100,ISA INDUSTRIAL CO LTD (VIETNAM),VN000994,NIKE:manufacturing_map/491
+NIKE:TR002022:o,NIKE:TR002022,NIKE:TR002022:l,2026-10,published_supplier_disclosure,supplier_listed,100,MILTEKS TEKSTIL SAN VE TIC AS,TR002022,NIKE:manufacturing_map/492
+NIKE:JP000700:o,NIKE:JP000700,NIKE:JP000700:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Atoms., Inc",JP000700,NIKE:manufacturing_map/493
+NIKE:VN002314:o,NIKE:VN002314,NIKE:VN002314:l,2026-10,published_supplier_disclosure,supplier_listed,100,Haivina Hong Linh Co. Ltd,VN002314,NIKE:manufacturing_map/494
+NIKE:HN003577:o,NIKE:HN003577,NIKE:HN003577:l,2026-10,published_supplier_disclosure,supplier_listed,107,5 Star Apparel S. de R.L. de C.V.,HN003577,NIKE:manufacturing_map/495
+NIKE:VN003292:o,NIKE:VN003292,NIKE:VN003292:l,2026-10,published_supplier_disclosure,supplier_listed,107,Crystal Martin (Vietnam) Company Limited,VN003292,NIKE:manufacturing_map/496
+NIKE:VN000927:o,NIKE:VN000927,NIKE:VN000927:l,2026-10,published_supplier_disclosure,supplier_listed,100,GB LIGHT CO LTD (VIETNAM),VN000927,NIKE:manufacturing_map/497
+NIKE:IN000285:o,NIKE:IN000285,NIKE:IN000285:l,2026-10,published_supplier_disclosure,supplier_listed,107,Intimate Fashions India PVT Limited,IN000285,NIKE:manufacturing_map/498
+NIKE:BR003567:o,NIKE:BR003567,NIKE:BR003567:l,2026-10,published_supplier_disclosure,supplier_listed,107,Dass Nordeste Calcados e Artigos Esportivos S/A,BR003567,NIKE:manufacturing_map/499
+NIKE:VN002417:o,NIKE:VN002417,NIKE:VN002417:l,2026-10,published_supplier_disclosure,supplier_listed,107,Lucky Star Vietnam Garment Company Limited,VN002417,NIKE:manufacturing_map/500
+NIKE:VN000562:o,NIKE:VN000562,NIKE:VN000562:l,2026-10,published_supplier_disclosure,supplier_listed,107,"VIETNAM DONA ORIENT CO., LTD",VN000562,NIKE:manufacturing_map/501
+NIKE:SV003514:o,NIKE:SV003514,NIKE:SV003514:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Celeritas de San Bartolo, S.A. de C.V.",SV003514,NIKE:manufacturing_map/502
+NIKE:LK000650:o,NIKE:LK000650,NIKE:LK000650:l,2026-10,published_supplier_disclosure,supplier_listed,100,Texlan Center Private Limited,LK000650,NIKE:manufacturing_map/503
+NIKE:KR000869:o,NIKE:KR000869,NIKE:KR000869:l,2026-10,published_supplier_disclosure,supplier_listed,100,DUCKSAN CO LTD (KOREA),KR000869,NIKE:manufacturing_map/504
+NIKE:KR001510:o,NIKE:KR001510,NIKE:KR001510:l,2026-10,published_supplier_disclosure,supplier_listed,100,JOONGANG TEXTILE CO LTD (WARP/WEFT KNIT),KR001510,NIKE:manufacturing_map/505
+NIKE:CN000577:o,NIKE:CN000577,NIKE:CN000577:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Jiangxi Guangyou Shoetown Footwear Co., Ltd.",CN000577,NIKE:manufacturing_map/506
+NIKE:EG000508:o,NIKE:EG000508,NIKE:EG000508:l,2026-10,published_supplier_disclosure,supplier_listed,107,TEXTILES INTERNATIONAL OF EGYPT LTD.,EG000508,NIKE:manufacturing_map/507
+NIKE:VN001036:o,NIKE:VN001036,NIKE:VN001036:l,2026-10,published_supplier_disclosure,supplier_listed,100,KUO YUEN (VIETNAM),VN001036,NIKE:manufacturing_map/508
+NIKE:LK000442:o,NIKE:LK000442,NIKE:LK000442:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAS KREEDA Shadeline,LK000442,NIKE:manufacturing_map/509
+NIKE:IT000274:o,NIKE:IT000274,NIKE:IT000274:l,2026-10,published_supplier_disclosure,supplier_listed,107,LIM SRL,IT000274,NIKE:manufacturing_map/510
+NIKE:VN001303:o,NIKE:VN001303,NIKE:VN001303:l,2026-10,published_supplier_disclosure,supplier_listed,107,Rollsport Vietnam Footwear Limited,VN001303,NIKE:manufacturing_map/511
+NIKE:VN003238:o,NIKE:VN003238,NIKE:VN003238:l,2026-10,published_supplier_disclosure,supplier_listed,100,"SAB Industrial (Vietnam) Co.,Ltd.",VN003238,NIKE:manufacturing_map/512
+NIKE:VN001297:o,NIKE:VN001297,NIKE:VN001297:l,2026-10,published_supplier_disclosure,supplier_listed,100,Hua Feng Haptic Vietnam,VN001297,NIKE:manufacturing_map/513
+NIKE:VN000362:o,NIKE:VN000362,NIKE:VN000362:l,2026-10,published_supplier_disclosure,supplier_listed,107,ORIENTAL GARMENT AN GIANG CO LTD,VN000362,NIKE:manufacturing_map/514
+NIKE:CN000936:o,NIKE:CN000936,NIKE:CN000936:l,2026-10,published_supplier_disclosure,supplier_listed,100,GOLD LONG JOHN (TR1) (CHINA),CN000936,NIKE:manufacturing_map/515
+NIKE:ID000226:o,NIKE:ID000226,NIKE:ID000226:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Eagle Nice Indonesia,ID000226,NIKE:manufacturing_map/516
+NIKE:SV003569:o,NIKE:SV003569,NIKE:SV003569:l,2026-10,published_supplier_disclosure,supplier_listed,107,Cygnus Investments SA de CV I-9,SV003569,NIKE:manufacturing_map/517
+NIKE:CN001381:o,NIKE:CN001381,NIKE:CN001381:l,2026-10,published_supplier_disclosure,supplier_listed,100,SHANGHAI YKK ZIPPER CO LTD ( Lingang New Area),CN001381,NIKE:manufacturing_map/518
+NIKE:CN001004:o,NIKE:CN001004,NIKE:CN001004:l,2026-10,published_supplier_disclosure,supplier_listed,100,MAXIM SMART MANUFACTURING CO LTD,CN001004,NIKE:manufacturing_map/519
+NIKE:VN000457:o,NIKE:VN000457,NIKE:VN000457:l,2026-10,published_supplier_disclosure,supplier_listed,107,TTG Co. Ltd.,VN000457,NIKE:manufacturing_map/520
+NIKE:AR000239:o,NIKE:AR000239,NIKE:AR000239:l,2026-10,published_supplier_disclosure,supplier_listed,107,JDTEX INDUMENTARIA S.A.,AR000239,NIKE:manufacturing_map/521
+NIKE:CN001332:o,NIKE:CN001332,NIKE:CN001332:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Shandong Yuanchenghe Garment Co.,Ltd",CN001332,NIKE:manufacturing_map/522
+NIKE:MX002717:o,NIKE:MX002717,NIKE:MX002717:l,2026-10,published_supplier_disclosure,supplier_listed,107,Grumax,MX002717,NIKE:manufacturing_map/523
+NIKE:ID000391:o,NIKE:ID000391,NIKE:ID000391:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Marel Sukses Pratama,ID000391,NIKE:manufacturing_map/524
+NIKE:VN001390:o,NIKE:VN001390,NIKE:VN001390:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Maxim Label and Packaging Vietnam Co., Ltd",VN001390,NIKE:manufacturing_map/525
+NIKE:GT002307:o,NIKE:GT002307,NIKE:GT002307:l,2026-10,published_supplier_disclosure,supplier_listed,107,Marbelys 2,GT002307,NIKE:manufacturing_map/526
+NIKE:MX003527:o,NIKE:MX003527,NIKE:MX003527:l,2026-10,published_supplier_disclosure,supplier_listed,107,RMC DE MEXICO SA DE CV,MX003527,NIKE:manufacturing_map/527
+NIKE:VN003131:o,NIKE:VN003131,NIKE:VN003131:l,2026-10,published_supplier_disclosure,supplier_listed,107,"PROSPORTS FASHION (VIET NAM) CO., LTD.",VN003131,NIKE:manufacturing_map/528
+NIKE:VN002975:o,NIKE:VN002975,NIKE:VN002975:l,2026-10,published_supplier_disclosure,supplier_listed,107,EAGLE NICE VIETNAM COMPANY LIMITED,VN002975,NIKE:manufacturing_map/529
+NIKE:CN000585:o,NIKE:CN000585,NIKE:CN000585:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Xinchang Shoes Co.,Ltd",CN000585,NIKE:manufacturing_map/530
+NIKE:US000747:o,NIKE:US000747,NIKE:US000747:l,2026-10,published_supplier_disclosure,supplier_listed,100,Walt USA LLC,US000747,NIKE:manufacturing_map/531
+NIKE:CN001242:o,NIKE:CN001242,NIKE:CN001242:l,2026-10,published_supplier_disclosure,supplier_listed,100,XIANG ZHOU LEATHER CO LTD (CHINA),CN001242,NIKE:manufacturing_map/532
+NIKE:VN002318:o,NIKE:VN002318,NIKE:VN002318:l,2026-10,published_supplier_disclosure,supplier_listed,100,Ramatex Industrial (Nam Dinh) Company Limited,VN002318,NIKE:manufacturing_map/533
+NIKE:ID000844:o,NIKE:ID000844,NIKE:ID000844:l,2026-10,published_supplier_disclosure,supplier_listed,100,DAEHWA INDONESIA PT (TR1) (INDONESIA),ID000844,NIKE:manufacturing_map/534
+NIKE:CN003404:o,NIKE:CN003404,NIKE:CN003404:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Xiamen Xinduoyu Manufacturing Co., Ltd.",CN003404,NIKE:manufacturing_map/535
+NIKE:VN000413:o,NIKE:VN000413,NIKE:VN000413:l,2026-10,published_supplier_disclosure,supplier_listed,100,Avery Dennison RIS Vietnam Co. Ltd.,VN000413,NIKE:manufacturing_map/536
+NIKE:VN002654:o,NIKE:VN002654,NIKE:VN002654:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Tremon Sporting Goods Enterprise Co.,Ltd",VN002654,NIKE:manufacturing_map/537
+NIKE:CN002007:o,NIKE:CN002007,NIKE:CN002007:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Huajin Textile Printing &Dyeing Co.,LTD",CN002007,NIKE:manufacturing_map/538
+NIKE:LK000281:o,NIKE:LK000281,NIKE:LK000281:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAS KREEDA PDC & MEC,LK000281,NIKE:manufacturing_map/539
+NIKE:HK000825:o,NIKE:HK000825,NIKE:HK000825:l,2026-10,published_supplier_disclosure,supplier_listed,100,TRIMCO GROUP (HONG KONG) CO LTD,HK000825,NIKE:manufacturing_map/540
+NIKE:LK000487:o,NIKE:LK000487,NIKE:LK000487:l,2026-10,published_supplier_disclosure,supplier_listed,107,MAS KREEDA Synergy,LK000487,NIKE:manufacturing_map/541
+NIKE:ID001501:o,NIKE:ID001501,NIKE:ID001501:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT DAEWON ECO INDONESIA,ID001501,NIKE:manufacturing_map/542
+NIKE:VN000326:o,NIKE:VN000326,NIKE:VN000326:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ha Noi Garment No. 40 Joint Stock Company,VN000326,NIKE:manufacturing_map/543
+NIKE:CO003496:o,NIKE:CO003496,NIKE:CO003496:l,2026-10,published_supplier_disclosure,supplier_listed,107,Supertex SA,CO003496,NIKE:manufacturing_map/544
+NIKE:GE001478:o,NIKE:GE001478,NIKE:GE001478:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ajara Textile Ltd (Rustavi),GE001478,NIKE:manufacturing_map/545
+NIKE:VN003133:o,NIKE:VN003133,NIKE:VN003133:l,2026-10,published_supplier_disclosure,supplier_listed,107,"JOY VINA FASHION CO., LTD",VN003133,NIKE:manufacturing_map/546
+NIKE:KH003552:o,NIKE:KH003552,NIKE:KH003552:l,2026-10,published_supplier_disclosure,supplier_listed,100,"SISHUN UMBRELLA (CAMBODIA) CO., LTD.",KH003552,NIKE:manufacturing_map/547
+NIKE:CN000296:o,NIKE:CN000296,NIKE:CN000296:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Long Yue Shoes Industrial Hui Zhou Co.,Ltd.",CN000296,NIKE:manufacturing_map/548
+NIKE:ID002662:o,NIKE:ID002662,NIKE:ID002662:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT YIH QUAN FOOTWEAR INDONESIA,ID002662,NIKE:manufacturing_map/549
+NIKE:CN000407:o,NIKE:CN000407,NIKE:CN000407:l,2026-10,published_supplier_disclosure,supplier_listed,107,"JIAXING QUANG VIET GARMENT CO., LTD.",CN000407,NIKE:manufacturing_map/550
+NIKE:VN000667:o,NIKE:VN000667,NIKE:VN000667:l,2026-10,published_supplier_disclosure,supplier_listed,107,"PREMIER GLOBAL (VIETNAM) GARMENT FACTORY CO., LTD",VN000667,NIKE:manufacturing_map/551
+NIKE:KH002823:o,NIKE:KH002823,NIKE:KH002823:l,2026-10,published_supplier_disclosure,supplier_listed,100,"WP Sports (Cambodia) Co., Ltd.",KH002823,NIKE:manufacturing_map/552
+NIKE:VN000050:o,NIKE:VN000050,NIKE:VN000050:l,2026-10,published_supplier_disclosure,supplier_listed,107,"CCH TOP VN CO., LTD.",VN000050,NIKE:manufacturing_map/553
+NIKE:PK001377:o,NIKE:PK001377,NIKE:PK001377:l,2026-10,published_supplier_disclosure,supplier_listed,107,Style Textile(Pvt.) Limited-SAP,PK001377,NIKE:manufacturing_map/554
+NIKE:EG000598:o,NIKE:EG000598,NIKE:EG000598:l,2026-10,published_supplier_disclosure,supplier_listed,107,Jade Textile Alexandria,EG000598,NIKE:manufacturing_map/555
+NIKE:VN001089:o,NIKE:VN001089,NIKE:VN001089:l,2026-10,published_supplier_disclosure,supplier_listed,100,Gain Lucky (Vietnam) Limited,VN001089,NIKE:manufacturing_map/556
+NIKE:TW001107:o,NIKE:TW001107,NIKE:TW001107:l,2026-10,published_supplier_disclosure,supplier_listed,100,PONY LEATHER CORPORATION (TAIWAN),TW001107,NIKE:manufacturing_map/557
+NIKE:ID000231:o,NIKE:ID000231,NIKE:ID000231:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Pratama Abadi Industri,ID000231,NIKE:manufacturing_map/558
+NIKE:CN003244:o,NIKE:CN003244,NIKE:CN003244:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Zhejiang Top Circle Textiles Co.,Ltd",CN003244,NIKE:manufacturing_map/559
+NIKE:ID000501:o,NIKE:ID000501,NIKE:ID000501:l,2026-10,published_supplier_disclosure,supplier_listed,100,Taitat Putra Rejeki,ID000501,NIKE:manufacturing_map/560
+NIKE:KH002926:o,NIKE:KH002926,NIKE:KH002926:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Goodmate (Cambodia) Headwears Co., Ltd",KH002926,NIKE:manufacturing_map/561
+NIKE:CN002504:o,NIKE:CN002504,NIKE:CN002504:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Xiamen Kaiyuan Technology Co.,Ltd",CN002504,NIKE:manufacturing_map/562
+NIKE:VN001369:o,NIKE:VN001369,NIKE:VN001369:l,2026-10,published_supplier_disclosure,supplier_listed,107,"PHUC TAI TAY NINH CO., LTD",VN001369,NIKE:manufacturing_map/563
+NIKE:IT000059:o,NIKE:IT000059,NIKE:IT000059:l,2026-10,published_supplier_disclosure,supplier_listed,100,Avery Dennison RIS Italia S.r.l.,IT000059,NIKE:manufacturing_map/564
+NIKE:HN000709:o,NIKE:HN000709,NIKE:HN000709:l,2026-10,published_supplier_disclosure,supplier_listed,100,AVERY DENNISON RIS HONDURAS S DE R,HN000709,NIKE:manufacturing_map/565
+NIKE:CN000490:o,NIKE:CN000490,NIKE:CN000490:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Yichun Yisen Industry Co., Ltd",CN000490,NIKE:manufacturing_map/566
+NIKE:ID001486:o,NIKE:ID001486,NIKE:ID001486:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT MAS ARYA INDONESIA,ID001486,NIKE:manufacturing_map/567
+NIKE:CN000294:o,NIKE:CN000294,NIKE:CN000294:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Fujian Lifeng Footwear Industrial Development CO.,LTD.",CN000294,NIKE:manufacturing_map/568
+NIKE:GE000615:o,NIKE:GE000615,NIKE:GE000615:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ajara Textile Ltd (Poti),GE000615,NIKE:manufacturing_map/569
+NIKE:ID002495:o,NIKE:ID002495,NIKE:ID002495:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. TKG TAEKWANG CIREBON,ID002495,NIKE:manufacturing_map/570
+NIKE:CN001343:o,NIKE:CN001343,NIKE:CN001343:l,2026-10,published_supplier_disclosure,supplier_listed,100,Stretchline (Zhongshan) Limited,CN001343,NIKE:manufacturing_map/571
+NIKE:ID000052:o,NIKE:ID000052,NIKE:ID000052:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. CCH INDONESIA,ID000052,NIKE:manufacturing_map/572
+NIKE:CN000529:o,NIKE:CN000529,NIKE:CN000529:l,2026-10,published_supplier_disclosure,supplier_listed,107,SongSen Garment Suzhou Ltd,CN000529,NIKE:manufacturing_map/573
+NIKE:TH001255:o,NIKE:TH001255,NIKE:TH001255:l,2026-10,published_supplier_disclosure,supplier_listed,100,YKK (THAILAND) CO LTD,TH001255,NIKE:manufacturing_map/574
+NIKE:TH000338:o,NIKE:TH000338,NIKE:TH000338:l,2026-10,published_supplier_disclosure,supplier_listed,107,"NAN YANG GARMENT CO.,LTD",TH000338,NIKE:manufacturing_map/575
+NIKE:AR000063:o,NIKE:AR000063,NIKE:AR000063:l,2026-10,published_supplier_disclosure,supplier_listed,107,COOPERSHOES - COOPERATIVA DE CALCADOS E COMPONENTES JOANETENSE LTDA - Las Flores,AR000063,NIKE:manufacturing_map/576
+NIKE:ID000244:o,NIKE:ID000244,NIKE:ID000244:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT. CHANGSHIN REKSA JAYA,ID000244,NIKE:manufacturing_map/577
+NIKE:VN002821:o,NIKE:VN002821,NIKE:VN002821:l,2026-10,published_supplier_disclosure,supplier_listed,100,Sun Yuan Optical (Vietnam) Co. Ltd.,VN002821,NIKE:manufacturing_map/578
+NIKE:VN002330:o,NIKE:VN002330,NIKE:VN002330:l,2026-10,published_supplier_disclosure,supplier_listed,107,Viet Long Giang Garment Joint Stock Company,VN002330,NIKE:manufacturing_map/579
+NIKE:CN002793:o,NIKE:CN002793,NIKE:CN002793:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Shishi Maihong Clothing Co., LTD",CN002793,NIKE:manufacturing_map/580
+NIKE:KH002508:o,NIKE:KH002508,NIKE:KH002508:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Wilson Leather Cambodia Co., LTD.",KH002508,NIKE:manufacturing_map/581
+NIKE:BR001444:o,NIKE:BR001444,NIKE:BR001444:l,2026-10,published_supplier_disclosure,supplier_listed,107,TOPSHOES IND CALCADOS SA,BR001444,NIKE:manufacturing_map/582
+NIKE:CN002796:o,NIKE:CN002796,NIKE:CN002796:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Hao’s Fitness Equipment (Shanghai) Co., Ltd. TRADING LTD",CN002796,NIKE:manufacturing_map/583
+NIKE:CN000730:o,NIKE:CN000730,NIKE:CN000730:l,2026-10,published_supplier_disclosure,supplier_listed,107,SHAOYANG STELLA FOOTWEAR COMPANY LIMITED,CN000730,NIKE:manufacturing_map/584
+NIKE:CN000101:o,NIKE:CN000101,NIKE:CN000101:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ningbo Eastex,CN000101,NIKE:manufacturing_map/585
+NIKE:CN000414:o,NIKE:CN000414,NIKE:CN000414:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Lijing Regina Miracle Intimate Apparel (Zhaoqing) Co., Ltd",CN000414,NIKE:manufacturing_map/586
+NIKE:TW000103:o,NIKE:TW000103,NIKE:TW000103:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Chang Wong Industrial Co., Ltd.",TW000103,NIKE:manufacturing_map/587
+NIKE:CN000192:o,NIKE:CN000192,NIKE:CN000192:l,2026-10,published_supplier_disclosure,supplier_listed,107,"The Haddad Apparel Wuxi, Co., LTD",CN000192,NIKE:manufacturing_map/588
+NIKE:VN000563:o,NIKE:VN000563,NIKE:VN000563:l,2026-10,published_supplier_disclosure,supplier_listed,107,Pou Chen Vietnam Enterprise Ltd.,VN000563,NIKE:manufacturing_map/589
+NIKE:US000014:o,NIKE:US000014,NIKE:US000014:l,2026-10,published_supplier_disclosure,supplier_listed,107,"A & K Designs, Inc.",US000014,NIKE:manufacturing_map/590
+NIKE:JP000595:o,NIKE:JP000595,NIKE:JP000595:l,2026-10,published_supplier_disclosure,supplier_listed,107,Sewing Jonah,JP000595,NIKE:manufacturing_map/591
+NIKE:ID001490:o,NIKE:ID001490,NIKE:ID001490:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT Sport Glove Indonesia,ID001490,NIKE:manufacturing_map/592
+NIKE:VN003228:o,NIKE:VN003228,NIKE:VN003228:l,2026-10,published_supplier_disclosure,supplier_listed,107,"DIN SEN VIETNAM (LONG AN) ENTERPRISE CO., LTD",VN003228,NIKE:manufacturing_map/593
+NIKE:VN001111:o,NIKE:VN001111,NIKE:VN001111:l,2026-10,published_supplier_disclosure,supplier_listed,100,PRIME ASIA (VIETNAM),VN001111,NIKE:manufacturing_map/594
+NIKE:VN000570:o,NIKE:VN000570,NIKE:VN000570:l,2026-10,published_supplier_disclosure,supplier_listed,107,"DONA VICTOR FOOTWEAR CO., LTD",VN000570,NIKE:manufacturing_map/595
+NIKE:VN003590:o,NIKE:VN003590,NIKE:VN003590:l,2026-10,published_supplier_disclosure,supplier_listed,107,Regent Garment Factory Limited - Regent 1,VN003590,NIKE:manufacturing_map/596
+NIKE:VN000560:o,NIKE:VN000560,NIKE:VN000560:l,2026-10,published_supplier_disclosure,supplier_listed,107,TKG TAEKWANG MOC BAI JOINT STOCK COMPANY,VN000560,NIKE:manufacturing_map/597
+NIKE:KH001334:o,NIKE:KH001334,NIKE:KH001334:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Papillion Textile (Cambodia) Co., Ltd",KH001334,NIKE:manufacturing_map/598
+NIKE:CN002663:o,NIKE:CN002663,NIKE:CN002663:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Fujian Zhuojian Garment Technology Co., Ltd",CN002663,NIKE:manufacturing_map/599
+NIKE:KH002381:o,NIKE:KH002381,NIKE:KH002381:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Hip Keung (Cambodia) Manufacturing Co., Ltd.",KH002381,NIKE:manufacturing_map/600
+NIKE:ID000235:o,NIKE:ID000235,NIKE:ID000235:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Nikomas Gemilang,ID000235,NIKE:manufacturing_map/601
+NIKE:SV000486:o,NIKE:SV000486,NIKE:SV000486:l,2026-10,published_supplier_disclosure,supplier_listed,107,Supertex El Salvador S.A. de C.V.,SV000486,NIKE:manufacturing_map/602
+NIKE:CN002536:o,NIKE:CN002536,NIKE:CN002536:l,2026-10,published_supplier_disclosure,supplier_listed,107,"JINGNING XUANCHEN TECHNOLOGY CO., LTD.",CN002536,NIKE:manufacturing_map/603
+NIKE:CN002471:o,NIKE:CN002471,NIKE:CN002471:l,2026-10,published_supplier_disclosure,supplier_listed,100,"QINGDAO MAITE FITNESS EQUIPMENT CO.,LTD",CN002471,NIKE:manufacturing_map/604
+NIKE:VN000077:o,NIKE:VN000077,NIKE:VN000077:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Unipax Co., Ltd",VN000077,NIKE:manufacturing_map/605
+NIKE:CN000843:o,NIKE:CN000843,NIKE:CN000843:l,2026-10,published_supplier_disclosure,supplier_listed,100,DAE SUNG METAL CO LTD (CHINA),CN000843,NIKE:manufacturing_map/606
+NIKE:KR001138:o,NIKE:KR001138,NIKE:KR001138:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAMBU FINE CHEMICAL CO LTD (KOREA),KR001138,NIKE:manufacturing_map/607
+NIKE:TH003278:o,NIKE:TH003278,NIKE:TH003278:l,2026-10,published_supplier_disclosure,supplier_listed,100,Pranda Jewelry Public Company Limited,TH003278,NIKE:manufacturing_map/608
+NIKE:ID000250:o,NIKE:ID000250,NIKE:ID000250:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Victory Chingluh Indonesia,ID000250,NIKE:manufacturing_map/609
+NIKE:VN000550:o,NIKE:VN000550,NIKE:VN000550:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Dona Pacific (Vietnam) Co., Ltd.",VN000550,NIKE:manufacturing_map/610
+NIKE:CN000352:o,NIKE:CN000352,NIKE:CN000352:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ningbo Bell Garment Industrial Co. Ltd,CN000352,NIKE:manufacturing_map/611
+NIKE:VN000450:o,NIKE:VN000450,NIKE:VN000450:l,2026-10,published_supplier_disclosure,supplier_listed,107,Viet Tien Garment Corporation,VN000450,NIKE:manufacturing_map/612
+NIKE:CN000893:o,NIKE:CN000893,NIKE:CN000893:l,2026-10,published_supplier_disclosure,supplier_listed,100,EVEREST TEXTILES CHINA,CN000893,NIKE:manufacturing_map/613
+NIKE:ID000251:o,NIKE:ID000251,NIKE:ID000251:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT PRATAMA ABADI INDUSTRI,ID000251,NIKE:manufacturing_map/614
+NIKE:VN001500:o,NIKE:VN001500,NIKE:VN001500:l,2026-10,published_supplier_disclosure,supplier_listed,100,COSMO-E-MART NON-WOVEN COMPANY LIMITED,VN001500,NIKE:manufacturing_map/615
+NIKE:CN003253:o,NIKE:CN003253,NIKE:CN003253:l,2026-10,published_supplier_disclosure,supplier_listed,107,"DONGGUAN RICHWAY HANDBAG CO., LTD.",CN003253,NIKE:manufacturing_map/616
+NIKE:VN000866:o,NIKE:VN000866,NIKE:VN000866:l,2026-10,published_supplier_disclosure,supplier_listed,100,DONGJIN TEXTILE VINA,VN000866,NIKE:manufacturing_map/617
+NIKE:CN003257:o,NIKE:CN003257,NIKE:CN003257:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Nanjing 3H Medical Products Co., Ltd.",CN003257,NIKE:manufacturing_map/618
+NIKE:TR000599:o,NIKE:TR000599,NIKE:TR000599:l,2026-10,published_supplier_disclosure,supplier_listed,107,Almaxtex Tekstil Sanayi ve Ticaret A.S.,TR000599,NIKE:manufacturing_map/619
+NIKE:TW000814:o,NIKE:TW000814,NIKE:TW000814:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Chun Yu Ribbon ENT Co., Ltd.",TW000814,NIKE:manufacturing_map/620
+NIKE:IN003347:o,NIKE:IN003347,NIKE:IN003347:l,2026-10,published_supplier_disclosure,supplier_listed,100,OFB Tech Ltd,IN003347,NIKE:manufacturing_map/621
+NIKE:CN000154:o,NIKE:CN000154,NIKE:CN000154:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Walt Technology Group Co., Ltd.",CN000154,NIKE:manufacturing_map/622
+NIKE:CN000276:o,NIKE:CN000276,NIKE:CN000276:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Pinghu Lipai Bags and Luggage Co., Ltd.",CN000276,NIKE:manufacturing_map/623
+NIKE:LK000315:o,NIKE:LK000315,NIKE:LK000315:l,2026-10,published_supplier_disclosure,supplier_listed,100,MAS Fabrics (Private) Limited - Matrix,LK000315,NIKE:manufacturing_map/624
+NIKE:VN000029:o,NIKE:VN000029,NIKE:VN000029:l,2026-10,published_supplier_disclosure,supplier_listed,107,AURORA VIETNAM INDUSTRIAL FOOTWEAR CO. LTD,VN000029,NIKE:manufacturing_map/625
+NIKE:CN000527:o,NIKE:CN000527,NIKE:CN000527:l,2026-10,published_supplier_disclosure,supplier_listed,107,RAMATEX INDUSTRIAL SUZHOU LTD,CN000527,NIKE:manufacturing_map/626
+NIKE:KR000248:o,NIKE:KR000248,NIKE:KR000248:l,2026-10,published_supplier_disclosure,supplier_listed,100,TKG ECO MATERIAL SYNTHETIC (TR1) (KOREA),KR000248,NIKE:manufacturing_map/627
+NIKE:CN001088:o,NIKE:CN001088,NIKE:CN001088:l,2026-10,published_supplier_disclosure,supplier_listed,100,"NINGBO SHENZHOU KNITTING CO., LTD",CN001088,NIKE:manufacturing_map/628
+NIKE:BR000085:o,NIKE:BR000085,NIKE:BR000085:l,2026-10,published_supplier_disclosure,supplier_listed,107,DASS NORDESTE CALÇADOS E ARTIGOS ESPORTIVOS LTDA,BR000085,NIKE:manufacturing_map/629
+NIKE:CN000777:o,NIKE:CN000777,NIKE:CN000777:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Avery Dennison (Suzhou) Co.,Ltd",CN000777,NIKE:manufacturing_map/630
+NIKE:VN000177:o,NIKE:VN000177,NIKE:VN000177:l,2026-10,published_supplier_disclosure,supplier_listed,107,Far Eastern Apparel (Vietnam) Limited,VN000177,NIKE:manufacturing_map/631
+NIKE:KH000424:o,NIKE:KH000424,NIKE:KH000424:l,2026-10,published_supplier_disclosure,supplier_listed,107,Sabrina Cambodia Garment Manufacturing,KH000424,NIKE:manufacturing_map/632
+NIKE:MD000022:o,NIKE:MD000022,NIKE:MD000022:l,2026-10,published_supplier_disclosure,supplier_listed,107,Asena 4,MD000022,NIKE:manufacturing_map/633
+NIKE:PK002990:o,NIKE:PK002990,NIKE:PK002990:l,2026-10,published_supplier_disclosure,supplier_listed,100,Interloop Limited Apparel Park,PK002990,NIKE:manufacturing_map/634
+NIKE:CN002297:o,NIKE:CN002297,NIKE:CN002297:l,2026-10,published_supplier_disclosure,supplier_listed,107,Guangzhou Yisetong Clothing Co.Ltd,CN002297,NIKE:manufacturing_map/635
+NIKE:BR000208:o,NIKE:BR000208,NIKE:BR000208:l,2026-10,published_supplier_disclosure,supplier_listed,107,Textil H.J.Hering Ltda,BR000208,NIKE:manufacturing_map/636
+NIKE:TH000895:o,NIKE:TH000895,NIKE:TH000895:l,2026-10,published_supplier_disclosure,supplier_listed,100,EVEREST TEXTILES THAILAND-V,TH000895,NIKE:manufacturing_map/637
+NIKE:CN002574:o,NIKE:CN002574,NIKE:CN002574:l,2026-10,published_supplier_disclosure,supplier_listed,100,"WUXI BROTHERS PACKAGING CO., LTD",CN002574,NIKE:manufacturing_map/638
+NIKE:IN000299:o,NIKE:IN000299,NIKE:IN000299:l,2026-10,published_supplier_disclosure,supplier_listed,107,Fairway Enterprises Company Ltd (India Branch) - Unit 1,IN000299,NIKE:manufacturing_map/639
+NIKE:TW001022:o,NIKE:TW001022,NIKE:TW001022:l,2026-10,published_supplier_disclosure,supplier_listed,100,JUNMAY LABEL (TAIWAN),TW001022,NIKE:manufacturing_map/640
+NIKE:MX000556:o,NIKE:MX000556,NIKE:MX000556:l,2026-10,published_supplier_disclosure,supplier_listed,107,Vertical Knits S.A. de C.V. (MDC - Tizimin),MX000556,NIKE:manufacturing_map/641
+NIKE:MX002535:o,NIKE:MX002535,NIKE:MX002535:l,2026-10,published_supplier_disclosure,supplier_listed,107,Vertical Knits S.A. de C.V. (MDC - Campeche),MX002535,NIKE:manufacturing_map/642
+NIKE:TW000591:o,NIKE:TW000591,NIKE:TW000591:l,2026-10,published_supplier_disclosure,supplier_listed,100,YICHANE CO.LTD,TW000591,NIKE:manufacturing_map/643
+NIKE:JP001038:o,NIKE:JP001038,NIKE:JP001038:l,2026-10,published_supplier_disclosure,supplier_listed,100,KURARAY CO LTD (CLARINO) (TR1) (JAPAN),JP001038,NIKE:manufacturing_map/644
+NIKE:VN002910:o,NIKE:VN002910,NIKE:VN002910:l,2026-10,published_supplier_disclosure,supplier_listed,100,VIET NAM ARGENT OPTICAL LIMITED COMPANY,VN002910,NIKE:manufacturing_map/645
+NIKE:MX002323:o,NIKE:MX002323,NIKE:MX002323:l,2026-10,published_supplier_disclosure,supplier_listed,107,Zentrix Huamantla,MX002323,NIKE:manufacturing_map/646
+NIKE:ID002932:o,NIKE:ID002932,NIKE:ID002932:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT DAH JU INDONESIA,ID002932,NIKE:manufacturing_map/647
+NIKE:KR000497:o,NIKE:KR000497,NIKE:KR000497:l,2026-10,published_supplier_disclosure,supplier_listed,107,"TKG TAEKWANG INDUSTRY CO., LTD.",KR000497,NIKE:manufacturing_map/648
+NIKE:TW002115:o,NIKE:TW002115,NIKE:TW002115:l,2026-10,published_supplier_disclosure,supplier_listed,100,Sun Luen International Corporation,TW002115,NIKE:manufacturing_map/649
+NIKE:VN000178:o,NIKE:VN000178,NIKE:VN000178:l,2026-10,published_supplier_disclosure,supplier_listed,107,Far Eastern New Apparel (Vietnam) Ltd (MDC),VN000178,NIKE:manufacturing_map/650
+NIKE:TH000138:o,NIKE:TH000138,NIKE:TH000138:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Thai Sock Co., Ltd.",TH000138,NIKE:manufacturing_map/651
+NIKE:GT002306:o,NIKE:GT002306,NIKE:GT002306:l,2026-10,published_supplier_disclosure,supplier_listed,107,Marbelys,GT002306,NIKE:manufacturing_map/652
+NIKE:US003141:o,NIKE:US003141,NIKE:US003141:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Fanatics Licensed Sports Group, LLC. - Hoover",US003141,NIKE:manufacturing_map/653
+NIKE:KH001445:o,NIKE:KH001445,NIKE:KH001445:l,2026-10,published_supplier_disclosure,supplier_listed,100,PPSEC COMPANY LIMITED,KH001445,NIKE:manufacturing_map/654
+NIKE:ID003011:o,NIKE:ID003011,NIKE:ID003011:l,2026-10,published_supplier_disclosure,supplier_listed,100,PT. Dae Young Technology Indonesia,ID003011,NIKE:manufacturing_map/655
+NIKE:VN002377:o,NIKE:VN002377,NIKE:VN002377:l,2026-10,published_supplier_disclosure,supplier_listed,107,"FASHION GARMENTS MEKONG CO., LTD",VN002377,NIKE:manufacturing_map/656
+NIKE:VN001342:o,NIKE:VN001342,NIKE:VN001342:l,2026-10,published_supplier_disclosure,supplier_listed,100,PROMAX TEXTILE (VIETNAM) CO. LTD,VN001342,NIKE:manufacturing_map/657
+NIKE:LA002826:o,NIKE:LA002826,NIKE:LA002826:l,2026-10,published_supplier_disclosure,supplier_listed,107,Hi-Tech Savannakhet Apparel Sole Company Limited,LA002826,NIKE:manufacturing_map/658
+NIKE:TH000205:o,NIKE:TH000205,NIKE:TH000205:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Hi-Tech Chaiyaphum Apparel (2020) Co.,Ltd.",TH000205,NIKE:manufacturing_map/659
+NIKE:TW000875:o,NIKE:TW000875,NIKE:TW000875:l,2026-10,published_supplier_disclosure,supplier_listed,100,ECI ELASTIC CO LTD,TW000875,NIKE:manufacturing_map/660
+NIKE:TH001277:o,NIKE:TH001277,NIKE:TH001277:l,2026-10,published_supplier_disclosure,supplier_listed,100,YRC TEXTILE,TH001277,NIKE:manufacturing_map/661
+NIKE:VN000453:o,NIKE:VN000453,NIKE:VN000453:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Viet Hong Garment Export Co., Ltd.",VN000453,NIKE:manufacturing_map/662
+NIKE:CN002650:o,NIKE:CN002650,NIKE:CN002650:l,2026-10,published_supplier_disclosure,supplier_listed,100,SIMONA TANNING (ZHONGSHAN) CO. LIMITED,CN002650,NIKE:manufacturing_map/663
+NIKE:VN002928:o,NIKE:VN002928,NIKE:VN002928:l,2026-10,published_supplier_disclosure,supplier_listed,100,VIETNAM JINTAI TEXTILE TECHNOLOGY COMPANY LIMITED,VN002928,NIKE:manufacturing_map/664
+NIKE:VN000641:o,NIKE:VN000641,NIKE:VN000641:l,2026-10,published_supplier_disclosure,supplier_listed,100,Longway Vietnam Company Limited,VN000641,NIKE:manufacturing_map/665
+NIKE:TH001133:o,NIKE:TH001133,NIKE:TH001133:l,2026-10,published_supplier_disclosure,supplier_listed,100,SADESA THAILAND (KABINBURI),TH001133,NIKE:manufacturing_map/666
+NIKE:KH001440:o,NIKE:KH001440,NIKE:KH001440:l,2026-10,published_supplier_disclosure,supplier_listed,107,"MARVEL GARMENT CO.,LTD.",KH001440,NIKE:manufacturing_map/667
+NIKE:TH003223:o,NIKE:TH003223,NIKE:TH003223:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Asia Caps (Thailand) Co., Ltd.",TH003223,NIKE:manufacturing_map/668
+NIKE:ID001140:o,NIKE:ID001140,NIKE:ID001140:l,2026-10,published_supplier_disclosure,supplier_listed,100,SAN FANG (TR1) (INDONESIA),ID001140,NIKE:manufacturing_map/669
+NIKE:MY001184:o,NIKE:MY001184,NIKE:MY001184:l,2026-10,published_supplier_disclosure,supplier_listed,100,Ramatex Textiles Industrial Sdn Bhd,MY001184,NIKE:manufacturing_map/670
+NIKE:ZA000548:o,NIKE:ZA000548,NIKE:ZA000548:l,2026-10,published_supplier_disclosure,supplier_listed,107,VIMAL CLOTHING ENTERPRISE CC,ZA000548,NIKE:manufacturing_map/671
+NIKE:VN000613:o,NIKE:VN000613,NIKE:VN000613:l,2026-10,published_supplier_disclosure,supplier_listed,107,TKG TAEKWANG CAN THO COMPANY LIMITED,VN000613,NIKE:manufacturing_map/672
+NIKE:HN000180:o,NIKE:HN000180,NIKE:HN000180:l,2026-10,published_supplier_disclosure,supplier_listed,100,GILDAN HOSIERY RIO NANCE S de R.L.,HN000180,NIKE:manufacturing_map/673
+NIKE:BR000066:o,NIKE:BR000066,NIKE:BR000066:l,2026-10,published_supplier_disclosure,supplier_listed,107,COOPERSHOES - COOPERATIVA DE TRABALHO E INDUSTRIA DE CALÇADOS JOANETENSE LTDA (Picada Café),BR000066,NIKE:manufacturing_map/674
+NIKE:ID001502:o,NIKE:ID001502,NIKE:ID001502:l,2026-10,published_supplier_disclosure,supplier_listed,100,DONGJIN (Indonesia),ID001502,NIKE:manufacturing_map/675
+NIKE:MX003003:o,NIKE:MX003003,NIKE:MX003003:l,2026-10,published_supplier_disclosure,supplier_listed,100,AMRAY S.A DE C.V,MX003003,NIKE:manufacturing_map/676
+NIKE:VN000408:o,NIKE:VN000408,NIKE:VN000408:l,2026-10,published_supplier_disclosure,supplier_listed,107,"QUANG VIET ENTERPRISE CO., LTD",VN000408,NIKE:manufacturing_map/677
+NIKE:VN003458:o,NIKE:VN003458,NIKE:VN003458:l,2026-10,published_supplier_disclosure,supplier_listed,100,PROMAX TEXTILE (VIETNAM) CO. LTD. (FTY 2),VN003458,NIKE:manufacturing_map/678
+NIKE:IN000298:o,NIKE:IN000298,NIKE:IN000298:l,2026-10,published_supplier_disclosure,supplier_listed,107,Lotus Footwear Enterprises Private Limited Unit-2,IN000298,NIKE:manufacturing_map/679
+NIKE:IT000083:o,NIKE:IT000083,NIKE:IT000083:l,2026-10,published_supplier_disclosure,supplier_listed,107,Diamant srl #2,IT000083,NIKE:manufacturing_map/680
+NIKE:CN001193:o,NIKE:CN001193,NIKE:CN001193:l,2026-10,published_supplier_disclosure,supplier_listed,100,PAIHO (DONGGUAN 3),CN001193,NIKE:manufacturing_map/681
+NIKE:US000418:o,NIKE:US000418,NIKE:US000418:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ripon Athletic,US000418,NIKE:manufacturing_map/682
+NIKE:CN000471:o,NIKE:CN000471,NIKE:CN000471:l,2026-10,published_supplier_disclosure,supplier_listed,100,ShaoYang LianTai SQ HanShou Upper Facility,CN000471,NIKE:manufacturing_map/683
+NIKE:JO003281:o,NIKE:JO003281,NIKE:JO003281:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Jerash Garments and Fashions Manufacturing Co.Ltd, Al - Hasa Unit",JO003281,NIKE:manufacturing_map/684
+NIKE:VN000899:o,NIKE:VN000899,NIKE:VN000899:l,2026-10,published_supplier_disclosure,supplier_listed,100,FAR EASTERN POLYTEX (VIETNAM) LTD,VN000899,NIKE:manufacturing_map/685
+NIKE:ID000392:o,NIKE:ID000392,NIKE:ID000392:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Mitra Garindo Perkasa,ID000392,NIKE:manufacturing_map/686
+NIKE:MX002383:o,NIKE:MX002383,NIKE:MX002383:l,2026-10,published_supplier_disclosure,supplier_listed,100,DOG STYLE SA DE CV,MX002383,NIKE:manufacturing_map/687
+NIKE:TH000332:o,NIKE:TH000332,NIKE:TH000332:l,2026-10,published_supplier_disclosure,supplier_listed,107,NICE APPAREL COMPANY LIMITED,TH000332,NIKE:manufacturing_map/688
+NIKE:SV003535:o,NIKE:SV003535,NIKE:SV003535:l,2026-10,published_supplier_disclosure,supplier_listed,100,HanesBrands El Salvador Socks,SV003535,NIKE:manufacturing_map/689
+NIKE:TH000203:o,NIKE:TH000203,NIKE:TH000203:l,2026-10,published_supplier_disclosure,supplier_listed,107,"Hi-Tech Chai1 Co.,Ltd.",TH000203,NIKE:manufacturing_map/690
+NIKE:VN002012:o,NIKE:VN002012,NIKE:VN002012:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Ting Heng Co., Ltd",VN002012,NIKE:manufacturing_map/691
+NIKE:TW000267:o,NIKE:TW000267,NIKE:TW000267:l,2026-10,published_supplier_disclosure,supplier_listed,100,"LI CHENG ENTERPRISE CO.,LTD",TW000267,NIKE:manufacturing_map/692
+NIKE:TH000204:o,NIKE:TH000204,NIKE:TH000204:l,2026-10,published_supplier_disclosure,supplier_listed,107,"HI-TECH SURIN APPAREL (2020) CO., LTD (00001)",TH000204,NIKE:manufacturing_map/693
+NIKE:CN000405:o,NIKE:CN000405,NIKE:CN000405:l,2026-10,published_supplier_disclosure,supplier_listed,107,Quanzhou Unison Light Industrial Manufacturing Co. Ltd.,CN000405,NIKE:manufacturing_map/694
+NIKE:JP003233:o,NIKE:JP003233,NIKE:JP003233:l,2026-10,published_supplier_disclosure,supplier_listed,100,"EISHIN CO., LTD.",JP003233,NIKE:manufacturing_map/695
+NIKE:BR000395:o,NIKE:BR000395,NIKE:BR000395:l,2026-10,published_supplier_disclosure,supplier_listed,107,PETTENATI,BR000395,NIKE:manufacturing_map/696
+NIKE:BR000017:o,NIKE:BR000017,NIKE:BR000017:l,2026-10,published_supplier_disclosure,supplier_listed,107,ANIGER CALCADOS SUPRIMENTOS E EMPREENDIMENTOS LTDA,BR000017,NIKE:manufacturing_map/697
+NIKE:VN000149:o,NIKE:VN000149,NIKE:VN000149:l,2026-10,published_supplier_disclosure,supplier_listed,100,EverTech Plastic Vietnam Company LTD Branch,VN000149,NIKE:manufacturing_map/698
+NIKE:JO001493:o,NIKE:JO001493,NIKE:JO001493:l,2026-10,published_supplier_disclosure,supplier_listed,107,Ad Dulyal,JO001493,NIKE:manufacturing_map/699
+NIKE:VN003297:o,NIKE:VN003297,NIKE:VN003297:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Lok Wah (Vietnam) Manufacturing Co., Ltd",VN003297,NIKE:manufacturing_map/700
+NIKE:KR000611:o,NIKE:KR000611,NIKE:KR000611:l,2026-10,published_supplier_disclosure,supplier_listed,100,DUCKSAN,KR000611,NIKE:manufacturing_map/701
+NIKE:CN000482:o,NIKE:CN000482,NIKE:CN000482:l,2026-10,published_supplier_disclosure,supplier_listed,107,"SUNNY JET HOSIERY CO., LIMITED",CN000482,NIKE:manufacturing_map/702
+NIKE:CN002426:o,NIKE:CN002426,NIKE:CN002426:l,2026-10,published_supplier_disclosure,supplier_listed,100,Dongguan leefong label manufacture co ltd.,CN002426,NIKE:manufacturing_map/703
+NIKE:IT000478:o,NIKE:IT000478,NIKE:IT000478:l,2026-10,published_supplier_disclosure,supplier_listed,107,Styldea SRL,IT000478,NIKE:manufacturing_map/704
+NIKE:IN001485:o,NIKE:IN001485,NIKE:IN001485:l,2026-10,published_supplier_disclosure,supplier_listed,107,"AHP APPAREL PVT LTD., UNIT 60",IN001485,NIKE:manufacturing_map/705
+NIKE:VN000423:o,NIKE:VN000423,NIKE:VN000423:l,2026-10,published_supplier_disclosure,supplier_listed,100,"framas Korea Vina Co., Ltd",VN000423,NIKE:manufacturing_map/706
+NIKE:VN001213:o,NIKE:VN001213,NIKE:VN001213:l,2026-10,published_supplier_disclosure,supplier_listed,100,TONG HONG TANNERY CO LTD (VIETNAM),VN001213,NIKE:manufacturing_map/707
+NIKE:VN000934:o,NIKE:VN000934,NIKE:VN000934:l,2026-10,published_supplier_disclosure,supplier_listed,100,GOLD LONG JOHN (VIETNAM),VN000934,NIKE:manufacturing_map/708
+NIKE:CN003415:o,NIKE:CN003415,NIKE:CN003415:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Shenzhen Allwell Sports Products Manufacturing Co.,Ltd",CN003415,NIKE:manufacturing_map/709
+NIKE:VN000616:o,NIKE:VN000616,NIKE:VN000616:l,2026-10,published_supplier_disclosure,supplier_listed,100,VIRTUE KING VIETNAM COMPANY LIMITED,VN000616,NIKE:manufacturing_map/710
+NIKE:BR000056:o,NIKE:BR000056,NIKE:BR000056:l,2026-10,published_supplier_disclosure,supplier_listed,107,DASS NORDESTE CALCADOS E ARTIGOS ESPORTIVOS LTDA.,BR000056,NIKE:manufacturing_map/711
+NIKE:CN000909:o,NIKE:CN000909,NIKE:CN000909:l,2026-10,published_supplier_disclosure,supplier_listed,100,"FORMOSA TAFFETA (CHANGSHU) CO., LTD",CN000909,NIKE:manufacturing_map/712
+NIKE:TH000342:o,NIKE:TH000342,NIKE:TH000342:l,2026-10,published_supplier_disclosure,supplier_listed,107,Nice Apparel Company Limited Branch Chumphae,TH000342,NIKE:manufacturing_map/713
+NIKE:VN000874:o,NIKE:VN000874,NIKE:VN000874:l,2026-10,published_supplier_disclosure,supplier_listed,100,"Vietnam ECI Elastic Co., Ltd",VN000874,NIKE:manufacturing_map/714
+NIKE:CN000584:o,NIKE:CN000584,NIKE:CN000584:l,2026-10,published_supplier_disclosure,supplier_listed,107,Shoetown JinTan,CN000584,NIKE:manufacturing_map/715
+NIKE:VN000848:o,NIKE:VN000848,NIKE:VN000848:l,2026-10,published_supplier_disclosure,supplier_listed,100,"DAEWON CHEMICAL VINA CO., LTD.",VN000848,NIKE:manufacturing_map/716
+NIKE:TW001351:o,NIKE:TW001351,NIKE:TW001351:l,2026-10,published_supplier_disclosure,supplier_listed,100,YKK Taiwan Chung Li 3rd Factory,TW001351,NIKE:manufacturing_map/717
+NIKE:CN002403:o,NIKE:CN002403,NIKE:CN002403:l,2026-10,published_supplier_disclosure,supplier_listed,100,"QINGDAO HONGTAISHENGDA TRADE CO., LTD.",CN002403,NIKE:manufacturing_map/718
+NIKE:ID000530:o,NIKE:ID000530,NIKE:ID000530:l,2026-10,published_supplier_disclosure,supplier_listed,107,PT Trigoldenstar Wisesa,ID000530,NIKE:manufacturing_map/719
+PUMA:202611-1:o,PUMA:202611-1,PUMA:202611-1:l,2026-11,published_supplier_disclosure,supplier_listed,100,Advanced International Multitech (Vietnam) Corporation Ltd,202611-1,PUMA:1/1
+PUMA:202611-2:o,PUMA:202611-2,PUMA:202611-2:l,2026-11,published_supplier_disclosure,supplier_listed,100,"AUBO VIETNAM PRECISION TECHNOLOGY CO., LTD",202611-2,PUMA:1/2
+PUMA:202611-3:o,PUMA:202611-3,PUMA:202611-3:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Kanaan Sai Gon Co., Ltd",202611-3,PUMA:1/3
+PUMA:202611-4:o,PUMA:202611-4,PUMA:202611-4:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Shilla Glovis Vietnam Co., Ltd",202611-4,PUMA:1/4
+PUMA:202611-5:o,PUMA:202611-5,PUMA:202611-5:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Virtue King Vietnam Co., Ltd",202611-5,PUMA:1/5
+PUMA:202611-6:o,PUMA:202611-6,PUMA:202611-6:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Vision International Co., Ltd.",202611-6,PUMA:1/6
+PUMA:202611-7:o,PUMA:202611-7,PUMA:202611-7:l,2026-11,published_supplier_disclosure,supplier_listed,100,Hatquarter Inc.,202611-7,PUMA:1/7
+PUMA:202611-8:o,PUMA:202611-8,PUMA:202611-8:l,2026-11,published_supplier_disclosure,supplier_listed,100,Ali Trading Company (Pvt) Ltd.,202611-8,PUMA:1/8
+PUMA:202611-9:o,PUMA:202611-9,PUMA:202611-9:l,2026-11,published_supplier_disclosure,supplier_listed,100,AWAN SPORTS INDUSTRIES (PVT) LIMITED (UNIT # 3),202611-9,PUMA:1/9
+PUMA:202611-10:o,PUMA:202611-10,PUMA:202611-10:l,2026-11,published_supplier_disclosure,supplier_listed,100,PT. Global Way Indonesia (Madiun facility),202611-10,PUMA:1/10
+PUMA:202611-11:o,PUMA:202611-11,PUMA:202611-11:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Advanced Sporting Goods (Dong guan) CO., LTD",202611-11,PUMA:1/11
+PUMA:202611-12:o,PUMA:202611-12,PUMA:202611-12:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Dong Guan Golden Prene Sporting Goods Co., Ltd.",202611-12,PUMA:1/12
+PUMA:202611-13:o,PUMA:202611-13,PUMA:202611-13:l,2026-11,published_supplier_disclosure,supplier_listed,100,DONG GUAN HER CHENG SPORTING GOODS LTD,202611-13,PUMA:2/13
+PUMA:202611-14:o,PUMA:202611-14,PUMA:202611-14:l,2026-11,published_supplier_disclosure,supplier_listed,100,"DONGGUAN PARK SPORT PRODUCTS CO., LTD.",202611-14,PUMA:2/14
+PUMA:202611-15:o,PUMA:202611-15,PUMA:202611-15:l,2026-11,published_supplier_disclosure,supplier_listed,100,Gaozhou Rongyu Sports Ltd.,202611-15,PUMA:2/15
+PUMA:202611-16:o,PUMA:202611-16,PUMA:202611-16:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Jiangsu Asian Sourcing Headwear MFG. Co., Ltd",202611-16,PUMA:2/16
+PUMA:202611-17:o,PUMA:202611-17,PUMA:202611-17:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Nantong Jackbeanie Headwear & Garment Co., Ltd.",202611-17,PUMA:2/17
+PUMA:202611-18:o,PUMA:202611-18,PUMA:202611-18:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Zhongshan Aubo Precision Technology Co.,Ltd",202611-18,PUMA:2/18
+PUMA:202611-19:o,PUMA:202611-19,PUMA:202611-19:l,2026-11,published_supplier_disclosure,supplier_listed,100,Zhongshan Worldmark Sporting Goods Ltd,202611-19,PUMA:2/19
+PUMA:202611-20:o,PUMA:202611-20,PUMA:202611-20:l,2026-11,published_supplier_disclosure,supplier_listed,107,Alliance One Apparel Company Limited,202611-20,PUMA:2/20
+PUMA:202611-21:o,PUMA:202611-21,PUMA:202611-21:l,2026-11,published_supplier_disclosure,supplier_listed,107,BODYNITS TIEN GIANG COMPANY LIMITED,202611-21,PUMA:2/21
+PUMA:202611-22:o,PUMA:202611-22,PUMA:202611-22:l,2026-11,published_supplier_disclosure,supplier_listed,107,Elite Investment Worldwide Company Limited,202611-22,PUMA:2/22
+PUMA:202611-23:o,PUMA:202611-23,PUMA:202611-23:l,2026-11,published_supplier_disclosure,supplier_listed,107,Tuntex Soctrang Vietnam Company Limited,202611-23,PUMA:2/23
+PUMA:202611-24:o,PUMA:202611-24,PUMA:202611-24:l,2026-11,published_supplier_disclosure,supplier_listed,107,WORLDON (VIET NAM) COMPANY LIMITED,202611-24,PUMA:2/24
+PUMA:202611-25:o,PUMA:202611-25,PUMA:202611-25:l,2026-11,published_supplier_disclosure,supplier_listed,107,SLN TEKSTIL VE MODA SAN. TIC. A.S. (KDZ),202611-25,PUMA:2/25
+PUMA:202611-26:o,PUMA:202611-26,PUMA:202611-26:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT Lucky Textile Semarang (Plant 2),202611-26,PUMA:3/26
+PUMA:202611-27:o,PUMA:202611-27,PUMA:202611-27:l,2026-11,published_supplier_disclosure,supplier_listed,107,Gooddale (Sportswear) Limited,202611-27,PUMA:3/27
+PUMA:202611-28:o,PUMA:202611-28,PUMA:202611-28:l,2026-11,published_supplier_disclosure,supplier_listed,107,"JIANGSU DONGZHOU GARMENT CO.,LTD",202611-28,PUMA:3/28
+PUMA:202611-29:o,PUMA:202611-29,PUMA:202611-29:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Ningbo Shendie Fashion Co.,Ltd",202611-29,PUMA:3/29
+PUMA:202611-30:o,PUMA:202611-30,PUMA:202611-30:l,2026-11,published_supplier_disclosure,supplier_listed,107,"MARVEL GARMENT CO.,LTD.",202611-30,PUMA:3/30
+PUMA:202611-31:o,PUMA:202611-31,PUMA:202611-31:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Starlight Apparel Manufacturing Co., Ltd",202611-31,PUMA:3/31
+PUMA:202611-32:o,PUMA:202611-32,PUMA:202611-32:l,2026-11,published_supplier_disclosure,supplier_listed,107,WAN HE DA MANUFACTURING COMPANY LIMITED,202611-32,PUMA:3/32
+PUMA:202611-33:o,PUMA:202611-33,PUMA:202611-33:l,2026-11,published_supplier_disclosure,supplier_listed,107,Amigo Bangladesh Ltd.,202611-33,PUMA:3/33
+PUMA:202611-34:o,PUMA:202611-34,PUMA:202611-34:l,2026-11,published_supplier_disclosure,supplier_listed,107,Fakhruddin Textile Mills Ltd.,202611-34,PUMA:3/34
+PUMA:202611-35:o,PUMA:202611-35,PUMA:202611-35:l,2026-11,published_supplier_disclosure,supplier_listed,107,Jinnat Knitwears Limited,202611-35,PUMA:3/35
+PUMA:202611-36:o,PUMA:202611-36,PUMA:202611-36:l,2026-11,published_supplier_disclosure,supplier_listed,107,Jinnat Knitwears Ltd. (Unit-2),202611-36,PUMA:3/36
+PUMA:202611-37:o,PUMA:202611-37,PUMA:202611-37:l,2026-11,published_supplier_disclosure,supplier_listed,107,Mawna Fashions Limited,202611-37,PUMA:3/37
+PUMA:202611-38:o,PUMA:202611-38,PUMA:202611-38:l,2026-11,published_supplier_disclosure,supplier_listed,107,Square Fashions Limited - Unit 1,202611-38,PUMA:3/38
+PUMA:202611-39:o,PUMA:202611-39,PUMA:202611-39:l,2026-11,published_supplier_disclosure,supplier_listed,107,Square Fashions Limited -Unit 2,202611-39,PUMA:4/39
+PUMA:202611-40:o,PUMA:202611-40,PUMA:202611-40:l,2026-11,published_supplier_disclosure,supplier_listed,107,Aleron Viet Nam Footwear Limited,202611-40,PUMA:4/40
+PUMA:202611-41:o,PUMA:202611-41,PUMA:202611-41:l,2026-11,published_supplier_disclosure,supplier_listed,107,Dai Loc Shoe Corporation,202611-41,PUMA:4/41
+PUMA:202611-42:o,PUMA:202611-42,PUMA:202611-42:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Grand Gain Footwear Manufacturing Co., Ltd",202611-42,PUMA:4/42
+PUMA:202611-43:o,PUMA:202611-43,PUMA:202611-43:l,2026-11,published_supplier_disclosure,supplier_listed,107,"KIM DAT FOOTWEAR CO., LTD",202611-43,PUMA:4/43
+PUMA:202611-44:o,PUMA:202611-44,PUMA:202611-44:l,2026-11,published_supplier_disclosure,supplier_listed,107,Sao Viet Corporation,202611-44,PUMA:4/44
+PUMA:202611-45:o,PUMA:202611-45,PUMA:202611-45:l,2026-11,published_supplier_disclosure,supplier_listed,107,Thien Loc Shoes Corporation,202611-45,PUMA:4/45
+PUMA:202611-46:o,PUMA:202611-46,PUMA:202611-46:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Vietnam Kim Viet Footwear Co., Ltd",202611-46,PUMA:4/46
+PUMA:202611-47:o,PUMA:202611-47,PUMA:202611-47:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT Forever One International,202611-47,PUMA:4/47
+PUMA:202611-48:o,PUMA:202611-48,PUMA:202611-48:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT. Buildyet Indonesia,202611-48,PUMA:4/48
+PUMA:202611-49:o,PUMA:202611-49,PUMA:202611-49:l,2026-11,published_supplier_disclosure,supplier_listed,107,Fortune Footwear Co.Ltd.,202611-49,PUMA:4/49
+PUMA:202611-50:o,PUMA:202611-50,PUMA:202611-50:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Fujian Province Good Brother Sports Equipment Co.,Ltd",202611-50,PUMA:4/50
+PUMA:202611-51:o,PUMA:202611-51,PUMA:202611-51:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Gold Emperor Group Co., Ltd.",202611-51,PUMA:4/51
+PUMA:202611-52:o,PUMA:202611-52,PUMA:202611-52:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Putian Baiho Footwear Co., Ltd.",202611-52,PUMA:5/52
+PUMA:202611-53:o,PUMA:202611-53,PUMA:202611-53:l,2026-11,published_supplier_disclosure,supplier_listed,107,Putian Xinlong Footwear Co. Ltd.,202611-53,PUMA:5/53
+PUMA:202611-54:o,PUMA:202611-54,PUMA:202611-54:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Yongzhou yuanway Sports shoes Co., Ltd",202611-54,PUMA:5/54
+PUMA:202611-55:o,PUMA:202611-55,PUMA:202611-55:l,2026-11,published_supplier_disclosure,supplier_listed,107,KAOWAY SPORTS LTD,202611-55,PUMA:5/55
+PUMA:202611-56:o,PUMA:202611-56,PUMA:202611-56:l,2026-11,published_supplier_disclosure,supplier_listed,107,"New Target footwear(Cambodia)Co.,LTD",202611-56,PUMA:5/56
+PUMA:202611-57:o,PUMA:202611-57,PUMA:202611-57:l,2026-11,published_supplier_disclosure,supplier_listed,107,"QIYOU FOOTWEAR (CAMBODIA)CO.,LTD",202611-57,PUMA:5/57
+PUMA:202611-58:o,PUMA:202611-58,PUMA:202611-58:l,2026-11,published_supplier_disclosure,supplier_listed,107,PUMA SPORTS ARGENTINA SA,202611-58,PUMA:5/58
+PUMA:202611-59:o,PUMA:202611-59,PUMA:202611-59:l,2026-11,published_supplier_disclosure,supplier_listed,100,"SML Vietnam Co., Ltd",202611-59,PUMA:5/59
+PUMA:202611-60:o,PUMA:202611-60,PUMA:202611-60:l,2026-11,published_supplier_disclosure,supplier_listed,100,Avery Dennison (Guangzhou) Converted Products Ltd.,202611-60,PUMA:5/60
+PUMA:202611-61:o,PUMA:202611-61,PUMA:202611-61:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Avery Dennison (Suzhou) Co., Ltd",202611-61,PUMA:5/61
+PUMA:202611-62:o,PUMA:202611-62,PUMA:202611-62:l,2026-11,published_supplier_disclosure,supplier_listed,100,Paxar Bangladesh Ltd.,202611-62,PUMA:5/62
+PUMA:202611-63:o,PUMA:202611-63,PUMA:202611-63:l,2026-11,published_supplier_disclosure,supplier_listed,106,"NEW WIDE (VIETNAM) ENTERPRISE CO., LTD.",202611-63,PUMA:5/63
+PUMA:202611-64:o,PUMA:202611-64,PUMA:202611-64:l,2026-11,published_supplier_disclosure,supplier_listed,106,"Summitex Enterprise Co., Ltd",202611-64,PUMA:5/64
+PUMA:202611-65:o,PUMA:202611-65,PUMA:202611-65:l,2026-11,published_supplier_disclosure,supplier_listed,106,"3PX(HANGZHOU)CO.,LTD",202611-65,PUMA:6/65
+PUMA:202611-66:o,PUMA:202611-66,PUMA:202611-66:l,2026-11,published_supplier_disclosure,supplier_listed,106,"Jiaxing Leejo Textile Co., Ltd",202611-66,PUMA:6/66
+PUMA:202611-67:o,PUMA:202611-67,PUMA:202611-67:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Avery Dennison RIS Vietnam Co.,Limited",202611-67,PUMA:6/67
+PUMA:202611-68:o,PUMA:202611-68,PUMA:202611-68:l,2026-11,published_supplier_disclosure,supplier_listed,100,Paxar Packaging (Guangzhou) Limited,202611-68,PUMA:6/68
+PUMA:202611-69:o,PUMA:202611-69,PUMA:202611-69:l,2026-11,published_supplier_disclosure,supplier_listed,100,P P S E C Company Limited,202611-69,PUMA:6/69
+PUMA:202611-70:o,PUMA:202611-70,PUMA:202611-70:l,2026-11,published_supplier_disclosure,supplier_listed,106,Chyang Sheng Vietnam,202611-70,PUMA:6/70
+PUMA:202611-71:o,PUMA:202611-71,PUMA:202611-71:l,2026-11,published_supplier_disclosure,supplier_listed,106,Crystal Elegance Textiles Vietnam Company Limited,202611-71,PUMA:6/71
+PUMA:202611-72:o,PUMA:202611-72,PUMA:202611-72:l,2026-11,published_supplier_disclosure,supplier_listed,106,Far Eastern Polytex (VietNam) Limited,202611-72,PUMA:6/72
+PUMA:202611-73:o,PUMA:202611-73,PUMA:202611-73:l,2026-11,published_supplier_disclosure,supplier_listed,106,Formosa Taffeta Dong Nai Company,202611-73,PUMA:6/73
+PUMA:202611-74:o,PUMA:202611-74,PUMA:202611-74:l,2026-11,published_supplier_disclosure,supplier_listed,106,"Formosa Taffeta Viet Nam Co., Ltd.",202611-74,PUMA:6/74
+PUMA:202611-75:o,PUMA:202611-75,PUMA:202611-75:l,2026-11,published_supplier_disclosure,supplier_listed,106,Gain Lucky (VietNam) Ltd.,202611-75,PUMA:6/75
+PUMA:202611-76:o,PUMA:202611-76,PUMA:202611-76:l,2026-11,published_supplier_disclosure,supplier_listed,106,HUGE BAMBOO TEXTILE INDUSTRY COMPANY LIMITED,202611-76,PUMA:6/76
+PUMA:202611-77:o,PUMA:202611-77,PUMA:202611-77:l,2026-11,published_supplier_disclosure,supplier_listed,106,"MEN CHUEN VIETNAM CO., LTD.",202611-77,PUMA:6/77
+PUMA:202611-78:o,PUMA:202611-78,PUMA:202611-78:l,2026-11,published_supplier_disclosure,supplier_listed,106,HENATEKS BOYA VE APRE SAN TIC AS,202611-78,PUMA:7/78
+PUMA:202611-79:o,PUMA:202611-79,PUMA:202611-79:l,2026-11,published_supplier_disclosure,supplier_listed,106,Far Eastern New Century Corporation Kuan Yin Dyeing & Finishing Plant,202611-79,PUMA:7/79
+PUMA:202611-80:o,PUMA:202611-80,PUMA:202611-80:l,2026-11,published_supplier_disclosure,supplier_listed,106,"Men Chuen Fiber Industry Co., Ltd (Luzhu Factory)",202611-80,PUMA:7/80
+PUMA:202611-81:o,PUMA:202611-81,PUMA:202611-81:l,2026-11,published_supplier_disclosure,supplier_listed,106,"FORMOSA TAFFETA(ZHONG SHAN)CO.,LTD.",202611-81,PUMA:7/81
+PUMA:202611-82:o,PUMA:202611-82,PUMA:202611-82:l,2026-11,published_supplier_disclosure,supplier_listed,106,"Ningbo Shenzhou Knitting Co.,Ltd.",202611-82,PUMA:7/82
+PUMA:202611-83:o,PUMA:202611-83,PUMA:202611-83:l,2026-11,published_supplier_disclosure,supplier_listed,106,Top Sports Textile Limited.,202611-83,PUMA:7/83
+PUMA:202611-84:o,PUMA:202611-84,PUMA:202611-84:l,2026-11,published_supplier_disclosure,supplier_listed,106,CRYSTAL ELEGANCE FABRIC BANGLADESH LIMITED,202611-84,PUMA:7/84
+PUMA:202611-85:o,PUMA:202611-85,PUMA:202611-85:l,2026-11,published_supplier_disclosure,supplier_listed,106,Hamza Textiles Ltd.,202611-85,PUMA:7/85
+PUMA:202611-86:o,PUMA:202611-86,PUMA:202611-86:l,2026-11,published_supplier_disclosure,supplier_listed,100,INNOTEX TRADE PRODUCT JOIN STOCK COMPANY,202611-86,PUMA:7/86
+PUMA:202611-87:o,PUMA:202611-87,PUMA:202611-87:l,2026-11,published_supplier_disclosure,supplier_listed,100,"YKK VIETNAM CO., LTD",202611-87,PUMA:7/87
+PUMA:202611-88:o,PUMA:202611-88,PUMA:202611-88:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Stapros Industrial Co., Ltd.",202611-88,PUMA:7/88
+PUMA:202611-89:o,PUMA:202611-89,PUMA:202611-89:l,2026-11,published_supplier_disclosure,supplier_listed,100,Dong Guan Tai Hing Zipper Factory Company Limited,202611-89,PUMA:7/89
+PUMA:202611-90:o,PUMA:202611-90,PUMA:202611-90:l,2026-11,published_supplier_disclosure,supplier_listed,100,Dongguan Leefong Label Manufacture Ltd,202611-90,PUMA:7/90
+PUMA:202611-91:o,PUMA:202611-91,PUMA:202611-91:l,2026-11,published_supplier_disclosure,supplier_listed,100,Hoi Lee Clothing Accessory (Dong Guan)Limited,202611-91,PUMA:8/91
+PUMA:202611-92:o,PUMA:202611-92,PUMA:202611-92:l,2026-11,published_supplier_disclosure,supplier_listed,100,Wilson Industrial (Jiang Xi) Ltd.,202611-92,PUMA:8/92
+PUMA:202611-93:o,PUMA:202611-93,PUMA:202611-93:l,2026-11,published_supplier_disclosure,supplier_listed,107,Sen Da Limited Company,202611-93,PUMA:8/93
+PUMA:202611-94:o,PUMA:202611-94,PUMA:202611-94:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Wei Sheng Co., Ltd",202611-94,PUMA:8/94
+PUMA:202611-95:o,PUMA:202611-95,PUMA:202611-95:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ChenTai (Vietnam) Woven Tapes Enterprise Co., Ltd",202611-95,PUMA:8/95
+PUMA:202611-96:o,PUMA:202611-96,PUMA:202611-96:l,2026-11,published_supplier_disclosure,supplier_listed,107,"FUJIAN PUTIAN HUAMIN WEAVING CO.,LTD",202611-96,PUMA:8/96
+PUMA:202611-97:o,PUMA:202611-97,PUMA:202611-97:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Hung Fu Leather Co., Ltd",202611-97,PUMA:8/97
+PUMA:202611-98:o,PUMA:202611-98,PUMA:202611-98:l,2026-11,published_supplier_disclosure,supplier_listed,100,Feng An Leather Co Ltd,202611-98,PUMA:8/98
+PUMA:202611-99:o,PUMA:202611-99,PUMA:202611-99:l,2026-11,published_supplier_disclosure,supplier_listed,100,"RUITAI (ZHANGPU) LEATHER INDUSTRY CO., LTD",202611-99,PUMA:8/99
+PUMA:202611-100:o,PUMA:202611-100,PUMA:202611-100:l,2026-11,published_supplier_disclosure,supplier_listed,107,Cheng Da III Company Limited,202611-100,PUMA:8/100
+PUMA:202611-101:o,PUMA:202611-101,PUMA:202611-101:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Putian Baiho Footwear Co., Ltd. Licheng Branch",202611-101,PUMA:8/101
+PUMA:202611-102:o,PUMA:202611-102,PUMA:202611-102:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Shinimex II Co., Ltd",202611-102,PUMA:8/102
+PUMA:202611-103:o,PUMA:202611-103,PUMA:202611-103:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Wenzhou Jincan Chemical Technology Co., Ltd",202611-103,PUMA:8/103
+PUMA:202611-104:o,PUMA:202611-104,PUMA:202611-104:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Jiu Deh Color Packing Co., Ltd.",202611-104,PUMA:9/104
+PUMA:202611-105:o,PUMA:202611-105,PUMA:202611-105:l,2026-11,published_supplier_disclosure,supplier_listed,100,"SAN FANG (VIETNAM) CO., LTD",202611-105,PUMA:9/105
+PUMA:202611-106:o,PUMA:202611-106,PUMA:202611-106:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Anhui Anli Material Technology Co.,Ltd",202611-106,PUMA:9/106
+PUMA:202611-107:o,PUMA:202611-107,PUMA:202611-107:l,2026-11,published_supplier_disclosure,supplier_listed,100,"JINJIANG NUOTE NEW MATERIAL TECHNOLOGY CO.,LTD",202611-107,PUMA:9/107
+PUMA:202611-108:o,PUMA:202611-108,PUMA:202611-108:l,2026-11,published_supplier_disclosure,supplier_listed,100,"KeYi (Fujian) Microfiber Co., Ltd.",202611-108,PUMA:9/108
+PUMA:202611-109:o,PUMA:202611-109,PUMA:202611-109:l,2026-11,published_supplier_disclosure,supplier_listed,106,PAIHONG VIETNAM COMPANY LIMITED,202611-109,PUMA:9/109
+PUMA:202611-110:o,PUMA:202611-110,PUMA:202611-110:l,2026-11,published_supplier_disclosure,supplier_listed,106,"Fujian Jinjiang Huayu Weaving Co., Ltd",202611-110,PUMA:9/110
+PUMA:202611-111:o,PUMA:202611-111,PUMA:202611-111:l,2026-11,published_supplier_disclosure,supplier_listed,106,"Sincetech (Fujian) Technology Co.,Ltd",202611-111,PUMA:9/111
+PUMA:202611-112:o,PUMA:202611-112,PUMA:202611-112:l,2026-11,published_supplier_disclosure,supplier_listed,100,PLASPRO ENTERPRISES PTY LTD,202611-112,PUMA:9/112
+PUMA:202611-113:o,PUMA:202611-113,PUMA:202611-113:l,2026-11,published_supplier_disclosure,supplier_listed,100,Branch 1 - Greentech Headgear Company Limited in Dong Nai,202611-113,PUMA:9/113
+PUMA:202611-114:o,PUMA:202611-114,PUMA:202611-114:l,2026-11,published_supplier_disclosure,supplier_listed,100,GreenTech Headgear Company Limited,202611-114,PUMA:9/114
+PUMA:202611-115:o,PUMA:202611-115,PUMA:202611-115:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Jasan socks Vietnam Co., LTD",202611-115,PUMA:9/115
+PUMA:202611-116:o,PUMA:202611-116,PUMA:202611-116:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Kanaan Bao Loc Co., Ltd.",202611-116,PUMA:9/116
+PUMA:202611-117:o,PUMA:202611-117,PUMA:202611-117:l,2026-11,published_supplier_disclosure,supplier_listed,100,Long Khai Joint Stock Company-Da Nang Branch,202611-117,PUMA:10/117
+PUMA:202611-118:o,PUMA:202611-118,PUMA:202611-118:l,2026-11,published_supplier_disclosure,supplier_listed,100,"U-Two Vietnam Co., Ltd",202611-118,PUMA:10/118
+PUMA:202611-119:o,PUMA:202611-119,PUMA:202611-119:l,2026-11,published_supplier_disclosure,supplier_listed,100,VINH PHUC TEXTILE CORPORATION,202611-119,PUMA:10/119
+PUMA:202611-120:o,PUMA:202611-120,PUMA:202611-120:l,2026-11,published_supplier_disclosure,supplier_listed,100,Vinh Phuc Textile Corporation - Nam Dinh Branch,202611-120,PUMA:10/120
+PUMA:202611-121:o,PUMA:202611-121,PUMA:202611-121:l,2026-11,published_supplier_disclosure,supplier_listed,100,World Top Company Limited,202611-121,PUMA:10/121
+PUMA:202611-122:o,PUMA:202611-122,PUMA:202611-122:l,2026-11,published_supplier_disclosure,supplier_listed,100,"YAO JIE SPORTS CO.,LTD",202611-122,PUMA:10/122
+PUMA:202611-123:o,PUMA:202611-123,PUMA:202611-123:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Yupoong Vietnam Co., Ltd.",202611-123,PUMA:10/123
+PUMA:202611-124:o,PUMA:202611-124,PUMA:202611-124:l,2026-11,published_supplier_disclosure,supplier_listed,100,Hoch-Bereg LTD - Facility 1,202611-124,PUMA:10/124
+PUMA:202611-125:o,PUMA:202611-125,PUMA:202611-125:l,2026-11,published_supplier_disclosure,supplier_listed,100,Hoch-Bereg LTD - Facility 2,202611-125,PUMA:10/125
+PUMA:202611-126:o,PUMA:202611-126,PUMA:202611-126:l,2026-11,published_supplier_disclosure,supplier_listed,100,Hoch-Bereg LTD - Facility 3,202611-126,PUMA:10/126
+PUMA:202611-127:o,PUMA:202611-127,PUMA:202611-127:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Alpin Corap San. Ve Tic. Ltd, Sti",202611-127,PUMA:10/127
+PUMA:202611-128:o,PUMA:202611-128,PUMA:202611-128:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Shin He Mei Industrial co.,Ltd",202611-128,PUMA:10/128
+PUMA:202611-129:o,PUMA:202611-129,PUMA:202611-129:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Gofer Socks, S.A.",202611-129,PUMA:10/129
+PUMA:202611-130:o,PUMA:202611-130,PUMA:202611-130:l,2026-11,published_supplier_disclosure,supplier_listed,100,Interloop Limited (HD-III),202611-130,PUMA:11/130
+PUMA:202611-131:o,PUMA:202611-131,PUMA:202611-131:l,2026-11,published_supplier_disclosure,supplier_listed,100,Interloop Limited (Hosiery Division I),202611-131,PUMA:11/131
+PUMA:202611-132:o,PUMA:202611-132,PUMA:202611-132:l,2026-11,published_supplier_disclosure,supplier_listed,100,INTERLOOP LIMITED (HOSIERY DIVISION II),202611-132,PUMA:11/132
+PUMA:202611-133:o,PUMA:202611-133,PUMA:202611-133:l,2026-11,published_supplier_disclosure,supplier_listed,100,Interloop Limited Apparel Park,202611-133,PUMA:11/133
+PUMA:202611-134:o,PUMA:202611-134,PUMA:202611-134:l,2026-11,published_supplier_disclosure,supplier_listed,100,KICKER SPORTS,202611-134,PUMA:11/134
+PUMA:202611-135:o,PUMA:202611-135,PUMA:202611-135:l,2026-11,published_supplier_disclosure,supplier_listed,100,Wembley Sports,202611-135,PUMA:11/135
+PUMA:202611-136:o,PUMA:202611-136,PUMA:202611-136:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Nam Yang Textile Co., Ltd.",202611-136,PUMA:11/136
+PUMA:202611-137:o,PUMA:202611-137,PUMA:202611-137:l,2026-11,published_supplier_disclosure,supplier_listed,100,Ryu Min Textile,202611-137,PUMA:11/137
+PUMA:202611-138:o,PUMA:202611-138,PUMA:202611-138:l,2026-11,published_supplier_disclosure,supplier_listed,100,Kutsuwa Industrial Co. Ltd.,202611-138,PUMA:11/138
+PUMA:202611-139:o,PUMA:202611-139,PUMA:202611-139:l,2026-11,published_supplier_disclosure,supplier_listed,100,Masaoka Towel Co Ltd,202611-139,PUMA:11/139
+PUMA:202611-140:o,PUMA:202611-140,PUMA:202611-140:l,2026-11,published_supplier_disclosure,supplier_listed,100,Seiban Limited.,202611-140,PUMA:11/140
+PUMA:202611-141:o,PUMA:202611-141,PUMA:202611-141:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Suzuki Kutsushita Co., Ltd.",202611-141,PUMA:11/141
+PUMA:202611-142:o,PUMA:202611-142,PUMA:202611-142:l,2026-11,published_supplier_disclosure,supplier_listed,100,PT CAPGLOBAL INDUSTRY INTERNATIONAL,202611-142,PUMA:11/142
+PUMA:202611-143:o,PUMA:202611-143,PUMA:202611-143:l,2026-11,published_supplier_disclosure,supplier_listed,100,PT Eagle Glove Indonesia,202611-143,PUMA:12/143
+PUMA:202611-144:o,PUMA:202611-144,PUMA:202611-144:l,2026-11,published_supplier_disclosure,supplier_listed,100,PT FORMOSA BAG INDONESIA,202611-144,PUMA:12/144
+PUMA:202611-145:o,PUMA:202611-145,PUMA:202611-145:l,2026-11,published_supplier_disclosure,supplier_listed,100,PT JINLIN LUGGAGE INDONESIA,202611-145,PUMA:12/145
+PUMA:202611-146:o,PUMA:202611-146,PUMA:202611-146:l,2026-11,published_supplier_disclosure,supplier_listed,100,PT. Adira Semesta Industry,202611-146,PUMA:12/146
+PUMA:202611-147:o,PUMA:202611-147,PUMA:202611-147:l,2026-11,published_supplier_disclosure,supplier_listed,100,Jak Group Pvt. Ltd [Plot No. 729],202611-147,PUMA:12/147
+PUMA:202611-148:o,PUMA:202611-148,PUMA:202611-148:l,2026-11,published_supplier_disclosure,supplier_listed,100,M/S JAK GROUP PVT. LTD.,202611-148,PUMA:12/148
+PUMA:202611-149:o,PUMA:202611-149,PUMA:202611-149:l,2026-11,published_supplier_disclosure,supplier_listed,100,Nandan Terry Limited,202611-149,PUMA:12/149
+PUMA:202611-150:o,PUMA:202611-150,PUMA:202611-150:l,2026-11,published_supplier_disclosure,supplier_listed,100,SGS OVERSEAS PVT LTD-F468,202611-150,PUMA:12/150
+PUMA:202611-151:o,PUMA:202611-151,PUMA:202611-151:l,2026-11,published_supplier_disclosure,supplier_listed,100,Soccer International Pvt. Ltd,202611-151,PUMA:12/151
+PUMA:202611-152:o,PUMA:202611-152,PUMA:202611-152:l,2026-11,published_supplier_disclosure,supplier_listed,100,Spenta International Limited,202611-152,PUMA:12/152
+PUMA:202611-153:o,PUMA:202611-153,PUMA:202611-153:l,2026-11,published_supplier_disclosure,supplier_listed,100,ZX SPORTING PVT. LTD.,202611-153,PUMA:12/153
+PUMA:202611-154:o,PUMA:202611-154,PUMA:202611-154:l,2026-11,published_supplier_disclosure,supplier_listed,100,Anhui Footforward Socks Co. Ltd.,202611-154,PUMA:12/154
+PUMA:202611-155:o,PUMA:202611-155,PUMA:202611-155:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Automax Anhui Co., Ltd.",202611-155,PUMA:12/155
+PUMA:202611-156:o,PUMA:202611-156,PUMA:202611-156:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Beihai Kingma Co., Ltd",202611-156,PUMA:13/156
+PUMA:202611-157:o,PUMA:202611-157,PUMA:202611-157:l,2026-11,published_supplier_disclosure,supplier_listed,100,CHANGSHU KINSEI FASHION CO LTD,202611-157,PUMA:13/157
+PUMA:202611-158:o,PUMA:202611-158,PUMA:202611-158:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Chuzhou Hongsheng Sports Production Co,Ltd.",202611-158,PUMA:13/158
+PUMA:202611-159:o,PUMA:202611-159,PUMA:202611-159:l,2026-11,published_supplier_disclosure,supplier_listed,100,DongGuan City Meihao Industrial Co Ltd,202611-159,PUMA:13/159
+PUMA:202611-160:o,PUMA:202611-160,PUMA:202611-160:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Dongguan City Shuoke Plastic & Metal Production Co., LTD",202611-160,PUMA:13/160
+PUMA:202611-161:o,PUMA:202611-161,PUMA:202611-161:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Dongguan Joy Co. , Ltd",202611-161,PUMA:13/161
+PUMA:202611-162:o,PUMA:202611-162,PUMA:202611-162:l,2026-11,published_supplier_disclosure,supplier_listed,100,Foshan Nanhai Rongxin Socks factory,202611-162,PUMA:13/162
+PUMA:202611-163:o,PUMA:202611-163,PUMA:202611-163:l,2026-11,published_supplier_disclosure,supplier_listed,100,"GuangDong Podiyeen Sports Co.,Ltd.",202611-163,PUMA:13/163
+PUMA:202611-164:o,PUMA:202611-164,PUMA:202611-164:l,2026-11,published_supplier_disclosure,supplier_listed,100,"HUAIAN YUANTONG HEADWEAR MFG CO., LTD.",202611-164,PUMA:13/164
+PUMA:202611-165:o,PUMA:202611-165,PUMA:202611-165:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Hunan Sunshine Luggage Co.,LTD",202611-165,PUMA:13/165
+PUMA:202611-166:o,PUMA:202611-166,PUMA:202611-166:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Jiangshan Sijin Textile Accessories Co.,Ltd",202611-166,PUMA:13/166
+PUMA:202611-167:o,PUMA:202611-167,PUMA:202611-167:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Jiangsu beautiful socks co., LTD",202611-167,PUMA:13/167
+PUMA:202611-168:o,PUMA:202611-168,PUMA:202611-168:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Jiangsu Southwest Intelligent Textile Co.,Ltd",202611-168,PUMA:13/168
+PUMA:202611-169:o,PUMA:202611-169,PUMA:202611-169:l,2026-11,published_supplier_disclosure,supplier_listed,100,Jilin Province YiShan Hosiery Knitting Co.LTD,202611-169,PUMA:14/169
+PUMA:202611-170:o,PUMA:202611-170,PUMA:202611-170:l,2026-11,published_supplier_disclosure,supplier_listed,100,"JUXIAN MINGHUI BAGS.CO.,LTD",202611-170,PUMA:14/170
+PUMA:202611-171:o,PUMA:202611-171,PUMA:202611-171:l,2026-11,published_supplier_disclosure,supplier_listed,100,"QINGDAO DELONG SPORTING GOODS CO., LTD",202611-171,PUMA:14/171
+PUMA:202611-172:o,PUMA:202611-172,PUMA:202611-172:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Qingdao Qiming Bags Co., Ltd",202611-172,PUMA:14/172
+PUMA:202611-173:o,PUMA:202611-173,PUMA:202611-173:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Quanzhou Hengkai Bags Co., Ltd.",202611-173,PUMA:14/173
+PUMA:202611-174:o,PUMA:202611-174,PUMA:202611-174:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Qufu Huitai Sports Goods Co., Ltd",202611-174,PUMA:14/174
+PUMA:202611-175:o,PUMA:202611-175,PUMA:202611-175:l,2026-11,published_supplier_disclosure,supplier_listed,100,"SANKEI(TAICANG)TRAVELLING GOODS CO.,LTD.",202611-175,PUMA:14/175
+PUMA:202611-176:o,PUMA:202611-176,PUMA:202611-176:l,2026-11,published_supplier_disclosure,supplier_listed,100,SHEN ZHEN ZIN HWA SPORTS CORP.,202611-176,PUMA:14/176
+PUMA:202611-177:o,PUMA:202611-177,PUMA:202611-177:l,2026-11,published_supplier_disclosure,supplier_listed,100,Shining Golf Ltd.,202611-177,PUMA:14/177
+PUMA:202611-178:o,PUMA:202611-178,PUMA:202611-178:l,2026-11,published_supplier_disclosure,supplier_listed,100,Wai Leader Industrial Co.,202611-178,PUMA:14/178
+PUMA:202611-179:o,PUMA:202611-179,PUMA:202611-179:l,2026-11,published_supplier_disclosure,supplier_listed,100,Wellpower (Jiangxi) Sporting Goods Co.Ltd.,202611-179,PUMA:14/179
+PUMA:202611-180:o,PUMA:202611-180,PUMA:202611-180:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Wonder Grip (China) Co.,Ltd",202611-180,PUMA:14/180
+PUMA:202611-181:o,PUMA:202611-181,PUMA:202611-181:l,2026-11,published_supplier_disclosure,supplier_listed,100,Xiamen Spark Sports Goods Co Ltd,202611-181,PUMA:14/181
+PUMA:202611-182:o,PUMA:202611-182,PUMA:202611-182:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Yangzhou Loyalty Headwear & Accessories Co., Ltd",202611-182,PUMA:15/182
+PUMA:202611-183:o,PUMA:202611-183,PUMA:202611-183:l,2026-11,published_supplier_disclosure,supplier_listed,100,Zhangjiagang Haohwa Garments Accessories Ltd.,202611-183,PUMA:15/183
+PUMA:202611-184:o,PUMA:202611-184,PUMA:202611-184:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Zhejiang Jasan Group Jiangshan Knitting Co.,Ltd Phase I",202611-184,PUMA:15/184
+PUMA:202611-185:o,PUMA:202611-185,PUMA:202611-185:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Zhejiang Linghong Industry & Trade Co., Ltd.",202611-185,PUMA:15/185
+PUMA:202611-186:o,PUMA:202611-186,PUMA:202611-186:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Zhejiang Mengna Knitting Co., Ltd. Beiyuan Branch",202611-186,PUMA:15/186
+PUMA:202611-187:o,PUMA:202611-187,PUMA:202611-187:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Zhejiang Tengxin Umbrella Co., Ltd Shangyu sub-branch",202611-187,PUMA:15/187
+PUMA:202611-188:o,PUMA:202611-188,PUMA:202611-188:l,2026-11,published_supplier_disclosure,supplier_listed,100,"Zhejiang Yiweier Socks Industry Co.,Ltd.",202611-188,PUMA:15/188
+PUMA:202611-189:o,PUMA:202611-189,PUMA:202611-189:l,2026-11,published_supplier_disclosure,supplier_listed,100,"CHARMGO (CAMBODIA) CO., LTD",202611-189,PUMA:15/189
+PUMA:202611-190:o,PUMA:202611-190,PUMA:202611-190:l,2026-11,published_supplier_disclosure,supplier_listed,100,"FU TAI HAN ENTERPRISE CO., LTD",202611-190,PUMA:15/190
+PUMA:202611-191:o,PUMA:202611-191,PUMA:202611-191:l,2026-11,published_supplier_disclosure,supplier_listed,100,"HATHOR INTERNATIONAL (CAMBODIA) CO., LTD",202611-191,PUMA:15/191
+PUMA:202611-192:o,PUMA:202611-192,PUMA:202611-192:l,2026-11,published_supplier_disclosure,supplier_listed,100,"SHUI YAT A (CAMBODIA) CO.,LTD",202611-192,PUMA:15/192
+PUMA:202611-193:o,PUMA:202611-193,PUMA:202611-193:l,2026-11,published_supplier_disclosure,supplier_listed,100,"SPARKBAGS (CAMBODIA) CO.,LTD",202611-193,PUMA:15/193
+PUMA:202611-194:o,PUMA:202611-194,PUMA:202611-194:l,2026-11,published_supplier_disclosure,supplier_listed,100,Dada (Dhaka) Ltd.,202611-194,PUMA:15/194
+PUMA:202611-195:o,PUMA:202611-195,PUMA:202611-195:l,2026-11,published_supplier_disclosure,supplier_listed,100,Compuknit Hosiery Australia P/L,202611-195,PUMA:16/195
+PUMA:202611-196:o,PUMA:202611-196,PUMA:202611-196:l,2026-11,published_supplier_disclosure,supplier_listed,100,Best Sox SA,202611-196,PUMA:16/196
+PUMA:202611-197:o,PUMA:202611-197,PUMA:202611-197:l,2026-11,published_supplier_disclosure,supplier_listed,100,Underwear M & S SRL,202611-197,PUMA:16/197
+PUMA:202611-198:o,PUMA:202611-198,PUMA:202611-198:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ALL GREEN VINA Co.,LTD",202611-198,PUMA:16/198
+PUMA:202611-199:o,PUMA:202611-199,PUMA:202611-199:l,2026-11,published_supplier_disclosure,supplier_listed,107,APPARELTECH VINH LOC GARMENT EXPORT COMPANY LIMITED,202611-199,PUMA:16/199
+PUMA:202611-200:o,PUMA:202611-200,PUMA:202611-200:l,2026-11,published_supplier_disclosure,supplier_listed,107,Branch of Leading Star Vietnam Garment Company Limited,202611-200,PUMA:16/200
+PUMA:202611-201:o,PUMA:202611-201,PUMA:202611-201:l,2026-11,published_supplier_disclosure,supplier_listed,107,Crystal Martin (Vietnam) Company Limited,202611-201,PUMA:16/201
+PUMA:202611-202:o,PUMA:202611-202,PUMA:202611-202:l,2026-11,published_supplier_disclosure,supplier_listed,107,Domex (Quang Nam) Company Limited,202611-202,PUMA:16/202
+PUMA:202611-203:o,PUMA:202611-203,PUMA:202611-203:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Domex (Vietnam) Co.,Ltd.",202611-203,PUMA:16/203
+PUMA:202611-204:o,PUMA:202611-204,PUMA:202611-204:l,2026-11,published_supplier_disclosure,supplier_listed,107,Dong Hy Garment Branch - TNG Investment and Trading Joint Stock Company,202611-204,PUMA:16/204
+PUMA:202611-205:o,PUMA:202611-205,PUMA:202611-205:l,2026-11,published_supplier_disclosure,supplier_listed,107,DONG TIEN JOINT STOCK COMPANY - FACTORY 3,202611-205,PUMA:16/205
+PUMA:202611-206:o,PUMA:202611-206,PUMA:202611-206:l,2026-11,published_supplier_disclosure,supplier_listed,107,DONG TIEN JOINT-STOCK COMPANY,202611-206,PUMA:16/206
+PUMA:202611-207:o,PUMA:202611-207,PUMA:202611-207:l,2026-11,published_supplier_disclosure,supplier_listed,107,FWKK Vietnam Company Limited,202611-207,PUMA:16/207
+PUMA:202611-208:o,PUMA:202611-208,PUMA:202611-208:l,2026-11,published_supplier_disclosure,supplier_listed,107,Game Day Apparel Vietnam Company Limited,202611-208,PUMA:17/208
+PUMA:202611-209:o,PUMA:202611-209,PUMA:202611-209:l,2026-11,published_supplier_disclosure,supplier_listed,107,Ha Phong Export Garment Joint Stock Company,202611-209,PUMA:17/209
+PUMA:202611-210:o,PUMA:202611-210,PUMA:202611-210:l,2026-11,published_supplier_disclosure,supplier_listed,107,"HONG KONG FORTUNATE (VIETNAM) FASHION CO.,LTD",202611-210,PUMA:17/210
+PUMA:202611-211:o,PUMA:202611-211,PUMA:202611-211:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Ivory Viet Nam Thanh Hoa Co., Ltd",202611-211,PUMA:17/211
+PUMA:202611-212:o,PUMA:202611-212,PUMA:202611-212:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Jasan Thanh Hoa Knitting Co., Ltd",202611-212,PUMA:17/212
+PUMA:202611-213:o,PUMA:202611-213,PUMA:202611-213:l,2026-11,published_supplier_disclosure,supplier_listed,107,"JMC Vietnam Co., LTD(JMC1)",202611-213,PUMA:17/213
+PUMA:202611-214:o,PUMA:202611-214,PUMA:202611-214:l,2026-11,published_supplier_disclosure,supplier_listed,107,Leading Star Viet Nam Garment Company Limited,202611-214,PUMA:17/214
+PUMA:202611-215:o,PUMA:202611-215,PUMA:202611-215:l,2026-11,published_supplier_disclosure,supplier_listed,107,Luckytex Soc Trang Viet Nam Company Limited,202611-215,PUMA:17/215
+PUMA:202611-216:o,PUMA:202611-216,PUMA:202611-216:l,2026-11,published_supplier_disclosure,supplier_listed,107,Premium Fashion Vietnam Company Limited,202611-216,PUMA:17/216
+PUMA:202611-217:o,PUMA:202611-217,PUMA:202611-217:l,2026-11,published_supplier_disclosure,supplier_listed,107,Pro-Sports Giao Thuy Joint Stock Company,202611-217,PUMA:17/217
+PUMA:202611-218:o,PUMA:202611-218,PUMA:202611-218:l,2026-11,published_supplier_disclosure,supplier_listed,107,"QingDao Roy-Ne Garment (Vietnam) Co., Ltd",202611-218,PUMA:17/218
+PUMA:202611-219:o,PUMA:202611-219,PUMA:202611-219:l,2026-11,published_supplier_disclosure,supplier_listed,107,Regina Miracle International Hung Yen Company Limited,202611-219,PUMA:17/219
+PUMA:202611-220:o,PUMA:202611-220,PUMA:202611-220:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Regina Miracle International Vietnam Co., ltd",202611-220,PUMA:17/220
+PUMA:202611-221:o,PUMA:202611-221,PUMA:202611-221:l,2026-11,published_supplier_disclosure,supplier_listed,107,"S4 Fashion Partner (Viet Nam) Co., Ltd",202611-221,PUMA:18/221
+PUMA:202611-222:o,PUMA:202611-222,PUMA:202611-222:l,2026-11,published_supplier_disclosure,supplier_listed,107,Scavi Hue Company,202611-222,PUMA:18/222
+PUMA:202611-223:o,PUMA:202611-223,PUMA:202611-223:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Seasunsports Vietnam Co., Ltd.",202611-223,PUMA:18/223
+PUMA:202611-224:o,PUMA:202611-224,PUMA:202611-224:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Sein Together Kee Eun Vietnam Co., Ltd.",202611-224,PUMA:18/224
+PUMA:202611-225:o,PUMA:202611-225,PUMA:202611-225:l,2026-11,published_supplier_disclosure,supplier_listed,107,Shints BVT Co. Ltd (TNG),202611-225,PUMA:18/225
+PUMA:202611-226:o,PUMA:202611-226,PUMA:202611-226:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Shints BVT Co., Ltd",202611-226,PUMA:18/226
+PUMA:202611-227:o,PUMA:202611-227,PUMA:202611-227:l,2026-11,published_supplier_disclosure,supplier_listed,107,Sin Joo Bo (Vietnam) International Company Limited,202611-227,PUMA:18/227
+PUMA:202611-228:o,PUMA:202611-228,PUMA:202611-228:l,2026-11,published_supplier_disclosure,supplier_listed,107,Smart Elegant International Vietnam Limited,202611-228,PUMA:18/228
+PUMA:202611-229:o,PUMA:202611-229,PUMA:202611-229:l,2026-11,published_supplier_disclosure,supplier_listed,107,Son Ha Phu Tho Company Limited,202611-229,PUMA:18/229
+PUMA:202611-230:o,PUMA:202611-230,PUMA:202611-230:l,2026-11,published_supplier_disclosure,supplier_listed,107,Tans (Viet Nam) Co. Ltd.,202611-230,PUMA:18/230
+PUMA:202611-231:o,PUMA:202611-231,PUMA:202611-231:l,2026-11,published_supplier_disclosure,supplier_listed,107,TDT DAI TU GARMENT BRANCH-TDT INVESTMENT AND DEVELOPMENT JOINT-STOCK COMPANY,202611-231,PUMA:18/231
+PUMA:202611-232:o,PUMA:202611-232,PUMA:202611-232:l,2026-11,published_supplier_disclosure,supplier_listed,107,Thagaco International Investment Joint Stock Company,202611-232,PUMA:18/232
+PUMA:202611-233:o,PUMA:202611-233,PUMA:202611-233:l,2026-11,published_supplier_disclosure,supplier_listed,107,THIEN SON GARMENT COMPANY LIMITED,202611-233,PUMA:18/233
+PUMA:202611-234:o,PUMA:202611-234,PUMA:202611-234:l,2026-11,published_supplier_disclosure,supplier_listed,107,THIEN SON HUNG YEN COMPANY LIMITED,202611-234,PUMA:19/234
+PUMA:202611-235:o,PUMA:202611-235,PUMA:202611-235:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Three Bambi (Vietnam) Co., Ltd",202611-235,PUMA:19/235
+PUMA:202611-236:o,PUMA:202611-236,PUMA:202611-236:l,2026-11,published_supplier_disclosure,supplier_listed,107,"TMI (Viet Nam) Co., Ltd",202611-236,PUMA:19/236
+PUMA:202611-237:o,PUMA:202611-237,PUMA:202611-237:l,2026-11,published_supplier_disclosure,supplier_listed,107,"U World Sports Vietnam Co., Ltd",202611-237,PUMA:19/237
+PUMA:202611-238:o,PUMA:202611-238,PUMA:202611-238:l,2026-11,published_supplier_disclosure,supplier_listed,107,"YIC Hanam Co., Ltd",202611-238,PUMA:19/238
+PUMA:202611-239:o,PUMA:202611-239,PUMA:202611-239:l,2026-11,published_supplier_disclosure,supplier_listed,107,Tejay Sportswear Ltd,202611-239,PUMA:19/239
+PUMA:202611-240:o,PUMA:202611-240,PUMA:202611-240:l,2026-11,published_supplier_disclosure,supplier_listed,107,Aliya Giyim Teks. San Ve. Tic. A.S.,202611-240,PUMA:19/240
+PUMA:202611-241:o,PUMA:202611-241,PUMA:202611-241:l,2026-11,published_supplier_disclosure,supplier_listed,107,ERATEKS TEKSTIL SAN VE TIC A.S (IST),202611-241,PUMA:19/241
+PUMA:202611-242:o,PUMA:202611-242,PUMA:202611-242:l,2026-11,published_supplier_disclosure,supplier_listed,107,ERATEKS TEKSTIL SAN VE TIC A.S. (FTS),202611-242,PUMA:19/242
+PUMA:202611-243:o,PUMA:202611-243,PUMA:202611-243:l,2026-11,published_supplier_disclosure,supplier_listed,107,FETIH TEKSTIL SAN. VE TIC. LTD. STI. MALATYA 3 SUBESI,202611-243,PUMA:19/243
+PUMA:202611-244:o,PUMA:202611-244,PUMA:202611-244:l,2026-11,published_supplier_disclosure,supplier_listed,107,SLN TEKSTIL VE MODA SAN.TIC.A.S (GM),202611-244,PUMA:19/244
+PUMA:202611-245:o,PUMA:202611-245,PUMA:202611-245:l,2026-11,published_supplier_disclosure,supplier_listed,107,STEKS Moda San. ve Tic. A.S.,202611-245,PUMA:19/245
+PUMA:202611-246:o,PUMA:202611-246,PUMA:202611-246:l,2026-11,published_supplier_disclosure,supplier_listed,107,TSN TEKSTIL,202611-246,PUMA:19/246
+PUMA:202611-247:o,PUMA:202611-247,PUMA:202611-247:l,2026-11,published_supplier_disclosure,supplier_listed,107,"M.i.i.T. Co., Ltd.",202611-247,PUMA:20/247
+PUMA:202611-248:o,PUMA:202611-248,PUMA:202611-248:l,2026-11,published_supplier_disclosure,supplier_listed,107,Trax Intertrade Company Limited. [Roi Et],202611-248,PUMA:20/248
+PUMA:202611-249:o,PUMA:202611-249,PUMA:202611-249:l,2026-11,published_supplier_disclosure,supplier_listed,107,JK Garments (Pvt) Ltd.,202611-249,PUMA:20/249
+PUMA:202611-250:o,PUMA:202611-250,PUMA:202611-250:l,2026-11,published_supplier_disclosure,supplier_listed,107,"A. Fiuza & Irmao, Lda",202611-250,PUMA:20/250
+PUMA:202611-251:o,PUMA:202611-251,PUMA:202611-251:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Damel Confeccao de Vestuario, LDA",202611-251,PUMA:20/251
+PUMA:202611-252:o,PUMA:202611-252,PUMA:202611-252:l,2026-11,published_supplier_disclosure,supplier_listed,107,Gerpol Sp. z o.o.,202611-252,PUMA:20/252
+PUMA:202611-253:o,PUMA:202611-253,PUMA:202611-253:l,2026-11,published_supplier_disclosure,supplier_listed,107,Kemsa C.I.S.A,202611-253,PUMA:20/253
+PUMA:202611-254:o,PUMA:202611-254,PUMA:202611-254:l,2026-11,published_supplier_disclosure,supplier_listed,107,Beacon Impex pvt Ltd (Beacon Complex),202611-254,PUMA:20/254
+PUMA:202611-255:o,PUMA:202611-255,PUMA:202611-255:l,2026-11,published_supplier_disclosure,supplier_listed,107,CROWN TEXTILE,202611-255,PUMA:20/255
+PUMA:202611-256:o,PUMA:202611-256,PUMA:202611-256:l,2026-11,published_supplier_disclosure,supplier_listed,107,ICS PUNCT AZURIU SRL,202611-256,PUMA:20/256
+PUMA:202611-257:o,PUMA:202611-257,PUMA:202611-257:l,2026-11,published_supplier_disclosure,supplier_listed,107,CONFECCIONES Y DISEÑOS DE PUEBLA SA de CV,202611-257,PUMA:20/257
+PUMA:202611-258:o,PUMA:202611-258,PUMA:202611-258:l,2026-11,published_supplier_disclosure,supplier_listed,107,FSG Atletico de Camargo S de R.L. de C.V.,202611-258,PUMA:20/258
+PUMA:202611-259:o,PUMA:202611-259,PUMA:202611-259:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Industrias Manufactureras MYR, S.A. De C.V.",202611-259,PUMA:20/259
+PUMA:202611-260:o,PUMA:202611-260,PUMA:202611-260:l,2026-11,published_supplier_disclosure,supplier_listed,107,Karim's Textile y Apparel Mexico S De Rl De Cv,202611-260,PUMA:21/260
+PUMA:202611-261:o,PUMA:202611-261,PUMA:202611-261:l,2026-11,published_supplier_disclosure,supplier_listed,107,"TEXTURERIAS, S.A. DE C.V.",202611-261,PUMA:21/261
+PUMA:202611-262:o,PUMA:202611-262,PUMA:202611-262:l,2026-11,published_supplier_disclosure,supplier_listed,107,RT KNITS LTD,202611-262,PUMA:21/262
+PUMA:202611-263:o,PUMA:202611-263,PUMA:202611-263:l,2026-11,published_supplier_disclosure,supplier_listed,107,TROPIC MAD - SA,202611-263,PUMA:21/263
+PUMA:202611-264:o,PUMA:202611-264,PUMA:202611-264:l,2026-11,published_supplier_disclosure,supplier_listed,107,World Knits - Mada S.A.,202611-264,PUMA:21/264
+PUMA:202611-265:o,PUMA:202611-265,PUMA:202611-265:l,2026-11,published_supplier_disclosure,supplier_listed,107,DAEKYUNG,202611-265,PUMA:21/265
+PUMA:202611-266:o,PUMA:202611-266,PUMA:202611-266:l,2026-11,published_supplier_disclosure,supplier_listed,107,Sechang Sports Co. Ltd.,202611-266,PUMA:21/266
+PUMA:202611-267:o,PUMA:202611-267,PUMA:202611-267:l,2026-11,published_supplier_disclosure,supplier_listed,107,Fuhua Kenya Epz Limited.,202611-267,PUMA:21/267
+PUMA:202611-268:o,PUMA:202611-268,PUMA:202611-268:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ING CO.,LTD",202611-268,PUMA:21/268
+PUMA:202611-269:o,PUMA:202611-269,PUMA:202611-269:l,2026-11,published_supplier_disclosure,supplier_listed,107,"MAC Co., Ltd",202611-269,PUMA:21/269
+PUMA:202611-270:o,PUMA:202611-270,PUMA:202611-270:l,2026-11,published_supplier_disclosure,supplier_listed,107,"MAC Co., Ltd. Muraoka branch",202611-270,PUMA:21/270
+PUMA:202611-271:o,PUMA:202611-271,PUMA:202611-271:l,2026-11,published_supplier_disclosure,supplier_listed,107,Sato Knit Co Ltd,202611-271,PUMA:21/271
+PUMA:202611-272:o,PUMA:202611-272,PUMA:202611-272:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Sato Textile Co,Ltd",202611-272,PUMA:21/272
+PUMA:202611-273:o,PUMA:202611-273,PUMA:202611-273:l,2026-11,published_supplier_disclosure,supplier_listed,107,Dal Dosso Group SRL,202611-273,PUMA:22/273
+PUMA:202611-274:o,PUMA:202611-274,PUMA:202611-274:l,2026-11,published_supplier_disclosure,supplier_listed,107,FASHION MANAGEMENT SRL,202611-274,PUMA:22/274
+PUMA:202611-275:o,PUMA:202611-275,PUMA:202611-275:l,2026-11,published_supplier_disclosure,supplier_listed,107,LT S.r.l.,202611-275,PUMA:22/275
+PUMA:202611-276:o,PUMA:202611-276,PUMA:202611-276:l,2026-11,published_supplier_disclosure,supplier_listed,107,Sport Line Srl,202611-276,PUMA:22/276
+PUMA:202611-277:o,PUMA:202611-277,PUMA:202611-277:l,2026-11,published_supplier_disclosure,supplier_listed,107,Stamperia Alicese,202611-277,PUMA:22/277
+PUMA:202611-278:o,PUMA:202611-278,PUMA:202611-278:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT FORMOSA BAG INDONESIA,202611-278,PUMA:22/278
+PUMA:202611-279:o,PUMA:202611-279,PUMA:202611-279:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT. Apparel One Indonesia 2,202611-279,PUMA:22/279
+PUMA:202611-280:o,PUMA:202611-280,PUMA:202611-280:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT. Gori Global Indonesia,202611-280,PUMA:22/280
+PUMA:202611-281:o,PUMA:202611-281,PUMA:202611-281:l,2026-11,published_supplier_disclosure,supplier_listed,107,"PT. LUCKY TEXTILE SEMARANG (Plant 3), Lucky Textile Demak",202611-281,PUMA:22/281
+PUMA:202611-282:o,PUMA:202611-282,PUMA:202611-282:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT. Muara Tunggal,202611-282,PUMA:22/282
+PUMA:202611-283:o,PUMA:202611-283,PUMA:202611-283:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT. Ricky Garmen Exportindo,202611-283,PUMA:22/283
+PUMA:202611-284:o,PUMA:202611-284,PUMA:202611-284:l,2026-11,published_supplier_disclosure,supplier_listed,107,ACTIVE CLOTHING CO. LIMITED,202611-284,PUMA:22/284
+PUMA:202611-285:o,PUMA:202611-285,PUMA:202611-285:l,2026-11,published_supplier_disclosure,supplier_listed,107,Aryan Apparels Pvt Ltd,202611-285,PUMA:22/285
+PUMA:202611-286:o,PUMA:202611-286,PUMA:202611-286:l,2026-11,published_supplier_disclosure,supplier_listed,107,BVK Export India Private limited,202611-286,PUMA:23/286
+PUMA:202611-287:o,PUMA:202611-287,PUMA:202611-287:l,2026-11,published_supplier_disclosure,supplier_listed,107,BVK EXPORTS INDIA PRIVATE LIMITED UNIT-II,202611-287,PUMA:23/287
+PUMA:202611-288:o,PUMA:202611-288,PUMA:202611-288:l,2026-11,published_supplier_disclosure,supplier_listed,107,C.R. Garments - Unit II,202611-288,PUMA:23/288
+PUMA:202611-289:o,PUMA:202611-289,PUMA:202611-289:l,2026-11,published_supplier_disclosure,supplier_listed,107,C.R.GARMENTS UNIT-III,202611-289,PUMA:23/289
+PUMA:202611-290:o,PUMA:202611-290,PUMA:202611-290:l,2026-11,published_supplier_disclosure,supplier_listed,107,CTL INDIA PRIVATE LIMITED,202611-290,PUMA:23/290
+PUMA:202611-291:o,PUMA:202611-291,PUMA:202611-291:l,2026-11,published_supplier_disclosure,supplier_listed,107,GOKALDAS EXPORTS LTD UNIT I,202611-291,PUMA:23/291
+PUMA:202611-292:o,PUMA:202611-292,PUMA:202611-292:l,2026-11,published_supplier_disclosure,supplier_listed,107,Intimate Fashions (India) Private Limited,202611-292,PUMA:23/292
+PUMA:202611-293:o,PUMA:202611-293,PUMA:202611-293:l,2026-11,published_supplier_disclosure,supplier_listed,107,M/S Matrix Design & Industries Private Limited. Ltd. ( Plot-197),202611-293,PUMA:23/293
+PUMA:202611-294:o,PUMA:202611-294,PUMA:202611-294:l,2026-11,published_supplier_disclosure,supplier_listed,107,Matrix Design and Industries Private Limited (Unit-2),202611-294,PUMA:23/294
+PUMA:202611-295:o,PUMA:202611-295,PUMA:202611-295:l,2026-11,published_supplier_disclosure,supplier_listed,107,Swift Merchandise,202611-295,PUMA:23/295
+PUMA:202611-296:o,PUMA:202611-296,PUMA:202611-296:l,2026-11,published_supplier_disclosure,supplier_listed,107,ETS BOLDODUC,202611-296,PUMA:23/296
+PUMA:202611-297:o,PUMA:202611-297,PUMA:202611-297:l,2026-11,published_supplier_disclosure,supplier_listed,107,FIL ROUGE,202611-297,PUMA:23/297
+PUMA:202611-298:o,PUMA:202611-298,PUMA:202611-298:l,2026-11,published_supplier_disclosure,supplier_listed,107,Fibran Cia. Ltda.,202611-298,PUMA:23/298
+PUMA:202611-299:o,PUMA:202611-299,PUMA:202611-299:l,2026-11,published_supplier_disclosure,supplier_listed,107,Pro Tec Tekstil d.o.o.,202611-299,PUMA:24/299
+PUMA:202611-300:o,PUMA:202611-300,PUMA:202611-300:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Anhui Horizon Textile and Garment Industry Co., Ltd",202611-300,PUMA:24/300
+PUMA:202611-301:o,PUMA:202611-301,PUMA:202611-301:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ASCOTT UNDERWEAR CO.,LTD.DALIAN",202611-301,PUMA:24/301
+PUMA:202611-302:o,PUMA:202611-302,PUMA:202611-302:l,2026-11,published_supplier_disclosure,supplier_listed,107,Bosideng Co Ltd Changshu Garment Factory,202611-302,PUMA:24/302
+PUMA:202611-303:o,PUMA:202611-303,PUMA:202611-303:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Changzhou Hualida Garments Group Co., LTD",202611-303,PUMA:24/303
+PUMA:202611-304:o,PUMA:202611-304,PUMA:202611-304:l,2026-11,published_supplier_disclosure,supplier_listed,107,"CHANGZHOU ROY-NE CO.,LTD",202611-304,PUMA:24/304
+PUMA:202611-305:o,PUMA:202611-305,PUMA:202611-305:l,2026-11,published_supplier_disclosure,supplier_listed,107,"CHONGQING SAGA GARMENT CO., LTD.",202611-305,PUMA:24/305
+PUMA:202611-306:o,PUMA:202611-306,PUMA:202611-306:l,2026-11,published_supplier_disclosure,supplier_listed,107,"DALIAN TIANYI GARMENTS CO.,LTD",202611-306,PUMA:24/306
+PUMA:202611-307:o,PUMA:202611-307,PUMA:202611-307:l,2026-11,published_supplier_disclosure,supplier_listed,107,Dongguan Bacui Knitwear Co. Ltd,202611-307,PUMA:24/307
+PUMA:202611-308:o,PUMA:202611-308,PUMA:202611-308:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Dongguan Crystal Knitting and Garment Co., Ltd",202611-308,PUMA:24/308
+PUMA:202611-309:o,PUMA:202611-309,PUMA:202611-309:l,2026-11,published_supplier_disclosure,supplier_listed,107,"DONGSHEN DRESS & WEAVING CO., LTD. JINJIANG",202611-309,PUMA:24/309
+PUMA:202611-310:o,PUMA:202611-310,PUMA:202611-310:l,2026-11,published_supplier_disclosure,supplier_listed,107,"FUJIAN DAQUAN TEXTILE CO.,LTD",202611-310,PUMA:24/310
+PUMA:202611-311:o,PUMA:202611-311,PUMA:202611-311:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Fujian Fucen Textile Technology Co., Ltd",202611-311,PUMA:24/311
+PUMA:202611-312:o,PUMA:202611-312,PUMA:202611-312:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Fujian Jinjiang Shenhu Dali Clothing And Knitting Co,.Ltd",202611-312,PUMA:25/312
+PUMA:202611-313:o,PUMA:202611-313,PUMA:202611-313:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Gaomi Hairun Garment Co., Ltd",202611-313,PUMA:25/313
+PUMA:202611-314:o,PUMA:202611-314,PUMA:202611-314:l,2026-11,published_supplier_disclosure,supplier_listed,107,Gaozhou Gooddale Limited,202611-314,PUMA:25/314
+PUMA:202611-315:o,PUMA:202611-315,PUMA:202611-315:l,2026-11,published_supplier_disclosure,supplier_listed,107,Guangzhou Tien Sung Sporting Goods Co Ltd,202611-315,PUMA:25/315
+PUMA:202611-316:o,PUMA:202611-316,PUMA:202611-316:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Huainan Drago Garment Co., Ltd.",202611-316,PUMA:25/316
+PUMA:202611-317:o,PUMA:202611-317,PUMA:202611-317:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Hubei Xinwang clothing Co., Ltd",202611-317,PUMA:25/317
+PUMA:202611-318:o,PUMA:202611-318,PUMA:202611-318:l,2026-11,published_supplier_disclosure,supplier_listed,107,"JIALI COSTUME & WEAVING CO.,LTD",202611-318,PUMA:25/318
+PUMA:202611-319:o,PUMA:202611-319,PUMA:202611-319:l,2026-11,published_supplier_disclosure,supplier_listed,107,Jiangsu Dali STT Co Ltd,202611-319,PUMA:25/319
+PUMA:202611-320:o,PUMA:202611-320,PUMA:202611-320:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Jiangsu Handa Industries Co.,Ltd.",202611-320,PUMA:25/320
+PUMA:202611-321:o,PUMA:202611-321,PUMA:202611-321:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Jiangsu Tianyuan Garments Co., Ltd",202611-321,PUMA:25/321
+PUMA:202611-322:o,PUMA:202611-322,PUMA:202611-322:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Jiaxing(Haining) Geropa China Knitting Co.,Ltd.",202611-322,PUMA:25/322
+PUMA:202611-323:o,PUMA:202611-323,PUMA:202611-323:l,2026-11,published_supplier_disclosure,supplier_listed,107,Jingjiang Dali Garments & Weaving (Jinjiang Lishun Weaving),202611-323,PUMA:25/323
+PUMA:202611-324:o,PUMA:202611-324,PUMA:202611-324:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Jinjiang Kangya Shoes & Garments Co., Ltd Fujian",202611-324,PUMA:25/324
+PUMA:202611-325:o,PUMA:202611-325,PUMA:202611-325:l,2026-11,published_supplier_disclosure,supplier_listed,107,"LAYNOS DRESS CO,. LTD JINJIANG.",202611-325,PUMA:26/325
+PUMA:202611-326:o,PUMA:202611-326,PUMA:202611-326:l,2026-11,published_supplier_disclosure,supplier_listed,107,"MAXCOM TEXTILE (CHENGDU) CO., LTD.",202611-326,PUMA:26/326
+PUMA:202611-327:o,PUMA:202611-327,PUMA:202611-327:l,2026-11,published_supplier_disclosure,supplier_listed,107,"MINGNA GARMENT CO.,LTD.",202611-327,PUMA:26/327
+PUMA:202611-328:o,PUMA:202611-328,PUMA:202611-328:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Nanjing Saga Garment Co., Ltd.",202611-328,PUMA:26/328
+PUMA:202611-329:o,PUMA:202611-329,PUMA:202611-329:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Nanjing SUMEC Chuangyuan Garment Co.,Ltd.",202611-329,PUMA:26/329
+PUMA:202611-330:o,PUMA:202611-330,PUMA:202611-330:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Nanjing Trust Garment Co., Ltd",202611-330,PUMA:26/330
+PUMA:202611-331:o,PUMA:202611-331,PUMA:202611-331:l,2026-11,published_supplier_disclosure,supplier_listed,107,"NANTONG TAIERTE GARMENTS CO.,LTD",202611-331,PUMA:26/331
+PUMA:202611-332:o,PUMA:202611-332,PUMA:202611-332:l,2026-11,published_supplier_disclosure,supplier_listed,107,"NANTONG YUXIN CLOTHING CO.,LTD.",202611-332,PUMA:26/332
+PUMA:202611-333:o,PUMA:202611-333,PUMA:202611-333:l,2026-11,published_supplier_disclosure,supplier_listed,107,NINGBO BRIGHT APPARELS CO LTD,202611-333,PUMA:26/333
+PUMA:202611-334:o,PUMA:202611-334,PUMA:202611-334:l,2026-11,published_supplier_disclosure,supplier_listed,107,"NINGBO SEDUNO GARMENT MANUFACTURE CO.,LTD",202611-334,PUMA:26/334
+PUMA:202611-335:o,PUMA:202611-335,PUMA:202611-335:l,2026-11,published_supplier_disclosure,supplier_listed,107,Qingdao Kitesports Apparel Company Limited,202611-335,PUMA:26/335
+PUMA:202611-336:o,PUMA:202611-336,PUMA:202611-336:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Qingdao Roy-Ne Knitting Co., Ltd. Tongji Branch",202611-336,PUMA:26/336
+PUMA:202611-337:o,PUMA:202611-337,PUMA:202611-337:l,2026-11,published_supplier_disclosure,supplier_listed,107,"QINGDAO SHIN JIN APPAREL CO.,LTD",202611-337,PUMA:26/337
+PUMA:202611-338:o,PUMA:202611-338,PUMA:202611-338:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Qingdao Yiquan Knitted Garments Co., Ltd.",202611-338,PUMA:27/338
+PUMA:202611-339:o,PUMA:202611-339,PUMA:202611-339:l,2026-11,published_supplier_disclosure,supplier_listed,107,"SHANGHAI BANJIN INDUSTRIAL CO.,LTD",202611-339,PUMA:27/339
+PUMA:202611-340:o,PUMA:202611-340,PUMA:202611-340:l,2026-11,published_supplier_disclosure,supplier_listed,107,Shantou Libaolai Industry Co Ltd.,202611-340,PUMA:27/340
+PUMA:202611-341:o,PUMA:202611-341,PUMA:202611-341:l,2026-11,published_supplier_disclosure,supplier_listed,107,Tai Cang Mudoo Fashion,202611-341,PUMA:27/341
+PUMA:202611-342:o,PUMA:202611-342,PUMA:202611-342:l,2026-11,published_supplier_disclosure,supplier_listed,107,Wuxi Everbright Fashion Co Ltd,202611-342,PUMA:27/342
+PUMA:202611-343:o,PUMA:202611-343,PUMA:202611-343:l,2026-11,published_supplier_disclosure,supplier_listed,107,Wuxi Style Cap and Accessories Co. Ltd.,202611-343,PUMA:27/343
+PUMA:202611-344:o,PUMA:202611-344,PUMA:202611-344:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Xuyi Tiansheng Garments Co., Ltd",202611-344,PUMA:27/344
+PUMA:202611-345:o,PUMA:202611-345,PUMA:202611-345:l,2026-11,published_supplier_disclosure,supplier_listed,107,"YanCheng PingYu Fashion Co., Ltd",202611-345,PUMA:27/345
+PUMA:202611-346:o,PUMA:202611-346,PUMA:202611-346:l,2026-11,published_supplier_disclosure,supplier_listed,107,Zhangjiagang Huaxia Headgear Company Limited,202611-346,PUMA:27/346
+PUMA:202611-347:o,PUMA:202611-347,PUMA:202611-347:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ZHANGZHOU TOKY INDUSTRY CO,.LTD",202611-347,PUMA:27/347
+PUMA:202611-348:o,PUMA:202611-348,PUMA:202611-348:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Zhejiang Bangjie Digital Knitting Co., Ltd",202611-348,PUMA:27/348
+PUMA:202611-349:o,PUMA:202611-349,PUMA:202611-349:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Zhejiang Pingbu Garment Co., Ltd",202611-349,PUMA:27/349
+PUMA:202611-350:o,PUMA:202611-350,PUMA:202611-350:l,2026-11,published_supplier_disclosure,supplier_listed,107,Zhejiang Runhui Finery Co. Ltd.,202611-350,PUMA:27/350
+PUMA:202611-351:o,PUMA:202611-351,PUMA:202611-351:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ZHEJIANG SHAXUE UNDERWEAR CO., LTD",202611-351,PUMA:28/351
+PUMA:202611-352:o,PUMA:202611-352,PUMA:202611-352:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ZHEJIANG WINIGHT KNITTING CO.,LTD",202611-352,PUMA:28/352
+PUMA:202611-353:o,PUMA:202611-353,PUMA:202611-353:l,2026-11,published_supplier_disclosure,supplier_listed,107,"ZHEJIANG YUBO GARMENTS CO., LTD",202611-353,PUMA:28/353
+PUMA:202611-354:o,PUMA:202611-354,PUMA:202611-354:l,2026-11,published_supplier_disclosure,supplier_listed,107,Zhongshan Kam Ying Wong Garment Fty. Ltd,202611-354,PUMA:28/354
+PUMA:202611-355:o,PUMA:202611-355,PUMA:202611-355:l,2026-11,published_supplier_disclosure,supplier_listed,107,Zhongshan Nanlang Zefeng Knitwear Company Limited,202611-355,PUMA:28/355
+PUMA:202611-356:o,PUMA:202611-356,PUMA:202611-356:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Dong Du Textile (Cambodia) Co., Ltd",202611-356,PUMA:28/356
+PUMA:202611-357:o,PUMA:202611-357,PUMA:202611-357:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Foot Forward (Cambodia) Socks Co., Ltd",202611-357,PUMA:28/357
+PUMA:202611-358:o,PUMA:202611-358,PUMA:202611-358:l,2026-11,published_supplier_disclosure,supplier_listed,107,"G-Evergreat (Cambodia) Knitting Co., Ltd.",202611-358,PUMA:28/358
+PUMA:202611-359:o,PUMA:202611-359,PUMA:202611-359:l,2026-11,published_supplier_disclosure,supplier_listed,107,Grand Twins International (Cambodia) PLC,202611-359,PUMA:28/359
+PUMA:202611-360:o,PUMA:202611-360,PUMA:202611-360:l,2026-11,published_supplier_disclosure,supplier_listed,107,Jade Sun Garment Cambodia Co Ltd,202611-360,PUMA:28/360
+PUMA:202611-361:o,PUMA:202611-361,PUMA:202611-361:l,2026-11,published_supplier_disclosure,supplier_listed,107,"JH Garment (Cambodia) Co., Ltd.",202611-361,PUMA:28/361
+PUMA:202611-362:o,PUMA:202611-362,PUMA:202611-362:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Joint Force Sporting Goods (Cambodia) Co., Ltd",202611-362,PUMA:28/362
+PUMA:202611-363:o,PUMA:202611-363,PUMA:202611-363:l,2026-11,published_supplier_disclosure,supplier_listed,107,"SHUN XIN LUGGAGE INDUSTRY (CAMBODIA) CO., LTD",202611-363,PUMA:28/363
+PUMA:202611-364:o,PUMA:202611-364,PUMA:202611-364:l,2026-11,published_supplier_disclosure,supplier_listed,107,Splendid Apparel Manufacturing,202611-364,PUMA:29/364
+PUMA:202611-365:o,PUMA:202611-365,PUMA:202611-365:l,2026-11,published_supplier_disclosure,supplier_listed,107,"TOYOKI APPAREL (CAMBODIA) CO., LTD.",202611-365,PUMA:29/365
+PUMA:202611-366:o,PUMA:202611-366,PUMA:202611-366:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Xinyongsheng Garment (Cambodia) Co., Ltd.",202611-366,PUMA:29/366
+PUMA:202611-367:o,PUMA:202611-367,PUMA:202611-367:l,2026-11,published_supplier_disclosure,supplier_listed,107,Dass Nordeste Calçados e Artigos Esportivos S.A - VDCO,202611-367,PUMA:29/367
+PUMA:202611-368:o,PUMA:202611-368,PUMA:202611-368:l,2026-11,published_supplier_disclosure,supplier_listed,107,DeMillus SA Industria e Comercio,202611-368,PUMA:29/368
+PUMA:202611-369:o,PUMA:202611-369,PUMA:202611-369:l,2026-11,published_supplier_disclosure,supplier_listed,107,Azmat Apparels Ltd.,202611-369,PUMA:29/369
+PUMA:202611-370:o,PUMA:202611-370,PUMA:202611-370:l,2026-11,published_supplier_disclosure,supplier_listed,107,Cortz Apparels Ltd,202611-370,PUMA:29/370
+PUMA:202611-371:o,PUMA:202611-371,PUMA:202611-371:l,2026-11,published_supplier_disclosure,supplier_listed,107,Fabrica Knit Composite Ltd.,202611-371,PUMA:29/371
+PUMA:202611-372:o,PUMA:202611-372,PUMA:202611-372:l,2026-11,published_supplier_disclosure,supplier_listed,107,Fuli Industrial Ltd.,202611-372,PUMA:29/372
+PUMA:202611-373:o,PUMA:202611-373,PUMA:202611-373:l,2026-11,published_supplier_disclosure,supplier_listed,107,K.C. Bottom & Shirtwear Company,202611-373,PUMA:29/373
+PUMA:202611-374:o,PUMA:202611-374,PUMA:202611-374:l,2026-11,published_supplier_disclosure,supplier_listed,107,Manami Fashions Ltd,202611-374,PUMA:29/374
+PUMA:202611-375:o,PUMA:202611-375,PUMA:202611-375:l,2026-11,published_supplier_disclosure,supplier_listed,107,NAFA APPARELS LTD,202611-375,PUMA:29/375
+PUMA:202611-376:o,PUMA:202611-376,PUMA:202611-376:l,2026-11,published_supplier_disclosure,supplier_listed,107,TAQWA FABRICS LTD,202611-376,PUMA:29/376
+PUMA:202611-377:o,PUMA:202611-377,PUMA:202611-377:l,2026-11,published_supplier_disclosure,supplier_listed,107,Urmi Garments Limited,202611-377,PUMA:30/377
+PUMA:202611-378:o,PUMA:202611-378,PUMA:202611-378:l,2026-11,published_supplier_disclosure,supplier_listed,107,QA Sportswear PTY Ltd,202611-378,PUMA:30/378
+PUMA:202611-379:o,PUMA:202611-379,PUMA:202611-379:l,2026-11,published_supplier_disclosure,supplier_listed,107,R&A Indumentaria SRL,202611-379,PUMA:30/379
+PUMA:202611-380:o,PUMA:202611-380,PUMA:202611-380:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Dat Vinh Garment Co., Ltd",202611-380,PUMA:30/380
+PUMA:202611-381:o,PUMA:202611-381,PUMA:202611-381:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Diamond Vietnam Co., Ltd",202611-381,PUMA:30/381
+PUMA:202611-382:o,PUMA:202611-382,PUMA:202611-382:l,2026-11,published_supplier_disclosure,supplier_listed,107,KIMSON VIETNAM PRODUCTION LIMITED COMPANY,202611-382,PUMA:30/382
+PUMA:202611-383:o,PUMA:202611-383,PUMA:202611-383:l,2026-11,published_supplier_disclosure,supplier_listed,107,"VMC Royal Co., Ltd",202611-383,PUMA:30/383
+PUMA:202611-384:o,PUMA:202611-384,PUMA:202611-384:l,2026-11,published_supplier_disclosure,supplier_listed,107,Trumar Ayakkabi Imalat Sanayi ve Ticaret A.S,202611-384,PUMA:30/384
+PUMA:202611-385:o,PUMA:202611-385,PUMA:202611-385:l,2026-11,published_supplier_disclosure,supplier_listed,107,URGAN AYAKKABICILIK SANAYI VE TICARET ANONIM SIRKETI,202611-385,PUMA:30/385
+PUMA:202611-386:o,PUMA:202611-386,PUMA:202611-386:l,2026-11,published_supplier_disclosure,supplier_listed,107,Shiotani Industry Inc,202611-386,PUMA:30/386
+PUMA:202611-387:o,PUMA:202611-387,PUMA:202611-387:l,2026-11,published_supplier_disclosure,supplier_listed,107,PT Horn Ming Indonesia,202611-387,PUMA:30/387
+PUMA:202611-388:o,PUMA:202611-388,PUMA:202611-388:l,2026-11,published_supplier_disclosure,supplier_listed,107,BBK SHOES,202611-388,PUMA:30/388
+PUMA:202611-389:o,PUMA:202611-389,PUMA:202611-389:l,2026-11,published_supplier_disclosure,supplier_listed,107,GSB FOOTWEAR PRIVATE LIMITED,202611-389,PUMA:30/389
+PUMA:202611-390:o,PUMA:202611-390,PUMA:202611-390:l,2026-11,published_supplier_disclosure,supplier_listed,107,Mochiko Shoes Unit-4,202611-390,PUMA:31/390
+PUMA:202611-391:o,PUMA:202611-391,PUMA:202611-391:l,2026-11,published_supplier_disclosure,supplier_listed,107,SOLTEC (UNIT-II) ( A UNIT OF MOCHIKO SHOES PVT. LTD.),202611-391,PUMA:31/391
+PUMA:202611-392:o,PUMA:202611-392,PUMA:202611-392:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Fuqing Baiyi Shoes Industry Co.,Ltd",202611-392,PUMA:31/392
+PUMA:202611-393:o,PUMA:202611-393,PUMA:202611-393:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Hubei Gold Emperor Shoes Manufacturing Co., Ltd",202611-393,PUMA:31/393
+PUMA:202611-394:o,PUMA:202611-394,PUMA:202611-394:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Mingcheng Sports Products Co,ltd .Quanzhou",202611-394,PUMA:31/394
+PUMA:202611-395:o,PUMA:202611-395,PUMA:202611-395:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Putian Max Xin Footwear Co., Ltd",202611-395,PUMA:31/395
+PUMA:202611-396:o,PUMA:202611-396,PUMA:202611-396:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Putian Xin Multi Footwear Co., Ltd.",202611-396,PUMA:31/396
+PUMA:202611-397:o,PUMA:202611-397,PUMA:202611-397:l,2026-11,published_supplier_disclosure,supplier_listed,107,"RUIAN ANSAI SHOES CO., LTD",202611-397,PUMA:31/397
+PUMA:202611-398:o,PUMA:202611-398,PUMA:202611-398:l,2026-11,published_supplier_disclosure,supplier_listed,107,"SAINA （SU ZHOU）CO.,LTD",202611-398,PUMA:31/398
+PUMA:202611-399:o,PUMA:202611-399,PUMA:202611-399:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Shandong Fengdun Leather Shoes Co., Ltd.",202611-399,PUMA:31/399
+PUMA:202611-400:o,PUMA:202611-400,PUMA:202611-400:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Spider King Group Shoes Co., Ltd",202611-400,PUMA:31/400
+PUMA:202611-401:o,PUMA:202611-401,PUMA:202611-401:l,2026-11,published_supplier_disclosure,supplier_listed,107,"Bright Flushing Co., LTD.",202611-401,PUMA:31/401
+PUMA:202611-402:o,PUMA:202611-402,PUMA:202611-402:l,2026-11,published_supplier_disclosure,supplier_listed,107,Dilly Nordeste Industria de Calcados Ltda.,202611-402,PUMA:31/402

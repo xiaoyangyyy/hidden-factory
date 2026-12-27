@@ -1,4 +1,5 @@
 ﻿collection,country_code,country_name,sites
+buenos_aires_land_use,AR,Argentina,13495
 canada_npri,CA,Canada,2750
 chemicals,AE,United Arab Emirates,9
 chemicals,AF,Afghanistan,1
@@ -264,6 +265,7 @@ climate_trace,YE,Yemen,8
 climate_trace,ZA,South Africa,31
 climate_trace,ZM,Zambia,7
 climate_trace,ZW,Zimbabwe,3
+cordoba_authorizations,AR,Argentina,560
 documented_events,GB,UK,1
 documented_events,JP,Japan,2
 documented_events,RO,Romania,1
@@ -361,6 +363,27 @@ europe_reported_facilities,RS,Serbia,3
 europe_reported_facilities,SE,Sweden,20
 europe_reported_facilities,SI,Slovenia,3
 europe_reported_facilities,SK,Slovakia,8
+european_semiconductors,AT,Austria,5
+european_semiconductors,BE,Belgium,6
+european_semiconductors,BG,Bulgaria,3
+european_semiconductors,CH,Switzerland,12
+european_semiconductors,CZ,Czechia,3
+european_semiconductors,DE,Germany,92
+european_semiconductors,DK,Denmark,2
+european_semiconductors,ES,Spain,4
+european_semiconductors,FI,Finland,6
+european_semiconductors,FR,France,20
+european_semiconductors,GB,UK,20
+european_semiconductors,HU,Hungary,4
+european_semiconductors,IE,Ireland,3
+european_semiconductors,IT,Italy,13
+european_semiconductors,MT,Malta,1
+european_semiconductors,NL,Netherlands,8
+european_semiconductors,NO,Norway,3
+european_semiconductors,PL,Poland,5
+european_semiconductors,PT,Portugal,1
+european_semiconductors,RO,Romania,2
+european_semiconductors,SE,Sweden,6
 filing_transfers,CA,Canada,5
 filing_transfers,CN,China,3
 filing_transfers,DE,Germany,3
@@ -371,6 +394,232 @@ filing_transfers,NL,Netherlands,1
 filing_transfers,SG,Singapore,2
 filing_transfers,US,US,11
 filing_transfers,VN,Vietnam,1
+footwear_disclosures,AR,Argentina,10
+footwear_disclosures,AU,Australia,3
+footwear_disclosures,BA,Bosnia,1
+footwear_disclosures,BD,Bangladesh,20
+footwear_disclosures,BR,Brazil,18
+footwear_disclosures,CA,Canada,1
+footwear_disclosures,CN,China,297
+footwear_disclosures,CO,Colombia,1
+footwear_disclosures,EC,Ecuador,1
+footwear_disclosures,EG,Egypt,7
+footwear_disclosures,ES,Spain,1
+footwear_disclosures,FR,France,3
+footwear_disclosures,GB,UK,2
+footwear_disclosures,GE,Georgia,3
+footwear_disclosures,GT,Guatemala,5
+footwear_disclosures,HN,Honduras,5
+footwear_disclosures,HR,Croatia,1
+footwear_disclosures,ID,Indonesia,80
+footwear_disclosures,IL,Israel,1
+footwear_disclosures,IN,India,44
+footwear_disclosures,IT,Italy,16
+footwear_disclosures,JO,Jordan,6
+footwear_disclosures,JP,Japan,18
+footwear_disclosures,KE,Kenya,1
+footwear_disclosures,KH,Cambodia,55
+footwear_disclosures,KR,South Korea,20
+footwear_disclosures,LA,Laos,1
+footwear_disclosures,LK,Sri Lanka,27
+footwear_disclosures,LT,Lithuania,1
+footwear_disclosures,MD,Moldova,3
+footwear_disclosures,MG,Madagascar,2
+footwear_disclosures,MU,Mauritius,1
+footwear_disclosures,MX,Mexico,19
+footwear_disclosures,MY,Malaysia,5
+footwear_disclosures,NI,Nicaragua,1
+footwear_disclosures,NL,Netherlands,1
+footwear_disclosures,PH,Philippines,3
+footwear_disclosures,PK,Pakistan,17
+footwear_disclosures,PL,Poland,1
+footwear_disclosures,PT,Portugal,3
+footwear_disclosures,PY,Paraguay,1
+footwear_disclosures,SV,El Salvador,9
+footwear_disclosures,TH,Thailand,34
+footwear_disclosures,TR,Türkiye,21
+footwear_disclosures,TW,Taiwan,40
+footwear_disclosures,UA,Ukraine,3
+footwear_disclosures,US,US,29
+footwear_disclosures,VN,Vietnam,278
+footwear_disclosures,ZA,South Africa,1
+foursquare,,,12
+foursquare,AD,Andorra,1
+foursquare,AE,United Arab Emirates,62
+foursquare,AF,Afghanistan,2
+foursquare,AG,Antigua & Barbuda,1
+foursquare,AL,Albania,3
+foursquare,AM,Armenia,16
+foursquare,AO,Angola,7
+foursquare,AR,Argentina,297
+foursquare,AT,Austria,315
+foursquare,AU,Australia,553
+foursquare,AW,Aruba,3
+foursquare,AZ,Azerbaijan,34
+foursquare,BA,Bosnia,13
+foursquare,BB,Barbados,7
+foursquare,BD,Bangladesh,29
+foursquare,BE,Belgium,1231
+foursquare,BF,Burkina Faso,2
+foursquare,BG,Bulgaria,147
+foursquare,BH,Bahrain,8
+foursquare,BJ,Benin,3
+foursquare,BN,Brunei,6
+foursquare,BO,Bolivia,32
+foursquare,BR,Brazil,5288
+foursquare,BS,Bahamas,6
+foursquare,BW,Botswana,1
+foursquare,BY,Belarus,112
+foursquare,BZ,Belize,1
+foursquare,CA,Canada,1085
+foursquare,CD,Congo - Kinshasa,11
+foursquare,CG,Congo - Brazzaville,1
+foursquare,CH,Switzerland,191
+foursquare,CI,Côte d’Ivoire,3
+foursquare,CL,Chile,543
+foursquare,CM,Cameroon,7
+foursquare,CN,China,609
+foursquare,CO,Colombia,429
+foursquare,CR,Costa Rica,158
+foursquare,CU,Cuba,1
+foursquare,CW,Curaçao,1
+foursquare,CY,Cyprus,55
+foursquare,CZ,Czechia,461
+foursquare,DE,Germany,1861
+foursquare,DK,Denmark,126
+foursquare,DO,Dominican Republic,82
+foursquare,DZ,Algeria,16
+foursquare,EC,Ecuador,93
+foursquare,EE,Estonia,75
+foursquare,EG,Egypt,78
+foursquare,ES,Spain,1963
+foursquare,ET,Ethiopia,4
+foursquare,FI,Finland,271
+foursquare,FJ,Fiji,1
+foursquare,FR,France,1567
+foursquare,GA,Gabon,1
+foursquare,GB,UK,1764
+foursquare,GE,Georgia,31
+foursquare,GF,French Guiana,1
+foursquare,GH,Ghana,25
+foursquare,GM,Gambia,1
+foursquare,GN,Guinea,2
+foursquare,GP,Guadeloupe,4
+foursquare,GR,Greece,245
+foursquare,GT,Guatemala,57
+foursquare,GY,Guyana,1
+foursquare,HK,Hong Kong,25
+foursquare,HN,Honduras,44
+foursquare,HR,Croatia,122
+foursquare,HT,Haiti,5
+foursquare,HU,Hungary,340
+foursquare,ID,Indonesia,2107
+foursquare,IE,Ireland,41
+foursquare,IL,Israel,68
+foursquare,IM,Isle of Man,1
+foursquare,IN,India,2407
+foursquare,IQ,Iraq,25
+foursquare,IR,Iran,511
+foursquare,IS,Iceland,10
+foursquare,IT,Italy,2108
+foursquare,JM,Jamaica,10
+foursquare,JO,Jordan,10
+foursquare,JP,Japan,2084
+foursquare,KE,Kenya,43
+foursquare,KG,Kyrgyzstan,16
+foursquare,KH,Cambodia,14
+foursquare,KP,North Korea,1
+foursquare,KR,South Korea,481
+foursquare,KW,Kuwait,59
+foursquare,KY,Cayman Islands,1
+foursquare,KZ,Kazakhstan,69
+foursquare,LA,Laos,7
+foursquare,LB,Lebanon,20
+foursquare,LK,Sri Lanka,52
+foursquare,LS,Lesotho,3
+foursquare,LT,Lithuania,33
+foursquare,LU,Luxembourg,15
+foursquare,LV,Latvia,237
+foursquare,LY,Libya,3
+foursquare,MA,Morocco,33
+foursquare,MD,Moldova,13
+foursquare,ME,Montenegro,5
+foursquare,MG,Madagascar,1
+foursquare,MK,North Macedonia,72
+foursquare,ML,Mali,3
+foursquare,MM,Myanmar,12
+foursquare,MN,Mongolia,12
+foursquare,MQ,Martinique,7
+foursquare,MR,Mauritania,5
+foursquare,MT,Malta,9
+foursquare,MU,Mauritius,5
+foursquare,MV,Maldives,15
+foursquare,MW,Malawi,5
+foursquare,MX,Mexico,2827
+foursquare,MY,Malaysia,1288
+foursquare,MZ,Mozambique,10
+foursquare,NA,Namibia,3
+foursquare,NE,Niger,1
+foursquare,NF,Norfolk Island,1
+foursquare,NG,Nigeria,26
+foursquare,NI,Nicaragua,38
+foursquare,NL,Netherlands,622
+foursquare,NO,Norway,128
+foursquare,NP,Nepal,1
+foursquare,NZ,New Zealand,80
+foursquare,OM,Oman,18
+foursquare,PA,Panama,27
+foursquare,PE,Peru,228
+foursquare,PF,French Polynesia,1
+foursquare,PG,Papua New Guinea,1
+foursquare,PH,Philippines,277
+foursquare,PK,Pakistan,50
+foursquare,PL,Poland,208
+foursquare,PR,Puerto Rico,36
+foursquare,PS,Palestine,3
+foursquare,PT,Portugal,278
+foursquare,PY,Paraguay,334
+foursquare,QA,Qatar,17
+foursquare,RE,Réunion,5
+foursquare,RO,Romania,147
+foursquare,RS,Serbia,75
+foursquare,RU,Russia,2824
+foursquare,RW,Rwanda,2
+foursquare,SA,Saudi Arabia,220
+foursquare,SD,Sudan,14
+foursquare,SE,Sweden,309
+foursquare,SG,Singapore,118
+foursquare,SI,Slovenia,42
+foursquare,SJ,Svalbard & Jan Mayen,1
+foursquare,SK,Slovakia,100
+foursquare,SM,San Marino,4
+foursquare,SN,Senegal,3
+foursquare,SR,Suriname,1
+foursquare,SV,El Salvador,36
+foursquare,SY,Syria,2
+foursquare,TC,Turks & Caicos Islands,1
+foursquare,TD,Chad,1
+foursquare,TG,Togo,3
+foursquare,TH,Thailand,1306
+foursquare,TM,Turkmenistan,8
+foursquare,TN,Tunisia,65
+foursquare,TR,Türkiye,13211
+foursquare,TT,Trinidad & Tobago,17
+foursquare,TW,Taiwan,132
+foursquare,TZ,Tanzania,9
+foursquare,UA,Ukraine,416
+foursquare,UG,Uganda,9
+foursquare,US,US,12632
+foursquare,UY,Uruguay,39
+foursquare,UZ,Uzbekistan,27
+foursquare,VE,Venezuela,156
+foursquare,VG,British Virgin Islands,1
+foursquare,VI,U.S. Virgin Islands,4
+foursquare,VN,Vietnam,178
+foursquare,XK,Kosovo,17
+foursquare,ZA,South Africa,233
+foursquare,ZM,Zambia,6
+foursquare,ZW,Zimbabwe,3
 france_sirene,BL,St. Barthélemy,60
 france_sirene,FR,France,133560
 france_sirene,GF,French Guiana,527
@@ -852,7 +1101,7 @@ industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
 korea_industrial_parks,KR,South Korea,2810
 melbourne_clue,AU,Australia,883
-mexico_denue,MX,Mexico,414903
+mexico_denue,MX,Mexico,550093
 nairobi_industries,KE,Kenya,609
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
@@ -1511,6 +1760,7 @@ us_epa_tri,VI,U.S. Virgin Islands,3
 us_ghgrp_operators,PR,Puerto Rico,8
 us_ghgrp_operators,US,US,1960
 us_ghgrp_operators,VI,U.S. Virgin Islands,2
+us_manufacturing_parcels,US,US,340229
 us_refinery_capacity,PR,Puerto Rico,8
 us_refinery_capacity,US,US,647
 us_refinery_capacity,VI,U.S. Virgin Islands,4

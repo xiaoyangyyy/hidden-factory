@@ -1,0 +1,16 @@
+record_id,company,city,country_code,roles,date_checked,status,latitude,longitude,coordinate_precision
+EFA:e:be-semiconductor-industr-radfeld-equip,BE Semiconductor Industries (Besi) — Besi Austria GmbH / Datacon Technology GmbH,Radfeld,AT,rnd,2026-07-17,operational,47.4839,11.9022,site
+EFA:e:asm-international-leuven-equip,ASM International,Leuven,BE,rnd,2026-07-17,operational,50.868,4.6939,site
+EFA:e:asm-international-helsinki-equip,ASM International,Helsinki,FI,rnd,2026-07-17,operational,60.2044,24.9633,site
+EFA:e:picosun-oy-part-of-appli-espoo-equip,Picosun Oy (part of Applied Materials),Espoo,FI,hq|rnd,2026-07-17,operational,60.2076,24.6949,site
+EFA:e:advantest-amerang-equip,Advantest,Amerang,DE,rnd,2026-07-17,operational,47.9439,12.2542,site
+EFA:e:advantest-berlin-equip,Advantest,Berlin,DE,rnd,2026-07-17,operational,52.4903,13.4728,site
+EFA:e:advantest-duisburg-equip,Advantest,Duisburg,DE,rnd,2026-07-17,operational,51.4344,6.7623,city
+EFA:e:advantest-munich-equip,Advantest,Munich,DE,hq|rnd,2026-07-17,operational,48.1719,11.5389,site
+EFA:e:carl-zeiss-smt-gmbh-aachen-equip,Carl Zeiss SMT GmbH,Aachen,DE,rnd,2026-07-17,operational,50.7965,6.1225,site
+EFA:e:carl-zeiss-smt-gmbh-rossdorf-equip,Carl Zeiss SMT GmbH,Rossdorf,DE,rnd,2026-07-17,operational,49.8608,8.7622,site
+EFA:e:asm-international-almere-equip,ASM International,Almere,NL,hq|rnd,2026-07-17,operational,52.3809,5.2306,site
+EFA:e:asml-imec-veldhoven-equip,ASML / imec,Veldhoven,NL,rnd,2026-10-26,operational,51.4213,5.4009,site
+EFA:e:be-semiconductor-industr-duiven-equip,BE Semiconductor Industries (Besi),Duiven,NL,hq|rnd,2026-07-17,operational,51.949,5.9835,city
+EFA:e:heidelberg-instruments-n-zurich-equip,Heidelberg Instruments Nano AG (formerly SwissLitho),Zurich,CH,rnd|hq,2026-07-17,operational,47.3838,8.4877,site
+EFA:e:plasma-therm-specialty-p-somerton-equip,Plasma-Therm (Specialty Process Engineering Group),Somerton,GB,rnd,2026-07-17,operational,51.0524,-2.7434,site
