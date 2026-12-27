@@ -1,0 +1,847 @@
+entry_id,source_row,operator_id,technology,city,state,geography_check,same_company_place_technology_rows,equal_raw_rows,private_investment_usd_reported,jobs_reported,raw_investment,raw_jobs,reported_window_from,file_modified_on,observation_id,geography_eligibility
+DOEM:R34,34,DOEM:O394715e1ebf7658b419b435b,Solar,Aguadilla,Puerto Rico,within_state,1,1,20000000,250,20000000,250,2021-01-21,2025-01-15,DOEM:T34,included_in_manufacturing_scope
+DOEM:R58,58,DOEM:O6bc87021db0ad455bdf5e95f,Nuclear,Fort Lauderdale,Florida,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R59,59,DOEM:O978668d51a819ecf92bbee9f,Heat Pumps & Clean HVAC,Boca Raton,Florida,within_state,1,1,20000000,,20000000,0,2021-01-21,2025-01-15,DOEM:T59,included_in_manufacturing_scope
+DOEM:R65,65,DOEM:Oefd7a0eee74ec59d9068e092,Solar,Riviera Beach,Florida,within_state,1,1,,500,0,500,2021-01-21,2025-01-15,DOEM:T65,included_in_manufacturing_scope
+DOEM:R70,70,DOEM:O29de9a07b99dc33de5964119,Nuclear,Alta Mesa,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R73,73,DOEM:O8b95a58dd6611c0c7d7eb6f9,Batteries,Sarasota,Florida,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R77,77,DOEM:O56a01117258f88fbe75ff8de,Solar,,Florida,no_town,1,1,,10,0,10,2021-01-21,2025-01-15,,no_town
+DOEM:R78,78,DOEM:O50e0eff4f25943268d7448ab,Batteries,Robstown,Texas,within_state,1,1,375000000,250,375000000,250,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R79,79,DOEM:O29de9a07b99dc33de5964119,Nuclear,Rosita,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R80,80,DOEM:O29de9a07b99dc33de5964119,Nuclear,Corpus Christi,Texas,position_unverified,1,1,70000000,,70000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R81,81,DOEM:Obbf4654184f26497554021ed,Offshore Wind,Ingleside,Texas,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R82,82,DOEM:O063d7664e9eb80971f423b89,Heat Pumps & Clean HVAC,Ingleside,Texas,within_state,1,1,80000000,,80000000,0,2021-01-21,2025-01-15,DOEM:T82,included_in_manufacturing_scope
+DOEM:R83,83,DOEM:Oc39487177ce9881e31bb2600,Solar,Seminole,Florida,within_state,1,1,,725,0,725,2021-01-21,2025-01-15,DOEM:T83,included_in_manufacturing_scope
+DOEM:R88,88,DOEM:O576e93f35fd7aa156d8ad6ce,Solar,Sinton,Texas,within_state,1,1,,50,0,50,2021-01-21,2025-01-15,DOEM:T88,included_in_manufacturing_scope
+DOEM:R94,94,DOEM:Oc4d15cbcbe328740caf5d48c,Batteries,Freeport,Texas,within_state,1,1,75000000,,75000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R95,95,DOEM:Oc206e3ab8da00e53effe6737,Solar,San Antonio,Texas,within_state,1,1,40000000,150,40000000,150,2021-01-21,2025-01-15,DOEM:T95,included_in_manufacturing_scope
+DOEM:R99,99,DOEM:O704185fd6a6b821c61d7b2b7,Offshore Wind,Houma,Louisiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R100,100,DOEM:Oee1ad8280051513f808af216,Batteries,Pasadena,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R101,101,DOEM:O3c5ac1be3e126d8f3d8f8a3c,Offshore Wind,Palatka,Florida,within_state,2,2,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R102,102,DOEM:O3c5ac1be3e126d8f3d8f8a3c,Offshore Wind,Palatka,Florida,within_state,2,2,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R103,103,DOEM:O1e6a291ab15b29f91b9e3b07,Solar,Houston,Texas,within_state,1,1,30000000,,30000000,0,2021-01-21,2025-01-15,DOEM:T103,included_in_manufacturing_scope
+DOEM:R107,107,DOEM:Od9eb4057eed7a98c9e9b1844,Batteries,La Porte,Texas,within_state,1,1,120000000,,120000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R108,108,DOEM:O62695a8dd7d61ac32900444d,Offshore Wind,Baytown,Texas,within_state,1,1,110000000,,110000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R109,109,DOEM:Od9e2d9da0e56cd3ad14e65f6,Batteries,La Porte,Texas,within_state,1,1,50000000,250,50000000,250,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R110,110,DOEM:O86324a0c67d4e035911a69bd,Hydrogen,Houston,Texas,within_state,1,1,34000000,200,34000000,200,2021-01-21,2025-01-15,DOEM:T110,included_in_manufacturing_scope
+DOEM:R124,124,DOEM:Oc2cfaafaa6e5ae366c441785,Batteries,Houston,Texas,within_state,1,1,3000000,,3000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R125,125,DOEM:O3c5ac1be3e126d8f3d8f8a3c,Offshore Wind,Franklin,Louisiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R126,126,DOEM:O1bd5556a7af6c453ad59c2e5,Offshore Wind,Des Allemands,Louisiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R127,127,DOEM:O63246a26275d3063f0e80322,Solar,Sealy,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T127,included_in_manufacturing_scope
+DOEM:R128,128,DOEM:Of0879faedbd446331e974d93,Solar,Brookshire,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T128,included_in_manufacturing_scope
+DOEM:R129,129,DOEM:Oce969b491bcdec78acf293dd,Solar,Brookshire,Texas,within_state,2,1,,,0,0,2021-01-21,2025-01-15,DOEM:T129,included_in_manufacturing_scope
+DOEM:R130,130,DOEM:O513ea8223a7715c931852c66,Solar,Houston,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T130,included_in_manufacturing_scope
+DOEM:R131,131,DOEM:Oe3ae633a72d9f4e1bc75a4d3,Solar,Houston,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T131,included_in_manufacturing_scope
+DOEM:R132,132,DOEM:Ofe4b51bc02d01355aae19beb,Batteries,West Houston,Texas,within_state,1,1,,40,0,40,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R133,133,DOEM:O7847fcde9f2eb2179fbb2026,Solar,Brookshire,Texas,within_state,1,1,,500,0,500,2021-01-21,2025-01-15,DOEM:T133,included_in_manufacturing_scope
+DOEM:R134,134,DOEM:Oce969b491bcdec78acf293dd,Solar,Brookshire,Texas,within_state,2,1,1000000000,1500,1000000000,1500,2021-01-21,2025-01-15,DOEM:T134,included_in_manufacturing_scope
+DOEM:R136,136,DOEM:O37b104638c5f836a62b850bc,Batteries,Houston,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R137,137,DOEM:O7a284677aee6991a4256a5b3,Solar,Houston,Texas,within_state,2,1,,500,0,500,2021-01-21,2025-01-15,DOEM:T137,included_in_manufacturing_scope
+DOEM:R138,138,DOEM:O7a284677aee6991a4256a5b3,Solar,Houston,Texas,within_state,2,1,60000000,500,60000000,500,2021-01-21,2025-01-15,DOEM:T138,included_in_manufacturing_scope
+DOEM:R144,144,DOEM:Oaeac19b9026e115e6a558972,Electric Vehicles,Kyle,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T144,included_in_manufacturing_scope
+DOEM:R145,145,DOEM:Odce7c6d7f650843b0138271c,Batteries,Waggaman,Louisiana,within_state,1,1,500000000,56,500000000,56,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R146,146,DOEM:O243e152b828abc8236ad00a1,Electric Vehicles,Buda,Texas,within_state,1,1,28000000,350,28000000,350,2021-01-21,2025-01-15,DOEM:T146,included_in_manufacturing_scope
+DOEM:R147,147,DOEM:O4747837d384d5a2f2d2cf570,Solar,Tomball,Texas,within_state,1,1,,350,0,350,2021-01-21,2025-01-15,DOEM:T147,included_in_manufacturing_scope
+DOEM:R148,148,DOEM:Oa52e562bc731201b9b713f51,Solar,New Iberia,Louisiana,within_state,1,1,1100000000,700,1100000000,700,2021-01-21,2025-01-15,DOEM:T148,included_in_manufacturing_scope
+DOEM:R153,153,DOEM:Oe32b1596c8cbf566cd455fe5,Offshore Wind,Panama City,Florida,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R154,154,DOEM:O1dab09287c621f931232bb46,Batteries,Burnside,Louisiana,within_state,1,1,289000000,220,289000000,220,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R155,155,DOEM:O50e0eff4f25943268d7448ab,Batteries,Austin,Texas,within_state,2,1,260000000,,260000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R156,156,DOEM:O50e0eff4f25943268d7448ab,Batteries,Austin,Texas,within_state,2,1,372000000,,372000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R157,157,DOEM:O33fcbeb11f460ddf2e15d48b,Batteries,Geismar,Louisiana,within_state,1,1,127000000,70,127000000,70,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R158,158,DOEM:O83bd6637f13a31f727447c10,Solar,Lacassine,Louisiana,within_state,1,1,6000000,70,6000000,70,2021-01-21,2025-01-15,DOEM:T158,included_in_manufacturing_scope
+DOEM:R159,159,DOEM:O6c2176126c9d73a10e61647e,Batteries,Geismar,Louisiana,within_state,1,1,350000000,95,350000000,95,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R163,163,DOEM:Of2ed4abd9fc6f9740aadb94a,Nuclear,Austin,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R164,164,DOEM:O62a6e4f4ca8da4866d506b25,Batteries,Jacksonville,Florida,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R165,165,DOEM:O7cd9b9eeaaa9a03d89aecf65,Solar,Jacksonville,Florida,within_state,1,1,50000000,300,50000000,300,2021-01-21,2025-01-15,DOEM:T165,included_in_manufacturing_scope
+DOEM:R178,178,DOEM:O67cc8fb5f6fa195fc4e814a0,Heat Pumps & Clean HVAC,Tallahassee,Florida,within_state,1,1,62000000,,62000000,0,2021-01-21,2025-01-15,DOEM:T178,included_in_manufacturing_scope
+DOEM:R179,179,DOEM:Oa650a2585ca0fea5a413becb,Land-Based Wind,Pensacola,Florida,within_state,1,1,20000000,,20000000,0,2021-01-21,2025-01-15,DOEM:T179,included_in_manufacturing_scope
+DOEM:R180,180,DOEM:O096495ef722e0e29f2fd5e9b,Electric Vehicles,Jacksonville,Florida,within_state,1,1,25000000,34,25000000,34,2021-01-21,2025-01-15,DOEM:T180,included_in_manufacturing_scope
+DOEM:R181,181,DOEM:Oaaad17f934a2794c8138b92e,Electric Vehicles,Pflugerville,Texas,within_state,1,1,25000000,150,25000000,150,2021-01-21,2025-01-15,DOEM:T181,included_in_manufacturing_scope
+DOEM:R182,182,DOEM:O744640ae67f2f85d7741c7b4,Electric Vehicles,Jacksonville,Florida,within_state,1,1,100000000,150,100000000,150,2021-01-21,2025-01-15,DOEM:T182,included_in_manufacturing_scope
+DOEM:R183,183,DOEM:Oc39487177ce9881e31bb2600,Solar,Austin,Texas,within_state,1,1,,900,0,900,2021-01-21,2025-01-15,DOEM:T183,included_in_manufacturing_scope
+DOEM:R196,196,DOEM:O63c38134c385b5707ed6b598,Batteries,Cedar Park,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R269,269,DOEM:O1126c28488fb00e01ac4119e,Solar,College Station,Texas,within_state,1,1,,38,0,38,2021-01-21,2025-01-15,DOEM:T269,included_in_manufacturing_scope
+DOEM:R270,270,DOEM:O13d1cdc67bfee4b0fcc3f399,Batteries,Taylor,Texas,within_state,1,1,20000000,200,20000000,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R271,271,DOEM:Oca7b124ac7acd30d22e04f8a,Solar,Georgetown,Texas,within_state,1,1,,260,0,260,2021-01-21,2025-01-15,DOEM:T271,included_in_manufacturing_scope
+DOEM:R273,273,DOEM:O5b80efe589bd0927137e9e1a,Hydrogen,N/A,Texas,within_state,1,1,50000000,,50000000,0,2021-01-21,2025-01-15,DOEM:T273,included_in_manufacturing_scope
+DOEM:R277,277,DOEM:O704185fd6a6b821c61d7b2b7,Offshore Wind,,Louisiana,no_town,2,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R278,278,DOEM:O704185fd6a6b821c61d7b2b7,Offshore Wind,,Louisiana,no_town,2,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R279,279,DOEM:Oec4b25a0c175be7003de1700,Batteries,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R280,280,DOEM:Of88f2d5e1fd8f68f734d04f3,Batteries,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R281,281,DOEM:O31dcff01f3b23b3c5f3e1177,Batteries,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R282,282,DOEM:O9bde100980b88691444f12f2,Batteries,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R283,283,DOEM:Ofc794eb6e77a1bb1bb6fd65e,Batteries,Alameda,California,position_unverified,1,1,2000000,,2000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R284,284,DOEM:Oc1808bbc477c52386d824cd7,Batteries,,Unreported,no_town,1,1,120000000,,120000000,0,2021-01-21,2025-01-15,,no_town
+DOEM:R285,285,DOEM:O35b12a639a35ab18f1bd4027,Nuclear,,Unreported,no_town,1,1,2000000,,2000000,0,2021-01-21,2025-01-15,,no_town
+DOEM:R286,286,DOEM:O6ede80dfbdf5fd550045be89,Offshore Wind,,Unreported,no_town,4,4,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R287,287,DOEM:O6ede80dfbdf5fd550045be89,Offshore Wind,,Unreported,no_town,4,4,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R288,288,DOEM:O6ede80dfbdf5fd550045be89,Offshore Wind,,Unreported,no_town,4,4,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R289,289,DOEM:O6ede80dfbdf5fd550045be89,Offshore Wind,,Unreported,no_town,4,4,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R290,290,DOEM:O6efb51e0eb016bfccaffdd64,Offshore Wind,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R291,291,DOEM:O45b4eb6dd596da605df55902,Offshore Wind,,Unreported,no_town,1,1,240000000,,240000000,0,2021-01-21,2025-01-15,,no_town
+DOEM:R292,292,DOEM:O6208b014f0b977a475187e44,Solar,Grand Rapids,Michigan,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T292,included_in_manufacturing_scope
+DOEM:R293,293,DOEM:Oc496d358c5394ede74dffb04,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R294,294,DOEM:O39e2e19c3700730764bf9474,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R295,295,DOEM:O8c9be635e8436b61ca803343,Solar,,Unreported,no_town,2,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R296,296,DOEM:O8c9be635e8436b61ca803343,Solar,,Unreported,no_town,2,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R297,297,DOEM:Oecb7f681eeefc97d3cd6b2be,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R298,298,DOEM:Odebad6bf306e6ef35a00934b,Solar,,Unreported,no_town,3,3,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R299,299,DOEM:Odebad6bf306e6ef35a00934b,Solar,,Unreported,no_town,3,3,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R300,300,DOEM:Odd0e3d193c05d2a0d785b5e2,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R301,301,DOEM:O0ecbc9ba92615c691b5da5f0,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R302,302,DOEM:Od9aa54927e440fce0a6c385e,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R303,303,DOEM:O008a3ebdd746a6593e0a45b3,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R304,304,DOEM:O4cd2c191961d0d508f497347,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R305,305,DOEM:Ofa6a4079dcfad963052eb58b,Solar,,Unreported,no_town,2,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R306,306,DOEM:Ofa6a4079dcfad963052eb58b,Solar,,Unreported,no_town,2,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R307,307,DOEM:Ofeba630d0c02af06a94acafd,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R308,308,DOEM:O434e58cf4873cf7899bf0c1d,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R309,309,DOEM:O7a95314a0718011390bc066c,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R310,310,DOEM:O9406a0e4d863b741122d8145,Solar,,Unreported,no_town,3,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R311,311,DOEM:O9406a0e4d863b741122d8145,Solar,,Unreported,no_town,3,2,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R312,312,DOEM:Oce969b491bcdec78acf293dd,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R313,313,DOEM:O62369dc78845d8668b9a1178,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R314,314,DOEM:Odebad6bf306e6ef35a00934b,Solar,,Unreported,no_town,3,3,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R315,315,DOEM:Ofef6cc51e67a84f01e5362ac,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R316,316,DOEM:O915e603d9fca1368a6a90b4b,Solar,,Unreported,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R317,317,DOEM:Oc67d9ffbd1290ce044d4d40f,Solar,,Unreported,no_town,1,1,10000000,,10000000,0,2021-01-21,2025-01-15,,no_town
+DOEM:R318,318,DOEM:O9406a0e4d863b741122d8145,Solar,,Unreported,no_town,3,1,100000000,,100000000,0,2021-01-21,2025-01-15,,no_town
+DOEM:R319,319,DOEM:O1e15cb4606c8c8216ba44a4c,Batteries,,Unreported,no_town,1,1,195000000,64,195000000,64,2021-01-21,2025-01-15,,no_town
+DOEM:R320,320,DOEM:O4311aae02c8c63942754e8dc,Solar,,Unreported,no_town,1,1,,200,0,200,2021-01-21,2025-01-15,,no_town
+DOEM:R321,321,DOEM:Ofe1c73a12da49d11d05ab4c2,Solar,St. Louis area,Missouri,position_unverified,1,1,100000000,250,100000000,250,2021-01-21,2025-01-15,DOEM:T321,included_in_manufacturing_scope
+DOEM:R322,322,DOEM:Ofda4b52e4363b02c987b831f,Solar,,Unreported,no_town,1,1,343000000,250,343000000,250,2021-01-21,2025-01-15,,no_town
+DOEM:R323,323,DOEM:Odb10ebc77508ba5ae66ad972,Batteries,,Unreported,no_town,1,1,,300,0,300,2021-01-21,2025-01-15,,no_town
+DOEM:R324,324,DOEM:O40769bd48cb2a09c861eeb4b,Solar,,Unreported,no_town,1,1,20000000,300,20000000,300,2021-01-21,2025-01-15,,no_town
+DOEM:R325,325,DOEM:O6e89025cd15d7d48f003dd62,Solar,,Unreported,no_town,1,1,6250000,378,6250000,378,2021-01-21,2025-01-15,,no_town
+DOEM:R326,326,DOEM:Oe34cca87cd06d807cdcefce1,Offshore Wind,,Unreported,no_town,1,1,700000000,500,700000000,500,2021-01-21,2025-01-15,,no_town
+DOEM:R327,327,DOEM:O036919b930a2e550709f7162,Solar,,Unreported,no_town,1,1,328000000,600,328000000,600,2021-01-21,2025-01-15,,no_town
+DOEM:R328,328,DOEM:O8ac037b2ec118f4126d45ad2,Solar,,Unreported,no_town,1,1,800000000,1500,800000000,1500,2021-01-21,2025-01-15,,no_town
+DOEM:R329,329,DOEM:O7ad845c1ecfb6a1885f28804,Solar,,Unreported,no_town,1,1,1250000000,1500,1250000000,1500,2021-01-21,2025-01-15,,no_town
+DOEM:R330,330,DOEM:O00def86cbf3d2054b76ba94d,Solar,,Unreported,no_town,1,1,,2000,0,2000,2021-01-21,2025-01-15,,no_town
+DOEM:R334,334,DOEM:Ob51d10107ee31ad19f68b756,Solar,Temple,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T334,included_in_manufacturing_scope
+DOEM:R335,335,DOEM:O6d402e3982437ea0fa4b4f9f,Batteries,Nahunta,Georgia,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R336,336,DOEM:O85ea87cab249a3913327921c,Batteries,Patagonia,Arizona,within_state,1,1,166000000,240,166000000,240,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R339,339,DOEM:O704dc12c69af47f64ef51913,Electric Vehicles,Midway,Georgia,within_state,1,1,72000000,180,72000000,180,2021-01-21,2025-01-15,DOEM:T339,included_in_manufacturing_scope
+DOEM:R340,340,DOEM:O8f6ef3fa5012c16b87f041e3,Electric Vehicles,Richmond Hill,Georgia,within_state,1,1,926000000,300,926000000,300,2021-01-21,2025-01-15,DOEM:T340,included_in_manufacturing_scope
+DOEM:R341,341,DOEM:O38e492a6cbcea3fabddaa7db,Electric Vehicles,Santa Teresa,New Mexico,within_state,1,1,99000000,350,99000000,350,2021-01-21,2025-01-15,DOEM:T341,included_in_manufacturing_scope
+DOEM:R342,342,DOEM:Oab9186ce6dccfee3752fe0fb,Land-Based Wind,Chamberino,New Mexico,position_unverified,1,1,22100000,315,22100000,315,2021-01-21,2025-01-15,DOEM:T342,included_in_manufacturing_scope
+DOEM:R345,345,DOEM:O4ecde4b567223ed3df62356d,Batteries,Tucson,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R346,346,DOEM:O279a60ccc8bdf5a04c311885,Batteries,Tucson,Arizona,within_state,1,1,,150,0,150,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R347,347,DOEM:Oe1233c01d2d0a0a78079d7a5,Solar,Americus,Georgia,within_state,1,1,135000000,500,135000000,500,2021-01-21,2025-01-15,DOEM:T347,included_in_manufacturing_scope
+DOEM:R348,348,DOEM:Of9c472a8bb52029e1583ad80,Batteries,Tucson,Arizona,within_state,1,1,450000000,600,450000000,600,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R349,349,DOEM:Of8fef250e5b0224c2ab51499,Batteries,Savannah,Georgia,within_state,2,1,2045000000,400,2045000000,400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R350,350,DOEM:Of8fef250e5b0224c2ab51499,Batteries,Savannah,Georgia,within_state,2,1,2655000000,1600,2655000000,1600,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R351,351,DOEM:O5e764828ebc262bc98675c18,Electric Vehicles,Savannah,Georgia,within_state,1,1,2890000000,6500,2890000000,6500,2021-01-21,2025-01-15,DOEM:T351,included_in_manufacturing_scope
+DOEM:R354,354,DOEM:O5e764828ebc262bc98675c18,Electric Vehicles,Montgomery,Alabama,within_state,1,1,300000000,200,300000000,200,2021-01-21,2025-01-15,DOEM:T354,included_in_manufacturing_scope
+DOEM:R355,355,DOEM:O420e39558281c04f95a6353d,Electric Vehicles,Register,Georgia,within_state,2,1,325000000,250,325000000,250,2021-01-21,2025-01-15,DOEM:T355,included_in_manufacturing_scope
+DOEM:R356,356,DOEM:O420e39558281c04f95a6353d,Electric Vehicles,Register,Georgia,within_state,2,1,671000000,255,671000000,255,2021-01-21,2025-01-15,DOEM:T356,included_in_manufacturing_scope
+DOEM:R357,357,DOEM:O8f6ef3fa5012c16b87f041e3,Batteries,Montgomery,Alabama,within_state,1,1,205000000,400,205000000,400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R374,374,DOEM:O0501ab7809e28d8fe1fdc9e0,Heat Pumps & Clean HVAC,Kilgore,Texas,within_state,1,1,55000000,,55000000,0,2021-01-21,2025-01-15,DOEM:T374,included_in_manufacturing_scope
+DOEM:R375,375,DOEM:Oa8199106d390368e6ea6e47c,Land-Based Wind,Abilene,Texas,within_state,1,1,3000000,,3000000,0,2021-01-21,2025-01-15,DOEM:T375,included_in_manufacturing_scope
+DOEM:R376,376,DOEM:O055b1488fafe2939e37a9fc5,Batteries,Selma,Alabama,within_state,1,1,,100,0,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R377,377,DOEM:O7878608c5c1c3bbd2a27d662,Solar,Caddo Parish,Louisiana,within_state,1,1,29000000,153,29000000,153,2021-01-21,2025-01-15,DOEM:T377,included_in_manufacturing_scope
+DOEM:R379,379,DOEM:Oe2c1ef070ff573aa1a598a92,Nuclear,Eunice,New Mexico,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R382,382,DOEM:O704dc12c69af47f64ef51913,Electric Vehicles,Auburn,Alabama,within_state,1,1,14000000,12,14000000,12,2021-01-21,2025-01-15,DOEM:T382,included_in_manufacturing_scope
+DOEM:R383,383,DOEM:O0501ab7809e28d8fe1fdc9e0,Heat Pumps & Clean HVAC,Longview,Texas,within_state,1,1,4500000,15,4500000,15,2021-01-21,2025-01-15,DOEM:T383,included_in_manufacturing_scope
+DOEM:R384,384,DOEM:O81057422aa01d00ae9bbbc37,Batteries,Auburn,Alabama,within_state,1,1,14000000,30,14000000,30,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R385,385,DOEM:O8b0caee94c593dd77d75ba6b,Heat Pumps & Clean HVAC,Longview,Texas,within_state,1,1,40000000,250,40000000,250,2021-01-21,2025-01-15,DOEM:T385,included_in_manufacturing_scope
+DOEM:R389,389,DOEM:O424819721b91703d8ab5c79c,Electric Vehicles,Auburn,Alabama,within_state,1,1,63000000,100,63000000,100,2021-01-21,2025-01-15,DOEM:T389,included_in_manufacturing_scope
+DOEM:R390,390,DOEM:O33dc1404d0855e0570c87e17,Electric Vehicles,Auburn,Alabama,within_state,1,1,8000000,180,8000000,180,2021-01-21,2025-01-15,DOEM:T390,included_in_manufacturing_scope
+DOEM:R391,391,DOEM:O7a95314a0718011390bc066c,Solar,Wilmer,Texas,within_state,1,1,235000000,1500,235000000,1500,2021-01-21,2025-01-15,DOEM:T391,included_in_manufacturing_scope
+DOEM:R392,392,DOEM:Oa49a3635c49db6ef1a64ada4,Electric Vehicles,Canton,Mississippi,within_state,1,1,500000000,2000,500000000,2000,2021-01-21,2025-01-15,DOEM:T392,included_in_manufacturing_scope
+DOEM:R396,396,DOEM:Oa8ff0fd3704aa98e1cb388ba,Batteries,San Diego,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R397,397,DOEM:Oec1d4f9963af67f0c2a7107a,Batteries,Tacna,Arizona,within_state,1,1,200000000,60,200000000,60,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R398,398,DOEM:Oa3027ebab86aa7fe2ddb97a6,Batteries,Mesquite,Texas,within_state,1,1,100000000,141,100000000,141,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R399,399,DOEM:O545e1cc68266e46daa7a1ca7,Electric Vehicles,Arlington,Texas,within_state,1,1,70000000,250,70000000,250,2021-01-21,2025-01-15,DOEM:T399,included_in_manufacturing_scope
+DOEM:R400,400,DOEM:O53a04f6b894dd192450afc43,Solar,Arlington,Texas,within_state,1,1,20000000,600,20000000,600,2021-01-21,2025-01-15,DOEM:T400,included_in_manufacturing_scope
+DOEM:R409,409,DOEM:O26b1ab4a1db121a75efe3a67,Batteries,San Diego,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R410,410,DOEM:Oa19730e26fd38ccea5292f26,Batteries,San Diego,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R411,411,DOEM:O0cdeb9e0be3a0dfd97baeb19,Batteries,Coolidge,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R412,412,DOEM:Oae94ff13788c8cb89b8ea26e,Electric Vehicles,Grand Prairie,Texas,within_state,1,1,10000000,,10000000,0,2021-01-21,2025-01-15,DOEM:T412,included_in_manufacturing_scope
+DOEM:R413,413,DOEM:O2570ad82530f65234b8ab961,Batteries,Eloy,Arizona,within_state,1,1,,110,0,110,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R414,414,DOEM:O81a5e26549ea7babacb398fa,Electric Vehicles,Mesquite,Texas,within_state,1,1,,250,0,250,2021-01-21,2025-01-15,DOEM:T414,included_in_manufacturing_scope
+DOEM:R415,415,DOEM:Oe0a9210ef58c9ba7a880d444,Batteries,El Cajon,California,within_state,1,1,84000000,647,84000000,647,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R416,416,DOEM:O9e1e61e72ff7b8c4f92d155c,Solar,Mesquite,Texas,within_state,1,1,250000000,1500,250000000,1500,2021-01-21,2025-01-15,DOEM:T416,included_in_manufacturing_scope
+DOEM:R422,422,DOEM:O4462def40610bd300a30146b,Batteries,San Diego,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R423,423,DOEM:O31dcff01f3b23b3c5f3e1177,Batteries,San Diego,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R424,424,DOEM:O1f1cbe951e9e32c06dbf9f64,Batteries,Poway,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R425,425,DOEM:O6ee9a8c4114121edd4d05539,Electric Vehicles,Casa Grande,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T425,included_in_manufacturing_scope
+DOEM:R426,426,DOEM:Ofaae780cd8f9df434cb7a4c1,Hydrogen,Rockwall,Texas,within_state,1,1,254000000,,254000000,0,2021-01-21,2025-01-15,DOEM:T426,included_in_manufacturing_scope
+DOEM:R427,427,DOEM:O611113f904fe3e00720db706,Batteries,Casa Grande,Arizona,within_state,1,1,,60,0,60,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R428,428,DOEM:Oae94ff13788c8cb89b8ea26e,Electric Vehicles,Carrollton,Texas,within_state,1,1,,100,0,100,2021-01-21,2025-01-15,DOEM:T428,included_in_manufacturing_scope
+DOEM:R429,429,DOEM:O6775ff55a41d47754e8a5704,Electric Vehicles,West Point,Georgia,within_state,1,1,200000000,200,200000000,200,2021-01-21,2025-01-15,DOEM:T429,included_in_manufacturing_scope
+DOEM:R430,430,DOEM:O1ab57398f45bc3e076752ae9,Electric Vehicles,Charleston,South Carolina,within_state,1,1,260000000,350,260000000,350,2021-01-21,2025-01-15,DOEM:T430,included_in_manufacturing_scope
+DOEM:R431,431,DOEM:O628d494d2a5938c3f1e62a92,Batteries,,Arizona,no_town,1,1,20000000,,20000000,0,2021-01-21,2025-01-15,,no_town
+DOEM:R432,432,DOEM:Oeb64d6549f00224a445a5ee5,Electric Vehicles,Fort Worth,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T432,included_in_manufacturing_scope
+DOEM:R433,433,DOEM:Off5282636bb19778774bd040,Electric Vehicles,Plano,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T433,included_in_manufacturing_scope
+DOEM:R434,434,DOEM:Ocf770208e5fbb6725d13e594,Electric Vehicles,Ladson,South Carolina,within_state,1,1,58000000,,58000000,0,2021-01-21,2025-01-15,DOEM:T434,included_in_manufacturing_scope
+DOEM:R435,435,DOEM:O671a96e27096b0bd16d97c89,Heat Pumps & Clean HVAC,Rhome,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T435,included_in_manufacturing_scope
+DOEM:R436,436,DOEM:Oee61d9a752b7d6799dc889ed,Batteries,Kellyton,Alabama,within_state,1,1,202000000,100,202000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R437,437,DOEM:O0f6ff70146fd6dfffd61491a,Electric Vehicles,Fort Worth,Texas,within_state,1,1,700000000,150,700000000,150,2021-01-21,2025-01-15,DOEM:T437,included_in_manufacturing_scope
+DOEM:R438,438,DOEM:O385e8c804bb4832251265e3d,Electric Vehicles,Plano,Texas,within_state,1,1,24000000,183,24000000,183,2021-01-21,2025-01-15,DOEM:T438,included_in_manufacturing_scope
+DOEM:R439,439,DOEM:Ofab62a0f329d85b653039c57,Batteries,Walterboro,South Carolina,within_state,1,1,279000000,575,279000000,575,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R448,448,DOEM:O41232c7f19ebf88196030d8a,Batteries,Carlsbad,California,within_state,1,1,6000000,,6000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R449,449,DOEM:O9000d865a3d632509de5ea3b,Batteries,El Dorado,Arkansas,within_state,1,1,365000000,,365000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R450,450,DOEM:Oa8ff0fd3704aa98e1cb388ba,Electric Vehicles,Carlsbad,California,within_state,1,1,48000000,,48000000,0,2021-01-21,2025-01-15,DOEM:T450,included_in_manufacturing_scope
+DOEM:R451,451,DOEM:O49150f2cabb8cb0530963107,Electric Vehicles,Ridgeville,South Carolina,within_state,1,1,118000000,,118000000,0,2021-01-21,2025-01-15,DOEM:T451,included_in_manufacturing_scope
+DOEM:R452,452,DOEM:Oa80b0705136354362a01d770,Solar,Mount Pleasant,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T452,included_in_manufacturing_scope
+DOEM:R453,453,DOEM:Oaa0cd4ff1b7b2d252c851e36,Batteries,Charleston,South Carolina,within_state,1,1,3500000000,1500,3500000000,1500,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R454,454,DOEM:O5086c1652ce94db7c0e65ed3,Batteries,Imperial Valley,California,within_state,1,1,4000000000,2500,4000000000,2500,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R456,456,DOEM:O1fab2ce55955189ba08752f2,Batteries,McKinney,Texas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R457,457,DOEM:O8e088539f6351f474149c5c6,Batteries,Walker Creek,Arkansas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R458,458,DOEM:O7fcbd30f28796660d1a19513,Batteries,Magnolia,Arkansas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R459,459,DOEM:O13d1cdc67bfee4b0fcc3f399,Batteries,Vance,Alabama,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R460,460,DOEM:O578c5a19d024f2092e9219c1,Batteries,Tuscaloosa,Alabama,within_state,1,1,19000000,78,19000000,78,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R461,461,DOEM:O3767a5408c8e4c3c4bd1d15e,Batteries,Imperial,California,within_state,1,1,100000000,1400,100000000,1400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R466,466,DOEM:Oc20724565963ebc7ea5377ac,Batteries,Tempe,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R467,467,DOEM:O578c5a19d024f2092e9219c1,Batteries,Gilbert,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R468,468,DOEM:Off9c01cc4c36f7501f9fde01,Batteries,Queen Creek,Arizona,within_state,2,1,4110000000,,4110000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R469,469,DOEM:O9000d865a3d632509de5ea3b,Batteries,Lewisville,Arkansas,within_state,1,1,1274000000,100,1274000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R470,470,DOEM:O31da85b9b4eb07326772cb1b,Batteries,Augusta,Georgia,within_state,1,1,347000000,125,347000000,125,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R471,471,DOEM:Oe6b875a694a349700ad167c8,Batteries,Augusta,Georgia,within_state,1,1,150000000,250,150000000,250,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R472,472,DOEM:O5d3064efa6e912a829f5ab5a,Electric Vehicles,Mesa,Arizona,within_state,1,1,,500,0,500,2021-01-21,2025-01-15,DOEM:T472,included_in_manufacturing_scope
+DOEM:R473,473,DOEM:Off9c01cc4c36f7501f9fde01,Batteries,Queen Creek,Arizona,within_state,2,1,1390000000,2800,1390000000,2800,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R475,475,DOEM:Oe69b1520cf792177bff29722,Batteries,Mesa,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R476,476,DOEM:Oa3373119b62d2c272f9a5feb,Batteries,Augusta,Georgia,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R477,477,DOEM:Oadcd1f4fa711e39d71f2d1e9,Solar,Mesa,Arizona,within_state,1,1,,50,0,50,2021-01-21,2025-01-15,DOEM:T477,included_in_manufacturing_scope
+DOEM:R478,478,DOEM:O7dbb16879feb74af778c8a7b,Batteries,Augusta,Georgia,within_state,1,1,517000000,100,517000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R479,479,DOEM:O6f53fbdb03c7b83ee9535ff7,Batteries,Texarkana,Texas,within_state,1,1,1000000000,125,1000000000,125,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R480,480,DOEM:Oae0989352cd2ce281514abba,Electric Vehicles,Locust Grove,Georgia,within_state,1,1,72000000,160,72000000,160,2021-01-21,2025-01-15,DOEM:T480,included_in_manufacturing_scope
+DOEM:R481,481,DOEM:O461c213dc9f87f4efb495558,Solar,Phoenix,Arizona,within_state,1,1,,350,0,350,2021-01-21,2025-01-15,DOEM:T481,included_in_manufacturing_scope
+DOEM:R482,482,DOEM:Of3f0a0d240a7d7103adb5ef0,Solar,Goodyear,Arizona,within_state,1,1,192000000,630,192000000,630,2021-01-21,2025-01-15,DOEM:T482,included_in_manufacturing_scope
+DOEM:R483,483,DOEM:O5f450eec82bf300e62dea89b,Batteries,Newnan,Georgia,within_state,1,1,2570000000,723,2570000000,723,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R502,502,DOEM:Of6d1337e19625ca099c08d67,Solar,Phoenix,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T502,included_in_manufacturing_scope
+DOEM:R503,503,DOEM:Ob89bb3f0b7d56bc00eac5936,Solar,Orangeburg County,South Carolina,within_state,2,1,,,0,0,2021-01-21,2025-01-15,DOEM:T503,included_in_manufacturing_scope
+DOEM:R504,504,DOEM:Oa02f08608aab12562b4f2301,Batteries,Temecula,California,within_state,1,1,,60,0,60,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R505,505,DOEM:Ob89bb3f0b7d56bc00eac5936,Solar,Orangeburg County,South Carolina,within_state,2,1,34000000,200,34000000,200,2021-01-21,2025-01-15,DOEM:T505,included_in_manufacturing_scope
+DOEM:R506,506,DOEM:O35842e8e565c5fd42a6d0fcc,Solar,Phoenix,Arizona,within_state,1,1,61000000,600,61000000,600,2021-01-21,2025-01-15,DOEM:T506,included_in_manufacturing_scope
+DOEM:R511,511,DOEM:O46d47411354942e2035ba166,Batteries,West Point,Mississippi,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R512,512,DOEM:Obcc6d88d27c15b77cbf20dae,Batteries,Orangeburg,South Carolina,within_state,1,1,1000000000,124,1000000000,124,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R513,513,DOEM:O9a5fd11d9173b6252555dd36,Batteries,Covington,Georgia,within_state,1,1,43000000,150,43000000,150,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R514,514,DOEM:O108034f5e37b4048ad82c9a3,Electric Vehicles,Aiken,South Carolina,within_state,1,1,12000000,180,12000000,180,2021-01-21,2025-01-15,DOEM:T514,included_in_manufacturing_scope
+DOEM:R515,515,DOEM:Ob5be7315bdfd1d7bb96f75d1,Electric Vehicles,Covington,Georgia,within_state,1,1,118000000,1000,118000000,1000,2021-01-21,2025-01-15,DOEM:T515,included_in_manufacturing_scope
+DOEM:R516,516,DOEM:Oe0db780ae6c2bfde15eddd48,Electric Vehicles,Rutledge,Georgia,within_state,1,1,5000000000,7500,5000000000,7500,2021-01-21,2025-01-15,DOEM:T516,included_in_manufacturing_scope
+DOEM:R524,524,DOEM:O91e8ebbefe1522423474ebb8,Batteries,Irvine,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R525,525,DOEM:Odd96ff9a4493185d0cca9d20,Batteries,Conyers,Georgia,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R526,526,DOEM:Oa2aa96be11e8b1053aafeeb4,Electric Vehicles,Costa Mesa,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T526,included_in_manufacturing_scope
+DOEM:R527,527,DOEM:O27da68e57d88cc8f7e50759a,Electric Vehicles,Birmingham,Alabama,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T527,included_in_manufacturing_scope
+DOEM:R528,528,DOEM:Oee44af7d3939af66525e2c64,Electric Vehicles,Tallapoosa,Georgia,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T528,included_in_manufacturing_scope
+DOEM:R529,529,DOEM:O5ba1fbdc9552ee0f4c997fc2,Heat Pumps & Clean HVAC,Grenada,Mississippi,within_state,1,1,7000000,,7000000,0,2021-01-21,2025-01-15,DOEM:T529,included_in_manufacturing_scope
+DOEM:R530,530,DOEM:O87bd0c289790895fbe9f23a7,Offshore Wind,Long Beach,California,position_unverified,2,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R531,531,DOEM:O87bd0c289790895fbe9f23a7,Offshore Wind,Long Beach,California,position_unverified,2,1,6500000,,6500000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R532,532,DOEM:Obc12b16a492509cfd189ac39,Solar,Atlanta,Georgia,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T532,included_in_manufacturing_scope
+DOEM:R556,556,DOEM:Oef635809f0ebb26d6f50d586,Solar,,South Carolina,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R557,557,DOEM:O1433e1aab28dd3663c069af8,Electric Vehicles,Garden Grove,California,within_state,1,1,,160,0,160,2021-01-21,2025-01-15,DOEM:T557,included_in_manufacturing_scope
+DOEM:R560,560,DOEM:O5d50ad53edd15bf3d2615c49,Nuclear,Columbia,South Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R562,562,DOEM:O8ab3ad23396950070b43485d,Batteries,Fullerton,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R563,563,DOEM:O7b0ae55ba85813226d22bc2f,Batteries,Anaheim,California,within_state,1,1,4000000,,4000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R564,564,DOEM:O34d0deae96794810f001277b,Electric Vehicles,Anaheim,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T564,included_in_manufacturing_scope
+DOEM:R565,565,DOEM:Ofa6a4079dcfad963052eb58b,Solar,Sumter County,South Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T565,included_in_manufacturing_scope
+DOEM:R566,566,DOEM:O8ac6845109a5582b18d4cd2e,Electric Vehicles,Sumter,South Carolina,within_state,1,1,500000000,300,500000000,300,2021-01-21,2025-01-15,DOEM:T566,included_in_manufacturing_scope
+DOEM:R567,567,DOEM:O707b699da596536ca8b98a0a,Solar,Sumter County,South Carolina,within_state,1,1,66000000,300,66000000,300,2021-01-21,2025-01-15,DOEM:T567,included_in_manufacturing_scope
+DOEM:R568,568,DOEM:O2570ad82530f65234b8ab961,Batteries,Columbia,South Carolina,within_state,1,1,323000000,310,323000000,310,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R570,570,DOEM:Oe04184f474e6f31485848b93,Nuclear,Gadsden,Alabama,within_state,1,1,232000000,250,232000000,250,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R577,577,DOEM:Obcc6d88d27c15b77cbf20dae,Batteries,Marietta,Georgia,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R578,578,DOEM:Oa3373119b62d2c272f9a5feb,Batteries,,Georgia,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R579,579,DOEM:Oae94ff13788c8cb89b8ea26e,Electric Vehicles,Pomona,California,within_state,1,1,40000000,,40000000,0,2021-01-21,2025-01-15,DOEM:T579,included_in_manufacturing_scope
+DOEM:R580,580,DOEM:Od84d8d3d314c026d532b0d87,Electric Vehicles,Arkadelphia,Arkansas,within_state,1,1,5000000,35,5000000,35,2021-01-21,2025-01-15,DOEM:T580,included_in_manufacturing_scope
+DOEM:R581,581,DOEM:O7179231c854879671104f448,Solar,Norcross,Georgia,within_state,1,1,110000000,240,110000000,240,2021-01-21,2025-01-15,DOEM:T581,included_in_manufacturing_scope
+DOEM:R582,582,DOEM:Occ4f1c123fcc11563e4ac168,Solar,West Columbia,South Carolina,within_state,1,1,20000000,600,20000000,600,2021-01-21,2025-01-15,DOEM:T582,included_in_manufacturing_scope
+DOEM:R583,583,DOEM:O385a9aa44688390712ba93f3,Solar,Cedartown,Georgia,within_state,1,1,344000000,600,344000000,600,2021-01-21,2025-01-15,DOEM:T583,included_in_manufacturing_scope
+DOEM:R601,601,DOEM:O7ab1e849cc88ab1a294b2011,Batteries,Los Angeles,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R602,602,DOEM:O7ab1e849cc88ab1a294b2011,Electric Vehicles,Los Angeles,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T602,included_in_manufacturing_scope
+DOEM:R603,603,DOEM:O9312f68e2cc36e1de6d5bd3b,Electric Vehicles,Ontario,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T603,included_in_manufacturing_scope
+DOEM:R604,604,DOEM:O096495ef722e0e29f2fd5e9b,Electric Vehicles,Ontario,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T604,included_in_manufacturing_scope
+DOEM:R605,605,DOEM:Oe0a9210ef58c9ba7a880d444,Electric Vehicles,San Bernardino,California,within_state,1,1,24000000,264,24000000,264,2021-01-21,2025-01-15,DOEM:T605,included_in_manufacturing_scope
+DOEM:R606,606,DOEM:O6bac3ed9b01d7ae5331e5316,Electric Vehicles,Braselton,Georgia,within_state,1,1,10000000,285,10000000,285,2021-01-21,2025-01-15,DOEM:T606,included_in_manufacturing_scope
+DOEM:R610,610,DOEM:Oe6b875a694a349700ad167c8,Batteries,Camden,South Carolina,within_state,2,1,12000000,,12000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R611,611,DOEM:Ob82896df3d51159e22d36bdc,Solar,Greenwood,South Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T611,included_in_manufacturing_scope
+DOEM:R612,612,DOEM:Oe6b875a694a349700ad167c8,Batteries,Camden,South Carolina,within_state,2,1,14000000,10,14000000,10,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R613,613,DOEM:Oe855c411415be19a1cd978c7,Electric Vehicles,Oxnard,California,within_state,1,1,17000000,31,17000000,31,2021-01-21,2025-01-15,DOEM:T613,included_in_manufacturing_scope
+DOEM:R614,614,DOEM:O353606b4e354cc6d8d63cbfa,Electric Vehicles,Florence,South Carolina,within_state,1,1,4000000,100,4000000,100,2021-01-21,2025-01-15,DOEM:T614,included_in_manufacturing_scope
+DOEM:R615,615,DOEM:Oa2b70fd2cdcac33a84f85b27,Electric Vehicles,Pendergrass,Georgia,within_state,1,1,69000000,250,69000000,250,2021-01-21,2025-01-15,DOEM:T615,included_in_manufacturing_scope
+DOEM:R616,616,DOEM:O8bf2badde09695fe17a57b1a,Batteries,Florence,South Carolina,within_state,1,1,150000000,375,150000000,375,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R617,617,DOEM:O6c47c368c3e72dbd994b8c79,Solar,Cartersville,Georgia,within_state,1,1,2292000000,2500,2292000000,2500,2021-01-21,2025-01-15,DOEM:T617,included_in_manufacturing_scope
+DOEM:R618,618,DOEM:Of5a317985ed6491b06e70249,Batteries,Florence,South Carolina,within_state,1,1,3120000000,2700,3120000000,2700,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R619,619,DOEM:O1ac44858ece48b8e70ddb44d,Batteries,Cartersville,Georgia,within_state,1,1,5000000000,3500,5000000000,3500,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R620,620,DOEM:O9897c142299c117baae76103,Electric Vehicles,Blythewood,South Carolina,within_state,1,1,2000000000,4000,2000000000,4000,2021-01-21,2025-01-15,DOEM:T620,included_in_manufacturing_scope
+DOEM:R624,624,DOEM:Oe9194aacc8037bcb0f20f0ab,Solar,Bartow County,Georgia,within_state,1,1,147000000,160,147000000,160,2021-01-21,2025-01-15,DOEM:T624,included_in_manufacturing_scope
+DOEM:R625,625,DOEM:O49352d2e582b718ab4f5962c,Batteries,Wilmington,North Carolina,within_state,1,1,650000000,500,650000000,500,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R628,628,DOEM:O1209836b31cb8324bd09ef5b,Nuclear,Wilmington,North Carolina,within_state,1,1,200000000,100,200000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R629,629,DOEM:O56a8a4adfbb7434f17717648,Batteries,Santa Barbara,California,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R630,630,DOEM:Od2a18b5cf08abed66fe31362,Batteries,Atoka,Oklahoma,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R631,631,DOEM:O3b166d3ec0489ed9e8b305f3,Batteries,Hot Springs,Arkansas,within_state,2,1,2000000,,2000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R632,632,DOEM:O3b166d3ec0489ed9e8b305f3,Batteries,Hot Springs,Arkansas,within_state,2,1,6000000,,6000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R633,633,DOEM:O1a46be58d481d4633bcc9fe9,Batteries,Toccoa,Georgia,within_state,1,1,37000000,104,37000000,104,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R634,634,DOEM:Ofa1633d08f0999003663be0c,Heat Pumps & Clean HVAC,Anderson,South Carolina,within_state,1,1,4000000,200,4000000,200,2021-01-21,2025-01-15,DOEM:T634,included_in_manufacturing_scope
+DOEM:R635,635,DOEM:O1ab57398f45bc3e076752ae9,Hydrogen,Anderson,South Carolina,within_state,1,1,200000000,350,200000000,350,2021-01-21,2025-01-15,DOEM:T635,included_in_manufacturing_scope
+DOEM:R639,639,DOEM:O1f006afba6176e282f68633b,Batteries,Lawton,Oklahoma,within_state,1,1,11000000,85,11000000,85,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R640,640,DOEM:Odb902d26e3edc81b5738b472,Land-Based Wind,Belen,New Mexico,within_state,1,1,64000000,250,64000000,250,2021-01-21,2025-01-15,DOEM:T640,included_in_manufacturing_scope
+DOEM:R641,641,DOEM:O3d12e0c75d815eed8a135c59,Electric Vehicles,Gray Court,South Carolina,within_state,1,1,500000000,400,500000000,400,2021-01-21,2025-01-15,DOEM:T641,included_in_manufacturing_scope
+DOEM:R642,642,DOEM:Oa52e562bc731201b9b713f51,Solar,Trinity,Alabama,within_state,1,1,1103000000,715,1103000000,715,2021-01-21,2025-01-15,DOEM:T642,included_in_manufacturing_scope
+DOEM:R645,645,DOEM:Oad4c2e607066d307f6f602d0,Batteries,West Union,South Carolina,within_state,1,1,16000000,12,16000000,12,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R646,646,DOEM:O055b1488fafe2939e37a9fc5,Batteries,Wallace,South Carolina,within_state,1,1,20000000,19,20000000,19,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R647,647,DOEM:O1fab2ce55955189ba08752f2,Batteries,Chester,South Carolina,within_state,1,1,11000000,41,11000000,41,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R648,648,DOEM:O637d30d513459dd16f03ccfc,Electric Vehicles,Simpsonville,South Carolina,within_state,1,1,9000000,50,9000000,50,2021-01-21,2025-01-15,DOEM:T648,included_in_manufacturing_scope
+DOEM:R649,649,DOEM:O069c87a3dcd2ef801ea4ae77,Solar,Huntsville,Alabama,within_state,1,1,10000000,100,10000000,100,2021-01-21,2025-01-15,DOEM:T649,included_in_manufacturing_scope
+DOEM:R650,650,DOEM:Od79b5aac8ef4015bd0690d1f,Batteries,Seneca,South Carolina,within_state,1,1,42000000,122,42000000,122,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R651,651,DOEM:Oc0e19fc07414cefec09f2d41,Batteries,Muscle Shoals,Alabama,within_state,1,1,125000000,200,125000000,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R652,652,DOEM:O7fcbd30f28796660d1a19513,Batteries,Richburg,South Carolina,within_state,1,1,1300000000,300,1300000000,300,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R653,653,DOEM:O6c47c368c3e72dbd994b8c79,Solar,Dalton,Georgia,within_state,2,1,170000000,470,170000000,470,2021-01-21,2025-01-15,DOEM:T653,included_in_manufacturing_scope
+DOEM:R654,654,DOEM:O9be859690e3b06dd0cf9e228,Batteries,Gantt,South Carolina,within_state,1,1,615000000,500,615000000,500,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R655,655,DOEM:O6c47c368c3e72dbd994b8c79,Solar,Dalton,Georgia,within_state,2,1,208000000,510,208000000,510,2021-01-21,2025-01-15,DOEM:T655,included_in_manufacturing_scope
+DOEM:R663,663,DOEM:Oc057596e33572712a2732700,Batteries,Greenville,South Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R664,664,DOEM:O8ab3ad23396950070b43485d,Electric Vehicles,Robinsonville,Mississippi,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T664,included_in_manufacturing_scope
+DOEM:R665,665,DOEM:O76a46649ecbadbe1aab8c5f4,Batteries,Easley,South Carolina,within_state,1,1,40000000,115,40000000,115,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R666,666,DOEM:O03e987fed7ebdc2c3cb5dfcf,Solar,Mauldin,South Carolina,within_state,1,1,5000000,150,5000000,150,2021-01-21,2025-01-15,DOEM:T666,included_in_manufacturing_scope
+DOEM:R667,667,DOEM:O58732e383fa8f15acd7e1bf9,Batteries,Woodruff,South Carolina,within_state,1,1,700000000,300,700000000,300,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R668,668,DOEM:O02c886233011ceb88e6a44a6,Solar,Huntsville,Alabama,within_state,1,1,,350,0,350,2021-01-21,2025-01-15,DOEM:T668,included_in_manufacturing_scope
+DOEM:R670,670,DOEM:O58732e383fa8f15acd7e1bf9,Electric Vehicles,Spartanburg,South Carolina,within_state,1,1,1000000000,,1000000000,0,2021-01-21,2025-01-15,DOEM:T670,included_in_manufacturing_scope
+DOEM:R671,671,DOEM:Oe358ffbc8ed2def81be56f9b,Heat Pumps & Clean HVAC,Spartanburg,South Carolina,within_state,1,1,35200000,,35200000,0,2021-01-21,2025-01-15,DOEM:T671,included_in_manufacturing_scope
+DOEM:R672,672,DOEM:O315b41957089ada7f3bb9830,Land-Based Wind,Greer,South Carolina,within_state,1,1,13300000,89,13300000,89,2021-01-21,2025-01-15,DOEM:T672,included_in_manufacturing_scope
+DOEM:R673,673,DOEM:Ocd3e17850cadbba58bee0c6e,Batteries,Greer,South Carolina,within_state,1,1,76000000,200,76000000,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R674,674,DOEM:O20a63f01513cb311c4cabc27,Electric Vehicles,Rock Hill,South Carolina,within_state,1,1,443000000,405,443000000,405,2021-01-21,2025-01-15,DOEM:T674,included_in_manufacturing_scope
+DOEM:R677,677,DOEM:O7113ecd7ad6c57b592208ff4,Solar,Memphis,Tennessee,within_state,1,1,6000000,129,6000000,129,2021-01-21,2025-01-15,DOEM:T677,included_in_manufacturing_scope
+DOEM:R678,678,DOEM:Odb8d7cc63e9d8ab86b334069,Batteries,Chattanooga,Tennessee,within_state,1,1,160000000,290,160000000,290,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R679,679,DOEM:Of106375179c1a0127179e38a,Batteries,,South Carolina,no_town,1,1,150000000,300,150000000,300,2021-01-21,2025-01-15,,no_town
+DOEM:R680,680,DOEM:O47bc963f526181868c5cd1b1,Solar,York County,South Carolina,within_state,1,1,152000000,850,152000000,850,2021-01-21,2025-01-15,DOEM:T680,included_in_manufacturing_scope
+DOEM:R681,681,DOEM:Oce8145b17b2c4762cd2e8ca6,Solar,Albuquerque,New Mexico,within_state,1,1,953000000,900,953000000,900,2021-01-21,2025-01-15,DOEM:T681,included_in_manufacturing_scope
+DOEM:R682,682,DOEM:O8407c12e7914ec5f963329a7,Electric Vehicles,Spartanburg,South Carolina,within_state,1,1,,1000,0,1000,2021-01-21,2025-01-15,DOEM:T682,included_in_manufacturing_scope
+DOEM:R683,683,DOEM:O06ceb71b3a9e34f8651a211e,Batteries,Byhalia,Mississippi,position_unverified,1,1,1900000000,2000,1900000000,2000,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R692,692,DOEM:O379ad93dcba01f0969a97bfe,Hydrogen,Albuquerque,New Mexico,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T692,included_in_manufacturing_scope
+DOEM:R694,694,DOEM:O64936f0eb22119d636aa3d4a,Batteries,Gaffney,South Carolina,within_state,1,1,168000000,,168000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R695,695,DOEM:Oe6d6fc4d21ccc9a930aa563b,Heat Pumps & Clean HVAC,Selmer,Tennessee,within_state,1,1,5000000,,5000000,0,2021-01-21,2025-01-15,DOEM:T695,included_in_manufacturing_scope
+DOEM:R696,696,DOEM:O60d323cdf975ac584b469dc5,Solar,Albuquerque,New Mexico,within_state,1,1,,13,0,13,2021-01-21,2025-01-15,DOEM:T696,included_in_manufacturing_scope
+DOEM:R697,697,DOEM:O5d60eb9f0bb079d7929df83a,Solar,Albuquerque,New Mexico,within_state,1,1,53000000,99,53000000,99,2021-01-21,2025-01-15,DOEM:T697,included_in_manufacturing_scope
+DOEM:R698,698,DOEM:O7907ae59230416568f1c42cb,Batteries,Charlotte,North Carolina,within_state,1,1,,100,0,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R699,699,DOEM:Od162bf0c6bf2c2117cf3621b,Solar,Albuquerque,New Mexico,within_state,1,1,1000000000,1800,1000000000,1800,2021-01-21,2025-01-15,DOEM:T699,included_in_manufacturing_scope
+DOEM:R707,707,DOEM:O8b0caee94c593dd77d75ba6b,Heat Pumps & Clean HVAC,Memphis,Tennessee,within_state,1,1,,828,0,828,2021-01-21,2025-01-15,DOEM:T707,included_in_manufacturing_scope
+DOEM:R712,712,DOEM:O27c0e4051914adb39092e41f,Batteries,Norman,Oklahoma,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R713,713,DOEM:O38a4ff9cb718a2a1ed065068,Electric Vehicles,Forest City,North Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T713,included_in_manufacturing_scope
+DOEM:R714,714,DOEM:O6ad58477cab5cbe7d078b49b,Heat Pumps & Clean HVAC,Norman,Oklahoma,within_state,1,1,7500000,,7500000,0,2021-01-21,2025-01-15,DOEM:T714,included_in_manufacturing_scope
+DOEM:R715,715,DOEM:O2251b59dbe5ec60409276b17,Solar,,Arkansas,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R716,716,DOEM:Odca6ca85a5c98e52e7ac598c,Batteries,Cleveland,Tennessee,within_state,1,1,25000000,25,25000000,25,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R717,717,DOEM:O7fcbd30f28796660d1a19513,Batteries,Charlotte,North Carolina,within_state,1,1,67000000,100,67000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R718,718,DOEM:O7fcbd30f28796660d1a19513,Batteries,Kings Mountain,North Carolina,within_state,1,1,90000000,300,90000000,300,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R724,724,DOEM:O38a4ff9cb718a2a1ed065068,Electric Vehicles,Fletcher,North Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T724,included_in_manufacturing_scope
+DOEM:R725,725,DOEM:O3cc588ca6316a9fe19a132db,Electric Vehicles,Huntersville,North Carolina,within_state,2,1,,,0,0,2021-01-21,2025-01-15,DOEM:T725,included_in_manufacturing_scope
+DOEM:R726,726,DOEM:O35d2f3466b33b51766d56547,Electric Vehicles,Fletcher,North Carolina,within_state,1,1,17000000,40,17000000,40,2021-01-21,2025-01-15,DOEM:T726,included_in_manufacturing_scope
+DOEM:R727,727,DOEM:O96f82b094155784ca198ba93,Heat Pumps & Clean HVAC,Fort Smith,Arkansas,within_state,1,1,20000000,100,20000000,100,2021-01-21,2025-01-15,DOEM:T727,included_in_manufacturing_scope
+DOEM:R728,728,DOEM:O3cc588ca6316a9fe19a132db,Electric Vehicles,Huntersville,North Carolina,within_state,2,1,4000000,205,4000000,205,2021-01-21,2025-01-15,DOEM:T728,included_in_manufacturing_scope
+DOEM:R729,729,DOEM:O718f5f361a3d9fefcc889d00,Electric Vehicles,Stanton,Tennessee,within_state,1,1,790000000,1050,790000000,1050,2021-01-21,2025-01-15,DOEM:T729,included_in_manufacturing_scope
+DOEM:R730,730,DOEM:O608319ae6e791ae0f3e7968c,Batteries,Stanton,Tennessee,within_state,1,1,2800000000,3000,2800000000,3000,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R731,731,DOEM:O6b8ea3dbb5457186da414c02,Electric Vehicles,Stanton,Tennessee,within_state,1,1,2800000000,3000,2800000000,3000,2021-01-21,2025-01-15,DOEM:T731,included_in_manufacturing_scope
+DOEM:R746,746,DOEM:O8fd5a92d74affbf954ef7767,Batteries,Oklahoma City,Oklahoma,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R747,747,DOEM:Ode3dba22d085fe410843bb2e,Batteries,Mount Pleasant,Tennessee,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R748,748,DOEM:O26b5afc5985f7fae01b723f4,Heat Pumps & Clean HVAC,Dayton,Tennessee,within_state,1,1,16500000,63,16500000,63,2021-01-21,2025-01-15,DOEM:T748,included_in_manufacturing_scope
+DOEM:R749,749,DOEM:O2c1766b737e26906a298f342,Batteries,Pampa,Texas,within_state,1,1,83000000,75,83000000,75,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R750,750,DOEM:Ob485ecfc9e42b14b7015f8b9,Land-Based Wind,Pampa,Texas,within_state,1,1,,200,0,200,2021-01-21,2025-01-15,DOEM:T750,included_in_manufacturing_scope
+DOEM:R751,751,DOEM:O5d13c883ca7a7bb30932a501,Electric Vehicles,Oklahoma City,Oklahoma,within_state,1,1,160000000,500,160000000,500,2021-01-21,2025-01-15,DOEM:T751,included_in_manufacturing_scope
+DOEM:R752,752,DOEM:Of379ae604561204ffe621488,Batteries,Denver,North Carolina,within_state,1,1,140000000,545,140000000,545,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R755,755,DOEM:Odfd417f68aafce8708ee15ff,Electric Vehicles,Denton,North Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T755,included_in_manufacturing_scope
+DOEM:R756,756,DOEM:Oe5256ec99b84fcf0fb7696a5,Electric Vehicles,Moncure,North Carolina,within_state,1,1,2000000000,,2000000000,0,2021-01-21,2025-01-15,DOEM:T756,included_in_manufacturing_scope
+DOEM:R757,757,DOEM:Of57fedce13379f0c26d16f08,Solar,Greenville,North Carolina,within_state,1,1,173000000,,173000000,0,2021-01-21,2025-01-15,DOEM:T757,included_in_manufacturing_scope
+DOEM:R758,758,DOEM:O56e12289390933dbccf53f29,Batteries,Newport,Arkansas,within_state,1,1,,43,0,43,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R759,759,DOEM:O764836192d1154c15ae60313,Batteries,Columbia,Tennessee,within_state,1,1,25000000,50,25000000,50,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R760,760,DOEM:O81d87a1b2e76ee1659984fba,Batteries,Morrison,Tennessee,within_state,1,1,30000000,75,30000000,75,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R761,761,DOEM:O5c7faa83098e6c365f7b9175,Batteries,Shelbyville,Tennessee,within_state,1,1,95000000,101,95000000,101,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R762,762,DOEM:O0f7f24ac91a85d47a24a2fff,Batteries,Brownsville,Tennessee,within_state,1,1,153000000,190,153000000,190,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R763,763,DOEM:Oceac6fb24ab023106df1e1ea,Solar,Greenville,North Carolina,within_state,1,1,294000000,908,294000000,908,2021-01-21,2025-01-15,DOEM:T763,included_in_manufacturing_scope
+DOEM:R774,774,DOEM:O687c564af7fd0ac5bbe13d26,Batteries,Muskogee,Oklahoma,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R775,775,DOEM:O2e24fd96dae9352b9c8e6407,Heat Pumps & Clean HVAC,Muskogee,Oklahoma,within_state,1,1,30000000,,30000000,0,2021-01-21,2025-01-15,DOEM:T775,included_in_manufacturing_scope
+DOEM:R776,776,DOEM:O91e61dee062e65575de0b0c5,Batteries,Asheboro,North Carolina,within_state,1,1,43000000,178,43000000,178,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R777,777,DOEM:O0fba97af7087d350c307db2f,Batteries,Linwood,North Carolina,within_state,1,1,233000000,352,233000000,352,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R778,778,DOEM:Oc925f9938f167c964ddb392e,Batteries,Spring Hill,Tennessee,within_state,1,1,275000000,400,275000000,400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R779,779,DOEM:O1003f7e7721c510fd9de39a4,Electric Vehicles,Loudon,Tennessee,within_state,1,1,170000000,600,170000000,600,2021-01-21,2025-01-15,DOEM:T779,included_in_manufacturing_scope
+DOEM:R780,780,DOEM:O3625d40948a8234fd4553f0b,Electric Vehicles,Osceola,Arkansas,within_state,1,1,80000000,800,80000000,800,2021-01-21,2025-01-15,DOEM:T780,included_in_manufacturing_scope
+DOEM:R781,781,DOEM:O81c3724a6ef32442c0ef88cd,Electric Vehicles,Siler City,North Carolina,within_state,1,1,1300000000,1800,1300000000,1800,2021-01-21,2025-01-15,DOEM:T781,included_in_manufacturing_scope
+DOEM:R784,784,DOEM:O8ffb7b0a3b9643c8d4fccf65,Batteries,Morrisville,North Carolina,within_state,1,1,240000000,280,240000000,280,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R793,793,DOEM:Oc5f094ad63bca824fb556bc6,Electric Vehicles,Murfreesboro,Tennessee,within_state,1,1,50000000,230,50000000,230,2021-01-21,2025-01-15,DOEM:T793,included_in_manufacturing_scope
+DOEM:R795,795,DOEM:O4a761f20bdf63d08452b4d85,Nuclear,Roane County,Tennessee,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R796,796,DOEM:O1166bebb5132b13f265fedb7,Nuclear,Pinyon Plain,Arizona,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R797,797,DOEM:Oc0bdc5a8eb00b0fd4f1dc624,Solar,Sloan,Nevada,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T797,included_in_manufacturing_scope
+DOEM:R798,798,DOEM:O11c60940fa6fe591604d2413,Batteries,Liberty,North Carolina,within_state,1,1,60000000,133,60000000,133,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R799,799,DOEM:O0ed975bf302f22e8e89dfffe,Electric Vehicles,Raleigh,North Carolina,within_state,1,1,,170,0,170,2021-01-21,2025-01-15,DOEM:T799,included_in_manufacturing_scope
+DOEM:R800,800,DOEM:Of01366e61b72da674cf32a70,Electric Vehicles,High Point,North Carolina,within_state,1,1,,280,0,280,2021-01-21,2025-01-15,DOEM:T800,included_in_manufacturing_scope
+DOEM:R801,801,DOEM:O9840f81454cfafe6a7b3d3d0,Electric Vehicles,Durham,North Carolina,within_state,1,1,41000000,601,41000000,601,2021-01-21,2025-01-15,DOEM:T801,included_in_manufacturing_scope
+DOEM:R802,802,DOEM:O94488fe295fb1dcdc3ded331,Batteries,Rocky Mount,North Carolina,within_state,1,1,1400000000,1000,1400000000,1000,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R803,803,DOEM:Oaf9d3161c293ef57d2602bbc,Batteries,Liberty,North Carolina,within_state,2,1,1290000000,1750,1290000000,1750,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R804,804,DOEM:Oaf9d3161c293ef57d2602bbc,Batteries,Liberty,North Carolina,within_state,2,1,12610000000,3350,12610000000,3350,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R805,805,DOEM:Oe04184f474e6f31485848b93,Nuclear,Oak Ridge,Tennessee,within_state,1,1,12000000,40,12000000,40,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R807,807,DOEM:O9e6ed28ecdc2c0aba838fd97,Nuclear,Knoxville,Tennessee,within_state,1,1,60000000,,60000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R808,808,DOEM:O70997c64d10329f9f184bbac,Nuclear,Oak Ridge,Tennessee,within_state,1,1,300000000,400,300000000,400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R822,822,DOEM:O085e7f2f68cf4e3c15308edb,Batteries,LaVergne,Tennessee,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R823,823,DOEM:O63fe50a369960fac4c7f390d,Batteries,Henderson,Nevada,within_state,1,1,11000000,53,11000000,53,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R824,824,DOEM:O8fd5a92d74affbf954ef7767,Electric Vehicles,Knoxville,Tennessee,within_state,1,1,8000000,218,8000000,218,2021-01-21,2025-01-15,DOEM:T824,included_in_manufacturing_scope
+DOEM:R825,825,DOEM:O23c346888619975f90220a3a,Nuclear,Oak Ridge (Roane County),Tennessee,within_state,1,1,,300,0,300,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R826,826,DOEM:Oa214f5362ce1eff17c0b3865,Heat Pumps & Clean HVAC,Knoxville,Tennessee,within_state,1,1,300000000,440,300000000,440,2021-01-21,2025-01-15,DOEM:T826,included_in_manufacturing_scope
+DOEM:R827,827,DOEM:Ob7b2569f9acb8f0f1fc5692e,Heat Pumps & Clean HVAC,Winston-Salem,North Carolina,within_state,1,1,100000000,800,100000000,800,2021-01-21,2025-01-15,DOEM:T827,included_in_manufacturing_scope
+DOEM:R831,831,DOEM:Od73a190a3e66cd68203233f3,Hydrogen,Burlington,North Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T831,included_in_manufacturing_scope
+DOEM:R832,832,DOEM:O607556c54dca97dfc59f0424,Batteries,Greensboro,North Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R833,833,DOEM:Oc24e83baed78a1fb67b89c1c,Electric Vehicles,Kernersville,North Carolina,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T833,included_in_manufacturing_scope
+DOEM:R834,834,DOEM:Oc24e83baed78a1fb67b89c1c,Batteries,Kernersville,North Carolina,within_state,1,1,70000000,50,70000000,50,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R835,835,DOEM:O8cafbc54101d4cca060bad17,Batteries,Mebane,North Carolina,within_state,1,1,40000000,133,40000000,133,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R836,836,DOEM:Oc0bdc5a8eb00b0fd4f1dc624,Solar,Las Vegas,Nevada,within_state,1,1,,200,0,200,2021-01-21,2025-01-15,DOEM:T836,included_in_manufacturing_scope
+DOEM:R837,837,DOEM:O9fcc3a9b42f52c4c8e6c5b3f,Electric Vehicles,Greensboro,North Carolina,within_state,1,1,,400,0,400,2021-01-21,2025-01-15,DOEM:T837,included_in_manufacturing_scope
+DOEM:R849,849,DOEM:O5d13c883ca7a7bb30932a501,Batteries,Pryor,Oklahoma,within_state,1,1,160000000,,160000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R850,850,DOEM:O110df581dd87263aee432ce1,Heat Pumps & Clean HVAC,Telford,Tennessee,within_state,1,1,12800000,120,12800000,120,2021-01-21,2025-01-15,DOEM:T850,included_in_manufacturing_scope
+DOEM:R851,851,DOEM:O98e1b78ceb2aeccff76a4ed2,Solar,North Las Vegas,Nevada,within_state,1,1,,150,0,150,2021-01-21,2025-01-15,DOEM:T851,included_in_manufacturing_scope
+DOEM:R852,852,DOEM:O2603d06b215ab305d26ce0c2,Electric Vehicles,North Las Vegas,Nevada,within_state,1,1,40000000,250,40000000,250,2021-01-21,2025-01-15,DOEM:T852,included_in_manufacturing_scope
+DOEM:R853,853,DOEM:O98576253ad16cef84fbab5c4,Solar,Tulsa,Oklahoma,within_state,1,1,620000000,320,620000000,320,2021-01-21,2025-01-15,DOEM:T853,included_in_manufacturing_scope
+DOEM:R854,854,DOEM:O74348e8daa94acfac5e3f861,Electric Vehicles,Lebanon,Tennessee,within_state,1,1,,500,0,500,2021-01-21,2025-01-15,DOEM:T854,included_in_manufacturing_scope
+DOEM:R855,855,DOEM:O1731adb31673b0cb0b4746ef,Solar,Inola,Oklahoma,within_state,1,1,1180000000,1900,1180000000,1900,2021-01-21,2025-01-15,DOEM:T855,included_in_manufacturing_scope
+DOEM:R856,856,DOEM:O5d13c883ca7a7bb30932a501,Electric Vehicles,Pryor,Oklahoma,within_state,1,1,,2000,0,2000,2021-01-21,2025-01-15,DOEM:T856,included_in_manufacturing_scope
+DOEM:R859,859,DOEM:Oc7219b5ca0adaaf44b17183f,Batteries,North Las Vegas,Nevada,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R860,860,DOEM:O1cfc8467d356ce5d413e5f38,Solar,Stratford,Texas,within_state,1,1,,700,0,700,2021-01-21,2025-01-15,DOEM:T860,included_in_manufacturing_scope
+DOEM:R861,861,DOEM:O802dcd59e3d12f2819048de3,Batteries,Cumberland City,Tennessee,within_state,1,1,10000000,83,10000000,83,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R866,866,DOEM:O7920bb49908d8837a26c385a,Solar,Surgoinsville,Tennessee,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T866,included_in_manufacturing_scope
+DOEM:R867,867,DOEM:O4ddb95d7d0fe66400bee6e9b,Batteries,Tiptonville,Tennessee,position_unverified,1,1,150000000,140,150000000,140,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R868,868,DOEM:Of1c0b9cb24263f43557e01a6,Batteries,Silver Peak,Nevada,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R869,869,DOEM:Oce1e0bccd8f9e92de536c72a,Batteries,Clarksville,Tennessee,within_state,1,1,150000000,,150000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R870,870,DOEM:O4e07f4134e4e1c819e231d74,Solar,Portland,Tennessee,within_state,2,2,,,0,0,2021-01-21,2025-01-15,DOEM:T870,included_in_manufacturing_scope
+DOEM:R871,871,DOEM:O4e07f4134e4e1c819e231d74,Solar,Portland,Tennessee,within_state,2,2,,,0,0,2021-01-21,2025-01-15,DOEM:T871,included_in_manufacturing_scope
+DOEM:R872,872,DOEM:O0a7f997bf6c489ad00d5afb4,Batteries,Clarksville,Tennessee,within_state,1,1,70000000,68,70000000,68,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R873,873,DOEM:O917ed037e95cfb6fa92c5140,Batteries,Clarksville,Tennessee,within_state,1,1,220000000,287,220000000,287,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R874,874,DOEM:Oc2d57cb2a23f16e24e0c1839,Solar,Portland,Tennessee,within_state,1,1,80000000,550,80000000,550,2021-01-21,2025-01-15,DOEM:T874,included_in_manufacturing_scope
+DOEM:R875,875,DOEM:O0fc3c11726d3e990c42f3aed,Batteries,Clarksville,Tennessee,within_state,1,1,3200000000,860,3200000000,860,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R877,877,DOEM:Odd96ff9a4493185d0cca9d20,Batteries,Franklin,Kentucky,within_state,1,1,104000000,141,104000000,141,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R878,878,DOEM:Oa1803793957c67b00d524413,Batteries,Bartlesville,Oklahoma,within_state,1,1,110000000,150,110000000,150,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R879,879,DOEM:O51a28381f138600dbdc1467d,Offshore Wind,Chesapeake,Virginia,within_state,1,1,681000000,330,681000000,330,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R880,880,DOEM:Oc28245b41b4d93cf2000d1e3,Solar,Nenahnezad,New Mexico,within_state,1,1,,550,0,550,2021-01-21,2025-01-15,DOEM:T880,included_in_manufacturing_scope
+DOEM:R887,887,DOEM:O318530913b28bccbd9ae3bb3,Batteries,Hopkinsville,Kentucky,within_state,1,1,180000000,,180000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R888,888,DOEM:Obd72ebd48ba6d308b5b4bc78,Offshore Wind,Portsmouth,Virginia,within_state,2,1,20000000,,20000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R889,889,DOEM:O5f8b992eb526a6650106055f,Offshore Wind,Norfolk,Virginia,within_state,1,1,100000000,,100000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R890,890,DOEM:Obd72ebd48ba6d308b5b4bc78,Offshore Wind,Portsmouth,Virginia,within_state,2,1,223000000,,223000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R891,891,DOEM:O1aeb67fa1268bef0c8392086,Batteries,Hopkinsville,Kentucky,within_state,1,1,65000000,60,65000000,60,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R894,894,DOEM:Of2121433f27296b23e8359b4,Offshore Wind,Norfolk,Virginia,within_state,1,1,39300000,,39300000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R902,902,DOEM:Ob14b7a56d7ba2b952c6be418,Electric Vehicles,Hollister,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T902,included_in_manufacturing_scope
+DOEM:R905,905,DOEM:Oc7aebff73fa12554771ac371,Batteries,,California,no_town,1,1,3000000,,3000000,0,2021-01-21,2025-01-15,,no_town
+DOEM:R906,906,DOEM:Of577109ebf72f6a811cb2f6a,Batteries,,Nevada,no_town,1,1,150000000,500,150000000,500,2021-01-21,2025-01-15,,no_town
+DOEM:R907,907,DOEM:Of5a317985ed6491b06e70249,Batteries,Bowling Green,Kentucky,within_state,1,1,2000000000,2000,2000000000,2000,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R910,910,DOEM:O754e7e0be61d3056ab787b8a,Electric Vehicles,Dublin,Virginia,within_state,1,1,69000000,99,69000000,99,2021-01-21,2025-01-15,DOEM:T910,included_in_manufacturing_scope
+DOEM:R911,911,DOEM:Ob785c4d4da5245036c9495b9,Batteries,Joplin,Missouri,within_state,1,1,21000000,100,21000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R912,912,DOEM:O33fcbeb11f460ddf2e15d48b,Nuclear,Metropolis,Illinois,within_state,1,1,166000000,160,166000000,160,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R915,915,DOEM:O8279eb88751b2ffda57099c0,Electric Vehicles,Salem,Virginia,within_state,1,1,15000000,51,15000000,51,2021-01-21,2025-01-15,DOEM:T915,included_in_manufacturing_scope
+DOEM:R916,916,DOEM:O18fdd6a508ed4519ba1b335f,Batteries,,Kentucky,no_town,1,1,,113,0,113,2021-01-21,2025-01-15,,no_town
+DOEM:R917,917,DOEM:O7d3ce9a3db5141d7b9943c59,Batteries,Santa Clara,California,within_state,1,1,,115,0,115,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R921,921,DOEM:O391bd9aad74a368a36c3fc97,Hydrogen,Chesterfield,Virginia,within_state,1,1,400000000,1150,400000000,1150,2021-01-21,2025-01-15,DOEM:T921,included_in_manufacturing_scope
+DOEM:R923,923,DOEM:Obcdcf31de2a3dba70fb7340f,Batteries,Mountain View,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R924,924,DOEM:Ob5be7315bdfd1d7bb96f75d1,Batteries,San Jose,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R925,925,DOEM:Of92bab9ed47712f4d8261b33,Batteries,San Jose,California,within_state,2,2,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R926,926,DOEM:Of92bab9ed47712f4d8261b33,Batteries,San Jose,California,within_state,2,2,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R927,927,DOEM:Ob0abec854461e37ad0b5cac4,Batteries,,California,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R928,928,DOEM:O01a499961ecefc338df9aaef,Batteries,San Jose,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R929,929,DOEM:Od29026df947444b83ea3c4d5,Electric Vehicles,San Jose,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T929,included_in_manufacturing_scope
+DOEM:R930,930,DOEM:Oa80793aab8eaf3de84d6e7e0,Heat Pumps & Clean HVAC,Lynchburg,Virginia,within_state,1,1,,30,0,30,2021-01-21,2025-01-15,DOEM:T930,included_in_manufacturing_scope
+DOEM:R931,931,DOEM:O2971c0d619c5b381689150d6,Solar,Forest,Virginia,within_state,1,1,63000000,104,63000000,104,2021-01-21,2025-01-15,DOEM:T931,included_in_manufacturing_scope
+DOEM:R932,932,DOEM:Oefa2e7154e385c3a04e3aa78,Nuclear,Lynchburg,Virginia,within_state,1,1,49000000,515,49000000,515,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R939,939,DOEM:O5fa2faf31114fb592845d793,Batteries,Fremont,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R940,940,DOEM:O9a6c71fdef4f465a5835defd,Batteries,Fremont,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R941,941,DOEM:O03612012f401827928cf5132,Batteries,Fremont,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R942,942,DOEM:O06595e76fdad4c4ec6975342,Batteries,Fredericktown,Missouri,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R943,943,DOEM:O50e0eff4f25943268d7448ab,Electric Vehicles,Fremont,California,within_state,1,1,2000000,,2000000,0,2021-01-21,2025-01-15,DOEM:T943,included_in_manufacturing_scope
+DOEM:R944,944,DOEM:Obbabada9216617206fe6cdcc,Solar,Fremont,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T944,included_in_manufacturing_scope
+DOEM:R945,945,DOEM:O60fb8caa46e8e311bddecbff,Batteries,Fremont,California,within_state,1,1,,120,0,120,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R946,946,DOEM:Of912865ddf4e4bc0eeee362b,Electric Vehicles,Newark,California,position_unverified,1,1,20000000,200,20000000,200,2021-01-21,2025-01-15,DOEM:T946,included_in_manufacturing_scope
+DOEM:R947,947,DOEM:O2c70ad7633878d31308d55c9,Electric Vehicles,Milpitas,California,within_state,1,1,29000000,264,29000000,264,2021-01-21,2025-01-15,DOEM:T947,included_in_manufacturing_scope
+DOEM:R948,948,DOEM:O09b1954ea46e7cf4e2213d65,Hydrogen,Newark,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T948,included_in_manufacturing_scope
+DOEM:R949,949,DOEM:O7b4422500f45a9f5368ec1d4,Hydrogen,Fremont,California,within_state,1,1,275000000,400,275000000,400,2021-01-21,2025-01-15,DOEM:T949,included_in_manufacturing_scope
+DOEM:R955,955,DOEM:O72d1d145daed4230c5241e4a,Batteries,Fredericktown,Missouri,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R956,956,DOEM:O0f7f24ac91a85d47a24a2fff,Batteries,,Kentucky,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R957,957,DOEM:O3b3e71df0b87a80814e9fd5e,Batteries,Mechanicsville,Virginia,within_state,1,1,6000000,,6000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R958,958,DOEM:O478bfc4e756590a76e6ae0fb,Batteries,Hayward,California,within_state,1,1,30000000,,30000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R959,959,DOEM:O9dba791f9dc0f4a7935fd0c2,Electric Vehicles,Hayward,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T959,included_in_manufacturing_scope
+DOEM:R960,960,DOEM:Od7700ce68e237457c2773a8f,Electric Vehicles,Berea,Kentucky,within_state,1,1,153000000,167,153000000,167,2021-01-21,2025-01-15,DOEM:T960,included_in_manufacturing_scope
+DOEM:R967,967,DOEM:O60ac34f675f38c539d2006ad,Batteries,Livermore,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R968,968,DOEM:O68d9f5847f618e5972a01786,Batteries,Viburnum,Missouri,within_state,1,1,7000000,,7000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R969,969,DOEM:Of92bab9ed47712f4d8261b33,Batteries,San Leandro,California,within_state,1,1,20000000,,20000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R970,970,DOEM:O3556865aa84f287457c84c9d,Batteries,Brisbane,California,within_state,1,1,29000000,,29000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R971,971,DOEM:O08e9621bd534232e16001f2b,Batteries,Silver Peak,Nevada,within_state,1,1,30000000,,30000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R972,972,DOEM:Odb10ebc77508ba5ae66ad972,Electric Vehicles,Livermore,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T972,included_in_manufacturing_scope
+DOEM:R973,973,DOEM:O00831cf2484276df1b15f57f,Heat Pumps & Clean HVAC,San Francisco,California,within_state,1,1,27500000,,27500000,0,2021-01-21,2025-01-15,DOEM:T973,included_in_manufacturing_scope
+DOEM:R974,974,DOEM:O63af18ae18d0ca0ef23c092f,Batteries,Elizabethtown,Kentucky,within_state,1,1,50000000,93,50000000,93,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R975,975,DOEM:O8634f531740221619cf9b3c7,Batteries,Elizabethtown,Kentucky,within_state,1,1,239000000,122,239000000,122,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R976,976,DOEM:O8fb0f56facbec2e09ce077dd,Heat Pumps & Clean HVAC,Buena Vista,Virginia,within_state,1,1,,150,0,150,2021-01-21,2025-01-15,DOEM:T976,included_in_manufacturing_scope
+DOEM:R977,977,DOEM:O65160eeb26e86edb43ec0a33,Nuclear,Shootaring Canyon,Utah,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R979,979,DOEM:O50e0eff4f25943268d7448ab,Batteries,Lathrop,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R980,980,DOEM:O2d523ca8e56ba3703c499469,Batteries,Oakland,California,within_state,1,1,3000000,,3000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R981,981,DOEM:O892330eeb5868556a74f249c,Electric Vehicles,West Oakland,California,within_state,1,1,4000000,,4000000,0,2021-01-21,2025-01-15,DOEM:T981,included_in_manufacturing_scope
+DOEM:R988,988,DOEM:O8e98820744ebb347b2dc7ec0,Batteries,Richmond,California,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R989,989,DOEM:O3837a5e6786bbb08a607d277,Batteries,Berkeley,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R992,992,DOEM:Oc2169853478ecfb88567a93c,Offshore Wind,Bradenburg,Kentucky,within_state,1,1,1700000000,,1700000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R993,993,DOEM:Oeb50a4ee51a6aae623a9e81a,Land-Based Wind,Hutchinson,Kansas,within_state,1,1,,90,0,90,2021-01-21,2025-01-15,DOEM:T993,included_in_manufacturing_scope
+DOEM:R994,994,DOEM:Oe0db780ae6c2bfde15eddd48,Electric Vehicles,Sheperdsville,Kentucky,within_state,1,1,10000000,218,10000000,218,2021-01-21,2025-01-15,DOEM:T994,included_in_manufacturing_scope
+DOEM:R1002,1002,DOEM:Of106375179c1a0127179e38a,Batteries,Tonopah,Nevada,within_state,1,1,5000000,,5000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1003,1003,DOEM:Ob0abec854461e37ad0b5cac4,Batteries,Louisville,Kentucky,position_unverified,1,1,25000000,114,25000000,114,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1004,1004,DOEM:Oa4c5092dbd4c2ae778fd77fe,Land-Based Wind,Pueblo,Colorado,within_state,1,1,250000000,850,250000000,850,2021-01-21,2025-01-15,DOEM:T1004,included_in_manufacturing_scope
+DOEM:R1005,1005,DOEM:O622092c2bc3fd770bc51666d,Batteries,Shelbyville,Kentucky,within_state,1,1,712000000,1572,712000000,1572,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1007,1007,DOEM:Oaf9d3161c293ef57d2602bbc,Batteries,Georgetown,Kentucky,within_state,1,1,650000000,,650000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1008,1008,DOEM:Oaf9d3161c293ef57d2602bbc,Electric Vehicles,Georgetown,Kentucky,within_state,2,1,461000000,,461000000,0,2021-01-21,2025-01-15,DOEM:T1008,included_in_manufacturing_scope
+DOEM:R1009,1009,DOEM:Oaf9d3161c293ef57d2602bbc,Electric Vehicles,Georgetown,Kentucky,within_state,2,1,1241000000,,1241000000,0,2021-01-21,2025-01-15,DOEM:T1009,included_in_manufacturing_scope
+DOEM:R1010,1010,DOEM:Ocdf5f17c4111830e3b08e016,Offshore Wind,Ocean City,Maryland,position_unverified,1,1,20000000,,20000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1011,1011,DOEM:Oaf9d3161c293ef57d2602bbc,Batteries,Princeton,Indiana,within_state,1,1,700000000,170,700000000,170,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1012,1012,DOEM:Oaf9d3161c293ef57d2602bbc,Electric Vehicles,Princeton,Indiana,within_state,1,1,700000000,170,700000000,170,2021-01-21,2025-01-15,DOEM:T1012,included_in_manufacturing_scope
+DOEM:R1013,1013,DOEM:O9e1e61e72ff7b8c4f92d155c,Solar,Jeffersonville,Indiana,position_unverified,1,1,812000000,1200,812000000,1200,2021-01-21,2025-01-15,DOEM:T1013,included_in_manufacturing_scope
+DOEM:R1023,1023,DOEM:O67e0506dda020754203c4e6e,Electric Vehicles,Charleston,West Virginia,within_state,1,1,,900,0,900,2021-01-21,2025-01-15,DOEM:T1023,included_in_manufacturing_scope
+DOEM:R1026,1026,DOEM:O4de9a6674e0037bef8874345,Hydrogen,Charlestown,Massachusetts,position_unverified,1,1,160000000,,160000000,0,2021-01-21,2025-01-15,DOEM:T1026,included_in_manufacturing_scope
+DOEM:R1028,1028,DOEM:O52d7c03bdcf1450328e88cf4,Batteries,Moab,Utah,within_state,1,1,495000000,,495000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1029,1029,DOEM:Odfd417f68aafce8708ee15ff,Electric Vehicles,Windsor,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1029,included_in_manufacturing_scope
+DOEM:R1030,1030,DOEM:O53b04f409ad5f5a2b251d15e,Solar,Windsor,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1030,included_in_manufacturing_scope
+DOEM:R1054,1054,DOEM:Oa4a841db462e8847ca775923,Batteries,Sacramento,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1055,1055,DOEM:O9ef88d4acd9212eecb8a0faf,Offshore Wind,Federalsburg,Maryland,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1056,1056,DOEM:Oe3adf0ae54516cbc71d79dcb,Solar,Sacramento,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1056,included_in_manufacturing_scope
+DOEM:R1057,1057,DOEM:O6c2176126c9d73a10e61647e,Batteries,Hanging Rock,Ohio,within_state,1,1,120000000,60,120000000,60,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1062,1062,DOEM:O60ac34f675f38c539d2006ad,Batteries,Sacramento,California,within_state,1,1,34000000,,34000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1063,1063,DOEM:Ofa6a4079dcfad963052eb58b,Solar,McClellan Park,California,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1063,included_in_manufacturing_scope
+DOEM:R1064,1064,DOEM:O2228bc4071f391f6ddc940ff,Solar,Woodland,California,within_state,1,1,25000000,,25000000,0,2021-01-21,2025-01-15,DOEM:T1064,included_in_manufacturing_scope
+DOEM:R1066,1066,DOEM:O1ab57398f45bc3e076752ae9,Electric Vehicles,Roseville,California,within_state,1,1,1500000000,,1500000000,0,2021-01-21,2025-01-15,DOEM:T1066,included_in_manufacturing_scope
+DOEM:R1073,1073,DOEM:O3aa598b899105dbc501ce8a0,Batteries,East Alton,Illinois,within_state,1,1,500000000,,500000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1074,1074,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Bedford,Indiana,within_state,2,1,45000000,,45000000,0,2021-01-21,2025-01-15,DOEM:T1074,included_in_manufacturing_scope
+DOEM:R1075,1075,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Bedford,Indiana,within_state,2,1,51000000,,51000000,0,2021-01-21,2025-01-15,DOEM:T1075,included_in_manufacturing_scope
+DOEM:R1076,1076,DOEM:Oae31db68cf26b16c2b797936,Offshore Wind,Sparrows Point,Maryland,position_unverified,1,1,47000000,,47000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1077,1077,DOEM:O928944428b1dfd1f39a1e400,Batteries,Ravenswood,West Virginia,within_state,1,1,22000000,105,22000000,105,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1078,1078,DOEM:O13e66b8d3dcc7a8108c1af6a,Batteries,Desoto,Kansas,within_state,1,1,110000000,180,110000000,180,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1079,1079,DOEM:O06766adfd4315afaf8b77a59,Batteries,DeSoto,Kansas,within_state,1,1,4000000000,4000,4000000000,4000,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1084,1084,DOEM:O6f08d153fc9d18ec03c6eaed,Nuclear,Green River,Utah,within_state,1,1,60000000,,60000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1093,1093,DOEM:O9e6ed28ecdc2c0aba838fd97,Nuclear,Piketon,Ohio,within_state,1,1,,100,0,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1094,1094,DOEM:O87a163305667c8b60aa327ab,Electric Vehicles,Bowie,Maryland,within_state,1,1,49000000,300,49000000,300,2021-01-21,2025-01-15,DOEM:T1094,included_in_manufacturing_scope
+DOEM:R1105,1105,DOEM:O1166bebb5132b13f265fedb7,Nuclear,Whirlwind,Colorado,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1106,1106,DOEM:Of861692dbcd1e736f882f540,Nuclear,Piketon,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1107,1107,DOEM:O307d240e413fd59598ca8cf9,Nuclear,Piketon,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1108,1108,DOEM:O8c97ef79ed5bdb5891d3ecc0,Nuclear,Piketon,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1109,1109,DOEM:O2bf82d6fb4d0b6a98f18eb64,Nuclear,Piketon,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1116,1116,DOEM:Oe6f67920382cb1d15b8d638d,Electric Vehicles,Kansas City,Kansas,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1116,included_in_manufacturing_scope
+DOEM:R1117,1117,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Kansas City,Kansas,position_unverified,1,1,391000000,,391000000,0,2021-01-21,2025-01-15,DOEM:T1117,included_in_manufacturing_scope
+DOEM:R1118,1118,DOEM:Oc3eb2aacc37709d9b9dbd191,Electric Vehicles,Cincinnati,Ohio,within_state,1,1,150000000,60,150000000,60,2021-01-21,2025-01-15,DOEM:T1118,included_in_manufacturing_scope
+DOEM:R1119,1119,DOEM:O3cf5b00587ba80bb10776b97,Electric Vehicles,Columbus,Indiana,within_state,1,1,100000000,85,100000000,85,2021-01-21,2025-01-15,DOEM:T1119,included_in_manufacturing_scope
+DOEM:R1141,1141,DOEM:Od601d451ea139bec5c0b8ec1,Offshore Wind,Sparrows Point,Maryland,position_unverified,1,1,14000000,,14000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1142,1142,DOEM:Oed6b26e9794b5e5265a33879,Offshore Wind,Sparrows Point,Maryland,position_unverified,1,1,140000000,,140000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1143,1143,DOEM:O7a9ddaa859ca78f6a1e3e4ac,Offshore Wind,Sparrows Point,Maryland,position_unverified,1,1,150000000,,150000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1144,1144,DOEM:O35d2f3466b33b51766d56547,Electric Vehicles,Columbus,Indiana,within_state,1,1,150000000,250,150000000,250,2021-01-21,2025-01-15,DOEM:T1144,included_in_manufacturing_scope
+DOEM:R1145,1145,DOEM:O6b8ea3dbb5457186da414c02,Electric Vehicles,Kansas City,Missouri,within_state,1,1,95000000,1100,95000000,1100,2021-01-21,2025-01-15,DOEM:T1145,included_in_manufacturing_scope
+DOEM:R1150,1150,DOEM:O7ea0e43674623d07c68802a3,Nuclear,Anmoore,West Virginia,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1152,1152,DOEM:O7f9e478559dc88f827d8ee73,Batteries,Fairfield,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1153,1153,DOEM:O039384289daeb948ac0b83e8,Electric Vehicles,Hamilton,Ohio,within_state,1,1,,42,0,42,2021-01-21,2025-01-15,DOEM:T1153,included_in_manufacturing_scope
+DOEM:R1154,1154,DOEM:O1c4323095451369afd004fa5,Batteries,Liberty,Missouri,within_state,1,1,,50,0,50,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1155,1155,DOEM:O752b06def8488cdf63656262,Offshore Wind,Atlantic City,New Jersey,position_unverified,1,1,14000000,70,14000000,70,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1156,1156,DOEM:O60ac34f675f38c539d2006ad,Batteries,Bridgeport,West Virginia,within_state,1,1,23000000,75,23000000,75,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1170,1170,DOEM:Od8209a73144c48db2dcec95b,Offshore Wind,Lower Alloways Creek,New Jersey,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1171,1171,DOEM:O48b1940b0aa77749319f9deb,Offshore Wind,Lower Alloways Creek,New Jersey,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1172,1172,DOEM:O61eb2de0e2764a0acf57af91,Offshore Wind,Lower Alloways Creek,New Jersey,position_unverified,1,1,13000000,,13000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1177,1177,DOEM:Ob7830c5b9fff66e999a93e22,Batteries,Reno,Nevada,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1178,1178,DOEM:Of106375179c1a0127179e38a,Batteries,McCarran,Nevada,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1179,1179,DOEM:Of21fc7c5d2bc05797a8e1c26,Batteries,McCarran,Nevada,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1180,1180,DOEM:O50e0eff4f25943268d7448ab,Batteries,Sparks,Nevada,within_state,1,1,1800000000,1500,1800000000,1500,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1181,1181,DOEM:O50e0eff4f25943268d7448ab,Electric Vehicles,Sparks,Nevada,within_state,1,1,1800000000,1500,1800000000,1500,2021-01-21,2025-01-15,DOEM:T1181,included_in_manufacturing_scope
+DOEM:R1182,1182,DOEM:Occfa8479593710a444673b81,Nuclear,Garfield County,Wyoming,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1191,1191,DOEM:Oae396e0cc9478018025f3cdb,Heat Pumps & Clean HVAC,Rushville,Indiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1191,included_in_manufacturing_scope
+DOEM:R1192,1192,DOEM:Oa1d78ba85e49cf1dd6e699bf,Batteries,Springboro,Ohio,within_state,1,1,166000000,33,166000000,33,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1193,1193,DOEM:Odd57a609ff9820604f78ed09,Batteries,Fernley,Nevada,within_state,1,1,179000000,74,179000000,74,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1194,1194,DOEM:O13d3f01d9710eaab3b607b33,Batteries,Jeffersonville,Ohio,within_state,1,1,3500000000,2200,3500000000,2200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1202,1202,DOEM:O03ce531578136eaf29091100,Batteries,Plainfield,Indiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1203,1203,DOEM:O754e7e0be61d3056ab787b8a,Electric Vehicles,Hagerstown,Maryland,within_state,1,1,69000000,98,69000000,98,2021-01-21,2025-01-15,DOEM:T1203,included_in_manufacturing_scope
+DOEM:R1204,1204,DOEM:O35091820a9a4a69ea75ae554,Batteries,Kettering,Ohio,within_state,1,1,55000000,120,55000000,120,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1205,1205,DOEM:Obd25be1a971a1ed2a497cd73,Batteries,Chico,California,within_state,1,1,,130,0,130,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1206,1206,DOEM:Of92bab9ed47712f4d8261b33,Batteries,Reno,Nevada,within_state,1,1,1000000000,200,1000000000,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1207,1207,DOEM:O1166bebb5132b13f265fedb7,Nuclear,Lakewood,Colorado,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1225,1225,DOEM:O04ccbc181e2896200dc8aa07,Batteries,Dayton,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1226,1226,DOEM:O48eb8bec97e0fbb00f9365bd,Offshore Wind,Paulsboro,New Jersey,within_state,1,1,59000000,,59000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1227,1227,DOEM:O5c4aaf9b591f5ebf8c20ad17,Offshore Wind,Paulsboro,New Jersey,within_state,1,1,105000000,,105000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1228,1228,DOEM:Oe12b780de882b6d81d3dd94a,Solar,Decatur,Illinois,within_state,1,1,350000000,,350000000,0,2021-01-21,2025-01-15,DOEM:T1228,included_in_manufacturing_scope
+DOEM:R1229,1229,DOEM:Od67cd1aeebc5965c3d008e3e,Batteries,Indianapolis,Indiana,within_state,1,1,,80,0,80,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1230,1230,DOEM:Od061d39ce84bcc22988b0644,Solar,Indianapolis,Indiana,within_state,1,1,36000000,244,36000000,244,2021-01-21,2025-01-15,DOEM:T1230,included_in_manufacturing_scope
+DOEM:R1246,1246,DOEM:O63f563439ad8cba7226f1763,Electric Vehicles,Decatur,Illinois,within_state,1,1,20000000,50,20000000,50,2021-01-21,2025-01-15,DOEM:T1246,included_in_manufacturing_scope
+DOEM:R1247,1247,DOEM:Off755c097211ae8989382e8b,Batteries,Indianapolis,Indiana,within_state,1,1,,350,0,350,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1248,1248,DOEM:O48b1940b0aa77749319f9deb,Land-Based Wind,Brighton,Colorado,within_state,1,1,20000000,500,20000000,500,2021-01-21,2025-01-15,DOEM:T1248,included_in_manufacturing_scope
+DOEM:R1249,1249,DOEM:Oe880366dc64155444f755ddf,Electric Vehicles,Dayton,Ohio,within_state,1,1,478000000,2000,478000000,2000,2021-01-21,2025-01-15,DOEM:T1249,included_in_manufacturing_scope
+DOEM:R1250,1250,DOEM:O5039dab78b9ada60cc08ea61,Nuclear,Camden,New Jersey,within_state,1,1,7400000000,,7400000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1275,1275,DOEM:O18fdd6a508ed4519ba1b335f,Batteries,Noblesville,Indiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1276,1276,DOEM:O2ecb3bef0d3a57d8b1f0703a,Batteries,Anderson,Indiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1277,1277,DOEM:Of7b4299421780f78e97c1071,Batteries,Columbus,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1278,1278,DOEM:O6cabe26f37559e10430e2786,Electric Vehicles,Columbus,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1278,included_in_manufacturing_scope
+DOEM:R1279,1279,DOEM:O626f73256c2897b00482c523,Batteries,Thornton,Colorado,within_state,2,1,50000000,40,50000000,40,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1280,1280,DOEM:O9902bbae07818442afcd2e37,Electric Vehicles,York,Pennsylvania,within_state,1,1,89000000,125,89000000,125,2021-01-21,2025-01-15,DOEM:T1280,included_in_manufacturing_scope
+DOEM:R1281,1281,DOEM:O5c17ab6fdef8efe9a03b31b6,Batteries,Hilliard,Ohio,within_state,1,1,14000000,150,14000000,150,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1282,1282,DOEM:O626f73256c2897b00482c523,Batteries,Thornton,Colorado,within_state,2,1,,200,0,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1283,1283,DOEM:O5fa2faf31114fb592845d793,Batteries,Brighton,Colorado,within_state,1,1,190000000,332,190000000,332,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1284,1284,DOEM:O3d7b83a2497025eb614d7e86,Hydrogen,Columbus,Ohio,within_state,1,1,297000000,680,297000000,680,2021-01-21,2025-01-15,DOEM:T1284,included_in_manufacturing_scope
+DOEM:R1285,1285,DOEM:O9b6255c006dca0d85a8e507a,Solar,Pataskala,Ohio,within_state,1,1,220000000,850,220000000,850,2021-01-21,2025-01-15,DOEM:T1285,included_in_manufacturing_scope
+DOEM:R1286,1286,DOEM:O7ad845c1ecfb6a1885f28804,Solar,Brighton,Colorado,within_state,1,1,250000000,900,250000000,900,2021-01-21,2025-01-15,DOEM:T1286,included_in_manufacturing_scope
+DOEM:R1295,1295,DOEM:O07feefb59294066710bb9844,Batteries,Bedford,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1296,1296,DOEM:O1932b06f3d08d9bb3edbeae3,Electric Vehicles,King of Prussia,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1296,included_in_manufacturing_scope
+DOEM:R1305,1305,DOEM:Oe1287e2e08a9bc3f617426e8,Batteries,Provo,Utah,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1306,1306,DOEM:O28cf1cad872b386f2d12c9b0,Batteries,Eighty Four,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1307,1307,DOEM:O0661102e48fa2692dc9ffff1,Batteries,Freehold,New Jersey,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1308,1308,DOEM:O096495ef722e0e29f2fd5e9b,Electric Vehicles,Freehold,New Jersey,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1308,included_in_manufacturing_scope
+DOEM:R1309,1309,DOEM:O81812cfcb6f34c13272fcf11,Electric Vehicles,Beech Bottom,West Virginia,position_unverified,1,1,5000000,100,5000000,100,2021-01-21,2025-01-15,DOEM:T1309,included_in_manufacturing_scope
+DOEM:R1329,1329,DOEM:Oa89b53b608d65671dbb6f4c2,Electric Vehicles,Cranberry,New Jersey,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1329,included_in_manufacturing_scope
+DOEM:R1330,1330,DOEM:O54db1a9bc6eeee16eff87a29,Solar,Johnstown,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1330,included_in_manufacturing_scope
+DOEM:R1331,1331,DOEM:Oee44af7d3939af66525e2c64,Electric Vehicles,East Liberty,Ohio,within_state,1,1,300000000,120,300000000,120,2021-01-21,2025-01-15,DOEM:T1331,included_in_manufacturing_scope
+DOEM:R1332,1332,DOEM:Oee44af7d3939af66525e2c64,Electric Vehicles,Marysville,Ohio,within_state,1,1,300000000,120,300000000,120,2021-01-21,2025-01-15,DOEM:T1332,included_in_manufacturing_scope
+DOEM:R1333,1333,DOEM:O8e5c8851c12a0b5f36ce122b,Solar,Tipton,Indiana,within_state,1,1,500000000,700,500000000,700,2021-01-21,2025-01-15,DOEM:T1333,included_in_manufacturing_scope
+DOEM:R1334,1334,DOEM:O5819888352a09960a104d1ee,Batteries,Sidney,Ohio,within_state,1,1,916000000,1200,916000000,1200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1335,1335,DOEM:O62695a8dd7d61ac32900444d,Offshore Wind,Mingo Junction,Ohio,position_unverified,1,1,145000000,,145000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1336,1336,DOEM:O57152ff96f5ada475e8ae403,Electric Vehicles,Delaware,Ohio,within_state,1,1,,25,0,25,2021-01-21,2025-01-15,DOEM:T1336,included_in_manufacturing_scope
+DOEM:R1341,1341,DOEM:O7165144226d0f6d3d7a8c55d,Batteries,American Fork,Utah,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1342,1342,DOEM:O831bbc39aa55a145d40fabab,Electric Vehicles,Loveland,Colorado,within_state,1,1,5000000,,5000000,0,2021-01-21,2025-01-15,DOEM:T1342,included_in_manufacturing_scope
+DOEM:R1343,1343,DOEM:O98008e5eb342c6409cc02bc7,Batteries,Burgettstown,Pennsylvania,within_state,1,1,,35,0,35,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1344,1344,DOEM:Oee44af7d3939af66525e2c64,Electric Vehicles,Anna,Ohio,within_state,1,1,100000000,60,100000000,60,2021-01-21,2025-01-15,DOEM:T1344,included_in_manufacturing_scope
+DOEM:R1345,1345,DOEM:O84a1136e1974fac7ad01d9ed,Batteries,Turtle Creek,Pennsylvania,within_state,1,1,25000000,125,25000000,125,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1346,1346,DOEM:O48b1940b0aa77749319f9deb,Land-Based Wind,Windsor,Colorado,within_state,1,1,20000000,500,20000000,500,2021-01-21,2025-01-15,DOEM:T1346,included_in_manufacturing_scope
+DOEM:R1347,1347,DOEM:O28cf1cad872b386f2d12c9b0,Batteries,Weirton,West Virginia,within_state,1,1,910000000,750,910000000,750,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1359,1359,DOEM:O5d50ad53edd15bf3d2615c49,Nuclear,Etna,Pennsylvania,within_state,1,1,22000000,40,22000000,40,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1360,1360,DOEM:Oad239b79bf8e5cade19a19d0,Batteries,Tooele,Utah,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1361,1361,DOEM:O917ed037e95cfb6fa92c5140,Batteries,Windsor,Colorado,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1362,1362,DOEM:Oe0db780ae6c2bfde15eddd48,Batteries,Normal,Illinois,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1363,1363,DOEM:Of021f32adee5e67859d7bd2a,Batteries,,Indiana,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R1364,1364,DOEM:O0dfe3d812db95c96471bd4fd,Batteries,Pittsburgh,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1365,1365,DOEM:Od80424600def5b39f148a95e,Batteries,Copperton,Utah,within_state,1,1,498000000,,498000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1366,1366,DOEM:Oe0db780ae6c2bfde15eddd48,Electric Vehicles,Normal,Illinois,within_state,3,1,50000000,,50000000,0,2021-01-21,2025-01-15,DOEM:T1366,included_in_manufacturing_scope
+DOEM:R1367,1367,DOEM:Oada93793076d6aef618f25df,Offshore Wind,Staten Island,New York,position_unverified,1,1,48000000,,48000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1368,1368,DOEM:O54db1a9bc6eeee16eff87a29,Solar,Ebensburg,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1368,included_in_manufacturing_scope
+DOEM:R1369,1369,DOEM:O089e7ce7fcdf1799cc938324,Batteries,Kokomo,Indiana,within_state,1,1,75000000,75,75000000,75,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1370,1370,DOEM:O754e7e0be61d3056ab787b8a,Electric Vehicles,Macungie,Pennsylvania,within_state,1,1,69000000,98,69000000,98,2021-01-21,2025-01-15,DOEM:T1370,included_in_manufacturing_scope
+DOEM:R1371,1371,DOEM:O0e7fd650568adeb14c889851,Batteries,Kokomo,Indiana,within_state,1,1,102000000,100,102000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1372,1372,DOEM:O9bc5adc1234398ec96f708c1,Offshore Wind,Port Reading,New Jersey,position_unverified,1,1,79000000,100,79000000,100,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1373,1373,DOEM:Ocb9a1297abe84a5b44fe7d2a,Electric Vehicles,New Philadelphia,Ohio,within_state,1,1,32000000,200,32000000,200,2021-01-21,2025-01-15,DOEM:T1373,included_in_manufacturing_scope
+DOEM:R1374,1374,DOEM:O285828e408cfaeed2f12a7f7,Batteries,Kokomo,Indiana,within_state,1,1,26000000,217,26000000,217,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1375,1375,DOEM:O18fdd6a508ed4519ba1b335f,Batteries,Marion,Indiana,within_state,1,1,30000000,250,30000000,250,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1376,1376,DOEM:Oe0db780ae6c2bfde15eddd48,Electric Vehicles,Normal,Illinois,within_state,3,1,1500000000,550,1500000000,550,2021-01-21,2025-01-15,DOEM:T1376,included_in_manufacturing_scope
+DOEM:R1377,1377,DOEM:Oe0db780ae6c2bfde15eddd48,Electric Vehicles,Normal,Illinois,within_state,3,1,,800,0,800,2021-01-21,2025-01-15,DOEM:T1377,included_in_manufacturing_scope
+DOEM:R1378,1378,DOEM:Od779d346d91e3dd7bfd336d1,Electric Vehicles,Kokomo,Indiana,within_state,1,1,405000000,850,405000000,850,2021-01-21,2025-01-15,DOEM:T1378,included_in_manufacturing_scope
+DOEM:R1379,1379,DOEM:Obe9d41d5cb9da06044d76c60,Batteries,Kokomo,Indiana,within_state,2,1,2500000000,1400,2500000000,1400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1380,1380,DOEM:Obe9d41d5cb9da06044d76c60,Batteries,Kokomo,Indiana,within_state,2,1,3200000000,1400,3200000000,1400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1386,1386,DOEM:Oeb50a4ee51a6aae623a9e81a,Land-Based Wind,Fort Madison,Iowa,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1386,included_in_manufacturing_scope
+DOEM:R1387,1387,DOEM:O4056dcf3527a92b987eea469,Offshore Wind,Brooklyn,New York,within_state,2,1,25000000,,25000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1388,1388,DOEM:O1bd0757facd3d239f050b67d,Solar,Leetsdale,Pennsylvania,within_state,2,2,,,0,0,2021-01-21,2025-01-15,DOEM:T1388,included_in_manufacturing_scope
+DOEM:R1389,1389,DOEM:O1bd0757facd3d239f050b67d,Solar,Leetsdale,Pennsylvania,within_state,2,2,,,0,0,2021-01-21,2025-01-15,DOEM:T1389,included_in_manufacturing_scope
+DOEM:R1390,1390,DOEM:Oa1ef5520311cae9e3f02ed4a,Solar,New Kensington,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1390,included_in_manufacturing_scope
+DOEM:R1391,1391,DOEM:Ocec37bd42e2b76c2ae9ab646,Batteries,Grantsville,Utah,within_state,1,1,10000000,155,10000000,155,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1392,1392,DOEM:O7e00c3fe6c852b154736371e,Electric Vehicles,Dover,Ohio,within_state,1,1,234000000,450,234000000,450,2021-01-21,2025-01-15,DOEM:T1392,included_in_manufacturing_scope
+DOEM:R1393,1393,DOEM:O4056dcf3527a92b987eea469,Offshore Wind,Brooklyn,New York,within_state,2,1,861000000,1000,861000000,1000,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1398,1398,DOEM:O73cf6d84799de519833a2b21,Electric Vehicles,Easton,Pennsylvania,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1398,included_in_manufacturing_scope
+DOEM:R1399,1399,DOEM:O8c9be635e8436b61ca803343,Solar,West Valley,Utah,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1399,included_in_manufacturing_scope
+DOEM:R1400,1400,DOEM:O113a81654472a50d6b2c0b69,Electric Vehicles,Salt Lake City,Utah,within_state,1,1,,42,0,42,2021-01-21,2025-01-15,DOEM:T1400,included_in_manufacturing_scope
+DOEM:R1401,1401,DOEM:Ode74635684396b847f5e6b43,Electric Vehicles,Lima,Ohio,within_state,1,1,30000000,50,30000000,50,2021-01-21,2025-01-15,DOEM:T1401,included_in_manufacturing_scope
+DOEM:R1419,1419,DOEM:Ode74635684396b847f5e6b43,Electric Vehicles,Dunkirk,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1419,included_in_manufacturing_scope
+DOEM:R1420,1420,DOEM:Oe93033ee84e08eeba5ec633f,Electric Vehicles,Holbrook,New York,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1420,included_in_manufacturing_scope
+DOEM:R1421,1421,DOEM:Oae31db68cf26b16c2b797936,Offshore Wind,Eureka,California,within_state,1,1,9000000,,9000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1422,1422,DOEM:Oe9ec83e3619f71365ba13fbe,Offshore Wind,Eureka,California,within_state,1,1,11000000,,11000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1423,1423,DOEM:O8a1899cc9a9d6bed053d423e,Offshore Wind,Eureka,California,within_state,1,1,427000000,,427000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1424,1424,DOEM:Ocbab4572b912dacbe8eaeaed,Solar,Salt Lake City,Utah,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1424,included_in_manufacturing_scope
+DOEM:R1441,1441,DOEM:Od6cedad44a1cf900b165ced0,Electric Vehicles,Ottawa,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1441,included_in_manufacturing_scope
+DOEM:R1445,1445,DOEM:O9c7812207cea7302f5161aa3,Batteries,Pearl River,New York,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1446,1446,DOEM:Oa725ed4f77a31e8875afe58d,Offshore Wind,Bridgeport,Connecticut,position_unverified,1,1,11000000,,11000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1454,1454,DOEM:O0f7f24ac91a85d47a24a2fff,Batteries,Lordstown,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1455,1455,DOEM:O6a1205b11a0e037639c2237d,Offshore Wind,Bridgeport,Connecticut,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1456,1456,DOEM:O069c87a3dcd2ef801ea4ae77,Solar,Pierceton,Indiana,within_state,1,1,5000000,,5000000,0,2021-01-21,2025-01-15,DOEM:T1456,included_in_manufacturing_scope
+DOEM:R1457,1457,DOEM:O578c5a19d024f2092e9219c1,Batteries,Warren,Ohio,within_state,1,1,,35,0,35,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1458,1458,DOEM:O108c531c9bd0fef16e7a0541,Batteries,Niles,Ohio,within_state,1,1,435000000,160,435000000,160,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1459,1459,DOEM:O7c593f357aad086b783424cd,Batteries,Bridgeport,Connecticut,within_state,1,1,48000000,200,48000000,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1460,1460,DOEM:O9a6c71fdef4f465a5835defd,Batteries,Manteno,Illinois,within_state,1,1,2000000000,2600,2000000000,2600,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1464,1464,DOEM:O9693d1a0c72f230af2c01e91,Electric Vehicles,Shelton,Connecticut,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1464,included_in_manufacturing_scope
+DOEM:R1465,1465,DOEM:O069c87a3dcd2ef801ea4ae77,Solar,Warsaw,Indiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1465,included_in_manufacturing_scope
+DOEM:R1466,1466,DOEM:O83bd6637f13a31f727447c10,Solar,Bowling Green,Ohio,within_state,1,1,9000000,96,9000000,96,2021-01-21,2025-01-15,DOEM:T1466,included_in_manufacturing_scope
+DOEM:R1469,1469,DOEM:Obe96e8a6d312e1d564a7971a,Nuclear,Elmore,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1471,1471,DOEM:O6bb054a6cbd8ca30e4f1cdf6,Offshore Wind,North Kingstown,Rhode Island,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1472,1472,DOEM:O862758be615121c46cd23741,Offshore Wind,North Kingstown,Rhode Island,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1473,1473,DOEM:Oad7b0eefe1b8094c7619ea00,Offshore Wind,North Kingston,Rhode Island,position_unverified,1,1,2000000,,2000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1474,1474,DOEM:O5c0a80f8d803fd1f8e4e6206,Electric Vehicles,Southbury,Connecticut,within_state,1,1,,100,0,100,2021-01-21,2025-01-15,DOEM:T1474,included_in_manufacturing_scope
+DOEM:R1475,1475,DOEM:O62389800efc8494904b470be,Solar,Cochranton,Pennsylvania,within_state,1,1,180000000,130,180000000,130,2021-01-21,2025-01-15,DOEM:T1475,included_in_manufacturing_scope
+DOEM:R1476,1476,DOEM:Obec1204ac90444711c585752,Electric Vehicles,Channahon,Illinois,within_state,1,1,70000000,745,70000000,745,2021-01-21,2025-01-15,DOEM:T1476,included_in_manufacturing_scope
+DOEM:R1477,1477,DOEM:O6b8ea3dbb5457186da414c02,Electric Vehicles,Avon Lake,Ohio,position_unverified,1,1,1500000000,1800,1500000000,1800,2021-01-21,2025-01-15,DOEM:T1477,included_in_manufacturing_scope
+DOEM:R1484,1484,DOEM:O383612d6bd1a4cd112a0ccd4,Electric Vehicles,Euclid,Ohio,within_state,1,1,15000000,,15000000,0,2021-01-21,2025-01-15,DOEM:T1484,included_in_manufacturing_scope
+DOEM:R1485,1485,DOEM:Oe30b99d753fd499da6ae0b98,Land-Based Wind,West Branch,Iowa,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1485,included_in_manufacturing_scope
+DOEM:R1486,1486,DOEM:Oc70f660000ade76e4f979c5d,Offshore Wind,New Bedford,Massachusetts,position_unverified,6,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1487,1487,DOEM:Oc70f660000ade76e4f979c5d,Offshore Wind,New Bedford,Massachusetts,position_unverified,6,1,5000000,,5000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1488,1488,DOEM:Oc70f660000ade76e4f979c5d,Offshore Wind,New Bedford,Massachusetts,position_unverified,6,2,15000000,,15000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1489,1489,DOEM:Oc70f660000ade76e4f979c5d,Offshore Wind,New Bedford,Massachusetts,position_unverified,6,2,15000000,,15000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1490,1490,DOEM:Oc70f660000ade76e4f979c5d,Offshore Wind,New Bedford,Massachusetts,position_unverified,6,1,45000000,,45000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1491,1491,DOEM:Oc70f660000ade76e4f979c5d,Offshore Wind,New Bedford,Massachusetts,position_unverified,6,1,75000000,,75000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1492,1492,DOEM:Oaa509a413376a35099988e0b,Solar,Rossford,Ohio,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1492,included_in_manufacturing_scope
+DOEM:R1493,1493,DOEM:Oa52e562bc731201b9b713f51,Solar,Perrysburg,Ohio,within_state,1,1,185000000,150,185000000,150,2021-01-21,2025-01-15,DOEM:T1493,included_in_manufacturing_scope
+DOEM:R1494,1494,DOEM:Oa52e562bc731201b9b713f51,Solar,Lake Township,Ohio,within_state,1,1,680000000,700,680000000,700,2021-01-21,2025-01-15,DOEM:T1494,included_in_manufacturing_scope
+DOEM:R1495,1495,DOEM:O69a88a27271625952d85d4aa,Nuclear,Carbon County,Wyoming,within_state,1,1,24000000,,24000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1502,1502,DOEM:O9b24f7f98d09003585dcc06f,Hydrogen,Bolingbrook,Illinois,within_state,1,1,,50,0,50,2021-01-21,2025-01-15,DOEM:T1502,included_in_manufacturing_scope
+DOEM:R1504,1504,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Toledo,Ohio,within_state,1,1,760000000,,760000000,0,2021-01-21,2025-01-15,DOEM:T1504,included_in_manufacturing_scope
+DOEM:R1505,1505,DOEM:O110df581dd87263aee432ce1,Heat Pumps & Clean HVAC,Farmington,Connecticut,within_state,1,1,3000000,,3000000,0,2021-01-21,2025-01-15,DOEM:T1505,included_in_manufacturing_scope
+DOEM:R1506,1506,DOEM:Of34564fb2ede49abfbcbedc0,Offshore Wind,Providence,Rhode Island,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1507,1507,DOEM:O93916290086b3bd5c322dfd0,Offshore Wind,Warren,Rhode Island,position_unverified,4,4,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1508,1508,DOEM:O93916290086b3bd5c322dfd0,Offshore Wind,Warren,Rhode Island,position_unverified,4,4,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1509,1509,DOEM:O93916290086b3bd5c322dfd0,Offshore Wind,Warren,Rhode Island,position_unverified,4,4,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1510,1510,DOEM:O93916290086b3bd5c322dfd0,Offshore Wind,Warren,Rhode Island,position_unverified,4,4,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1511,1511,DOEM:O2f97903a4195bc5aef27ef09,Offshore Wind,Somerset,Massachusetts,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1512,1512,DOEM:Oc536429ce1f36d4e4cbaefb3,Offshore Wind,Somerset,Massachusetts,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1513,1513,DOEM:O9b9f64f68e0c7e8ea3453406,Offshore Wind,Somerset,Massachusetts,within_state,2,1,360800,,360800,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1514,1514,DOEM:O9b9f64f68e0c7e8ea3453406,Offshore Wind,Somerset,Massachusetts,within_state,2,1,25000000,,25000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1515,1515,DOEM:O933651eec8a8c6575ee42f1b,Offshore Wind,Providence,Rhode Island,within_state,1,1,35000000,,35000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1516,1516,DOEM:Od6b7c3125d986a71a3b1d0b6,Offshore Wind,Somerset,Massachusetts,within_state,1,1,200000000,,200000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1517,1517,DOEM:O3b80003cf43ff63771410805,Solar,Michigan City,Indiana,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1517,included_in_manufacturing_scope
+DOEM:R1518,1518,DOEM:Ofb76af86fbd947ba4b27093f,Electric Vehicles,Toledo,Ohio,within_state,1,1,51000000,38,51000000,38,2021-01-21,2025-01-15,DOEM:T1518,included_in_manufacturing_scope
+DOEM:R1519,1519,DOEM:O016a0eb18b8ddff38181b3fb,Batteries,New Carlisle,Indiana,within_state,1,1,,74,0,74,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1520,1520,DOEM:Ofb76af86fbd947ba4b27093f,Batteries,Toledo,Ohio,within_state,1,1,14000000,185,14000000,185,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1521,1521,DOEM:O8c495d883523ac5e621e90ab,Land-Based Wind,Newton,Iowa,within_state,1,1,,700,0,700,2021-01-21,2025-01-15,DOEM:T1521,included_in_manufacturing_scope
+DOEM:R1522,1522,DOEM:Odc1ab950267adf287b1756f5,Batteries,New Carlisle,Indiana,within_state,1,1,3500000000,1600,3500000000,1600,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1523,1523,DOEM:O9236c42eb872b653a9080759,Hydrogen,Wallingford,Connecticut,within_state,1,1,23000000,,23000000,0,2021-01-21,2025-01-15,DOEM:T1523,included_in_manufacturing_scope
+DOEM:R1524,1524,DOEM:O584dd99ab38ec4cf4bbe634e,Hydrogen,Farmington,Connecticut,within_state,1,1,10000000,100,10000000,100,2021-01-21,2025-01-15,DOEM:T1524,included_in_manufacturing_scope
+DOEM:R1535,1535,DOEM:O03d2f433e80ae01c76bad9bf,Batteries,Logan,Utah,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1536,1536,DOEM:Oc46a480d3dcb174cbc030404,Electric Vehicles,Aurora,Illinois,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1536,included_in_manufacturing_scope
+DOEM:R1561,1561,DOEM:O28e5b63f532d263b76c4f59d,Batteries,Chicago,Illinois,within_state,2,1,10000000,,10000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1562,1562,DOEM:O28e5b63f532d263b76c4f59d,Batteries,Chicago,Illinois,within_state,2,1,,60,0,60,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1563,1563,DOEM:O802dcd59e3d12f2819048de3,Batteries,Adrian,Michigan,within_state,1,1,12000000,111,12000000,111,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1565,1565,DOEM:Od779d346d91e3dd7bfd336d1,Electric Vehicles,Dundee,Michigan,within_state,1,1,73000000,,73000000,0,2021-01-21,2025-01-15,DOEM:T1565,included_in_manufacturing_scope
+DOEM:R1566,1566,DOEM:O39f324603ddaa2f69a82f0af,Electric Vehicles,Wood Dale,Illinois,within_state,1,1,6000000,11,6000000,11,2021-01-21,2025-01-15,DOEM:T1566,included_in_manufacturing_scope
+DOEM:R1567,1567,DOEM:O7472189bf3949f8af0991806,Land-Based Wind,Elgin,Illinois,within_state,1,1,2800000,50,2800000,50,2021-01-21,2025-01-15,DOEM:T1567,included_in_manufacturing_scope
+DOEM:R1568,1568,DOEM:O1cea91fd04edce6d69a07f22,Batteries,Kingston,New York,within_state,1,1,68000000,500,68000000,500,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1573,1573,DOEM:O146e19a257a3f4e56bc991ba,Batteries,Wheeling,Illinois,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1574,1574,DOEM:O38fd96e2b32cf4e78ce2aa85,Batteries,Endicott,New York,within_state,1,1,80000000,,80000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1575,1575,DOEM:O000a40c77f096a2b6c47ba67,Solar,Endicott,New York,within_state,1,1,61000000,150,61000000,150,2021-01-21,2025-01-15,DOEM:T1575,included_in_manufacturing_scope
+DOEM:R1576,1576,DOEM:O4e974294f783338778ac1f7f,Offshore Wind,Wellesville,New York,within_state,1,1,11000000,200,11000000,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1577,1577,DOEM:O93c7ee216abcac2b88474844,Batteries,Jamestown,New York,within_state,1,1,75000000,250,75000000,250,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1580,1580,DOEM:O69a88a27271625952d85d4aa,Nuclear,Lost Creek,Wyoming,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1581,1581,DOEM:Oc7219b5ca0adaaf44b17183f,Batteries,Belleville,Michigan,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1582,1582,DOEM:O928944428b1dfd1f39a1e400,Batteries,Van Buren Township,Michigan,within_state,2,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1583,1583,DOEM:Of73a8caf5de7a6743cfde72f,Electric Vehicles,Buffalo Grove,Illinois,within_state,1,1,6000000,33,6000000,33,2021-01-21,2025-01-15,DOEM:T1583,included_in_manufacturing_scope
+DOEM:R1584,1584,DOEM:Ofd8b1a7ed9cc7888e0f0a428,Electric Vehicles,Ypsilanti,Michigan,within_state,1,1,4000000,75,4000000,75,2021-01-21,2025-01-15,DOEM:T1584,included_in_manufacturing_scope
+DOEM:R1585,1585,DOEM:O807e4da27bb5d7fb7d976dd3,Batteries,Milford,Massachusetts,within_state,1,1,,200,0,200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1586,1586,DOEM:O6b8ea3dbb5457186da414c02,Batteries,Rawsonville,Michigan,within_state,1,1,160000000,250,160000000,250,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1587,1587,DOEM:Od779d346d91e3dd7bfd336d1,Electric Vehicles,Belvidere,Illinois,within_state,1,1,335000000,1450,335000000,1450,2021-01-21,2025-01-15,DOEM:T1587,included_in_manufacturing_scope
+DOEM:R1593,1593,DOEM:O9a5fd11d9173b6252555dd36,Batteries,Westborough,Massachusetts,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1594,1594,DOEM:Ob1946e342a6191dfb1abf3e4,Batteries,Battle Creek,Michigan,within_state,1,1,20000000,,20000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1595,1595,DOEM:Oa72b9fc3c9282b3918164b06,Electric Vehicles,Dearborn,Michigan,within_state,1,1,5000000,,5000000,0,2021-01-21,2025-01-15,DOEM:T1595,included_in_manufacturing_scope
+DOEM:R1596,1596,DOEM:O2c1766b737e26906a298f342,Batteries,Van Buren Township,Michigan,within_state,1,1,181000000,85,181000000,85,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1597,1597,DOEM:O6b8ea3dbb5457186da414c02,Batteries,Marshall,Michigan,within_state,1,1,2200000000,1700,2200000000,1700,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1598,1598,DOEM:O6b8ea3dbb5457186da414c02,Electric Vehicles,Dearborn,Michigan,within_state,1,1,700000000,1958,700000000,1958,2021-01-21,2025-01-15,DOEM:T1598,included_in_manufacturing_scope
+DOEM:R1599,1599,DOEM:O928944428b1dfd1f39a1e400,Batteries,Van Buren Township,Michigan,within_state,2,1,1600000000,2112,1600000000,2112,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1608,1608,DOEM:O9236c42eb872b653a9080759,Hydrogen,Plymouth,Massachusetts,position_unverified,1,1,475000000,500,475000000,500,2021-01-21,2025-01-15,DOEM:T1608,included_in_manufacturing_scope
+DOEM:R1614,1614,DOEM:O557bdc95ee5544b15136410e,Offshore Wind,Coeymans,New York,within_state,1,1,,220,0,220,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1615,1615,DOEM:Od601d451ea139bec5c0b8ec1,Offshore Wind,Coeymans,New York,within_state,1,1,86000000,230,86000000,230,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1616,1616,DOEM:O092e9871b26317618c595b3f,Electric Vehicles,Livonia,Michigan,within_state,1,1,44000000,237,44000000,237,2021-01-21,2025-01-15,DOEM:T1616,included_in_manufacturing_scope
+DOEM:R1617,1617,DOEM:O15af16a988837dc22a9655e0,Batteries,Detroit,Michigan,within_state,1,1,35000000,600,35000000,600,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1618,1618,DOEM:O6f66143b898367811b45f8d3,Offshore Wind,Coeymans,New York,within_state,1,1,,650,0,650,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1624,1624,DOEM:O29b053f255b5fe5430cd89a8,Batteries,Beloit,Wisconsin,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1625,1625,DOEM:O9a5fd11d9173b6252555dd36,Batteries,Novi,Michigan,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1626,1626,DOEM:O0ca877e434b88090e77e238d,Batteries,Woburn,Massachusetts,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1627,1627,DOEM:O4e9448761f56e789e13f8965,Batteries,Woburn,Massachusetts,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1628,1628,DOEM:O1f8f6272c2da13d695a982dc,Batteries,Hazel Park,Michigan,within_state,1,1,11000000,,11000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1629,1629,DOEM:O718f94ef8bbfaef63c166e83,Electric Vehicles,Detroit,Michigan,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1629,included_in_manufacturing_scope
+DOEM:R1630,1630,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Warren,Michigan,within_state,1,1,81000000,,81000000,0,2021-01-21,2025-01-15,DOEM:T1630,included_in_manufacturing_scope
+DOEM:R1631,1631,DOEM:Od779d346d91e3dd7bfd336d1,Electric Vehicles,Warren,Michigan,within_state,1,1,98000000,,98000000,0,2021-01-21,2025-01-15,DOEM:T1631,included_in_manufacturing_scope
+DOEM:R1632,1632,DOEM:Oa55232c02853b899dc23caa1,Offshore Wind,Salem,Massachusetts,position_unverified,1,1,34000000,,34000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1633,1633,DOEM:O1174adfb75a76d696b7d33a1,Electric Vehicles,Farmington Hills,Michigan,within_state,1,1,17000000,100,17000000,100,2021-01-21,2025-01-15,DOEM:T1633,included_in_manufacturing_scope
+DOEM:R1634,1634,DOEM:O1ccbd151a6227fb384058671,Batteries,Warren,Michigan,within_state,1,1,75000000,125,75000000,125,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1635,1635,DOEM:O9ad4f9b0b640d158ed279f5b,Batteries,Methuen,Massachusetts,within_state,1,1,45000000,166,45000000,166,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1637,1637,DOEM:O330a933e2a91c5c07116bb98,Hydrogen,Devens,Massachusetts,within_state,1,1,545000000,,545000000,0,2021-01-21,2025-01-15,DOEM:T1637,included_in_manufacturing_scope
+DOEM:R1638,1638,DOEM:O0ef93b52d8ccac7338e91fb6,Hydrogen,Bilerrica,Massachusetts,within_state,1,1,44000000,,44000000,0,2021-01-21,2025-01-15,DOEM:T1638,included_in_manufacturing_scope
+DOEM:R1641,1641,DOEM:O3dd80ac40a1fbe71b820810c,Batteries,Wilmington,Massachusetts,within_state,2,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1642,1642,DOEM:O7f9e478559dc88f827d8ee73,Batteries,Beverly,Massachusetts,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1643,1643,DOEM:O3dd80ac40a1fbe71b820810c,Batteries,Wilmington,Massachusetts,within_state,2,1,4000000,,4000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1644,1644,DOEM:Od779d346d91e3dd7bfd336d1,Electric Vehicles,Sterling Heights,Michigan,within_state,1,1,236000000,,236000000,0,2021-01-21,2025-01-15,DOEM:T1644,included_in_manufacturing_scope
+DOEM:R1645,1645,DOEM:O32dc9315bc4c085e70cb62f3,Offshore Wind,Albany,New York,within_state,1,1,40000000,,40000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1646,1646,DOEM:O42c27b2e0cb1e680ca1fceed,Solar,Kenosha,Wisconsin,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1646,included_in_manufacturing_scope
+DOEM:R1647,1647,DOEM:Ob4fea6a0812a6324c3189894,Offshore Wind,Albany,New York,within_state,1,1,604000000,550,604000000,550,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1648,1648,DOEM:Oc385491ffad40f3aeeb4cddb,Electric Vehicles,Charlotte,Michigan,within_state,1,1,16000000,680,16000000,680,2021-01-21,2025-01-15,DOEM:T1648,included_in_manufacturing_scope
+DOEM:R1666,1666,DOEM:O522554cedfd9500ba9d0438b,Batteries,Mount Pleasant,Wisconsin,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1667,1667,DOEM:O0f7f24ac91a85d47a24a2fff,Batteries,,Michigan,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R1668,1668,DOEM:O98008e5eb342c6409cc02bc7,Batteries,North Andover,Massachusetts,within_state,1,1,25000000,,25000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1669,1669,DOEM:Oc8ce009fa2381c008331f1de,Electric Vehicles,Hudson,New Hampshire,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1669,included_in_manufacturing_scope
+DOEM:R1670,1670,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Auburn Hills,Michigan,within_state,1,1,130000000,,130000000,0,2021-01-21,2025-01-15,DOEM:T1670,included_in_manufacturing_scope
+DOEM:R1671,1671,DOEM:O39e2e19c3700730764bf9474,Solar,Nashua,New Hampshire,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1671,included_in_manufacturing_scope
+DOEM:R1672,1672,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Pontiac,Michigan,within_state,1,1,40000000,20,40000000,20,2021-01-21,2025-01-15,DOEM:T1672,included_in_manufacturing_scope
+DOEM:R1673,1673,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Lansing,Michigan,within_state,1,1,500000000,50,500000000,50,2021-01-21,2025-01-15,DOEM:T1673,included_in_manufacturing_scope
+DOEM:R1674,1674,DOEM:O09110b2f721d04de84986eb3,Electric Vehicles,Holland,Michigan,within_state,1,1,43000000,70,43000000,70,2021-01-21,2025-01-15,DOEM:T1674,included_in_manufacturing_scope
+DOEM:R1675,1675,DOEM:Oc78afafdbe1b2b9f012300cc,Land-Based Wind,Rotterdam,New York,within_state,1,1,,100,0,100,2021-01-21,2025-01-15,DOEM:T1675,included_in_manufacturing_scope
+DOEM:R1676,1676,DOEM:Oa1d78ba85e49cf1dd6e699bf,Batteries,Lake Orion,Michigan,within_state,1,1,7000000,115,7000000,115,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1677,1677,DOEM:Oba9f0e6c7c79213f7b795561,Electric Vehicles,Auburn Hills,Michigan,within_state,1,1,3000000,133,3000000,133,2021-01-21,2025-01-15,DOEM:T1677,included_in_manufacturing_scope
+DOEM:R1678,1678,DOEM:O718f5f361a3d9fefcc889d00,Electric Vehicles,Shelby Charter Township,Michigan,within_state,1,1,96000000,159,96000000,159,2021-01-21,2025-01-15,DOEM:T1678,included_in_manufacturing_scope
+DOEM:R1679,1679,DOEM:Od638b4331dd1a9c25e9285bf,Electric Vehicles,Auburn Hills,Michigan,within_state,1,1,54000000,200,54000000,200,2021-01-21,2025-01-15,DOEM:T1679,included_in_manufacturing_scope
+DOEM:R1680,1680,DOEM:Oe613f917b1f6cafda7b760dd,Batteries,Auburn Hills,Michigan,within_state,1,1,41000000,368,41000000,368,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1681,1681,DOEM:O934850368cd4b84f02b2f35c,Electric Vehicles,Clarkston,Michigan,within_state,1,1,80000000,421,80000000,421,2021-01-21,2025-01-15,DOEM:T1681,included_in_manufacturing_scope
+DOEM:R1682,1682,DOEM:O5c564ed6f20841fc18ba1d9b,Electric Vehicles,Auburn Hills,Michigan,within_state,1,1,85000000,900,85000000,900,2021-01-21,2025-01-15,DOEM:T1682,included_in_manufacturing_scope
+DOEM:R1683,1683,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Orion Township,Michigan,within_state,1,1,4000000000,2350,4000000000,2350,2021-01-21,2025-01-15,DOEM:T1683,included_in_manufacturing_scope
+DOEM:R1699,1699,DOEM:Obbfe980a2be464637b3e7f1a,Hydrogen,Slingerlands,New York,within_state,1,1,,1600,0,1600,2021-01-21,2025-01-15,DOEM:T1699,included_in_manufacturing_scope
+DOEM:R1702,1702,DOEM:O94488fe295fb1dcdc3ded331,Batteries,Holland,Michigan,within_state,1,1,40000000,,40000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1703,1703,DOEM:Off9c01cc4c36f7501f9fde01,Batteries,Holland,Michigan,within_state,2,1,3000000000,,3000000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1704,1704,DOEM:Ob6bfcb97a1ce9093b0dd355d,Electric Vehicles,Rotterdam,New York,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1704,included_in_manufacturing_scope
+DOEM:R1705,1705,DOEM:O8fb0f56facbec2e09ce077dd,Heat Pumps & Clean HVAC,Amesbury,Massachusetts,within_state,1,1,40000000,,40000000,0,2021-01-21,2025-01-15,DOEM:T1705,included_in_manufacturing_scope
+DOEM:R1706,1706,DOEM:O8fd5a92d74affbf954ef7767,Batteries,Holland,Michigan,within_state,1,1,8000000,163,8000000,163,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1707,1707,DOEM:Off9c01cc4c36f7501f9fde01,Batteries,Holland,Michigan,within_state,2,1,1700000000,1200,1700000000,1200,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1710,1710,DOEM:Oa650a2585ca0fea5a413becb,Land-Based Wind,Schenectady,New York,within_state,1,1,50000000,200,50000000,200,2021-01-21,2025-01-15,DOEM:T1710,included_in_manufacturing_scope
+DOEM:R1716,1716,DOEM:O32bd8a3bdf554e11efd0dbe2,Batteries,Buffalo,New York,within_state,2,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1717,1717,DOEM:O3d12e0c75d815eed8a135c59,Electric Vehicles,Marysville,Michigan,within_state,1,1,158000000,,158000000,0,2021-01-21,2025-01-15,DOEM:T1717,included_in_manufacturing_scope
+DOEM:R1718,1718,DOEM:O32bd8a3bdf554e11efd0dbe2,Batteries,Buffalo,New York,within_state,2,1,6000000,30,6000000,30,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1719,1719,DOEM:Of748dd29d0582b30026769b3,Heat Pumps & Clean HVAC,Grand Rapids,Michigan,within_state,1,1,,50,0,50,2021-01-21,2025-01-15,DOEM:T1719,included_in_manufacturing_scope
+DOEM:R1720,1720,DOEM:O4cb7722929504169f4c8541b,Electric Vehicles,Wyoming,Michigan,within_state,1,1,105000000,170,105000000,170,2021-01-21,2025-01-15,DOEM:T1720,included_in_manufacturing_scope
+DOEM:R1721,1721,DOEM:O718f5f361a3d9fefcc889d00,Electric Vehicles,St. Clair,Michigan,within_state,2,1,70000000,304,70000000,304,2021-01-21,2025-01-15,DOEM:T1721,included_in_manufacturing_scope
+DOEM:R1722,1722,DOEM:O718f5f361a3d9fefcc889d00,Electric Vehicles,St. Clair,Michigan,within_state,2,1,427000000,920,427000000,920,2021-01-21,2025-01-15,DOEM:T1722,included_in_manufacturing_scope
+DOEM:R1727,1727,DOEM:O4aa68a865c8232e5652b99fe,Batteries,Wauwatosa,Wisconsin,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1728,1728,DOEM:Oc804a963b9cbcc136bea86d6,Batteries,Bedford,New Hampshire,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1729,1729,DOEM:Od36fe624a587aa0c8715e731,Batteries,Milwaukee,Wisconsin,within_state,1,1,6000000,,6000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1730,1730,DOEM:Oa427ac9479c5f40ca685c33f,Electric Vehicles,Rush,New York,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1730,included_in_manufacturing_scope
+DOEM:R1731,1731,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Buffalo,New York,within_state,1,1,300000000,,300000000,0,2021-01-21,2025-01-15,DOEM:T1731,included_in_manufacturing_scope
+DOEM:R1732,1732,DOEM:O6ad58477cab5cbe7d078b49b,Heat Pumps & Clean HVAC,Milwaukee,Wisconsin,within_state,1,1,15000000,,15000000,0,2021-01-21,2025-01-15,DOEM:T1732,included_in_manufacturing_scope
+DOEM:R1733,1733,DOEM:O103fe76bff86ce0b7d1518b2,Electric Vehicles,Milwaukee,Wisconsin,within_state,1,1,,100,0,100,2021-01-21,2025-01-15,DOEM:T1733,included_in_manufacturing_scope
+DOEM:R1734,1734,DOEM:O28e5b63f532d263b76c4f59d,Batteries,Flint,Michigan,within_state,1,1,175000000,150,175000000,150,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1756,1756,DOEM:Oec5c589a422c6c42b604c5fc,Nuclear,,Wyoming,no_town,1,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R1757,1757,DOEM:Oa427ac9479c5f40ca685c33f,Electric Vehicles,Chili,New York,within_state,1,1,,15,0,15,2021-01-21,2025-01-15,DOEM:T1757,included_in_manufacturing_scope
+DOEM:R1758,1758,DOEM:Od4ebfea967c9f1e08cdc0610,Electric Vehicles,Spring Lake,Michigan,within_state,1,1,16000000,25,16000000,25,2021-01-21,2025-01-15,DOEM:T1758,included_in_manufacturing_scope
+DOEM:R1759,1759,DOEM:Ob76a75d249f338eea3533dea,Solar,Belding,Michigan,within_state,1,1,35000000,38,35000000,38,2021-01-21,2025-01-15,DOEM:T1759,included_in_manufacturing_scope
+DOEM:R1767,1767,DOEM:Obbfe980a2be464637b3e7f1a,Hydrogen,Rochester,New York,within_state,1,1,125000000,380,125000000,380,2021-01-21,2025-01-15,DOEM:T1767,included_in_manufacturing_scope
+DOEM:R1768,1768,DOEM:O872ccf2fe6b13e83bec7cb79,Batteries,Rochester,New York,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1769,1769,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Rochester,New York,within_state,1,1,56000000,,56000000,0,2021-01-21,2025-01-15,DOEM:T1769,included_in_manufacturing_scope
+DOEM:R1770,1770,DOEM:Obcdcf31de2a3dba70fb7340f,Batteries,Muskegon,Michigan,within_state,1,1,125000000,150,125000000,150,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1771,1771,DOEM:O4bf47a68634c7ecb922b5c93,Electric Vehicles,Lockport,New York,within_state,1,1,154000000,230,154000000,230,2021-01-21,2025-01-15,DOEM:T1771,included_in_manufacturing_scope
+DOEM:R1783,1783,DOEM:O848f64d52eec5dbc4c76c2ee,Solar,Thomas Township,Michigan,within_state,1,1,900000000,1151,900000000,1151,2021-01-21,2025-01-15,DOEM:T1783,included_in_manufacturing_scope
+DOEM:R1796,1796,DOEM:Oe4e016e17ff7f0f8dc4154de,Land-Based Wind,Brandon,South Dakota,position_unverified,1,1,,50,0,50,2021-01-21,2025-01-15,DOEM:T1796,included_in_manufacturing_scope
+DOEM:R1800,1800,DOEM:Oe3eff2b06e787f250368dbc5,Batteries,Midland,Michigan,within_state,1,1,100000000,,100000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1801,1801,DOEM:O9de0f42ea3a3e6d8ea036cf9,Electric Vehicles,Albert Lea,Minnesota,within_state,1,1,,30,0,30,2021-01-21,2025-01-15,DOEM:T1801,included_in_manufacturing_scope
+DOEM:R1802,1802,DOEM:O80fec7582c589255f443f283,Batteries,Portage,Wisconsin,within_state,1,1,,75,0,75,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1807,1807,DOEM:O1166bebb5132b13f265fedb7,Nuclear,Nichols Ranch,Wyoming,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1808,1808,DOEM:O9a6c71fdef4f465a5835defd,Batteries,Big Rapids,Michigan,within_state,1,1,2364000000,2350,2364000000,2350,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1809,1809,DOEM:Of399d3ead0758dda12246d4d,Nuclear,Christensen Ranch,Wyoming,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1810,1810,DOEM:O6e89025cd15d7d48f003dd62,Solar,Hounsfield,New York,within_state,2,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1810,included_in_manufacturing_scope
+DOEM:R1811,1811,DOEM:O6e89025cd15d7d48f003dd62,Solar,Hounsfield,New York,within_state,2,1,,250,0,250,2021-01-21,2025-01-15,DOEM:T1811,included_in_manufacturing_scope
+DOEM:R1812,1812,DOEM:O6e89025cd15d7d48f003dd62,Solar,Watertown,New York,within_state,1,1,,275,0,275,2021-01-21,2025-01-15,DOEM:T1812,included_in_manufacturing_scope
+DOEM:R1813,1813,DOEM:O450f2a4d11b6a72f5f8a7112,Batteries,Rapid City,South Dakota,within_state,1,1,250000000,400,250000000,400,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1829,1829,DOEM:O3665feee27c06841e4544e51,Nuclear,Campbell County,Wyoming,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1830,1830,DOEM:O56a01117258f88fbe75ff8de,Solar,,Michigan,no_town,1,1,,10,0,10,2021-01-21,2025-01-15,,no_town
+DOEM:R1831,1831,DOEM:Od79b5aac8ef4015bd0690d1f,Electric Vehicles,Cadillac,Michigan,within_state,1,1,11000000,30,11000000,30,2021-01-21,2025-01-15,DOEM:T1831,included_in_manufacturing_scope
+DOEM:R1843,1843,DOEM:O39a4a52f55795534e5e57b74,Nuclear,Johnson County,Wyoming,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1846,1846,DOEM:Ofe6b0f5da7a359e5b31a6661,Offshore Wind,Sears Island,Maine,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1849,1849,DOEM:O323d9ea67fec7b64d34c97ae,Electric Vehicles,Burlington,Vermont,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1849,included_in_manufacturing_scope
+DOEM:R1850,1850,DOEM:Oecd8d5615b6eca94cb635af3,Electric Vehicles,Waterville,Maine,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1850,included_in_manufacturing_scope
+DOEM:R1854,1854,DOEM:O8ef35b504717894ab19cde6e,Nuclear,Lance,Wyoming,within_state,1,1,120000000,,120000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1855,1855,DOEM:O934850368cd4b84f02b2f35c,Electric Vehicles,Traverse City,Michigan,within_state,1,1,32000000,79,32000000,79,2021-01-21,2025-01-15,DOEM:T1855,included_in_manufacturing_scope
+DOEM:R1856,1856,DOEM:O323d9ea67fec7b64d34c97ae,Electric Vehicles,Plattsburgh,New York,within_state,1,1,41000000,85,41000000,85,2021-01-21,2025-01-15,DOEM:T1856,included_in_manufacturing_scope
+DOEM:R1857,1857,DOEM:O30e57918d8c8952cada0bca1,Heat Pumps & Clean HVAC,Brewer,Maine,within_state,1,1,6000000,200,6000000,200,2021-01-21,2025-01-15,DOEM:T1857,included_in_manufacturing_scope
+DOEM:R1858,1858,DOEM:O22cb94b30defb68e62574ffb,Electric Vehicles,Plattsburgh,New York,within_state,1,1,38000000,350,38000000,350,2021-01-21,2025-01-15,DOEM:T1858,included_in_manufacturing_scope
+DOEM:R1862,1862,DOEM:O486a9860d9c901177cdec781,Offshore Wind,Sturgeon Bay,Wisconsin,position_unverified,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1864,1864,DOEM:O00193c8ee2152f89ae6238b1,Electric Vehicles,Eden Prairie,Minnesota,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1864,included_in_manufacturing_scope
+DOEM:R1865,1865,DOEM:O350f094cb1a322550a94629c,Land-Based Wind,Minneapolis,Minnesota,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1865,included_in_manufacturing_scope
+DOEM:R1893,1893,DOEM:Oc4eeca438fcb6257833859b2,Solar,Minneapolis,Minnesota,within_state,1,1,,200,0,200,2021-01-21,2025-01-15,DOEM:T1893,included_in_manufacturing_scope
+DOEM:R1894,1894,DOEM:Oa682f10ea346afdb2934aa36,Solar,Minneapolis,Minnesota,within_state,1,1,224000000,200,224000000,200,2021-01-21,2025-01-15,DOEM:T1894,included_in_manufacturing_scope
+DOEM:R1896,1896,DOEM:O35d2f3466b33b51766d56547,Hydrogen,Fridley,Minnesota,within_state,1,1,10000000,100,10000000,100,2021-01-21,2025-01-15,DOEM:T1896,included_in_manufacturing_scope
+DOEM:R1897,1897,DOEM:O4ba0fddaf740895e68562eba,Offshore Wind,Onaway,Michigan,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1898,1898,DOEM:O97bac2654e6174eea1b824c8,Batteries,Tualatin,Oregon,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1913,1913,DOEM:O8e121a7cc020e7ae2868ca43,Electric Vehicles,Sartell,Minnesota,within_state,1,1,,175,0,175,2021-01-21,2025-01-15,DOEM:T1913,included_in_manufacturing_scope
+DOEM:R1920,1920,DOEM:Oc41332e04b9c316319987b26,Nuclear,Richland,Washington,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1927,1927,DOEM:O8be22b87813e68deb1f1d3df,Batteries,Champion,Michigan,within_state,1,1,195000000,115,195000000,115,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1937,1937,DOEM:O108c531c9bd0fef16e7a0541,Batteries,,Washington,no_town,2,1,,,0,0,2021-01-21,2025-01-15,,no_town
+DOEM:R1938,1938,DOEM:O108c531c9bd0fef16e7a0541,Batteries,,Washington,no_town,2,1,,155,0,155,2021-01-21,2025-01-15,,no_town
+DOEM:R1941,1941,DOEM:O8be22b87813e68deb1f1d3df,Batteries,Big Bay,Michigan,within_state,1,1,13000000,,13000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1953,1953,DOEM:Oa0d455bc9d6dd20d459612b1,Batteries,Fargo,North Dakota,within_state,2,1,17000000,,17000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1954,1954,DOEM:Oa0d455bc9d6dd20d459612b1,Batteries,Fargo,North Dakota,within_state,2,1,,50,0,50,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1964,1964,DOEM:O6e67303e81261d055f389c84,Batteries,Moses Lake,Washington,within_state,1,1,,,0,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1965,1965,DOEM:O981ca65c534b07cacd3cf500,Batteries,Moses Lake,Washington,within_state,1,1,20000000,,20000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1966,1966,DOEM:O6e67303e81261d055f389c84,Solar,Moses Lake,Washington,within_state,1,1,110000000,,110000000,0,2021-01-21,2025-01-15,DOEM:T1966,included_in_manufacturing_scope
+DOEM:R1973,1973,DOEM:O81812cfcb6f34c13272fcf11,Electric Vehicles,Tukwila,Washington,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T1973,included_in_manufacturing_scope
+DOEM:R1974,1974,DOEM:Oa682f10ea346afdb2934aa36,Solar,Mountain Iron,Minnesota,within_state,3,1,22000000,60,22000000,60,2021-01-21,2025-01-15,DOEM:T1974,included_in_manufacturing_scope
+DOEM:R1975,1975,DOEM:Oa682f10ea346afdb2934aa36,Solar,Mountain Iron,Minnesota,within_state,3,1,10000000,130,10000000,130,2021-01-21,2025-01-15,DOEM:T1975,included_in_manufacturing_scope
+DOEM:R1976,1976,DOEM:Oa682f10ea346afdb2934aa36,Solar,Mountain Iron,Minnesota,within_state,3,1,,300,0,300,2021-01-21,2025-01-15,DOEM:T1976,included_in_manufacturing_scope
+DOEM:R1991,1991,DOEM:Of886d065f8d3bdec779763d3,Batteries,Marysville,Washington,within_state,1,1,,20,0,20,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1992,1992,DOEM:O1b1f10f9c41943c6b9f9cf86,Offshore Wind,Port Angeles,Washington,within_state,1,1,,25,0,25,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1993,1993,DOEM:O86e3cd215daae36feb7332e8,Batteries,Ray,North Dakota,within_state,1,1,1000000,60,1000000,60,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1997,1997,DOEM:Ob260dc021883e6e151d0ff06,Batteries,Bellingham,Washington,within_state,1,1,,40,0,40,2021-01-21,2025-01-15,,mixed_scope_including_other_activities
+DOEM:R1998,1998,DOEM:O15567bb6efcc97b8d628cd09,Electric Vehicles,Ferndale,Washington,within_state,1,1,16000000,20,16000000,20,2021-01-21,2025-01-15,DOEM:T1998,included_in_manufacturing_scope
+DOEM:R2054,2054,DOEM:Ofc4b97ebed0c152be727d09a,Heat Pumps & Clean HVAC,Fairbanks,Alaska,within_state,1,1,,,0,0,2021-01-21,2025-01-15,DOEM:T2054,included_in_manufacturing_scope
+DOEM:R2060,2060,DOEM:O108c531c9bd0fef16e7a0541,Batteries,Nome,Alaska,within_state,1,1,75000000,,75000000,0,2021-01-21,2025-01-15,,mixed_scope_including_other_activities

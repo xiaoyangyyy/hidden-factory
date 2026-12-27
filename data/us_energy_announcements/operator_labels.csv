@@ -1,0 +1,622 @@
+operator_id,source_label,occurrences
+DOEM:O1731adb31673b0cb0b4746ef,3Sun USA (Enel),1
+DOEM:O98008e5eb342c6409cc02bc7,6K Energy,2
+DOEM:O671a96e27096b0bd16d97c89,A-Gas,1
+DOEM:O8b0caee94c593dd77d75ba6b,AAON,2
+DOEM:O3b3e71df0b87a80814e9fd5e,ABB,1
+DOEM:O353606b4e354cc6d8d63cbfa,ABB E-mobility,1
+DOEM:O1cea91fd04edce6d69a07f22,ABOUND,1
+DOEM:Oc2cfaafaa6e5ae366c441785,ACE Green Energy,1
+DOEM:O33dc1404d0855e0570c87e17,ADS-TEC Energy,1
+DOEM:O93916290086b3bd5c322dfd0,AOS (American Offshore Services),4
+DOEM:O8fd5a92d74affbf954ef7767,ATC Drivetrain,3
+DOEM:O6bc87021db0ad455bdf5e95f,ATI,1
+DOEM:Of2ed4abd9fc6f9740aadb94a,Aalo Atomics,1
+DOEM:Of7b4299421780f78e97c1071,Acculon Energy,1
+DOEM:Oc1808bbc477c52386d824cd7,Addionics,1
+DOEM:O63af18ae18d0ca0ef23c092f,Advanced Nano Products (ANP),1
+DOEM:O4de9a6674e0037bef8874345,Advent Technologies,1
+DOEM:Oce1e0bccd8f9e92de536c72a,Air Liquide,1
+DOEM:O1f8f6272c2da13d695a982dc,Akasol (BorgWarner),1
+DOEM:O7fcbd30f28796660d1a19513,Albemarle,4
+DOEM:Oc4d15cbcbe328740caf5d48c,Aleon Renewable Metals,1
+DOEM:O016a0eb18b8ddff38181b3fb,Alkegen (Unifrax),1
+DOEM:O63246a26275d3063f0e80322,Alpha Steel,1
+DOEM:O0ca877e434b88090e77e238d,Alsym Energy,1
+DOEM:O807e4da27bb5d7fb7d976dd3,Ambri,1
+DOEM:Of9c472a8bb52029e1583ad80,American Battery Factory,1
+DOEM:Oa1d78ba85e49cf1dd6e699bf,American Battery Solutions,2
+DOEM:Of106375179c1a0127179e38a,American Battery Technology Company,3
+DOEM:O146e19a257a3f4e56bc991ba,American Energy Technologies Co.,1
+DOEM:O41232c7f19ebf88196030d8a,American Lithium Energy Corp.,1
+DOEM:O4ecde4b567223ed3df62356d,Ampcera,1
+DOEM:Oadcd1f4fa711e39d71f2d1e9,Amphenol,1
+DOEM:O3556865aa84f287457c84c9d,Ample,1
+DOEM:O06ceb71b3a9e34f8651a211e,Amplify Cell Technologies,1
+DOEM:O5fa2faf31114fb592845d793,Amprius,2
+DOEM:O65160eeb26e86edb43ec0a33,"Anfield Energy (note: foreign owned, BC Canada)",1
+DOEM:O52d7c03bdcf1450328e88cf4,Anson Resources,1
+DOEM:Ob0abec854461e37ad0b5cac4,Anthro Energy,2
+DOEM:Oa8ff0fd3704aa98e1cb388ba,Aptera,2
+DOEM:Of21fc7c5d2bc05797a8e1c26,Aqua Metals,1
+DOEM:Ob5be7315bdfd1d7bb96f75d1,Archer,2
+DOEM:Odb902d26e3edc81b5738b472,Arcosa,1
+DOEM:O5d60eb9f0bb079d7929df83a,Array Technologies,1
+DOEM:Oada93793076d6aef618f25df,Arthur Kill terminal,1
+DOEM:O9a5fd11d9173b6252555dd36,Ascend Elements,3
+DOEM:O420e39558281c04f95a6353d,Aspen Aerogels,2
+DOEM:O1cfc8467d356ce5d413e5f38,Aspen Woods Inc. / The Rob Rockefeller Standard Carbon LLC,1
+DOEM:Obbabada9216617206fe6cdcc,Asteelflash/USI (Nextracker),1
+DOEM:Oc496d358c5394ede74dffb04,Astroenergy,1
+DOEM:Of6d1337e19625ca099c08d67,Atkore (Nextracker),1
+DOEM:O3cc588ca6316a9fe19a132db,Atom Power,2
+DOEM:O48eb8bec97e0fbb00f9365bd,Attentive Wind/TotalEnergies,1
+DOEM:O31da85b9b4eb07326772cb1b,Aurubis,1
+DOEM:O9fcc3a9b42f52c4c8e6c5b3f,Autel Energy,1
+DOEM:O27da68e57d88cc8f7e50759a,Autocar,1
+DOEM:O1bd0757facd3d239f050b67d,BCI Steel (Nextracker),2
+DOEM:O323d9ea67fec7b64d34c97ae,BETA Technologies,2
+DOEM:O58732e383fa8f15acd7e1bf9,BMW,2
+DOEM:Oec5c589a422c6c42b604c5fc,BWXT,1
+DOEM:O3665feee27c06841e4544e51,BWXT and L&H Industrial,1
+DOEM:Ofaae780cd8f9df434cb7a4c1,Ballard Power Systems,1
+DOEM:O26b5afc5985f7fae01b723f4,Baltimore Air Coil,1
+DOEM:Ocb9a1297abe84a5b44fe7d2a,Battle Motors,1
+DOEM:O4cb7722929504169f4c8541b,Benteler Automotive,1
+DOEM:Od061d39ce84bcc22988b0644,Bila Solar,1
+DOEM:Obcc6d88d27c15b77cbf20dae,Birla Carbon,2
+DOEM:O87a163305667c8b60aa327ab,Blink Charging,1
+DOEM:O7b4422500f45a9f5368ec1d4,Bloom Energy,1
+DOEM:O478bfc4e756590a76e6ae0fb,Blue Current,1
+DOEM:O978668d51a819ecf92bbee9f,Blue Frontier,1
+DOEM:O29b053f255b5fe5430cd89a8,Blue Line Battery,1
+DOEM:O608319ae6e791ae0f3e7968c,"BlueOval SK (Ford, SK On)",1
+DOEM:Oa1803793957c67b00d524413,BlueWhale Materials,1
+DOEM:O092e9871b26317618c595b3f,Bollinger Motors,1
+DOEM:Od79b5aac8ef4015bd0690d1f,BorgWarner,2
+DOEM:O1ab57398f45bc3e076752ae9,Bosch,3
+DOEM:Oceac6fb24ab023106df1e1ea,Boviet Solar,1
+DOEM:Of57fedce13379f0c26d16f08,Boway Alloy,1
+DOEM:O8b95a58dd6611c0c7d7eb6f9,Braille Energy Systems,1
+DOEM:Od9e2d9da0e56cd3ad14e65f6,Braskem America,1
+DOEM:O9b9f64f68e0c7e8ea3453406,Brayton Point,2
+DOEM:Oa8199106d390368e6ea6e47c,Broadwind,1
+DOEM:Oa80793aab8eaf3de84d6e7e0,Buffalo Air Handling,1
+DOEM:O54db1a9bc6eeee16eff87a29,CAB Solar,2
+DOEM:O27c0e4051914adb39092e41f,CHASM Advanced Materials,1
+DOEM:O4aa68a865c8232e5652b99fe,COnovate,1
+DOEM:O486a9860d9c901177cdec781,CREST Wind (Crowley/ESVAGT),1
+DOEM:Oa4c5092dbd4c2ae778fd77fe,CS Wind,1
+DOEM:O2c1766b737e26906a298f342,Cabot,2
+DOEM:Ob1946e342a6191dfb1abf3e4,Camel Group,1
+DOEM:O9e1e61e72ff7b8c4f92d155c,Canadian Solar,2
+DOEM:O5d13c883ca7a7bb30932a501,Canoo,3
+DOEM:O2e24fd96dae9352b9c8e6407,CaptiveAire,1
+DOEM:O7907ae59230416568f1c42cb,"Celgard, LLC",1
+DOEM:O07feefb59294066710bb9844,Cell-Con,1
+DOEM:Oc20724565963ebc7ea5377ac,Cemvita Factory,1
+DOEM:O0661102e48fa2692dc9ffff1,Cenntro,1
+DOEM:O096495ef722e0e29f2fd5e9b,Cenntro Automotive,3
+DOEM:O9e6ed28ecdc2c0aba838fd97,Centrus Energy,2
+DOEM:O2bf82d6fb4d0b6a98f18eb64,Centrus and Korea Hydro & Nuclear Power,1
+DOEM:Of1c0b9cb24263f43557e01a6,Century Lithium,1
+DOEM:Oa2aa96be11e8b1053aafeeb4,ChargeTronix,1
+DOEM:O063d7664e9eb80971f423b89,Chemours,1
+DOEM:O2570ad82530f65234b8ab961,Cirba Solutions,2
+DOEM:Oad4c2e607066d307f6f602d0,Clarios,1
+DOEM:O8bf2badde09695fe17a57b1a,Clarios Circular Solutions,1
+DOEM:O6a1205b11a0e037639c2237d,Coast Line Transfers,1
+DOEM:O73cf6d84799de519833a2b21,Coherent,1
+DOEM:O108034f5e37b4048ad82c9a3,Columbia Vehicle Group,1
+DOEM:Od4ebfea967c9f1e08cdc0610,Concept Metals Group,1
+DOEM:O3767a5408c8e4c3c4bd1d15e,Controlled Thermal Resources,1
+DOEM:O6e89025cd15d7d48f003dd62,Convalt Energy,4
+DOEM:Oae396e0cc9478018025f3cdb,Copeland LP,1
+DOEM:O848f64d52eec5dbc4c76c2ee,Corning,1
+DOEM:Ob260dc021883e6e151d0ff06,Corvus Energy,1
+DOEM:Odb10ebc77508ba5ae66ad972,Coulomb Solutions Inc.,2
+DOEM:O9ef88d4acd9212eecb8a0faf,Crystal Steel Fabricators,1
+DOEM:O35d2f3466b33b51766d56547,Cummins,3
+DOEM:Od29026df947444b83ea3c4d5,CyberSwitching,1
+DOEM:O8ac037b2ec118f4126d45ad2,DYCM Power,1
+DOEM:O802dcd59e3d12f2819048de3,Daejin Advanced Materials,2
+DOEM:O0fba97af7087d350c307db2f,Dai Nippon Printing,1
+DOEM:Od638b4331dd1a9c25e9285bf,Dana Thermal Products,1
+DOEM:O67cc8fb5f6fa195fc4e814a0,Danfoss,1
+DOEM:Off5282636bb19778774bd040,Delta Electronics,1
+DOEM:Oe6b875a694a349700ad167c8,Denkai America,3
+DOEM:O68d9f5847f618e5972a01786,Doe Run,1
+DOEM:O424819721b91703d8ab5c79c,Donghee America,1
+DOEM:O0a7f997bf6c489ad00d5afb4,Dongwha Electrolyte USA,1
+DOEM:O1e15cb4606c8c8216ba44a4c,Dow Chemical,1
+DOEM:Ob7830c5b9fff66e999a93e22,Dragonfly Energy,1
+DOEM:O6bac3ed9b01d7ae5331e5316,Duckyang,1
+DOEM:O5c7faa83098e6c365f7b9175,Duksan Electera America,1
+DOEM:O718f94ef8bbfaef63c166e83,Dunamis Clean Energy Partners,1
+DOEM:Oecd8d5615b6eca94cb635af3,DuraMag,1
+DOEM:Odca6ca85a5c98e52e7ac598c,Duracell,1
+DOEM:Ofd8b1a7ed9cc7888e0f0a428,EAVX,1
+DOEM:O03e987fed7ebdc2c3cb5dfcf,EPC Power,1
+DOEM:O03ce531578136eaf29091100,ERI (Electronic Recyclers International),1
+DOEM:Ob82896df3d51159e22d36bdc,ES Foundry,1
+DOEM:Oa427ac9479c5f40ca685c33f,EV Charge Solutions,2
+DOEM:Ob785c4d4da5245036c9495b9,EaglePicher,1
+DOEM:O0ed975bf302f22e8e89dfffe,Eaton,1
+DOEM:O110df581dd87263aee432ce1,Ebm-Papst,2
+DOEM:Oce8145b17b2c4762cd2e8ca6,Ebon Solar,1
+DOEM:Of886d065f8d3bdec779763d3,Echandia,1
+DOEM:O611113f904fe3e00720db706,Ecobat,1
+DOEM:Oc3eb2aacc37709d9b9dbd191,EdgeEnergy,1
+DOEM:O704185fd6a6b821c61d7b2b7,Edison Chouest Offshore,3
+DOEM:O5d3064efa6e912a829f5ab5a,ElectraMeccanica,1
+DOEM:O330a933e2a91c5c07116bb98,Electric Hydrogen,1
+DOEM:O03d2f433e80ae01c76bad9bf,Electric Power Systems,1
+DOEM:O892330eeb5868556a74f249c,ElectricFish,1
+DOEM:O93c7ee216abcac2b88474844,Electrovaya,1
+DOEM:O1dab09287c621f931232bb46,Element 25,1
+DOEM:O62369dc78845d8668b9a1178,EliTe Solar,1
+DOEM:O76a46649ecbadbe1aab8c5f4,ElringKlinger,1
+DOEM:Off755c097211ae8989382e8b,"EnPower, Inc.",1
+DOEM:O2d523ca8e56ba3703c499469,EnZinc,1
+DOEM:O0f7f24ac91a85d47a24a2fff,Enchem,4
+DOEM:Od6cedad44a1cf900b165ced0,Endera Motors,1
+DOEM:O39e2e19c3700730764bf9474,Endurans Solar,2
+DOEM:O2ecb3bef0d3a57d8b1f0703a,EnerDel,1
+DOEM:O9be859690e3b06dd0cf9e228,EnerSys,1
+DOEM:O03612012f401827928cf5132,EnerVenue,1
+DOEM:O8c9be635e8436b61ca803343,Energate (AE Solar),3
+DOEM:O91e61dee062e65575de0b0c5,Energizer,1
+DOEM:O1166bebb5132b13f265fedb7,Energy Fuels,4
+DOEM:O4a761f20bdf63d08452b4d85,Energy Solutions,1
+DOEM:O91e8ebbefe1522423474ebb8,Enevate,1
+DOEM:O60fb8caa46e8e311bddecbff,Enovix,1
+DOEM:Occ4f1c123fcc11563e4ac168,Enphase Energy/Flex,1
+DOEM:O53a04f6b894dd192450afc43,Enphase Energy/Salcomp,1
+DOEM:O63fe50a369960fac4c7f390d,Entek,1
+DOEM:Oecb7f681eeefc97d3cd6b2be,Enteligent,1
+DOEM:O3625d40948a8234fd4553f0b,Envirotech Vehicles,1
+DOEM:Of5a317985ed6491b06e70249,Envision AESC,2
+DOEM:O84a1136e1974fac7ad01d9ed,Eos Energy Enterprises,1
+DOEM:O49352d2e582b718ab4f5962c,Epsilon Advanced Material,1
+DOEM:Oec1d4f9963af67f0c2a7107a,Evelution Energy,1
+DOEM:O9dba791f9dc0f4a7935fd0c2,EverCharge,1
+DOEM:O00193c8ee2152f89ae6238b1,EvoCharge,1
+DOEM:Ob76a75d249f338eea3533dea,Extruded Aluminum Corporation (Array Technologies),1
+DOEM:O8e088539f6351f474149c5c6,ExxonMobil,1
+DOEM:O9ad4f9b0b640d158ed279f5b,Factorial Energy,1
+DOEM:O055b1488fafe2939e37a9fc5,Ferroglobe,2
+DOEM:Oa52e562bc731201b9b713f51,First Solar,4
+DOEM:O7472189bf3949f8af0991806,Flender,1
+DOEM:Oba9f0e6c7c79213f7b795561,Flo,1
+DOEM:Oad239b79bf8e5cade19a19d0,Fluence Energy,1
+DOEM:O6b8ea3dbb5457186da414c02,Ford,6
+DOEM:O8ffb7b0a3b9643c8d4fccf65,Forge Nano,1
+DOEM:O28cf1cad872b386f2d12c9b0,Form Energy,2
+DOEM:O5c17ab6fdef8efe9a03b31b6,Forsee Power,1
+DOEM:O15af16a988837dc22a9655e0,Fortescue,1
+DOEM:O522554cedfd9500ba9d0438b,Foxconn,1
+DOEM:Oefa2e7154e385c3a04e3aa78,Framatome,1
+DOEM:Of912865ddf4e4bc0eeee362b,FreeWire Technologies,1
+DOEM:Oe3eff2b06e787f250368dbc5,Freudenberg e-Power Systems,1
+DOEM:O5f450eec82bf300e62dea89b,Freyr,1
+DOEM:O11c60940fa6fe591604d2413,Fujihatsu & Toyotsu Battery Components,1
+DOEM:O6d402e3982437ea0fa4b4f9f,Full Circle Lithium,1
+DOEM:O243e152b828abc8236ad00a1,Futronic,1
+DOEM:Oe12b780de882b6d81d3dd94a,Fuyao,1
+DOEM:Oca7b124ac7acd30d22e04f8a,GAF Energy,1
+DOEM:Od8209a73144c48db2dcec95b,GE,1
+DOEM:O557bdc95ee5544b15136410e,"GE (GE Vernova), Carver Companies",1
+DOEM:O6f66143b898367811b45f8d3,"GE (LM Wind Power), Carver Companies",1
+DOEM:Oe6d6fc4d21ccc9a930aa563b,GE Appliances,1
+DOEM:Oa650a2585ca0fea5a413becb,GE Vernova,2
+DOEM:Odebad6bf306e6ef35a00934b,GameChange Solar,3
+DOEM:O4bf47a68634c7ecb922b5c93,General Motors,12
+DOEM:O2f97903a4195bc5aef27ef09,Gladding-Hearn Shipbuilding/Duclos Corporation,1
+DOEM:O1209836b31cb8324bd09ef5b,Global Nuclear Fuel - Americas,1
+DOEM:O9a6c71fdef4f465a5835defd,Gotion,3
+DOEM:O00831cf2484276df1b15f57f,Gradient Comfort,1
+DOEM:O1ccbd151a6227fb384058671,Graphex Technologies LLC,1
+DOEM:O108c531c9bd0fef16e7a0541,Graphite One,4
+DOEM:Of577109ebf72f6a811cb2f6a,Graphjet,1
+DOEM:Od2a18b5cf08abed66fe31362,Green Li-ion,1
+DOEM:Of379ae604561204ffe621488,Green New Energy Materials,1
+DOEM:O4ba0fddaf740895e68562eba,Green Shipping Lane,1
+DOEM:O67e0506dda020754203c4e6e,GreenPower,1
+DOEM:Oa214f5362ce1eff17c0b3865,Greenheck,1
+DOEM:O56e12289390933dbccf53f29,Gränges,1
+DOEM:O13e66b8d3dcc7a8108c1af6a,H&T Recharge,1
+DOEM:O6208b014f0b977a475187e44,HB Fuller,1
+DOEM:O744640ae67f2f85d7741c7b4,HOLON,1
+DOEM:O7a9ddaa859ca78f6a1e3e4ac,Haizea,1
+DOEM:O1003f7e7721c510fd9de39a4,Hanon Systems,1
+DOEM:Oe9194aacc8037bcb0f20f0ab,Hanwha Advanced Materials Georgia (HAGA),1
+DOEM:O1433e1aab28dd3663c069af8,Harbinger Motors,1
+DOEM:O9902bbae07818442afcd2e37,Harley-Davidson,1
+DOEM:Oa682f10ea346afdb2934aa36,Heliene,4
+DOEM:Oc4eeca438fcb6257833859b2,Heliene/Premier Energies,1
+DOEM:O9de0f42ea3a3e6d8ea036cf9,Heliox (Design Ready Controls),1
+DOEM:Oed6b26e9794b5e5265a33879,Hellenic,1
+DOEM:O81a5e26549ea7babacb398fa,Hexagon Purus,1
+DOEM:O7920bb49908d8837a26c385a,Highland Materials,1
+DOEM:O3b80003cf43ff63771410805,Hightec,1
+DOEM:Od7700ce68e237457c2773a8f,Hitachi Astemo,1
+DOEM:Oa3027ebab86aa7fe2ddb97a6,Hithium Tech USA,1
+DOEM:O5039dab78b9ada60cc08ea61,"Holtec, International",1
+DOEM:Oee44af7d3939af66525e2c64,Honda,4
+DOEM:O33fcbeb11f460ddf2e15d48b,Honeywell,2
+DOEM:Oe32b1596c8cbf566cd455fe5,Hornbeck Offshore Services,1
+DOEM:O38e492a6cbcea3fabddaa7db,Hota Industrial Manufacturing,1
+DOEM:Ob89bb3f0b7d56bc00eac5936,Hounen,2
+DOEM:O63c38134c385b5707ed6b598,Hyliion,1
+DOEM:O3d7b83a2497025eb614d7e86,Hyperion,1
+DOEM:O5b80efe589bd0927137e9e1a,HyrogenPro,1
+DOEM:O5e764828ebc262bc98675c18,Hyundai,2
+DOEM:Of8fef250e5b0224c2ab51499,Hyundai / LG Energy,2
+DOEM:O8f6ef3fa5012c16b87f041e3,Hyundai Mobis,2
+DOEM:O9b24f7f98d09003585dcc06f,Hyzon Motors,1
+DOEM:O81057422aa01d00ae9bbbc37,INICS Battery Solutions,1
+DOEM:O8e5c8851c12a0b5f36ce122b,IRH Manufacturing LLC,1
+DOEM:Oe358ffbc8ed2def81be56f9b,"Ice Air, LLC",1
+DOEM:O83bd6637f13a31f727447c10,Ice Industries,2
+DOEM:O315b41957089ada7f3bb9830,Iljin America Corp.,1
+DOEM:O9b6255c006dca0d85a8e507a,Illuminate USA,1
+DOEM:O4747837d384d5a2f2d2cf570,Imperial Star Solar,1
+DOEM:O38fd96e2b32cf4e78ce2aa85,Imperium3,1
+DOEM:O1932b06f3d08d9bb3edbeae3,InductEV,1
+DOEM:O103fe76bff86ce0b7d1518b2,Ingeteam,1
+DOEM:Od67cd1aeebc5965c3d008e3e,InoBat Auto,1
+DOEM:O72d1d145daed4230c5241e4a,Interco,1
+DOEM:O56a8a4adfbb7434f17717648,Intriplex Technologies,1
+DOEM:O9bc5adc1234398ec96f708c1,Invenergy O&M Facility,1
+DOEM:Oe1287e2e08a9bc3f617426e8,Ionic MT,1
+DOEM:Oa89b53b608d65671dbb6f4c2,Iotecha,1
+DOEM:Occfa8479593710a444673b81,IsoEnergy,1
+DOEM:O35842e8e565c5fd42a6d0fcc,JA Solar,1
+DOEM:O576e93f35fd7aa156d8ad6ce,JM Steel (Nextracker),1
+DOEM:Oec4b25a0c175be7003de1700,JR Energy Solution / Enevate,1
+DOEM:O62695a8dd7d61ac32900444d,JSW Steel USA,2
+DOEM:O0e7fd650568adeb14c889851,Jaewon Industrial,1
+DOEM:O1174adfb75a76d696b7d33a1,Jing-Jin Electric North America,1
+DOEM:O7cd9b9eeaaa9a03d89aecf65,JinkoSolar,1
+DOEM:Oe880366dc64155444f755ddf,Joby Aviation,1
+DOEM:O86324a0c67d4e035911a69bd,John Cockerill Hydrogen North America,1
+DOEM:Oc24e83baed78a1fb67b89c1c,John Deere,2
+DOEM:O6ad58477cab5cbe7d078b49b,Johnson Controls,2
+DOEM:O5c0a80f8d803fd1f8e4e6206,JuiceBar,1
+DOEM:Oc78afafdbe1b2b9f012300cc,Jupiter Bach,1
+DOEM:Odd0e3d193c05d2a0d785b5e2,K2 Systems,1
+DOEM:O9312f68e2cc36e1de6d5bd3b,KIGT,1
+DOEM:Oa19730e26fd38ccea5292f26,KULR,1
+DOEM:Obe96e8a6d312e1d564a7971a,Kairos Power and Materion Corporation,1
+DOEM:O45b4eb6dd596da605df55902,"Kalypso, Royal IHC",1
+DOEM:O0501ab7809e28d8fe1fdc9e0,Keeprite,2
+DOEM:O9840f81454cfafe6a7b3d3d0,Kempower,1
+DOEM:Ob485ecfc9e42b14b7015f8b9,Keystone Tower Systems,1
+DOEM:O6775ff55a41d47754e8a5704,Kia,1
+DOEM:Obbf4654184f26497554021ed,Kiewit,1
+DOEM:O13d3f01d9710eaab3b607b33,L-H Battery Company (LG / Honda),1
+DOEM:Ofc4b97ebed0c152be727d09a,LG,1
+DOEM:O0fc3c11726d3e990c42f3aed,LG Chem,1
+DOEM:Oeb64d6549f00224a445a5ee5,LG Electronics,1
+DOEM:Off9c01cc4c36f7501f9fde01,LG Energy Solution,4
+DOEM:O51a28381f138600dbdc1467d,LS Greenlink USA,1
+DOEM:O09110b2f721d04de84986eb3,LT Precision,1
+DOEM:O3dd80ac40a1fbe71b820810c,Largo Clean Energy,2
+DOEM:O5c4aaf9b591f5ebf8c20ad17,Leading Light Wind/Invenergy,1
+DOEM:O934850368cd4b84f02b2f35c,Lear Corp,2
+DOEM:O35091820a9a4a69ea75ae554,Li Industries,1
+DOEM:O578c5a19d024f2092e9219c1,Li-Cycle,3
+DOEM:O872ccf2fe6b13e83bec7cb79,Li-Metal,1
+DOEM:Oa4a841db462e8847ca775923,LiCAP,1
+DOEM:Of861692dbcd1e736f882f540,Lightbridge and Centrus Energy,1
+DOEM:Ob14b7a56d7ba2b952c6be418,Lightning Motorcycles,1
+DOEM:O831bbc39aa55a145d40fabab,Lightning eMotors,1
+DOEM:Odd57a609ff9820604f78ed09,Lilac Solutions,1
+DOEM:O383612d6bd1a4cd112a0ccd4,Lincoln Electric,1
+DOEM:Oc67d9ffbd1290ce044d4d40f,Linton Crystal,1
+DOEM:Odd96ff9a4493185d0cca9d20,LioChem,2
+DOEM:Obec1204ac90444711c585752,Lion Electric,1
+DOEM:O7165144226d0f6d3d7a8c55d,Lion Energy,1
+DOEM:Ob6bfcb97a1ce9093b0dd355d,Livingston Energy Group,1
+DOEM:O4e974294f783338778ac1f7f,Ljungström,1
+DOEM:Ob51d10107ee31ad19f68b756,Lock Joint Tube (Array Technologies),1
+DOEM:O87bd0c289790895fbe9f23a7,Long Beach Harbor Commission (Pier Port),2
+DOEM:O8634f531740221619cf9b3c7,Lotte Aluminium Materials,1
+DOEM:O6ee9a8c4114121edd4d05539,Lucid,1
+DOEM:Of92bab9ed47712f4d8261b33,Lyten,4
+DOEM:O0f6ff70146fd6dfffd61491a,MP Materials,1
+DOEM:O7113ecd7ad6c57b592208ff4,MSS Steel Tubes (Nextracker),1
+DOEM:O8279eb88751b2ffda57099c0,Mack Trucks,1
+DOEM:O6ede80dfbdf5fd550045be89,"Maersk Supply Service, Edison Chouest Offshore",4
+DOEM:O718f5f361a3d9fefcc889d00,Magna,4
+DOEM:Ofe6b0f5da7a359e5b31a6661,Maine Offshore Wind Port,1
+DOEM:Oe4e016e17ff7f0f8dc4154de,Marmen Energy,1
+DOEM:Ob4fea6a0812a6324c3189894,"Marmen Welcon, Smulders",1
+DOEM:Od36fe624a587aa0c8715e731,Materion,1
+DOEM:Od73a190a3e66cd68203233f3,Matthews International Corporation,1
+DOEM:Od162bf0c6bf2c2117cf3621b,Maxeon,1
+DOEM:Oc5f094ad63bca824fb556bc6,McNeilus,1
+DOEM:O039384289daeb948ac0b83e8,Mean Green,1
+DOEM:Ocf770208e5fbb6725d13e594,Mercedes-Benz,1
+DOEM:O38a4ff9cb718a2a1ed065068,Meritor,2
+DOEM:O764836192d1154c15ae60313,Mersen,1
+DOEM:Of3f0a0d240a7d7103adb5ef0,Meyer Burger,1
+DOEM:O22cb94b30defb68e62574ffb,Micro Bird,1
+DOEM:O917ed037e95cfb6fa92c5140,Microvast,2
+DOEM:Oc206e3ab8da00e53effe6737,Mission Solar/OCI,1
+DOEM:Obcdcf31de2a3dba70fb7340f,Mitra Chem,2
+DOEM:Ofda4b52e4363b02c987b831f,Mitrex Solar,1
+DOEM:Ofb76af86fbd947ba4b27093f,Mobis North America,2
+DOEM:O5ba1fbdc9552ee0f4c997fc2,Modine,1
+DOEM:Ofa1633d08f0999003663be0c,Mojave,1
+DOEM:O13d1cdc67bfee4b0fcc3f399,Moment Energy,2
+DOEM:O584dd99ab38ec4cf4bbe634e,Mott Corporation,1
+DOEM:O8ab3ad23396950070b43485d,Mullen Automotive,2
+DOEM:O8fb0f56facbec2e09ce077dd,Munters,2
+DOEM:Oaa509a413376a35099988e0b,NSG Glass North America,1
+DOEM:Oae0989352cd2ce281514abba,NVH Korea,1
+DOEM:O35b12a639a35ab18f1bd4027,Nano Nuclear & LIS Technologies,1
+DOEM:O28e5b63f532d263b76c4f59d,NanoGraf,3
+DOEM:Oe1233c01d2d0a0a78079d7a5,NanoPV,1
+DOEM:O7c593f357aad086b783424cd,Nanoramic Laboratories,1
+DOEM:Oc804a963b9cbcc136bea86d6,Nanoscale Components,1
+DOEM:Obd25be1a971a1ed2a497cd73,Nanotech Energy,1
+DOEM:O94488fe295fb1dcdc3ded331,Natron Energy,2
+DOEM:Oc28245b41b4d93cf2000d1e3,NavajoPoly (NTUA/Erthos),1
+DOEM:O0ecbc9ba92615c691b5da5f0,Navitas USA by Colby,1
+DOEM:O9236c42eb872b653a9080759,Nel Hydrogen,2
+DOEM:O08e9621bd534232e16001f2b,NeoLith (Schlumberger),1
+DOEM:O1f1cbe951e9e32c06dbf9f64,NeoVolta,1
+DOEM:Oc70f660000ade76e4f979c5d,New Bedford Marine Commerce Terminal,6
+DOEM:O461c213dc9f87f4efb495558,New East Solar,1
+DOEM:O61eb2de0e2764a0acf57af91,New Jersey Wind Port,1
+DOEM:Ofe1c73a12da49d11d05ab4c2,NewCo,1
+DOEM:Od9aa54927e440fce0a6c385e,NexWafe,1
+DOEM:O0cdeb9e0be3a0dfd97baeb19,Nikola,1
+DOEM:O8e121a7cc020e7ae2868ca43,Niron Magnetics,1
+DOEM:Oa49a3635c49db6ef1a64ada4,Nissan,1
+DOEM:Oe30b99d753fd499da6ae0b98,Nordex,1
+DOEM:O5f8b992eb526a6650106055f,Norfolk,1
+DOEM:O98576253ad16cef84fbab5c4,Norsun,1
+DOEM:Odb8d7cc63e9d8ab86b334069,Novonix,1
+DOEM:O7f9e478559dc88f827d8ee73,Nth Cycle,2
+DOEM:Oc2169853478ecfb88567a93c,Nucor,1
+DOEM:O2603d06b215ab305d26ce0c2,Nuro,1
+DOEM:O0ef93b52d8ccac7338e91fb6,"Nuvera Fuel Cells, LLC",1
+DOEM:Oefd7a0eee74ec59d9068e092,Nuvision,1
+DOEM:Oe69b1520cf792177bff29722,Nxu Energy,1
+DOEM:O30e57918d8c8952cada0bca1,Nyle Systems,1
+DOEM:O069c87a3dcd2ef801ea4ae77,OMCO Solar,3
+DOEM:Ocdf5f17c4111830e3b08e016,Ocean City,1
+DOEM:O8e98820744ebb347b2dc7ec0,Octillion,1
+DOEM:O307d240e413fd59598ca8cf9,"Oklo, Inc. and Centrus Energy",1
+DOEM:O981ca65c534b07cacd3cf500,OneD Battery Science,1
+DOEM:Oc8ce009fa2381c008331f1de,Onsemi,1
+DOEM:Oe6f67920382cb1d15b8d638d,Orange EV,1
+DOEM:O23c346888619975f90220a3a,Orano,1
+DOEM:Od9eb4057eed7a98c9e9b1844,Orion,1
+DOEM:O752b06def8488cdf63656262,Orsted O&M Upland Facility,1
+DOEM:Of34564fb2ede49abfbcbedc0,"Orsted, Eversource",1
+DOEM:O8407c12e7914ec5f963329a7,Oshkosh Defense,1
+DOEM:O1bd5556a7af6c453ad59c2e5,Otto Candies LLC,1
+DOEM:O928944428b1dfd1f39a1e400,Our Next Energy,3
+DOEM:O1e6a291ab15b29f91b9e3b07,PV Hardware,1
+DOEM:Oa0d455bc9d6dd20d459612b1,Packet Digital,2
+DOEM:O20a63f01513cb311c4cabc27,Pallidus,1
+DOEM:Oc46a480d3dcb174cbc030404,Palmer Digital Group,1
+DOEM:O06766adfd4315afaf8b77a59,Panasonic,1
+DOEM:O379ad93dcba01f0969a97bfe,Parajito Powder,1
+DOEM:Oc536429ce1f36d4e4cbaefb3,Patriot Offshore Maritime,1
+DOEM:O6efb51e0eb016bfccaffdd64,Patriot Offshore Maritime Services,1
+DOEM:O9bde100980b88691444f12f2,Peak Energy,1
+DOEM:Ode74635684396b847f5e6b43,Pegasus Specialty Vehicles,2
+DOEM:O8ef35b504717894ab19cde6e,Peninsula Energy (Strata Energy),1
+DOEM:O34d0deae96794810f001277b,Phoenix Motorcars,1
+DOEM:Oef635809f0ebb26d6f50d586,Phono Solar (SUMEC Group),1
+DOEM:O5c564ed6f20841fc18ba1d9b,Piston Automotive,1
+DOEM:O1b1f10f9c41943c6b9f9cf86,Platypus Marine,1
+DOEM:Obbfe980a2be464637b3e7f1a,Plug Power,2
+DOEM:O56a01117258f88fbe75ff8de,Polar Racking,2
+DOEM:O3837a5e6786bbb08a607d277,PolyPlus Battery Company,1
+DOEM:Ofab62a0f329d85b653039c57,Pomega Energy Storage,1
+DOEM:O32dc9315bc4c085e70cb62f3,Port of Albany,1
+DOEM:Oa725ed4f77a31e8875afe58d,Port of Bridgeport,1
+DOEM:Oe9ec83e3619f71365ba13fbe,Port of Humboldt,1
+DOEM:Oa55232c02853b899dc23caa1,Port of Salem,1
+DOEM:Obd72ebd48ba6d308b5b4bc78,Portsmouth Marine Terminal,2
+DOEM:O036919b930a2e550709f7162,Power Electronics,1
+DOEM:Ocec37bd42e2b76c2ae9ab646,Powin,1
+DOEM:Oa80b0705136354362a01d770,Priefert Steel (Nevados),1
+DOEM:O1fab2ce55955189ba08752f2,Princeton NuEnergy,2
+DOEM:O7878608c5c1c3bbd2a27d662,Prolec,1
+DOEM:Ocd3e17850cadbba58bee0c6e,Proterra,1
+DOEM:O933651eec8a8c6575ee42f1b,"ProvPort, Waterson Terminal Services",1
+DOEM:Od6b7c3125d986a71a3b1d0b6,Prysmian,1
+DOEM:O81812cfcb6f34c13272fcf11,Pure Watercraft,2
+DOEM:O6c47c368c3e72dbd994b8c79,Qcells,3
+DOEM:O01a499961ecefc338df9aaef,QuantumScape Corporation,1
+DOEM:O9693d1a0c72f230af2c01e91,Quench Chargers,1
+DOEM:Oad7b0eefe1b8094c7619ea00,Quonset State Airport,1
+DOEM:O6e67303e81261d055f389c84,REC Silicon,2
+DOEM:Oaaad17f934a2794c8138b92e,REE Automotive,1
+DOEM:Oe0a9210ef58c9ba7a880d444,RYVID,2
+DOEM:O7ea0e43674623d07c68802a3,Radiant Industries and Amsted Graphite Materials,1
+DOEM:Obc12b16a492509cfd189ac39,Rayzon/Adion Solar,1
+DOEM:Oa1ef5520311cae9e3f02ed4a,Re:Build Manufacturing,1
+DOEM:O4e07f4134e4e1c819e231d74,ReCreate (Recom/Create Energy),2
+DOEM:O18fdd6a508ed4519ba1b335f,ReElement,3
+DOEM:Oaa0cd4ff1b7b2d252c851e36,Redwood Materials,1
+DOEM:Ofef6cc51e67a84f01e5362ac,Reliance,1
+DOEM:O8be22b87813e68deb1f1d3df,Revex,2
+DOEM:Ocbab4572b912dacbe8eaeaed,Revkor/H2 Gemini,1
+DOEM:O96f82b094155784ca198ba93,Rheem,1
+DOEM:Oa72b9fc3c9282b3918164b06,Rhombus Energy Solutions (BorgWarner),1
+DOEM:Od601d451ea139bec5c0b8ec1,Riggs Distler & Company,2
+DOEM:Oc7aebff73fa12554771ac371,Rincell,1
+DOEM:Od80424600def5b39f148a95e,Rio Tinto,1
+DOEM:Oe0db780ae6c2bfde15eddd48,Rivian,6
+DOEM:O02c886233011ceb88e6a44a6,Runergy,1
+DOEM:O7a284677aee6991a4256a5b3,SEG Solar,2
+DOEM:O4e9448761f56e789e13f8965,SES,1
+DOEM:Od84d8d3d314c026d532b0d87,SGL Carbon,1
+DOEM:Oeb50a4ee51a6aae623a9e81a,SGRE,2
+DOEM:O1aeb67fa1268bef0c8392086,SK Ecoplant,1
+DOEM:O1ac44858ece48b8e70ddb44d,SK On / Hyundai,1
+DOEM:O385e8c804bb4832251265e3d,SK Signet,1
+DOEM:O4311aae02c8c63942754e8dc,SMA Solar,1
+DOEM:O2c70ad7633878d31308d55c9,SMTC,1
+DOEM:O707b699da596536ca8b98a0a,SPI Energy/SEM Wafertech,1
+DOEM:Ofa6a4079dcfad963052eb58b,SPI Energy/Solar4America,4
+DOEM:O637d30d513459dd16f03ccfc,STAR EV,1
+DOEM:O008a3ebdd746a6593e0a45b3,Saatvik,1
+DOEM:O62a6e4f4ca8da4866d506b25,Saft,1
+DOEM:O7d3ce9a3db5141d7b9943c59,Sakuu Corporation,1
+DOEM:O57152ff96f5ada475e8ae403,Sam Dong,1
+DOEM:Odc1ab950267adf287b1756f5,Samsung / GM,1
+DOEM:Oe613f917b1f6cafda7b760dd,Samsung SDI,1
+DOEM:O285828e408cfaeed2f12a7f7,Sangsin Indiana,1
+DOEM:O7e00c3fe6c852b154736371e,Schaeffler,1
+DOEM:O9897c142299c117baae76103,Scout,1
+DOEM:O5819888352a09960a104d1ee,Semcorp Advanced Materials Group,1
+DOEM:O704dc12c69af47f64ef51913,Seohan Auto USA,2
+DOEM:O6c2176126c9d73a10e61647e,Shenzen Capchem,2
+DOEM:Oc2d57cb2a23f16e24e0c1839,Shoals,1
+DOEM:Oc385491ffad40f3aeeb4cddb,Shyft,1
+DOEM:Of88f2d5e1fd8f68f734d04f3,Sicona Battery Technologies,1
+DOEM:Oae94ff13788c8cb89b8ea26e,Siemens,3
+DOEM:O42c27b2e0cb1e680ca1fceed,Siemens (Sanmina),1
+DOEM:O47bc963f526181868c5cd1b1,Silfab,1
+DOEM:O4ddb95d7d0fe66400bee6e9b,Sinova Global,1
+DOEM:O279a60ccc8bdf5a04c311885,Sion Power,1
+DOEM:O7847fcde9f2eb2179fbb2026,Sirius PV USA (Elin Energy),1
+DOEM:O607556c54dca97dfc59f0424,Soelect,1
+DOEM:O2251b59dbe5ec60409276b17,Solar Depot,1
+DOEM:Oc39487177ce9881e31bb2600,SolarEdge,2
+DOEM:O98e1b78ceb2aeccff76a4ed2,SolarLink,1
+DOEM:O385a9aa44688390712ba93f3,Solarcycle,1
+DOEM:O2971c0d619c5b381689150d6,Solarix,1
+DOEM:O1126c28488fb00e01ac4119e,Solcatalyst/Panasol,1
+DOEM:Odfd417f68aafce8708ee15ff,Solectrac Electric tractors,2
+DOEM:O7b0ae55ba85813226d22bc2f,Solid Energies Inc.,1
+DOEM:O626f73256c2897b00482c523,Solid Power,2
+DOEM:O04ccbc181e2896200dc8aa07,Solidion Technology,1
+DOEM:O4cd2c191961d0d508f497347,Soltec,1
+DOEM:Ode3dba22d085fe410843bb2e,Solvay Specialty Polymers USA,1
+DOEM:O394715e1ebf7658b419b435b,Solx (Great Lakes Solex),1
+DOEM:O089e7ce7fcdf1799cc938324,Soulbrain MI,1
+DOEM:O26b1ab4a1db121a75efe3a67,South 8 Technologies,1
+DOEM:O4056dcf3527a92b987eea469,South Brooklyn Marine Terminal,2
+DOEM:O85ea87cab249a3913327921c,South32,1
+DOEM:O46d47411354942e2035ba166,Southern Ionics,1
+DOEM:O60ac34f675f38c539d2006ad,Sparkz,3
+DOEM:Oc7219b5ca0adaaf44b17183f,Spiers New Technologies,2
+DOEM:O9000d865a3d632509de5ea3b,Standard Lithium,2
+DOEM:O6cabe26f37559e10430e2786,Star Charge,1
+DOEM:Obe9d41d5cb9da06044d76c60,"StarPlus (Samsung SDI, Stellantis)",2
+DOEM:O687c564af7fd0ac5bbe13d26,Stardust Power,1
+DOEM:Oa02f08608aab12562b4f2301,Starz Energies,1
+DOEM:O5086c1652ce94db7c0e65ed3,Statevolt,1
+DOEM:Od779d346d91e3dd7bfd336d1,Stellantis,5
+DOEM:Oc057596e33572712a2732700,StorEn Technology,1
+DOEM:O0dfe3d812db95c96471bd4fd,Stratus Materials,1
+DOEM:Oa3373119b62d2c272f9a5feb,Stryten Energy,2
+DOEM:O53b04f409ad5f5a2b251d15e,Stäubli,1
+DOEM:O915e603d9fca1368a6a90b4b,Sun Pacific/PT.IDN Solar Tech,1
+DOEM:O40769bd48cb2a09c861eeb4b,Sun Solar,1
+DOEM:Of021f32adee5e67859d7bd2a,SungEel HiTech,1
+DOEM:O1a46be58d481d4633bcc9fe9,SungEel Recycling Park Georgia,1
+DOEM:O7179231c854879671104f448,Suniva,1
+DOEM:O8cafbc54101d4cca060bad17,Sunlight Batteries USA,1
+DOEM:O318530913b28bccbd9ae3bb3,Superior Graphite,1
+DOEM:O7dbb16879feb74af778c8a7b,Syensqo,1
+DOEM:Ofc794eb6e77a1bb1bb6fd65e,Sylvatex,1
+DOEM:O1c4323095451369afd004fa5,TAB USA,1
+DOEM:O63f563439ad8cba7226f1763,TCCI Manufacturing,1
+DOEM:Oa2b70fd2cdcac33a84f85b27,TIESNA,1
+DOEM:O8c495d883523ac5e621e90ab,TPI Composites,1
+DOEM:Ofeba630d0c02af06a94acafd,Talon PV,1
+DOEM:O2228bc4071f391f6ddc940ff,Terabase,1
+DOEM:O8c97ef79ed5bdb5891d3ecc0,"TerraPower, LLC and Centrus Energy",1
+DOEM:Oc41332e04b9c316319987b26,"TerraPower, LLC and Framatome North America",1
+DOEM:O39a4a52f55795534e5e57b74,"TerraPower, LLC and Uranium Energy Corp.",1
+DOEM:O6f53fbdb03c7b83ee9535ff7,TerraVolta,1
+DOEM:O50e0eff4f25943268d7448ab,Tesla,7
+DOEM:O37b104638c5f836a62b850bc,TexPower,1
+DOEM:Of01366e61b72da674cf32a70,Thomas Built Buses,1
+DOEM:O434e58cf4873cf7899bf0c1d,Thornova (Sunova),1
+DOEM:Oe3adf0ae54516cbc71d79dcb,Toenergy,1
+DOEM:O391bd9aad74a368a36c3fc97,Topsoe,1
+DOEM:Of0879faedbd446331e974d93,Toshiba Mitsubishi-Electric Industrial Systems Corporation (TMEIC),1
+DOEM:Oaf9d3161c293ef57d2602bbc,Toyota,7
+DOEM:O3cf5b00587ba80bb10776b97,Toyota Material Handling,1
+DOEM:Of748dd29d0582b30026769b3,Trane,1
+DOEM:O00def86cbf3d2054b76ba94d,Translucent Energy / Akcome,1
+DOEM:O7a95314a0718011390bc066c,Trina,2
+DOEM:O74348e8daa94acfac5e3f861,Tritium,1
+DOEM:O06595e76fdad4c4ec6975342,U.S. Strategic Metals,1
+DOEM:O3b166d3ec0489ed9e8b305f3,U.S. Vanadium,2
+DOEM:O513ea8223a7715c931852c66,UKT New Energy (SEG Solar),1
+DOEM:O8a1899cc9a9d6bed053d423e,US DOT INFRA program,1
+DOEM:Oae31db68cf26b16c2b797936,US DOT Maritime Administration - PDIP,2
+DOEM:Of2121433f27296b23e8359b4,US DOT PIDP,1
+DOEM:Oe34cca87cd06d807cdcefce1,USFR,1
+DOEM:Oe04184f474e6f31485848b93,USNC,2
+DOEM:Odce7c6d7f650843b0138271c,Ube Corporation,1
+DOEM:O000a40c77f096a2b6c47ba67,Ubiquity Solar,1
+DOEM:Oc925f9938f167c964ddb392e,"Ultium Cells (GM, LG Energy Solution)",1
+DOEM:O085e7f2f68cf4e3c15308edb,Umicore,1
+DOEM:O4462def40610bd300a30146b,Unigrid Battery,1
+DOEM:Oc0bdc5a8eb00b0fd4f1dc624,Unimacts (Nextracker),2
+DOEM:Oe3ae633a72d9f4e1bc75a4d3,Unimacts (Origami Solar),1
+DOEM:Oe93033ee84e08eeba5ec633f,Unique Energy Solutions,1
+DOEM:O60d323cdf975ac584b469dc5,Unirac,1
+DOEM:O81d87a1b2e76ee1659984fba,Unitech,1
+DOEM:O69a88a27271625952d85d4aa,Ur-Energy,2
+DOEM:Of399d3ead0758dda12246d4d,Uranium Energy Corporation,1
+DOEM:O9c7812207cea7302f5161aa3,Urban Electric Power,1
+DOEM:Oc0e19fc07414cefec09f2d41,Urbix,1
+DOEM:Oe2c1ef070ff573aa1a598a92,Urenco,1
+DOEM:O628d494d2a5938c3f1e62a92,VRB Energy,1
+DOEM:O7ad845c1ecfb6a1885f28804,"VSK (Vikram, Phalanx, Das & Co)",2
+DOEM:O9406a0e4d863b741122d8145,VSUN (Toyo),3
+DOEM:O09b1954ea46e7cf4e2213d65,Verdagy,1
+DOEM:O48b1940b0aa77749319f9deb,Vestas,3
+DOEM:O15567bb6efcc97b8d628cd09,Vicinity,1
+DOEM:Oe5256ec99b84fcf0fb7696a5,VinFast,1
+DOEM:O32bd8a3bdf554e11efd0dbe2,Viridi Parente,2
+DOEM:O62389800efc8494904b470be,Vitro Glass,1
+DOEM:O49150f2cabb8cb0530963107,Volvo,1
+DOEM:O754e7e0be61d3056ab787b8a,Volvo Trucks,3
+DOEM:O113a81654472a50d6b2c0b69,WAVE,1
+DOEM:O350f094cb1a322550a94629c,WEG,1
+DOEM:O3c5ac1be3e126d8f3d8f8a3c,WINDEA CTV LLC,3
+DOEM:Oab9186ce6dccfee3752fe0fb,WTEC Energy Corp,1
+DOEM:Oce969b491bcdec78acf293dd,Waaree Energies,3
+DOEM:O545e1cc68266e46daa7a1ca7,Wallbox,1
+DOEM:O64936f0eb22119d636aa3d4a,Wanrun New Energy,1
+DOEM:O86e3cd215daae36feb7332e8,Wellspring Hydro,1
+DOEM:O6f08d153fc9d18ec03c6eaed,Wesetern Uranium & Vanadium,1
+DOEM:O5d50ad53edd15bf3d2615c49,Westinghouse,2
+DOEM:Oee61d9a752b7d6799dc889ed,Westwater Resources,1
+DOEM:O1f006afba6176e282f68633b,Westwin Elements,1
+DOEM:O39f324603ddaa2f69a82f0af,Wiegel,1
+DOEM:O3aa598b899105dbc501ce8a0,Wieland Rolled Products,1
+DOEM:Oe855c411415be19a1cd978c7,Wiggins Lift,1
+DOEM:O31dcff01f3b23b3c5f3e1177,Wildcat Discovery Technologies,2
+DOEM:O6bb054a6cbd8ca30e4f1cdf6,WindServe Marine,1
+DOEM:O862758be615121c46cd23741,"WindServe Marine, Orsted, Senesco",1
+DOEM:O80fec7582c589255f443f283,Wisconsin Battery Company,1
+DOEM:O81c3724a6ef32442c0ef88cd,Wolfspeed,1
+DOEM:O70997c64d10329f9f184bbac,X-energy,1
+DOEM:Oaeac19b9026e115e6a558972,Xcharge North America,1
+DOEM:O7ab1e849cc88ab1a294b2011,Xos,2
+DOEM:Of73a8caf5de7a6743cfde72f,Ymer Technology,1
+DOEM:O3d12e0c75d815eed8a135c59,ZF,2
+DOEM:Oee1ad8280051513f808af216,Zeon Corporation,1
+DOEM:Ofe4b51bc02d01355aae19beb,Zeta Energy,1
+DOEM:Ob7b2569f9acb8f0f1fc5692e,Ziehl-Abegg,1
+DOEM:O97bac2654e6174eea1b824c8,ZincFive,1
+DOEM:O622092c2bc3fd770bc51666d,e-Storage,1
+DOEM:O8ac6845109a5582b18d4cd2e,e-VAC Magnetics,1
+DOEM:O29de9a07b99dc33de5964119,enCore Energy,3
+DOEM:O450f2a4d11b6a72f5f8a7112,Æsir Technologies,1

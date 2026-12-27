@@ -1,0 +1,374 @@
+observation_id,operation_id,site_id,observed_at,observation_type,status,industry_code,name_at_observation,source_id,evidence
+DOEM:T34,DOEM:P0f369e316754285177f736b5,DOEM:L10401c82b7e7e281722e7399,2025-01-15,investment_map_last_modified,announcement_listed,115,Solx (Great Lakes Solex),DOEM:R34,https://app.energy.gov/mapbox/data.csv
+DOEM:T59,DOEM:P6f5985e44d24317fb0a9f219,DOEM:L9b084ef3f549b468d683a6cc,2025-01-15,investment_map_last_modified,announcement_listed,113,Blue Frontier,DOEM:R59,https://app.energy.gov/mapbox/data.csv
+DOEM:T65,DOEM:Pf47cc11cc0207c4c00c87646,DOEM:L3ea49768a6ae6ea5e7a42c39,2025-01-15,investment_map_last_modified,announcement_listed,115,Nuvision,DOEM:R65,https://app.energy.gov/mapbox/data.csv
+DOEM:T82,DOEM:P78eb2aa283f008c113c40348,DOEM:L0529b817a7bd0ba2d1b2ddb3,2025-01-15,investment_map_last_modified,announcement_listed,113,Chemours,DOEM:R82,https://app.energy.gov/mapbox/data.csv
+DOEM:T83,DOEM:P34a760e7e2dc60f521febbb9,DOEM:L04dd2ba150911440c5e63e1f,2025-01-15,investment_map_last_modified,announcement_listed,115,SolarEdge,DOEM:R83,https://app.energy.gov/mapbox/data.csv
+DOEM:T88,DOEM:P9599b0b3f90afa2ad692a7e0,DOEM:L4daf6b278d91450980e506b5,2025-01-15,investment_map_last_modified,announcement_listed,115,JM Steel (Nextracker),DOEM:R88,https://app.energy.gov/mapbox/data.csv
+DOEM:T95,DOEM:Pa6ca28720fa7d4c56711e57a,DOEM:L6cec8d3815960d0fef1cc433,2025-01-15,investment_map_last_modified,announcement_listed,115,Mission Solar/OCI,DOEM:R95,https://app.energy.gov/mapbox/data.csv
+DOEM:T103,DOEM:P55ff1f45c56ce794d0eab05b,DOEM:Lda05fff1882947018a7a8d7a,2025-01-15,investment_map_last_modified,announcement_listed,115,PV Hardware,DOEM:R103,https://app.energy.gov/mapbox/data.csv
+DOEM:T110,DOEM:Paa6da90eb62f444ca79d7ddc,DOEM:La28f73b9a73a990c82ebcd0c,2025-01-15,investment_map_last_modified,announcement_listed,115,John Cockerill Hydrogen North America,DOEM:R110,https://app.energy.gov/mapbox/data.csv
+DOEM:T127,DOEM:P28e5a0a16de7267c4188a35c,DOEM:L4d45f712b1a96a5a8c52f225,2025-01-15,investment_map_last_modified,announcement_listed,115,Alpha Steel,DOEM:R127,https://app.energy.gov/mapbox/data.csv
+DOEM:T128,DOEM:P4918cf78fe17d92f0639710b,DOEM:L9d7d334e746c235e9f0fe96a,2025-01-15,investment_map_last_modified,announcement_listed,115,Toshiba Mitsubishi-Electric Industrial Systems Corporation (TMEIC),DOEM:R128,https://app.energy.gov/mapbox/data.csv
+DOEM:T129,DOEM:P50b226b4c03ff9e3119495c2,DOEM:Lbea558f94632fc175bb405df,2025-01-15,investment_map_last_modified,announcement_listed,115,Waaree Energies,DOEM:R129,https://app.energy.gov/mapbox/data.csv
+DOEM:T134,DOEM:P50b226b4c03ff9e3119495c2,DOEM:Lbea558f94632fc175bb405df,2025-01-15,investment_map_last_modified,announcement_listed,115,Waaree Energies,DOEM:R134,https://app.energy.gov/mapbox/data.csv
+DOEM:T130,DOEM:Pee04227bd2eac46897afd235,DOEM:Lee898199dee50ece062a1b81,2025-01-15,investment_map_last_modified,announcement_listed,115,UKT New Energy (SEG Solar),DOEM:R130,https://app.energy.gov/mapbox/data.csv
+DOEM:T131,DOEM:P9663eaa0c8bcead104a8b2b7,DOEM:L431264f429528e8e354eb5ad,2025-01-15,investment_map_last_modified,announcement_listed,115,Unimacts (Origami Solar),DOEM:R131,https://app.energy.gov/mapbox/data.csv
+DOEM:T133,DOEM:P61b70d490c439e00c61b3051,DOEM:L14e932b733863af00738f678,2025-01-15,investment_map_last_modified,announcement_listed,115,Sirius PV USA (Elin Energy),DOEM:R133,https://app.energy.gov/mapbox/data.csv
+DOEM:T137,DOEM:P8aba2f376167f50657905622,DOEM:Laa5c85050f28ccab66696fc2,2025-01-15,investment_map_last_modified,announcement_listed,115,SEG Solar,DOEM:R137,https://app.energy.gov/mapbox/data.csv
+DOEM:T138,DOEM:P8aba2f376167f50657905622,DOEM:Laa5c85050f28ccab66696fc2,2025-01-15,investment_map_last_modified,announcement_listed,115,SEG Solar,DOEM:R138,https://app.energy.gov/mapbox/data.csv
+DOEM:T144,DOEM:P467ed4e8f7d7986155546277,DOEM:L6567e22aad6d6aefabc2aa46,2025-01-15,investment_map_last_modified,announcement_listed,103,Xcharge North America,DOEM:R144,https://app.energy.gov/mapbox/data.csv
+DOEM:T146,DOEM:P99f2df06e84383e995861ff0,DOEM:L8f23f207c259fd94036f6258,2025-01-15,investment_map_last_modified,announcement_listed,103,Futronic,DOEM:R146,https://app.energy.gov/mapbox/data.csv
+DOEM:T147,DOEM:Paa1518cb3d01b0ea2feb3a5e,DOEM:Lec4c94004a885d91859b903a,2025-01-15,investment_map_last_modified,announcement_listed,115,Imperial Star Solar,DOEM:R147,https://app.energy.gov/mapbox/data.csv
+DOEM:T148,DOEM:P5e982f245295d71ad21d5cd8,DOEM:Lf7a237a013dc9b2b8952774e,2025-01-15,investment_map_last_modified,announcement_listed,115,First Solar,DOEM:R148,https://app.energy.gov/mapbox/data.csv
+DOEM:T158,DOEM:P168b99d0dcd25bbe7c89b26e,DOEM:Laf7ac566e8d44ad643e25be1,2025-01-15,investment_map_last_modified,announcement_listed,115,Ice Industries,DOEM:R158,https://app.energy.gov/mapbox/data.csv
+DOEM:T165,DOEM:P378731eaee1c8017664b72e7,DOEM:L76d62dac2b13ba01f8ba8c37,2025-01-15,investment_map_last_modified,announcement_listed,115,JinkoSolar,DOEM:R165,https://app.energy.gov/mapbox/data.csv
+DOEM:T178,DOEM:P9f8048ccad14e92cf78a5dff,DOEM:Ld58ca266276143105fd9f30f,2025-01-15,investment_map_last_modified,announcement_listed,113,Danfoss,DOEM:R178,https://app.energy.gov/mapbox/data.csv
+DOEM:T179,DOEM:Pe809d34e7950206c0755fe32,DOEM:Lf499e5727e17dc095df3fb65,2025-01-15,investment_map_last_modified,announcement_listed,115,GE Vernova,DOEM:R179,https://app.energy.gov/mapbox/data.csv
+DOEM:T180,DOEM:P62f35329ea3fb4af408dd5f9,DOEM:Lf404ab24aed8f82f54f671f0,2025-01-15,investment_map_last_modified,announcement_listed,103,Cenntro Automotive,DOEM:R180,https://app.energy.gov/mapbox/data.csv
+DOEM:T181,DOEM:P0b13c509eb20dbbfb8256340,DOEM:L43dc9675054a62339764a469,2025-01-15,investment_map_last_modified,announcement_listed,103,REE Automotive,DOEM:R181,https://app.energy.gov/mapbox/data.csv
+DOEM:T182,DOEM:Pe5288d3abeaf369325270780,DOEM:Le24cc465066a2d3efba2e1fe,2025-01-15,investment_map_last_modified,announcement_listed,103,HOLON,DOEM:R182,https://app.energy.gov/mapbox/data.csv
+DOEM:T183,DOEM:Pcbf04b1944ce6c718b06bd1b,DOEM:Lefe54f468c45828eaf288361,2025-01-15,investment_map_last_modified,announcement_listed,115,SolarEdge,DOEM:R183,https://app.energy.gov/mapbox/data.csv
+DOEM:T269,DOEM:P7825495c6d1f4841ec1b32e5,DOEM:Ldb8e28d3ff3d88eda3445e5b,2025-01-15,investment_map_last_modified,announcement_listed,115,Solcatalyst/Panasol,DOEM:R269,https://app.energy.gov/mapbox/data.csv
+DOEM:T271,DOEM:P53569072076c15d3b058f520,DOEM:Lb281fe061fce39ce3548eeca,2025-01-15,investment_map_last_modified,announcement_listed,115,GAF Energy,DOEM:R271,https://app.energy.gov/mapbox/data.csv
+DOEM:T273,DOEM:P55cc7df05ea4eb339cd437dd,DOEM:Le9288bfe6afe7b3a329f0c82,2025-01-15,investment_map_last_modified,announcement_listed,115,HyrogenPro,DOEM:R273,https://app.energy.gov/mapbox/data.csv
+DOEM:T292,DOEM:Pb2a52e837f35cb77d7d87c93,DOEM:Lbd874ea514169ecaede57175,2025-01-15,investment_map_last_modified,announcement_listed,115,HB Fuller,DOEM:R292,https://app.energy.gov/mapbox/data.csv
+DOEM:T321,DOEM:P01c0242be809ace25a5b67ff,DOEM:L72545283cc4974c09754c0c0,2025-01-15,investment_map_last_modified,announcement_listed,115,NewCo,DOEM:R321,https://app.energy.gov/mapbox/data.csv
+DOEM:T334,DOEM:Pfc05872436e7379aa317ece3,DOEM:Lb9656be3656688a2fdacf016,2025-01-15,investment_map_last_modified,announcement_listed,115,Lock Joint Tube (Array Technologies),DOEM:R334,https://app.energy.gov/mapbox/data.csv
+DOEM:T339,DOEM:P9238eb6189efa438dc32fbcd,DOEM:L2015bcd1ec1903bbc6250a8c,2025-01-15,investment_map_last_modified,announcement_listed,103,Seohan Auto USA,DOEM:R339,https://app.energy.gov/mapbox/data.csv
+DOEM:T340,DOEM:P5fc30b4c2d0b79d3d294b623,DOEM:L2a80f8a391283dafdb0e263c,2025-01-15,investment_map_last_modified,announcement_listed,103,Hyundai Mobis,DOEM:R340,https://app.energy.gov/mapbox/data.csv
+DOEM:T341,DOEM:Pabe49c0da0c6349c70cf7bbc,DOEM:L87d8467ee576c6e3c68370b3,2025-01-15,investment_map_last_modified,announcement_listed,103,Hota Industrial Manufacturing,DOEM:R341,https://app.energy.gov/mapbox/data.csv
+DOEM:T342,DOEM:P260233e64a4e5eab0b418db2,DOEM:L53f027c89c10b99f8de2216e,2025-01-15,investment_map_last_modified,announcement_listed,115,WTEC Energy Corp,DOEM:R342,https://app.energy.gov/mapbox/data.csv
+DOEM:T347,DOEM:P6e52e919ff470c40e353c57b,DOEM:L79f321b8569d0c8a51fe0c43,2025-01-15,investment_map_last_modified,announcement_listed,115,NanoPV,DOEM:R347,https://app.energy.gov/mapbox/data.csv
+DOEM:T351,DOEM:Pdee93f2013c9f75546ceec8f,DOEM:Lc0c4c2c31f07e300ba87fa3e,2025-01-15,investment_map_last_modified,announcement_listed,103,Hyundai,DOEM:R351,https://app.energy.gov/mapbox/data.csv
+DOEM:T354,DOEM:P984f41fffff77e4d32e2afb0,DOEM:Le0979ab504f3021103719c00,2025-01-15,investment_map_last_modified,announcement_listed,103,Hyundai,DOEM:R354,https://app.energy.gov/mapbox/data.csv
+DOEM:T355,DOEM:Pd89755dbb71b383a31b78fa7,DOEM:Lb5bc066e0e4256d369006d73,2025-01-15,investment_map_last_modified,announcement_listed,103,Aspen Aerogels,DOEM:R355,https://app.energy.gov/mapbox/data.csv
+DOEM:T356,DOEM:Pd89755dbb71b383a31b78fa7,DOEM:Lb5bc066e0e4256d369006d73,2025-01-15,investment_map_last_modified,announcement_listed,103,Aspen Aerogels,DOEM:R356,https://app.energy.gov/mapbox/data.csv
+DOEM:T374,DOEM:Pa2108b87eebfd6dd891cced0,DOEM:L8108d1065486beb4ee66548a,2025-01-15,investment_map_last_modified,announcement_listed,113,Keeprite,DOEM:R374,https://app.energy.gov/mapbox/data.csv
+DOEM:T375,DOEM:Pa34ec95a6bad0102d600ed46,DOEM:L5db1d3141ea85790dcf0a30a,2025-01-15,investment_map_last_modified,announcement_listed,115,Broadwind,DOEM:R375,https://app.energy.gov/mapbox/data.csv
+DOEM:T377,DOEM:P54f71d533c794a8e3e4d5596,DOEM:La8b549213e9ef03fb3d057c9,2025-01-15,investment_map_last_modified,announcement_listed,115,Prolec,DOEM:R377,https://app.energy.gov/mapbox/data.csv
+DOEM:T382,DOEM:P3dc23b3addea1a2025360fdd,DOEM:L411440ee71a63912659316fe,2025-01-15,investment_map_last_modified,announcement_listed,103,Seohan Auto USA,DOEM:R382,https://app.energy.gov/mapbox/data.csv
+DOEM:T383,DOEM:P75471f7f185a96017a175d51,DOEM:L44ed9f0d237b63905a609261,2025-01-15,investment_map_last_modified,announcement_listed,113,Keeprite,DOEM:R383,https://app.energy.gov/mapbox/data.csv
+DOEM:T385,DOEM:P0dbfd3c60863cb109d7a3a43,DOEM:Lc93f3d9349f13a38a7f08fdf,2025-01-15,investment_map_last_modified,announcement_listed,113,AAON,DOEM:R385,https://app.energy.gov/mapbox/data.csv
+DOEM:T389,DOEM:Pe3a33db2dac0f352d0d9ca7f,DOEM:Lf5feedec4611ca68ecb236cb,2025-01-15,investment_map_last_modified,announcement_listed,103,Donghee America,DOEM:R389,https://app.energy.gov/mapbox/data.csv
+DOEM:T390,DOEM:P93dc1f1fa3d9a2d39a23efad,DOEM:L316350687d8af7efadbdeb45,2025-01-15,investment_map_last_modified,announcement_listed,103,ADS-TEC Energy,DOEM:R390,https://app.energy.gov/mapbox/data.csv
+DOEM:T391,DOEM:Pb1c52a46ee44b261d8bdd0f5,DOEM:Le86f4749debaa8250e160646,2025-01-15,investment_map_last_modified,announcement_listed,115,Trina,DOEM:R391,https://app.energy.gov/mapbox/data.csv
+DOEM:T392,DOEM:P19827559768123ca02c84094,DOEM:L2cef90fb6ab5341240536077,2025-01-15,investment_map_last_modified,announcement_listed,103,Nissan,DOEM:R392,https://app.energy.gov/mapbox/data.csv
+DOEM:T399,DOEM:P60da82480f4bdec511827b37,DOEM:L920513408f4c42872c240ce7,2025-01-15,investment_map_last_modified,announcement_listed,103,Wallbox,DOEM:R399,https://app.energy.gov/mapbox/data.csv
+DOEM:T400,DOEM:P4a646ed4cf1b44f68d0a6b3a,DOEM:Le6117e0d7268bdd245f5dec7,2025-01-15,investment_map_last_modified,announcement_listed,115,Enphase Energy/Salcomp,DOEM:R400,https://app.energy.gov/mapbox/data.csv
+DOEM:T412,DOEM:P7e05e87d47c202888527eb0a,DOEM:L0d203d447f0e106795ebbded,2025-01-15,investment_map_last_modified,announcement_listed,103,Siemens,DOEM:R412,https://app.energy.gov/mapbox/data.csv
+DOEM:T414,DOEM:P90febf08ffdb5466e453af09,DOEM:L2d7cc34051845d78397acf37,2025-01-15,investment_map_last_modified,announcement_listed,103,Hexagon Purus,DOEM:R414,https://app.energy.gov/mapbox/data.csv
+DOEM:T416,DOEM:Pb155d36fbf0e6c66374c7021,DOEM:Ld133be610ed8e39e8b9107a3,2025-01-15,investment_map_last_modified,announcement_listed,115,Canadian Solar,DOEM:R416,https://app.energy.gov/mapbox/data.csv
+DOEM:T425,DOEM:Pbe4e7181a31667150e5f9923,DOEM:L4ab1eac8aa57a729d5b5a07a,2025-01-15,investment_map_last_modified,announcement_listed,103,Lucid,DOEM:R425,https://app.energy.gov/mapbox/data.csv
+DOEM:T426,DOEM:P0c99a768e1cf64b8eba457c7,DOEM:L41b0e2f430c148cfc0a95263,2025-01-15,investment_map_last_modified,announcement_listed,115,Ballard Power Systems,DOEM:R426,https://app.energy.gov/mapbox/data.csv
+DOEM:T428,DOEM:P7a9aa211b323c46df847d590,DOEM:Lf0589e2df8d11783fcf79ec7,2025-01-15,investment_map_last_modified,announcement_listed,103,Siemens,DOEM:R428,https://app.energy.gov/mapbox/data.csv
+DOEM:T429,DOEM:Pdd0ab755230ef77cd257dcef,DOEM:L18220b45d96437facd3f9d2b,2025-01-15,investment_map_last_modified,announcement_listed,103,Kia,DOEM:R429,https://app.energy.gov/mapbox/data.csv
+DOEM:T430,DOEM:P4109970d6b6e3f4fbeff565e,DOEM:Laaf1eebc2a2d709d195570cf,2025-01-15,investment_map_last_modified,announcement_listed,103,Bosch,DOEM:R430,https://app.energy.gov/mapbox/data.csv
+DOEM:T432,DOEM:P922e74abe6e2ddfd5a952d2f,DOEM:L6e044b3c65ff73208b428190,2025-01-15,investment_map_last_modified,announcement_listed,103,LG Electronics,DOEM:R432,https://app.energy.gov/mapbox/data.csv
+DOEM:T433,DOEM:Paf16b620e15ee644b53ef5b3,DOEM:L87b6a49fa537fd7ce2f23375,2025-01-15,investment_map_last_modified,announcement_listed,103,Delta Electronics,DOEM:R433,https://app.energy.gov/mapbox/data.csv
+DOEM:T434,DOEM:Pfc6116a09ae17a03722a1bbe,DOEM:Ladb4ec2f0a53eaab1a401489,2025-01-15,investment_map_last_modified,announcement_listed,103,Mercedes-Benz,DOEM:R434,https://app.energy.gov/mapbox/data.csv
+DOEM:T435,DOEM:Pe74dafa90dbdc7c844c06f6e,DOEM:L47cfbe9f947f8f47c2fb9d57,2025-01-15,investment_map_last_modified,announcement_listed,113,A-Gas,DOEM:R435,https://app.energy.gov/mapbox/data.csv
+DOEM:T437,DOEM:P645ff696b5c69af1453467c4,DOEM:L1234a1adc3d0904d0a1e5ba5,2025-01-15,investment_map_last_modified,announcement_listed,103,MP Materials,DOEM:R437,https://app.energy.gov/mapbox/data.csv
+DOEM:T438,DOEM:P6a78d6566c74a57a509ab3d9,DOEM:L7f15de2615249a581d5de607,2025-01-15,investment_map_last_modified,announcement_listed,103,SK Signet,DOEM:R438,https://app.energy.gov/mapbox/data.csv
+DOEM:T450,DOEM:Pa7c14f2edd14ef0f9bb28cd8,DOEM:L37727335fdc06df75340a13d,2025-01-15,investment_map_last_modified,announcement_listed,103,Aptera,DOEM:R450,https://app.energy.gov/mapbox/data.csv
+DOEM:T451,DOEM:P5b08f0e3bb71a4bc233ce3e2,DOEM:L3820de62ebe7162568efee45,2025-01-15,investment_map_last_modified,announcement_listed,103,Volvo,DOEM:R451,https://app.energy.gov/mapbox/data.csv
+DOEM:T452,DOEM:Pc991246ba970fad1ff491e0b,DOEM:L1d54ca8a2ce4e5fef5c26ae4,2025-01-15,investment_map_last_modified,announcement_listed,115,Priefert Steel (Nevados),DOEM:R452,https://app.energy.gov/mapbox/data.csv
+DOEM:T472,DOEM:Pa3c342f1e2d27e8d7a370187,DOEM:L8be9a080e4702d0d3d0faf60,2025-01-15,investment_map_last_modified,announcement_listed,103,ElectraMeccanica,DOEM:R472,https://app.energy.gov/mapbox/data.csv
+DOEM:T477,DOEM:P2c0b904a58c86fbe8d3e4218,DOEM:Leae320cfd29965472d753c82,2025-01-15,investment_map_last_modified,announcement_listed,115,Amphenol,DOEM:R477,https://app.energy.gov/mapbox/data.csv
+DOEM:T480,DOEM:P3a8aeb2320f6930c5a1cc667,DOEM:Lc0f04584cbd5d6ed3b911fe5,2025-01-15,investment_map_last_modified,announcement_listed,103,NVH Korea,DOEM:R480,https://app.energy.gov/mapbox/data.csv
+DOEM:T481,DOEM:P1a9cca698f6b1a22c4594429,DOEM:Lb4513b5dfc9a43d73d83a865,2025-01-15,investment_map_last_modified,announcement_listed,115,New East Solar,DOEM:R481,https://app.energy.gov/mapbox/data.csv
+DOEM:T482,DOEM:Pc83015d6df134a04e85c1e0b,DOEM:Laccff2c3f7d66bce19f47bc2,2025-01-15,investment_map_last_modified,announcement_listed,115,Meyer Burger,DOEM:R482,https://app.energy.gov/mapbox/data.csv
+DOEM:T502,DOEM:P7e8d2cd6ecccd2ef1b7e3473,DOEM:Lde33abd28263462eac061bdb,2025-01-15,investment_map_last_modified,announcement_listed,115,Atkore (Nextracker),DOEM:R502,https://app.energy.gov/mapbox/data.csv
+DOEM:T503,DOEM:Pda376be92833ac5c99b03687,DOEM:L90a29e2032c90699d00af552,2025-01-15,investment_map_last_modified,announcement_listed,115,Hounen,DOEM:R503,https://app.energy.gov/mapbox/data.csv
+DOEM:T505,DOEM:Pda376be92833ac5c99b03687,DOEM:L90a29e2032c90699d00af552,2025-01-15,investment_map_last_modified,announcement_listed,115,Hounen,DOEM:R505,https://app.energy.gov/mapbox/data.csv
+DOEM:T506,DOEM:Pd75bf93a1fea6a902bdfbfdd,DOEM:Lce0ca4011d65be95840210c6,2025-01-15,investment_map_last_modified,announcement_listed,115,JA Solar,DOEM:R506,https://app.energy.gov/mapbox/data.csv
+DOEM:T514,DOEM:P17cb7a6e75f1d2c7487b8d4a,DOEM:Lebef18e31bb25740e933a9cd,2025-01-15,investment_map_last_modified,announcement_listed,103,Columbia Vehicle Group,DOEM:R514,https://app.energy.gov/mapbox/data.csv
+DOEM:T515,DOEM:P71e6b7737aa5cbc4239e5362,DOEM:L49679304e756e6b7c2511554,2025-01-15,investment_map_last_modified,announcement_listed,103,Archer,DOEM:R515,https://app.energy.gov/mapbox/data.csv
+DOEM:T516,DOEM:P2f3f058ab9757b474bb091de,DOEM:Lde5995f82e1522981df73d63,2025-01-15,investment_map_last_modified,announcement_listed,103,Rivian,DOEM:R516,https://app.energy.gov/mapbox/data.csv
+DOEM:T526,DOEM:Pd8a82c52312d49f4b849b0ea,DOEM:L957834e24929e21f737747a3,2025-01-15,investment_map_last_modified,announcement_listed,103,ChargeTronix,DOEM:R526,https://app.energy.gov/mapbox/data.csv
+DOEM:T527,DOEM:P6b52995bcc5163079b006b51,DOEM:Lff94d3813ef2aa87de12380a,2025-01-15,investment_map_last_modified,announcement_listed,103,Autocar,DOEM:R527,https://app.energy.gov/mapbox/data.csv
+DOEM:T528,DOEM:Pe09bc5399716bee1d243cf86,DOEM:L0bb2862e0d13c6cac2c5ea77,2025-01-15,investment_map_last_modified,announcement_listed,103,Honda,DOEM:R528,https://app.energy.gov/mapbox/data.csv
+DOEM:T529,DOEM:P3f6a647c33c92d94992c3131,DOEM:Lb1c1744d2f201d9422270172,2025-01-15,investment_map_last_modified,announcement_listed,113,Modine,DOEM:R529,https://app.energy.gov/mapbox/data.csv
+DOEM:T532,DOEM:P6ed31e38c9d4d427d82130dd,DOEM:L13ba4d4e6270d1987433bbb4,2025-01-15,investment_map_last_modified,announcement_listed,115,Rayzon/Adion Solar,DOEM:R532,https://app.energy.gov/mapbox/data.csv
+DOEM:T557,DOEM:P84c0377ee54c71cd8110114d,DOEM:Lc51baf20536476b7bea3e954,2025-01-15,investment_map_last_modified,announcement_listed,103,Harbinger Motors,DOEM:R557,https://app.energy.gov/mapbox/data.csv
+DOEM:T564,DOEM:Pde9fc81b3651f795b4dd1ab0,DOEM:La8e1698486f5ae4b2218b10d,2025-01-15,investment_map_last_modified,announcement_listed,103,Phoenix Motorcars,DOEM:R564,https://app.energy.gov/mapbox/data.csv
+DOEM:T565,DOEM:P46a419108d270f836f2f5837,DOEM:L68a10f6184b157ad9a216772,2025-01-15,investment_map_last_modified,announcement_listed,115,SPI Energy/Solar4America,DOEM:R565,https://app.energy.gov/mapbox/data.csv
+DOEM:T566,DOEM:P6870cb4a45b93b6507c20451,DOEM:L0030a028190e7914ab662a9b,2025-01-15,investment_map_last_modified,announcement_listed,103,e-VAC Magnetics,DOEM:R566,https://app.energy.gov/mapbox/data.csv
+DOEM:T567,DOEM:Pa0f15cbc8ea0614b16f43e9a,DOEM:Lf849803cfe78bbea38e95e58,2025-01-15,investment_map_last_modified,announcement_listed,115,SPI Energy/SEM Wafertech,DOEM:R567,https://app.energy.gov/mapbox/data.csv
+DOEM:T579,DOEM:Pa04b566eba3f929812cdcc7f,DOEM:L5954988b82ac4c1c3312c243,2025-01-15,investment_map_last_modified,announcement_listed,103,Siemens,DOEM:R579,https://app.energy.gov/mapbox/data.csv
+DOEM:T580,DOEM:P79a3a1470ea88a3e8a760ae0,DOEM:Lf97f05f64ed60b0592e2572c,2025-01-15,investment_map_last_modified,announcement_listed,103,SGL Carbon,DOEM:R580,https://app.energy.gov/mapbox/data.csv
+DOEM:T581,DOEM:Pe6732034c8f918f02d17ccc2,DOEM:L49a939166f8f9d86e9b6f266,2025-01-15,investment_map_last_modified,announcement_listed,115,Suniva,DOEM:R581,https://app.energy.gov/mapbox/data.csv
+DOEM:T582,DOEM:P739dd99394f411c3ba485368,DOEM:L35e6b7a79a3d6a922a5b9af8,2025-01-15,investment_map_last_modified,announcement_listed,115,Enphase Energy/Flex,DOEM:R582,https://app.energy.gov/mapbox/data.csv
+DOEM:T583,DOEM:P84d174eb508a152f897189c8,DOEM:Lddc35d7a3f8fe9911cc3f7f7,2025-01-15,investment_map_last_modified,announcement_listed,115,Solarcycle,DOEM:R583,https://app.energy.gov/mapbox/data.csv
+DOEM:T602,DOEM:P6b0ee809ce8b33d0b1c9031a,DOEM:L5dd0172545a07fc2116e52e7,2025-01-15,investment_map_last_modified,announcement_listed,103,Xos,DOEM:R602,https://app.energy.gov/mapbox/data.csv
+DOEM:T603,DOEM:Pc8be804ff3656df08a4c530f,DOEM:Lda3dfe1abd1de4d997578131,2025-01-15,investment_map_last_modified,announcement_listed,103,KIGT,DOEM:R603,https://app.energy.gov/mapbox/data.csv
+DOEM:T604,DOEM:Pff90fc715ea7ae44b8a0e051,DOEM:L957cbcc3a0c883fd6f5a4fa4,2025-01-15,investment_map_last_modified,announcement_listed,103,Cenntro Automotive,DOEM:R604,https://app.energy.gov/mapbox/data.csv
+DOEM:T605,DOEM:Pe36abf96de15f49cef8c6705,DOEM:L88b216dc696d7de304f5cd1a,2025-01-15,investment_map_last_modified,announcement_listed,103,RYVID,DOEM:R605,https://app.energy.gov/mapbox/data.csv
+DOEM:T606,DOEM:Pf211a01cb6f5c812ee8e6593,DOEM:L5979c9a1d2d2113a951def43,2025-01-15,investment_map_last_modified,announcement_listed,103,Duckyang,DOEM:R606,https://app.energy.gov/mapbox/data.csv
+DOEM:T611,DOEM:Pf2f6b60e560a4856963bfb38,DOEM:L8752c98b085a172ab8e7970b,2025-01-15,investment_map_last_modified,announcement_listed,115,ES Foundry,DOEM:R611,https://app.energy.gov/mapbox/data.csv
+DOEM:T613,DOEM:P70d873d00f1855510958eccd,DOEM:L6cfe765892ce42d66e4bf2db,2025-01-15,investment_map_last_modified,announcement_listed,103,Wiggins Lift,DOEM:R613,https://app.energy.gov/mapbox/data.csv
+DOEM:T614,DOEM:P26d8f4fc800c6e6b5fcb51d1,DOEM:L7a3f186c684abd3512d2b7b0,2025-01-15,investment_map_last_modified,announcement_listed,103,ABB E-mobility,DOEM:R614,https://app.energy.gov/mapbox/data.csv
+DOEM:T615,DOEM:Pdf2a0cce6068cb0e9c2bb5a9,DOEM:L7d94f5fc81aa9f64d776bd82,2025-01-15,investment_map_last_modified,announcement_listed,103,TIESNA,DOEM:R615,https://app.energy.gov/mapbox/data.csv
+DOEM:T617,DOEM:P61f886972fcbfc640c444429,DOEM:Lda3118f5d60627909ce35de2,2025-01-15,investment_map_last_modified,announcement_listed,115,Qcells,DOEM:R617,https://app.energy.gov/mapbox/data.csv
+DOEM:T620,DOEM:P3a61e8a278e7ca9c76b1ca20,DOEM:L3a28ca663720c7647ba11001,2025-01-15,investment_map_last_modified,announcement_listed,103,Scout,DOEM:R620,https://app.energy.gov/mapbox/data.csv
+DOEM:T624,DOEM:P4b28090ce13ee3dfa96cd7c8,DOEM:L8569f18d35a2a2b6eb78e825,2025-01-15,investment_map_last_modified,announcement_listed,115,Hanwha Advanced Materials Georgia (HAGA),DOEM:R624,https://app.energy.gov/mapbox/data.csv
+DOEM:T634,DOEM:Pa716957a6bb31e2984b51f9b,DOEM:Leeabb642ddc8ac557bb889e7,2025-01-15,investment_map_last_modified,announcement_listed,113,Mojave,DOEM:R634,https://app.energy.gov/mapbox/data.csv
+DOEM:T635,DOEM:Pcd4ea4abdf7673c399659e1b,DOEM:Le09d4c8e7b59c4d7dc492fff,2025-01-15,investment_map_last_modified,announcement_listed,115,Bosch,DOEM:R635,https://app.energy.gov/mapbox/data.csv
+DOEM:T640,DOEM:Pf5ad44f5b01c511714b62251,DOEM:Lad6777b608c55539b591aad6,2025-01-15,investment_map_last_modified,announcement_listed,115,Arcosa,DOEM:R640,https://app.energy.gov/mapbox/data.csv
+DOEM:T641,DOEM:Pc36d6bd79319ce1db2727c98,DOEM:Lfbb1fb4db9a385c7613111c9,2025-01-15,investment_map_last_modified,announcement_listed,103,ZF,DOEM:R641,https://app.energy.gov/mapbox/data.csv
+DOEM:T642,DOEM:P01b07f0457bfb2c0229eecf5,DOEM:L74fa777f98da0596a7ff9787,2025-01-15,investment_map_last_modified,announcement_listed,115,First Solar,DOEM:R642,https://app.energy.gov/mapbox/data.csv
+DOEM:T648,DOEM:P86e64e2ca2c3831809a3c171,DOEM:L666f717e691d1b28eb4755c4,2025-01-15,investment_map_last_modified,announcement_listed,103,STAR EV,DOEM:R648,https://app.energy.gov/mapbox/data.csv
+DOEM:T649,DOEM:P11fd52aa4c31741c80fa908e,DOEM:Lcb988c2092cb065741d953ef,2025-01-15,investment_map_last_modified,announcement_listed,115,OMCO Solar,DOEM:R649,https://app.energy.gov/mapbox/data.csv
+DOEM:T653,DOEM:P4de940d7085b683245ab698c,DOEM:L82da269aa6709aff89b62adf,2025-01-15,investment_map_last_modified,announcement_listed,115,Qcells,DOEM:R653,https://app.energy.gov/mapbox/data.csv
+DOEM:T655,DOEM:P4de940d7085b683245ab698c,DOEM:L82da269aa6709aff89b62adf,2025-01-15,investment_map_last_modified,announcement_listed,115,Qcells,DOEM:R655,https://app.energy.gov/mapbox/data.csv
+DOEM:T664,DOEM:Pd60b92e7fbb524bd2ed255a6,DOEM:L199c495a1a2e32a203a3010a,2025-01-15,investment_map_last_modified,announcement_listed,103,Mullen Automotive,DOEM:R664,https://app.energy.gov/mapbox/data.csv
+DOEM:T666,DOEM:Pb0757d0361e25bb7d1bfec3e,DOEM:L4add12fecb1afd1565cee1d8,2025-01-15,investment_map_last_modified,announcement_listed,115,EPC Power,DOEM:R666,https://app.energy.gov/mapbox/data.csv
+DOEM:T668,DOEM:P5eecaff68b435d70124a1d5e,DOEM:L1a7de67f13cb70676eb4d887,2025-01-15,investment_map_last_modified,announcement_listed,115,Runergy,DOEM:R668,https://app.energy.gov/mapbox/data.csv
+DOEM:T670,DOEM:Pea78e149be5ca8a17fb599e3,DOEM:L3fa765d8999804229dd39320,2025-01-15,investment_map_last_modified,announcement_listed,103,BMW,DOEM:R670,https://app.energy.gov/mapbox/data.csv
+DOEM:T671,DOEM:Pe5e897270ea087ca8a53c532,DOEM:Lb855e51e94c8e73f02c40bb8,2025-01-15,investment_map_last_modified,announcement_listed,113,"Ice Air, LLC",DOEM:R671,https://app.energy.gov/mapbox/data.csv
+DOEM:T672,DOEM:P6898e7a3f3cdf09a4701c772,DOEM:L13e22151b17691a0a31ac023,2025-01-15,investment_map_last_modified,announcement_listed,115,Iljin America Corp.,DOEM:R672,https://app.energy.gov/mapbox/data.csv
+DOEM:T674,DOEM:P772e135c4032f2ebddd7aca5,DOEM:L003cfcf5b2c8871996b32aa0,2025-01-15,investment_map_last_modified,announcement_listed,103,Pallidus,DOEM:R674,https://app.energy.gov/mapbox/data.csv
+DOEM:T677,DOEM:P3282773e0eb4264009a2e898,DOEM:Lb2ad4b6a703aee3e9f8f5266,2025-01-15,investment_map_last_modified,announcement_listed,115,MSS Steel Tubes (Nextracker),DOEM:R677,https://app.energy.gov/mapbox/data.csv
+DOEM:T680,DOEM:P357e00f7bf8b2be12ce393ce,DOEM:L25044d9413397ae3c9db7a0f,2025-01-15,investment_map_last_modified,announcement_listed,115,Silfab,DOEM:R680,https://app.energy.gov/mapbox/data.csv
+DOEM:T681,DOEM:P96e8ddc917457e3c891cf0d9,DOEM:Le1bffc898f225121f6e5513e,2025-01-15,investment_map_last_modified,announcement_listed,115,Ebon Solar,DOEM:R681,https://app.energy.gov/mapbox/data.csv
+DOEM:T682,DOEM:Pff57404735f017f1a7aebf26,DOEM:L29251d2dba4047cf254b3e38,2025-01-15,investment_map_last_modified,announcement_listed,103,Oshkosh Defense,DOEM:R682,https://app.energy.gov/mapbox/data.csv
+DOEM:T692,DOEM:P800ff86b496d25e4e225f786,DOEM:L7dd37c66c6fedbe0b90af607,2025-01-15,investment_map_last_modified,announcement_listed,115,Parajito Powder,DOEM:R692,https://app.energy.gov/mapbox/data.csv
+DOEM:T695,DOEM:P20fcc093e111322fe2cbc7fc,DOEM:L88148d22094718ce5a6964c6,2025-01-15,investment_map_last_modified,announcement_listed,113,GE Appliances,DOEM:R695,https://app.energy.gov/mapbox/data.csv
+DOEM:T696,DOEM:P2faf6607dec434e0d77a5d46,DOEM:L1a3ab861509910afce334526,2025-01-15,investment_map_last_modified,announcement_listed,115,Unirac,DOEM:R696,https://app.energy.gov/mapbox/data.csv
+DOEM:T697,DOEM:P3992651787615a0d370ec3a0,DOEM:Lbc335d09bb8cc7eff1aa7ff5,2025-01-15,investment_map_last_modified,announcement_listed,115,Array Technologies,DOEM:R697,https://app.energy.gov/mapbox/data.csv
+DOEM:T699,DOEM:Pb65248b614ae410290ca651f,DOEM:L1e357c3e52f2a242e6b8303b,2025-01-15,investment_map_last_modified,announcement_listed,115,Maxeon,DOEM:R699,https://app.energy.gov/mapbox/data.csv
+DOEM:T707,DOEM:P1eb68d96b7faa867a9b8276c,DOEM:L349e301af7fb8d75c951b855,2025-01-15,investment_map_last_modified,announcement_listed,113,AAON,DOEM:R707,https://app.energy.gov/mapbox/data.csv
+DOEM:T713,DOEM:P18511daa28d55a0e68ab8637,DOEM:L13236c1ab36ce992e4767860,2025-01-15,investment_map_last_modified,announcement_listed,103,Meritor,DOEM:R713,https://app.energy.gov/mapbox/data.csv
+DOEM:T714,DOEM:Pf74fe78b0fe0a8628affb9a0,DOEM:L633dce629151d0f6675fb42a,2025-01-15,investment_map_last_modified,announcement_listed,113,Johnson Controls,DOEM:R714,https://app.energy.gov/mapbox/data.csv
+DOEM:T724,DOEM:P810945d58f85c722bf8221ed,DOEM:L0c467df9dda7ef77147684ec,2025-01-15,investment_map_last_modified,announcement_listed,103,Meritor,DOEM:R724,https://app.energy.gov/mapbox/data.csv
+DOEM:T725,DOEM:P41b6eb6c1be8b36c7f4209fc,DOEM:L76f653cf331d4e2251ba5c94,2025-01-15,investment_map_last_modified,announcement_listed,103,Atom Power,DOEM:R725,https://app.energy.gov/mapbox/data.csv
+DOEM:T728,DOEM:P41b6eb6c1be8b36c7f4209fc,DOEM:L76f653cf331d4e2251ba5c94,2025-01-15,investment_map_last_modified,announcement_listed,103,Atom Power,DOEM:R728,https://app.energy.gov/mapbox/data.csv
+DOEM:T726,DOEM:Pd735c54ee8c5520815a65884,DOEM:L1a68e5d031b13050299711a4,2025-01-15,investment_map_last_modified,announcement_listed,103,Cummins,DOEM:R726,https://app.energy.gov/mapbox/data.csv
+DOEM:T727,DOEM:P297e58661e6600a2190218b8,DOEM:L099f71216df311c4e9f2611b,2025-01-15,investment_map_last_modified,announcement_listed,113,Rheem,DOEM:R727,https://app.energy.gov/mapbox/data.csv
+DOEM:T729,DOEM:Pd251a6142e3a58ab174a90a1,DOEM:L2445eba3bb9821ca576762da,2025-01-15,investment_map_last_modified,announcement_listed,103,Magna,DOEM:R729,https://app.energy.gov/mapbox/data.csv
+DOEM:T731,DOEM:P192907969a38b84e92866aa0,DOEM:L82488593049d54eb16057ab8,2025-01-15,investment_map_last_modified,announcement_listed,103,Ford,DOEM:R731,https://app.energy.gov/mapbox/data.csv
+DOEM:T748,DOEM:Pdcb8c7a89b801995e6142f51,DOEM:L814ef80ff06b1f391ce2ae90,2025-01-15,investment_map_last_modified,announcement_listed,113,Baltimore Air Coil,DOEM:R748,https://app.energy.gov/mapbox/data.csv
+DOEM:T750,DOEM:P3ef1efe89df885db048cc1f4,DOEM:Lc18e7549b5376848731c1391,2025-01-15,investment_map_last_modified,announcement_listed,115,Keystone Tower Systems,DOEM:R750,https://app.energy.gov/mapbox/data.csv
+DOEM:T751,DOEM:P076bbcc86b90bef06cf1866f,DOEM:Laa0fbb22b0d9144ed3958112,2025-01-15,investment_map_last_modified,announcement_listed,103,Canoo,DOEM:R751,https://app.energy.gov/mapbox/data.csv
+DOEM:T755,DOEM:P9490c21d04babb3961d90315,DOEM:L1cef79f71fad5bc4ba3e9757,2025-01-15,investment_map_last_modified,announcement_listed,103,Solectrac Electric tractors,DOEM:R755,https://app.energy.gov/mapbox/data.csv
+DOEM:T756,DOEM:P1c5a435bdf82bdff012f0c6e,DOEM:Lf0de8ae0d723c00efaaf3c77,2025-01-15,investment_map_last_modified,announcement_listed,103,VinFast,DOEM:R756,https://app.energy.gov/mapbox/data.csv
+DOEM:T757,DOEM:Pe2c757e59a59df44350ca1fb,DOEM:L086a812695f086c2464e6514,2025-01-15,investment_map_last_modified,announcement_listed,115,Boway Alloy,DOEM:R757,https://app.energy.gov/mapbox/data.csv
+DOEM:T763,DOEM:Pf49dcabd2c3cff5f3fc07dd1,DOEM:L053d362f71a7aa0f08ed7c96,2025-01-15,investment_map_last_modified,announcement_listed,115,Boviet Solar,DOEM:R763,https://app.energy.gov/mapbox/data.csv
+DOEM:T775,DOEM:P1c8747681c983ece605e8539,DOEM:L2d5f3581502017bb15969255,2025-01-15,investment_map_last_modified,announcement_listed,113,CaptiveAire,DOEM:R775,https://app.energy.gov/mapbox/data.csv
+DOEM:T779,DOEM:Pe9bd40ac6d234386ec907ad6,DOEM:Lf2d735589d89430a3fdced22,2025-01-15,investment_map_last_modified,announcement_listed,103,Hanon Systems,DOEM:R779,https://app.energy.gov/mapbox/data.csv
+DOEM:T780,DOEM:P272219e9ab1053895b6994aa,DOEM:Lb4f0ffa510bc82f0dd1f3eea,2025-01-15,investment_map_last_modified,announcement_listed,103,Envirotech Vehicles,DOEM:R780,https://app.energy.gov/mapbox/data.csv
+DOEM:T781,DOEM:P76819a1cd5cec600c29e8c2f,DOEM:L6ce8bd50153c79f30cd971fc,2025-01-15,investment_map_last_modified,announcement_listed,103,Wolfspeed,DOEM:R781,https://app.energy.gov/mapbox/data.csv
+DOEM:T793,DOEM:Pd329e78df7d62620f5377ae4,DOEM:L87378b7d06952f63a763b5f2,2025-01-15,investment_map_last_modified,announcement_listed,103,McNeilus,DOEM:R793,https://app.energy.gov/mapbox/data.csv
+DOEM:T797,DOEM:P0a5cc1f8d1e28a40ba4bd619,DOEM:L92b3015ec33012bfac7fee67,2025-01-15,investment_map_last_modified,announcement_listed,115,Unimacts (Nextracker),DOEM:R797,https://app.energy.gov/mapbox/data.csv
+DOEM:T799,DOEM:P71f862421ed2c74cf3b9d1f3,DOEM:Lb569e0112c8bdc2a47e591b8,2025-01-15,investment_map_last_modified,announcement_listed,103,Eaton,DOEM:R799,https://app.energy.gov/mapbox/data.csv
+DOEM:T800,DOEM:P42f7dc53b5998a04e17aaf4a,DOEM:L665ef36883f512472ce29a54,2025-01-15,investment_map_last_modified,announcement_listed,103,Thomas Built Buses,DOEM:R800,https://app.energy.gov/mapbox/data.csv
+DOEM:T801,DOEM:P02e7e2bf63c0bf9c48697aed,DOEM:L2da1d74cbaed7f161d1d1973,2025-01-15,investment_map_last_modified,announcement_listed,103,Kempower,DOEM:R801,https://app.energy.gov/mapbox/data.csv
+DOEM:T824,DOEM:P59582ad8ecbdecd87601ece6,DOEM:Lfef4d7aa529d7fc93ec640b0,2025-01-15,investment_map_last_modified,announcement_listed,103,ATC Drivetrain,DOEM:R824,https://app.energy.gov/mapbox/data.csv
+DOEM:T826,DOEM:Pe238247a2b0402c21099457a,DOEM:L9f3dba6225262db9caaa3e9f,2025-01-15,investment_map_last_modified,announcement_listed,113,Greenheck,DOEM:R826,https://app.energy.gov/mapbox/data.csv
+DOEM:T827,DOEM:Pd6278e9fed62cc61b03159d7,DOEM:L2df95ad986341f69072fb5d2,2025-01-15,investment_map_last_modified,announcement_listed,113,Ziehl-Abegg,DOEM:R827,https://app.energy.gov/mapbox/data.csv
+DOEM:T831,DOEM:P4a45741800ba8e0429b33e54,DOEM:L77b2a53672888474c467b2d4,2025-01-15,investment_map_last_modified,announcement_listed,115,Matthews International Corporation,DOEM:R831,https://app.energy.gov/mapbox/data.csv
+DOEM:T833,DOEM:P6c80f8c5f3b5f06d1314f7f9,DOEM:L5df789e7bd06ce0ddec7b0f8,2025-01-15,investment_map_last_modified,announcement_listed,103,John Deere,DOEM:R833,https://app.energy.gov/mapbox/data.csv
+DOEM:T836,DOEM:P0b3e3f202f8362b77dfcb9d7,DOEM:Lb86e1208929d03ff6623a1cb,2025-01-15,investment_map_last_modified,announcement_listed,115,Unimacts (Nextracker),DOEM:R836,https://app.energy.gov/mapbox/data.csv
+DOEM:T837,DOEM:P84d1a722798927dcb5612376,DOEM:Lbb0843fe115b9a51f9409dd3,2025-01-15,investment_map_last_modified,announcement_listed,103,Autel Energy,DOEM:R837,https://app.energy.gov/mapbox/data.csv
+DOEM:T850,DOEM:P0ab93aa331203d37ce0ab321,DOEM:L9d6ab226f782889c01d74c01,2025-01-15,investment_map_last_modified,announcement_listed,113,Ebm-Papst,DOEM:R850,https://app.energy.gov/mapbox/data.csv
+DOEM:T851,DOEM:P9191f36f5020628b97bbbf3b,DOEM:L94890d3228348f0588f5f8e7,2025-01-15,investment_map_last_modified,announcement_listed,115,SolarLink,DOEM:R851,https://app.energy.gov/mapbox/data.csv
+DOEM:T852,DOEM:Pd4513954757d5707c613997f,DOEM:Lc6aa363d2f65b05062fc54cd,2025-01-15,investment_map_last_modified,announcement_listed,103,Nuro,DOEM:R852,https://app.energy.gov/mapbox/data.csv
+DOEM:T853,DOEM:P8fe88334c4169087fdc91dba,DOEM:L0c5f42aef5ff9620b2371162,2025-01-15,investment_map_last_modified,announcement_listed,115,Norsun,DOEM:R853,https://app.energy.gov/mapbox/data.csv
+DOEM:T854,DOEM:P2edcf333a39d3ddec5421122,DOEM:L0103d566e6fc196541fae173,2025-01-15,investment_map_last_modified,announcement_listed,103,Tritium,DOEM:R854,https://app.energy.gov/mapbox/data.csv
+DOEM:T855,DOEM:Pd0983baf3e457aa6195f9ba4,DOEM:L36a9e7d9cca53ec30931822e,2025-01-15,investment_map_last_modified,announcement_listed,115,3Sun USA (Enel),DOEM:R855,https://app.energy.gov/mapbox/data.csv
+DOEM:T856,DOEM:P0e1bc5f3d11a21d99043a919,DOEM:Lf2a2c788607a43f76349f512,2025-01-15,investment_map_last_modified,announcement_listed,103,Canoo,DOEM:R856,https://app.energy.gov/mapbox/data.csv
+DOEM:T860,DOEM:Pd9d4c3c93e4e9fbce1ec8931,DOEM:L759b81991d94de8a9f71dd87,2025-01-15,investment_map_last_modified,announcement_listed,115,Aspen Woods Inc. / The Rob Rockefeller Standard Carbon LLC,DOEM:R860,https://app.energy.gov/mapbox/data.csv
+DOEM:T866,DOEM:Pf97dc1364f538786ba8f5d8c,DOEM:L8b536361c0f802dea79148d2,2025-01-15,investment_map_last_modified,announcement_listed,115,Highland Materials,DOEM:R866,https://app.energy.gov/mapbox/data.csv
+DOEM:T870,DOEM:P0be405643ba5301633d3f808,DOEM:L8585e8bd7f7e4ee582ca95f4,2025-01-15,investment_map_last_modified,announcement_listed,115,ReCreate (Recom/Create Energy),DOEM:R870,https://app.energy.gov/mapbox/data.csv
+DOEM:T871,DOEM:P0be405643ba5301633d3f808,DOEM:L8585e8bd7f7e4ee582ca95f4,2025-01-15,investment_map_last_modified,announcement_listed,115,ReCreate (Recom/Create Energy),DOEM:R871,https://app.energy.gov/mapbox/data.csv
+DOEM:T874,DOEM:P91095ba78127515f403cacda,DOEM:L71634dfd9cf3bee124535226,2025-01-15,investment_map_last_modified,announcement_listed,115,Shoals,DOEM:R874,https://app.energy.gov/mapbox/data.csv
+DOEM:T880,DOEM:P85d6c6632434ff04eba7950c,DOEM:Le46b30b4d98f92a2fc565865,2025-01-15,investment_map_last_modified,announcement_listed,115,NavajoPoly (NTUA/Erthos),DOEM:R880,https://app.energy.gov/mapbox/data.csv
+DOEM:T902,DOEM:P56f1e8901ebfbe8db8a07adf,DOEM:L2c455a46a22adf883bba0dee,2025-01-15,investment_map_last_modified,announcement_listed,103,Lightning Motorcycles,DOEM:R902,https://app.energy.gov/mapbox/data.csv
+DOEM:T910,DOEM:Pfe42a3d4e55a26badfda6ef4,DOEM:L2dc2ded3a34b4d42e9e48bdf,2025-01-15,investment_map_last_modified,announcement_listed,103,Volvo Trucks,DOEM:R910,https://app.energy.gov/mapbox/data.csv
+DOEM:T915,DOEM:P5d80ab6e504cd5bf0993558f,DOEM:L73439255d1d77844cdfec836,2025-01-15,investment_map_last_modified,announcement_listed,103,Mack Trucks,DOEM:R915,https://app.energy.gov/mapbox/data.csv
+DOEM:T921,DOEM:Pa0494d7a4b22cd5ee2643de5,DOEM:Ld19ebf3ffcd22afa4ceafeb9,2025-01-15,investment_map_last_modified,announcement_listed,115,Topsoe,DOEM:R921,https://app.energy.gov/mapbox/data.csv
+DOEM:T929,DOEM:P6ab8c63ab29e80b4ace98f7c,DOEM:Lf725ad745b2a914c959fa4c0,2025-01-15,investment_map_last_modified,announcement_listed,103,CyberSwitching,DOEM:R929,https://app.energy.gov/mapbox/data.csv
+DOEM:T930,DOEM:P3113f7751d527a2f71307f5d,DOEM:Lff813126d7cfe217d32de05b,2025-01-15,investment_map_last_modified,announcement_listed,113,Buffalo Air Handling,DOEM:R930,https://app.energy.gov/mapbox/data.csv
+DOEM:T931,DOEM:Pf1b234afdb3924c978f82c08,DOEM:L1c9dd92aa4032b34b0068ced,2025-01-15,investment_map_last_modified,announcement_listed,115,Solarix,DOEM:R931,https://app.energy.gov/mapbox/data.csv
+DOEM:T943,DOEM:P038376a5b6d563659de3ca59,DOEM:L5af1d2186a270302e7e8d040,2025-01-15,investment_map_last_modified,announcement_listed,103,Tesla,DOEM:R943,https://app.energy.gov/mapbox/data.csv
+DOEM:T944,DOEM:P6d18f0d86bc874c9377b0fb8,DOEM:Ld5603ef3de40e706135b3bcf,2025-01-15,investment_map_last_modified,announcement_listed,115,Asteelflash/USI (Nextracker),DOEM:R944,https://app.energy.gov/mapbox/data.csv
+DOEM:T946,DOEM:Pa226a7eb00faadf43506ca6c,DOEM:L80349f9f02b171d5f5c89b01,2025-01-15,investment_map_last_modified,announcement_listed,103,FreeWire Technologies,DOEM:R946,https://app.energy.gov/mapbox/data.csv
+DOEM:T947,DOEM:P73d82f9ba454b6c771c05b83,DOEM:L4a7bade83c71d44da7ddc1ed,2025-01-15,investment_map_last_modified,announcement_listed,103,SMTC,DOEM:R947,https://app.energy.gov/mapbox/data.csv
+DOEM:T948,DOEM:P6bc6c8c4d814ed42a3bb4082,DOEM:L500e39bdf7be0d41db826681,2025-01-15,investment_map_last_modified,announcement_listed,115,Verdagy,DOEM:R948,https://app.energy.gov/mapbox/data.csv
+DOEM:T949,DOEM:P6d2ff2bfbc94b2314775fb69,DOEM:L9a198199f1db4d687486c8cb,2025-01-15,investment_map_last_modified,announcement_listed,115,Bloom Energy,DOEM:R949,https://app.energy.gov/mapbox/data.csv
+DOEM:T959,DOEM:Pef89a062c53ed6f6b0f1a24e,DOEM:L5229b2798a6cbf8fb27a2299,2025-01-15,investment_map_last_modified,announcement_listed,103,EverCharge,DOEM:R959,https://app.energy.gov/mapbox/data.csv
+DOEM:T960,DOEM:P341b629090b85f0fa0ac8e26,DOEM:Ldf94fb10715da5fb561148a1,2025-01-15,investment_map_last_modified,announcement_listed,103,Hitachi Astemo,DOEM:R960,https://app.energy.gov/mapbox/data.csv
+DOEM:T972,DOEM:Pe7c90fe50bf843c08ee1f895,DOEM:Lfa260854614d57d3e03d562a,2025-01-15,investment_map_last_modified,announcement_listed,103,Coulomb Solutions Inc.,DOEM:R972,https://app.energy.gov/mapbox/data.csv
+DOEM:T973,DOEM:P247db5468fb6a162c6ca80a2,DOEM:L0890cb7bd3da2ae025707cc9,2025-01-15,investment_map_last_modified,announcement_listed,113,Gradient Comfort,DOEM:R973,https://app.energy.gov/mapbox/data.csv
+DOEM:T976,DOEM:P8d37f0b436e7639900e34329,DOEM:Lda1519aa5bcb1e444c7d1195,2025-01-15,investment_map_last_modified,announcement_listed,113,Munters,DOEM:R976,https://app.energy.gov/mapbox/data.csv
+DOEM:T981,DOEM:P24c903132fe00d43831a5cb3,DOEM:Lfc1672b7e975166112bb16ea,2025-01-15,investment_map_last_modified,announcement_listed,103,ElectricFish,DOEM:R981,https://app.energy.gov/mapbox/data.csv
+DOEM:T993,DOEM:Pfe6a1923a6cdaadeb594d0c7,DOEM:Lad40212e28ba3f9a83265ce1,2025-01-15,investment_map_last_modified,announcement_listed,115,SGRE,DOEM:R993,https://app.energy.gov/mapbox/data.csv
+DOEM:T994,DOEM:P34741aeeb2f7e8ce8f76e3c4,DOEM:L7770f786f3f6e48274486279,2025-01-15,investment_map_last_modified,announcement_listed,103,Rivian,DOEM:R994,https://app.energy.gov/mapbox/data.csv
+DOEM:T1004,DOEM:P41e81c78ecca3185e70c47fe,DOEM:Lf60cc177b050a439716f28ea,2025-01-15,investment_map_last_modified,announcement_listed,115,CS Wind,DOEM:R1004,https://app.energy.gov/mapbox/data.csv
+DOEM:T1008,DOEM:P214ca916c2c3cd2f383aaf9f,DOEM:L00e185b0791066e254d67754,2025-01-15,investment_map_last_modified,announcement_listed,103,Toyota,DOEM:R1008,https://app.energy.gov/mapbox/data.csv
+DOEM:T1009,DOEM:P214ca916c2c3cd2f383aaf9f,DOEM:L00e185b0791066e254d67754,2025-01-15,investment_map_last_modified,announcement_listed,103,Toyota,DOEM:R1009,https://app.energy.gov/mapbox/data.csv
+DOEM:T1012,DOEM:Paf3f901f91909e495eece646,DOEM:L54ac084aae463d1a443758b1,2025-01-15,investment_map_last_modified,announcement_listed,103,Toyota,DOEM:R1012,https://app.energy.gov/mapbox/data.csv
+DOEM:T1013,DOEM:Pef6e2a7a5ea6ad6e5484a87b,DOEM:L3fbd0c4eaf85c71c70812348,2025-01-15,investment_map_last_modified,announcement_listed,115,Canadian Solar,DOEM:R1013,https://app.energy.gov/mapbox/data.csv
+DOEM:T1023,DOEM:P68092fc1c1c8f82eb719cae9,DOEM:L26ff1fc7291d1743e05ff1d7,2025-01-15,investment_map_last_modified,announcement_listed,103,GreenPower,DOEM:R1023,https://app.energy.gov/mapbox/data.csv
+DOEM:T1026,DOEM:Pe31c93f109f0c75242cb0252,DOEM:L09f506a81225a9641433cf0f,2025-01-15,investment_map_last_modified,announcement_listed,115,Advent Technologies,DOEM:R1026,https://app.energy.gov/mapbox/data.csv
+DOEM:T1029,DOEM:P8bc96184d7d99d26471474b9,DOEM:L720dd4379ce1bd6eb6640d63,2025-01-15,investment_map_last_modified,announcement_listed,103,Solectrac Electric tractors,DOEM:R1029,https://app.energy.gov/mapbox/data.csv
+DOEM:T1030,DOEM:P19a3a07293c0a7abd4e02cbe,DOEM:L39c8c5249da289addba5a0fc,2025-01-15,investment_map_last_modified,announcement_listed,115,Stäubli,DOEM:R1030,https://app.energy.gov/mapbox/data.csv
+DOEM:T1056,DOEM:Pe5274e3f61dd932722ba2862,DOEM:L6a18f176f3ed3cc9447bd77c,2025-01-15,investment_map_last_modified,announcement_listed,115,Toenergy,DOEM:R1056,https://app.energy.gov/mapbox/data.csv
+DOEM:T1063,DOEM:P5a78f7586915006324f0f304,DOEM:Lf80b43dc30c72c0828efeca8,2025-01-15,investment_map_last_modified,announcement_listed,115,SPI Energy/Solar4America,DOEM:R1063,https://app.energy.gov/mapbox/data.csv
+DOEM:T1064,DOEM:Pb82c1adc9c67e551099bd5b2,DOEM:L96089ec57c79666a912dd958,2025-01-15,investment_map_last_modified,announcement_listed,115,Terabase,DOEM:R1064,https://app.energy.gov/mapbox/data.csv
+DOEM:T1066,DOEM:Pc7eea1bbe4a7882026f6d5a9,DOEM:Lfb85d2899c328e159eae670c,2025-01-15,investment_map_last_modified,announcement_listed,103,Bosch,DOEM:R1066,https://app.energy.gov/mapbox/data.csv
+DOEM:T1074,DOEM:P9524e6be3b2b780f5bd38d92,DOEM:L05d9aba658b133c209330010,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1074,https://app.energy.gov/mapbox/data.csv
+DOEM:T1075,DOEM:P9524e6be3b2b780f5bd38d92,DOEM:L05d9aba658b133c209330010,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1075,https://app.energy.gov/mapbox/data.csv
+DOEM:T1094,DOEM:P832aa64c8073af464905be14,DOEM:Lc0142ff57f533fab67ec0397,2025-01-15,investment_map_last_modified,announcement_listed,103,Blink Charging,DOEM:R1094,https://app.energy.gov/mapbox/data.csv
+DOEM:T1116,DOEM:P7de49809c6f8ab19a81eab52,DOEM:L203e0b52c06497e3d393167f,2025-01-15,investment_map_last_modified,announcement_listed,103,Orange EV,DOEM:R1116,https://app.energy.gov/mapbox/data.csv
+DOEM:T1117,DOEM:P8b8e11594bf384e72978cc30,DOEM:L621bb499dc96370417748845,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1117,https://app.energy.gov/mapbox/data.csv
+DOEM:T1118,DOEM:P70a890f8ee887b9f8daead72,DOEM:Ld451cdc61fabe490d46bbc43,2025-01-15,investment_map_last_modified,announcement_listed,103,EdgeEnergy,DOEM:R1118,https://app.energy.gov/mapbox/data.csv
+DOEM:T1119,DOEM:Pf7c3b19d55d70cc62e40afe7,DOEM:L0c7e5492994428ab04002f1d,2025-01-15,investment_map_last_modified,announcement_listed,103,Toyota Material Handling,DOEM:R1119,https://app.energy.gov/mapbox/data.csv
+DOEM:T1144,DOEM:P40e9ae3328e3bedc2eccde00,DOEM:L98a7b6086c7dc1075f377e6c,2025-01-15,investment_map_last_modified,announcement_listed,103,Cummins,DOEM:R1144,https://app.energy.gov/mapbox/data.csv
+DOEM:T1145,DOEM:P6bba511db50f94463c8fe791,DOEM:L83100b97eff9ebf3ba17941b,2025-01-15,investment_map_last_modified,announcement_listed,103,Ford,DOEM:R1145,https://app.energy.gov/mapbox/data.csv
+DOEM:T1153,DOEM:P935c1c7ada55b35e9cdb541c,DOEM:Lbdee607e18349e5f2455d23f,2025-01-15,investment_map_last_modified,announcement_listed,103,Mean Green,DOEM:R1153,https://app.energy.gov/mapbox/data.csv
+DOEM:T1181,DOEM:Pf1f374de4b87db72844df004,DOEM:L36fcdafbd026926ad31eca63,2025-01-15,investment_map_last_modified,announcement_listed,103,Tesla,DOEM:R1181,https://app.energy.gov/mapbox/data.csv
+DOEM:T1191,DOEM:Pb9ae42947f3bf92099cb0d99,DOEM:L340fa8b2484c2b3bd62e8e3c,2025-01-15,investment_map_last_modified,announcement_listed,113,Copeland LP,DOEM:R1191,https://app.energy.gov/mapbox/data.csv
+DOEM:T1203,DOEM:Pa355b6851fdb9110d8d043ba,DOEM:L40296c76dd351296ddb9638e,2025-01-15,investment_map_last_modified,announcement_listed,103,Volvo Trucks,DOEM:R1203,https://app.energy.gov/mapbox/data.csv
+DOEM:T1228,DOEM:P134ebf200d6324b4fa5a57a1,DOEM:L8af0923dd178ffae48b6c1b6,2025-01-15,investment_map_last_modified,announcement_listed,115,Fuyao,DOEM:R1228,https://app.energy.gov/mapbox/data.csv
+DOEM:T1230,DOEM:P27cb5961963ea85e2a8373e9,DOEM:L36be0a7c1fd7d274082671d6,2025-01-15,investment_map_last_modified,announcement_listed,115,Bila Solar,DOEM:R1230,https://app.energy.gov/mapbox/data.csv
+DOEM:T1246,DOEM:P751440b4725cd1319e0ecf49,DOEM:Lf16b8db90fd081f16f52e736,2025-01-15,investment_map_last_modified,announcement_listed,103,TCCI Manufacturing,DOEM:R1246,https://app.energy.gov/mapbox/data.csv
+DOEM:T1248,DOEM:P4bcb337e580da4e2e42afeb0,DOEM:L7118d9e55442ef59a2b273ec,2025-01-15,investment_map_last_modified,announcement_listed,115,Vestas,DOEM:R1248,https://app.energy.gov/mapbox/data.csv
+DOEM:T1249,DOEM:Pe75aea49092fa285a41286e2,DOEM:L8799893e446c35f604d55054,2025-01-15,investment_map_last_modified,announcement_listed,103,Joby Aviation,DOEM:R1249,https://app.energy.gov/mapbox/data.csv
+DOEM:T1278,DOEM:P4916555e2a71b783c8ee5cae,DOEM:L2bf8eb02471abadb727ef6c9,2025-01-15,investment_map_last_modified,announcement_listed,103,Star Charge,DOEM:R1278,https://app.energy.gov/mapbox/data.csv
+DOEM:T1280,DOEM:P54ef331f6c54c136cf2a7944,DOEM:Lea6f9bcf5bd5474b20fe4fcf,2025-01-15,investment_map_last_modified,announcement_listed,103,Harley-Davidson,DOEM:R1280,https://app.energy.gov/mapbox/data.csv
+DOEM:T1284,DOEM:P5f1d00a0b27c12dae7f22977,DOEM:L47bf623c64f9ae1f37bbd113,2025-01-15,investment_map_last_modified,announcement_listed,115,Hyperion,DOEM:R1284,https://app.energy.gov/mapbox/data.csv
+DOEM:T1285,DOEM:P18698b8d76b8ad5445ff1751,DOEM:La3f5e241bc89ce9b270c2ee0,2025-01-15,investment_map_last_modified,announcement_listed,115,Illuminate USA,DOEM:R1285,https://app.energy.gov/mapbox/data.csv
+DOEM:T1286,DOEM:P33bf08e83054eb574b3e8ea5,DOEM:L1707120d1e6370bfb0083a5b,2025-01-15,investment_map_last_modified,announcement_listed,115,"VSK (Vikram, Phalanx, Das & Co)",DOEM:R1286,https://app.energy.gov/mapbox/data.csv
+DOEM:T1296,DOEM:P45b674f02898d8b9ff1998c6,DOEM:Lbbcfe56f36df853d3efde0c3,2025-01-15,investment_map_last_modified,announcement_listed,103,InductEV,DOEM:R1296,https://app.energy.gov/mapbox/data.csv
+DOEM:T1308,DOEM:P330358a0e006fefe90b2b1cd,DOEM:L68f938de73b392cdf4b0d142,2025-01-15,investment_map_last_modified,announcement_listed,103,Cenntro Automotive,DOEM:R1308,https://app.energy.gov/mapbox/data.csv
+DOEM:T1309,DOEM:P244f4f1195cfcb8095da3c9d,DOEM:L2bb0f5091fb41afd3977adbe,2025-01-15,investment_map_last_modified,announcement_listed,103,Pure Watercraft,DOEM:R1309,https://app.energy.gov/mapbox/data.csv
+DOEM:T1329,DOEM:P19fcb1d53b2a9f02870a432b,DOEM:L097d99971fb599a2b7803a66,2025-01-15,investment_map_last_modified,announcement_listed,103,Iotecha,DOEM:R1329,https://app.energy.gov/mapbox/data.csv
+DOEM:T1330,DOEM:P7a91af87edcfc0418339703a,DOEM:Lbf60171b2cd7d5534e0af17c,2025-01-15,investment_map_last_modified,announcement_listed,115,CAB Solar,DOEM:R1330,https://app.energy.gov/mapbox/data.csv
+DOEM:T1331,DOEM:Pcaa836a61b803226b035ad92,DOEM:L3ed614d943a9f86041243522,2025-01-15,investment_map_last_modified,announcement_listed,103,Honda,DOEM:R1331,https://app.energy.gov/mapbox/data.csv
+DOEM:T1332,DOEM:P6305b965e5d23a88ec70ab84,DOEM:L1c19f57c203e8d74f8d7f11c,2025-01-15,investment_map_last_modified,announcement_listed,103,Honda,DOEM:R1332,https://app.energy.gov/mapbox/data.csv
+DOEM:T1333,DOEM:P95b7ffc73b3c40105735afbf,DOEM:L6918fab171d6a4bbf5908106,2025-01-15,investment_map_last_modified,announcement_listed,115,IRH Manufacturing LLC,DOEM:R1333,https://app.energy.gov/mapbox/data.csv
+DOEM:T1336,DOEM:P83dfba591028c7e12557bad8,DOEM:L6ceeec22b0eff49154a33dde,2025-01-15,investment_map_last_modified,announcement_listed,103,Sam Dong,DOEM:R1336,https://app.energy.gov/mapbox/data.csv
+DOEM:T1342,DOEM:P9c9d2c0eb12cbff5ffabea6c,DOEM:L0f1472cb636cc4487a80f38a,2025-01-15,investment_map_last_modified,announcement_listed,103,Lightning eMotors,DOEM:R1342,https://app.energy.gov/mapbox/data.csv
+DOEM:T1344,DOEM:Pfedab542e730692896a21684,DOEM:L0452e34a9153b0760c422195,2025-01-15,investment_map_last_modified,announcement_listed,103,Honda,DOEM:R1344,https://app.energy.gov/mapbox/data.csv
+DOEM:T1346,DOEM:Pb319d53b92d3cc1de289fc4c,DOEM:L04ffc2d7ef64cd960867ed17,2025-01-15,investment_map_last_modified,announcement_listed,115,Vestas,DOEM:R1346,https://app.energy.gov/mapbox/data.csv
+DOEM:T1366,DOEM:P5c78fa7e5b7a00050f734587,DOEM:Lc99d3fa089994821e8014c69,2025-01-15,investment_map_last_modified,announcement_listed,103,Rivian,DOEM:R1366,https://app.energy.gov/mapbox/data.csv
+DOEM:T1376,DOEM:P5c78fa7e5b7a00050f734587,DOEM:Lc99d3fa089994821e8014c69,2025-01-15,investment_map_last_modified,announcement_listed,103,Rivian,DOEM:R1376,https://app.energy.gov/mapbox/data.csv
+DOEM:T1377,DOEM:P5c78fa7e5b7a00050f734587,DOEM:Lc99d3fa089994821e8014c69,2025-01-15,investment_map_last_modified,announcement_listed,103,Rivian,DOEM:R1377,https://app.energy.gov/mapbox/data.csv
+DOEM:T1368,DOEM:P50a9649a8049a85c1d0cde05,DOEM:L919f0cf36a63aca1f88d1165,2025-01-15,investment_map_last_modified,announcement_listed,115,CAB Solar,DOEM:R1368,https://app.energy.gov/mapbox/data.csv
+DOEM:T1370,DOEM:Pc966256cfe5d502c68e0cda6,DOEM:L962c8726504c9cbbff9ffd2b,2025-01-15,investment_map_last_modified,announcement_listed,103,Volvo Trucks,DOEM:R1370,https://app.energy.gov/mapbox/data.csv
+DOEM:T1373,DOEM:P448ee9e02c3b179ac22c78b2,DOEM:Le887cd8b386fa5d8714aa40b,2025-01-15,investment_map_last_modified,announcement_listed,103,Battle Motors,DOEM:R1373,https://app.energy.gov/mapbox/data.csv
+DOEM:T1378,DOEM:P9df3a4417a645a7ef23d35ab,DOEM:L5c599b178bcda39197b2e6e6,2025-01-15,investment_map_last_modified,announcement_listed,103,Stellantis,DOEM:R1378,https://app.energy.gov/mapbox/data.csv
+DOEM:T1386,DOEM:P16b577e173ef8f29ccbf5981,DOEM:L539e9afa118ab12cb4124c71,2025-01-15,investment_map_last_modified,announcement_listed,115,SGRE,DOEM:R1386,https://app.energy.gov/mapbox/data.csv
+DOEM:T1388,DOEM:Pd0f663dcd97bef48667075e7,DOEM:Lcc81b531f1d10388de61640d,2025-01-15,investment_map_last_modified,announcement_listed,115,BCI Steel (Nextracker),DOEM:R1388,https://app.energy.gov/mapbox/data.csv
+DOEM:T1389,DOEM:Pd0f663dcd97bef48667075e7,DOEM:Lcc81b531f1d10388de61640d,2025-01-15,investment_map_last_modified,announcement_listed,115,BCI Steel (Nextracker),DOEM:R1389,https://app.energy.gov/mapbox/data.csv
+DOEM:T1390,DOEM:P3b48e367b98cb3a653b3e432,DOEM:L7878cc6c892e800396707e43,2025-01-15,investment_map_last_modified,announcement_listed,115,Re:Build Manufacturing,DOEM:R1390,https://app.energy.gov/mapbox/data.csv
+DOEM:T1392,DOEM:Pb0933ccd1a20a091acc55cce,DOEM:Lc09a71258d29a14b69caf28b,2025-01-15,investment_map_last_modified,announcement_listed,103,Schaeffler,DOEM:R1392,https://app.energy.gov/mapbox/data.csv
+DOEM:T1398,DOEM:P30d90f2dbab312ff6bbcdc1c,DOEM:Lbaa5b754562e4d099785c078,2025-01-15,investment_map_last_modified,announcement_listed,103,Coherent,DOEM:R1398,https://app.energy.gov/mapbox/data.csv
+DOEM:T1399,DOEM:P6b14870331be75d13182c7a6,DOEM:Lbd440058d3ad030577e8bb2a,2025-01-15,investment_map_last_modified,announcement_listed,115,Energate (AE Solar),DOEM:R1399,https://app.energy.gov/mapbox/data.csv
+DOEM:T1400,DOEM:P0cf1bc7d0291dc748162bd9d,DOEM:La4aaa6c46a6061e2985c7c1b,2025-01-15,investment_map_last_modified,announcement_listed,103,WAVE,DOEM:R1400,https://app.energy.gov/mapbox/data.csv
+DOEM:T1401,DOEM:P631efa0961164344a6bdf36b,DOEM:L03d7e913e266e776d66bd96e,2025-01-15,investment_map_last_modified,announcement_listed,103,Pegasus Specialty Vehicles,DOEM:R1401,https://app.energy.gov/mapbox/data.csv
+DOEM:T1419,DOEM:P85178a93368e31753040ff16,DOEM:Lf6f7a32b27987077ef98355e,2025-01-15,investment_map_last_modified,announcement_listed,103,Pegasus Specialty Vehicles,DOEM:R1419,https://app.energy.gov/mapbox/data.csv
+DOEM:T1420,DOEM:P51343c793249feea39d66be0,DOEM:L303ff14209a04349babc69e9,2025-01-15,investment_map_last_modified,announcement_listed,103,Unique Energy Solutions,DOEM:R1420,https://app.energy.gov/mapbox/data.csv
+DOEM:T1424,DOEM:Pba42254e32638d828b8ca4a2,DOEM:Lf93646db3ff0bcf0a967b26c,2025-01-15,investment_map_last_modified,announcement_listed,115,Revkor/H2 Gemini,DOEM:R1424,https://app.energy.gov/mapbox/data.csv
+DOEM:T1441,DOEM:Pbd08a3b31cd17149899842bc,DOEM:Ld72518be9e9277adc5e50d98,2025-01-15,investment_map_last_modified,announcement_listed,103,Endera Motors,DOEM:R1441,https://app.energy.gov/mapbox/data.csv
+DOEM:T1456,DOEM:Pfdff5bc443912313f5de93af,DOEM:La619ce1be1123472f4563222,2025-01-15,investment_map_last_modified,announcement_listed,115,OMCO Solar,DOEM:R1456,https://app.energy.gov/mapbox/data.csv
+DOEM:T1464,DOEM:P82b7c62badfadf0383dd3216,DOEM:L0fd217c30de6a49ded7337e5,2025-01-15,investment_map_last_modified,announcement_listed,103,Quench Chargers,DOEM:R1464,https://app.energy.gov/mapbox/data.csv
+DOEM:T1465,DOEM:Pd584498d7c30619f0706a1c7,DOEM:L6ba94a48f3bf8602fad5ff2d,2025-01-15,investment_map_last_modified,announcement_listed,115,OMCO Solar,DOEM:R1465,https://app.energy.gov/mapbox/data.csv
+DOEM:T1466,DOEM:P27cbb3613055994509be9b6d,DOEM:Lc667edbf838edcb24b1bfcb7,2025-01-15,investment_map_last_modified,announcement_listed,115,Ice Industries,DOEM:R1466,https://app.energy.gov/mapbox/data.csv
+DOEM:T1474,DOEM:Pc7e42b078c60f4aadbc4b711,DOEM:Lc73dc82d7e9281ec4a6027d0,2025-01-15,investment_map_last_modified,announcement_listed,103,JuiceBar,DOEM:R1474,https://app.energy.gov/mapbox/data.csv
+DOEM:T1475,DOEM:P35536de072594fe56deb82c0,DOEM:L9eacf2b6d5c0305125b8571b,2025-01-15,investment_map_last_modified,announcement_listed,115,Vitro Glass,DOEM:R1475,https://app.energy.gov/mapbox/data.csv
+DOEM:T1476,DOEM:Pc2676363119769a3f63d1e53,DOEM:L115c8d9f19910d4450b1824b,2025-01-15,investment_map_last_modified,announcement_listed,103,Lion Electric,DOEM:R1476,https://app.energy.gov/mapbox/data.csv
+DOEM:T1477,DOEM:P79f36445ab339e00da70d076,DOEM:La825b093ca474789a5aca232,2025-01-15,investment_map_last_modified,announcement_listed,103,Ford,DOEM:R1477,https://app.energy.gov/mapbox/data.csv
+DOEM:T1484,DOEM:P2e59d42d765d3d9ba50bc385,DOEM:L8de7c3c1d99d020a1c5f2439,2025-01-15,investment_map_last_modified,announcement_listed,103,Lincoln Electric,DOEM:R1484,https://app.energy.gov/mapbox/data.csv
+DOEM:T1485,DOEM:Pba728ad1fec6cce39e806ed8,DOEM:L3fbf349a29e8a55b44a29696,2025-01-15,investment_map_last_modified,announcement_listed,115,Nordex,DOEM:R1485,https://app.energy.gov/mapbox/data.csv
+DOEM:T1492,DOEM:P2cc214dae7d37e28e87ce24f,DOEM:L1a610c97183ae82f5712a628,2025-01-15,investment_map_last_modified,announcement_listed,115,NSG Glass North America,DOEM:R1492,https://app.energy.gov/mapbox/data.csv
+DOEM:T1493,DOEM:P1b30e0b03c773d7dcbb7e7ab,DOEM:L6f359c0f7e57ff8c79ef4f36,2025-01-15,investment_map_last_modified,announcement_listed,115,First Solar,DOEM:R1493,https://app.energy.gov/mapbox/data.csv
+DOEM:T1494,DOEM:P8a74d7698ef4a785a0fa8a69,DOEM:L4eb5d230e4b4befdf2801b22,2025-01-15,investment_map_last_modified,announcement_listed,115,First Solar,DOEM:R1494,https://app.energy.gov/mapbox/data.csv
+DOEM:T1502,DOEM:P922e8a5e3b98bbdb9a4a1fc7,DOEM:L868bcbc30921ee20930f2076,2025-01-15,investment_map_last_modified,announcement_listed,115,Hyzon Motors,DOEM:R1502,https://app.energy.gov/mapbox/data.csv
+DOEM:T1504,DOEM:P42afd884e5d4e539684f4f00,DOEM:Lac5af88e714790d679fb49b0,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1504,https://app.energy.gov/mapbox/data.csv
+DOEM:T1505,DOEM:P940117138dc0b69a387479d5,DOEM:L6e5841d1201522ebf28abd43,2025-01-15,investment_map_last_modified,announcement_listed,113,Ebm-Papst,DOEM:R1505,https://app.energy.gov/mapbox/data.csv
+DOEM:T1517,DOEM:Pcd36670e5419a3077deaf3e6,DOEM:L015785725753676bcae41412,2025-01-15,investment_map_last_modified,announcement_listed,115,Hightec,DOEM:R1517,https://app.energy.gov/mapbox/data.csv
+DOEM:T1518,DOEM:Pad157bdb8493ecb9a7564862,DOEM:L11f5899ad501a074f9834ebf,2025-01-15,investment_map_last_modified,announcement_listed,103,Mobis North America,DOEM:R1518,https://app.energy.gov/mapbox/data.csv
+DOEM:T1521,DOEM:P694d56c09e9028ca4f7684e3,DOEM:L09fa928268abffd3366b4c90,2025-01-15,investment_map_last_modified,announcement_listed,115,TPI Composites,DOEM:R1521,https://app.energy.gov/mapbox/data.csv
+DOEM:T1523,DOEM:P9d439eeea1e7c6cf0ed21ed2,DOEM:La1e2708ee78f2f6aa5236619,2025-01-15,investment_map_last_modified,announcement_listed,115,Nel Hydrogen,DOEM:R1523,https://app.energy.gov/mapbox/data.csv
+DOEM:T1524,DOEM:P27fbb8cd4f627bb85e75ce8a,DOEM:L220ea6e875d92a54636526b5,2025-01-15,investment_map_last_modified,announcement_listed,115,Mott Corporation,DOEM:R1524,https://app.energy.gov/mapbox/data.csv
+DOEM:T1536,DOEM:Pac0119db80723ca6fe13784f,DOEM:La4b8aa61eff48c0ddbf43f5e,2025-01-15,investment_map_last_modified,announcement_listed,103,Palmer Digital Group,DOEM:R1536,https://app.energy.gov/mapbox/data.csv
+DOEM:T1565,DOEM:Pe94b86b3354a7e62fc3846cc,DOEM:L45debba8c411f3d50b624869,2025-01-15,investment_map_last_modified,announcement_listed,103,Stellantis,DOEM:R1565,https://app.energy.gov/mapbox/data.csv
+DOEM:T1566,DOEM:P3c11bf68b229f753074c6bae,DOEM:Lb8985f29df4d98143ed1091d,2025-01-15,investment_map_last_modified,announcement_listed,103,Wiegel,DOEM:R1566,https://app.energy.gov/mapbox/data.csv
+DOEM:T1567,DOEM:P1d3ff022d15e17377593d37d,DOEM:Led46ec9e3c31161976e2f20c,2025-01-15,investment_map_last_modified,announcement_listed,115,Flender,DOEM:R1567,https://app.energy.gov/mapbox/data.csv
+DOEM:T1575,DOEM:Pe46191bc9d2bc24cf741629d,DOEM:Lf58672391b5083a7503e5d7b,2025-01-15,investment_map_last_modified,announcement_listed,115,Ubiquity Solar,DOEM:R1575,https://app.energy.gov/mapbox/data.csv
+DOEM:T1583,DOEM:P85082e6ca0f596337b144c7d,DOEM:L45128bcaa71418c4959c3300,2025-01-15,investment_map_last_modified,announcement_listed,103,Ymer Technology,DOEM:R1583,https://app.energy.gov/mapbox/data.csv
+DOEM:T1584,DOEM:Pf38d11591615914082853cfb,DOEM:L77f0fa9b02ba714bc649d117,2025-01-15,investment_map_last_modified,announcement_listed,103,EAVX,DOEM:R1584,https://app.energy.gov/mapbox/data.csv
+DOEM:T1587,DOEM:Pb0dd88dc7c2490b6df30d6f8,DOEM:Lce7c5cb5438ba0c77ef6daf9,2025-01-15,investment_map_last_modified,announcement_listed,103,Stellantis,DOEM:R1587,https://app.energy.gov/mapbox/data.csv
+DOEM:T1595,DOEM:P3c9c20c9ef492a72c23c68ca,DOEM:La15f1b25cead59bb9bd78aad,2025-01-15,investment_map_last_modified,announcement_listed,103,Rhombus Energy Solutions (BorgWarner),DOEM:R1595,https://app.energy.gov/mapbox/data.csv
+DOEM:T1598,DOEM:Pdbcc973e6fae5300a136fe3d,DOEM:L72c46e41d02fb863cee5022d,2025-01-15,investment_map_last_modified,announcement_listed,103,Ford,DOEM:R1598,https://app.energy.gov/mapbox/data.csv
+DOEM:T1608,DOEM:P6f7c5f356b3e85ca238aa518,DOEM:L270cd4dbf80c1011defec69f,2025-01-15,investment_map_last_modified,announcement_listed,115,Nel Hydrogen,DOEM:R1608,https://app.energy.gov/mapbox/data.csv
+DOEM:T1616,DOEM:P9e77727e05f1953bb5da41e3,DOEM:L2ea75bb64de904b4e87139fa,2025-01-15,investment_map_last_modified,announcement_listed,103,Bollinger Motors,DOEM:R1616,https://app.energy.gov/mapbox/data.csv
+DOEM:T1629,DOEM:P0e6643b9678e4f20e31e9266,DOEM:L54e955824a10ad1f8faa1776,2025-01-15,investment_map_last_modified,announcement_listed,103,Dunamis Clean Energy Partners,DOEM:R1629,https://app.energy.gov/mapbox/data.csv
+DOEM:T1630,DOEM:P69ac983551956fc7c85d4bbb,DOEM:Lf28b947cfdccdf2768ad4335,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1630,https://app.energy.gov/mapbox/data.csv
+DOEM:T1631,DOEM:P5211a06585e0486ca23998db,DOEM:L6991f756899b17a408e9557a,2025-01-15,investment_map_last_modified,announcement_listed,103,Stellantis,DOEM:R1631,https://app.energy.gov/mapbox/data.csv
+DOEM:T1633,DOEM:Pef68198aedc5392f72768a87,DOEM:L28124d65a52129c9a5de1b36,2025-01-15,investment_map_last_modified,announcement_listed,103,Jing-Jin Electric North America,DOEM:R1633,https://app.energy.gov/mapbox/data.csv
+DOEM:T1637,DOEM:P9a0da09ffa2304b3fe50d530,DOEM:L5eeb3a6a5d28d1f7186d904f,2025-01-15,investment_map_last_modified,announcement_listed,115,Electric Hydrogen,DOEM:R1637,https://app.energy.gov/mapbox/data.csv
+DOEM:T1638,DOEM:P2bb755f8816231ba5e299648,DOEM:Lc5ff2634b8c6351e81f51119,2025-01-15,investment_map_last_modified,announcement_listed,115,"Nuvera Fuel Cells, LLC",DOEM:R1638,https://app.energy.gov/mapbox/data.csv
+DOEM:T1644,DOEM:Paa16a1296b6c20ef9fed1dd9,DOEM:Ldae0128b2ff3b75ac6f9782d,2025-01-15,investment_map_last_modified,announcement_listed,103,Stellantis,DOEM:R1644,https://app.energy.gov/mapbox/data.csv
+DOEM:T1646,DOEM:P74edb167059ec63ff531e9c8,DOEM:La3a0bec34818c2059ce5bf60,2025-01-15,investment_map_last_modified,announcement_listed,115,Siemens (Sanmina),DOEM:R1646,https://app.energy.gov/mapbox/data.csv
+DOEM:T1648,DOEM:Pec3c50c3524ce8c7be2703b3,DOEM:L671fddf7abf67001914bf865,2025-01-15,investment_map_last_modified,announcement_listed,103,Shyft,DOEM:R1648,https://app.energy.gov/mapbox/data.csv
+DOEM:T1669,DOEM:Pf6c1909d91d63f684139b779,DOEM:L49e29ab58a5985cc4f838922,2025-01-15,investment_map_last_modified,announcement_listed,103,Onsemi,DOEM:R1669,https://app.energy.gov/mapbox/data.csv
+DOEM:T1670,DOEM:P7c63f370b1a31ab5b8e3ccb0,DOEM:L167390d542f8ec48168936d4,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1670,https://app.energy.gov/mapbox/data.csv
+DOEM:T1671,DOEM:P1b0eb2c7a6a7f2c3b1f74af5,DOEM:Le51837bd2ab959b1169f1c25,2025-01-15,investment_map_last_modified,announcement_listed,115,Endurans Solar,DOEM:R1671,https://app.energy.gov/mapbox/data.csv
+DOEM:T1672,DOEM:P50fb946c251ccec181f0a2de,DOEM:L5e88bde36e3fbf925035c63c,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1672,https://app.energy.gov/mapbox/data.csv
+DOEM:T1673,DOEM:P2877e462a3cc5096d53a8ab2,DOEM:L9a5dbd993fac964fcab9d814,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1673,https://app.energy.gov/mapbox/data.csv
+DOEM:T1674,DOEM:Pe911dc8d36bd7cacf98fd618,DOEM:Ldba77a775549aa540997d5d0,2025-01-15,investment_map_last_modified,announcement_listed,103,LT Precision,DOEM:R1674,https://app.energy.gov/mapbox/data.csv
+DOEM:T1675,DOEM:P89449fe36e30bd5bc27f2ff3,DOEM:L424938da7115d588c4b6fe85,2025-01-15,investment_map_last_modified,announcement_listed,115,Jupiter Bach,DOEM:R1675,https://app.energy.gov/mapbox/data.csv
+DOEM:T1677,DOEM:P1ebec39bb59b147f87ab16e4,DOEM:Lec0d7bc034b0849301f4e4d4,2025-01-15,investment_map_last_modified,announcement_listed,103,Flo,DOEM:R1677,https://app.energy.gov/mapbox/data.csv
+DOEM:T1678,DOEM:Pf5e09d8e9933a77e85f2e235,DOEM:L0f7e7241b8e903678f9e8332,2025-01-15,investment_map_last_modified,announcement_listed,103,Magna,DOEM:R1678,https://app.energy.gov/mapbox/data.csv
+DOEM:T1679,DOEM:P449487eac8930063ab4979f8,DOEM:Ld68e55fa744610dcb2d77f61,2025-01-15,investment_map_last_modified,announcement_listed,103,Dana Thermal Products,DOEM:R1679,https://app.energy.gov/mapbox/data.csv
+DOEM:T1681,DOEM:Pca6c04a238031b8ef873444a,DOEM:Lf727b1fab641a2948a57d166,2025-01-15,investment_map_last_modified,announcement_listed,103,Lear Corp,DOEM:R1681,https://app.energy.gov/mapbox/data.csv
+DOEM:T1682,DOEM:Pd4317606744519e344db595b,DOEM:L527a3526aeeda99e35c3d80a,2025-01-15,investment_map_last_modified,announcement_listed,103,Piston Automotive,DOEM:R1682,https://app.energy.gov/mapbox/data.csv
+DOEM:T1683,DOEM:Pbf26b39cb67776fea32b1d4d,DOEM:L8db0627b84683196a75c988a,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1683,https://app.energy.gov/mapbox/data.csv
+DOEM:T1699,DOEM:P59982ce5d5f4ced9b04d009e,DOEM:L3bb45890953e29d48b242a27,2025-01-15,investment_map_last_modified,announcement_listed,115,Plug Power,DOEM:R1699,https://app.energy.gov/mapbox/data.csv
+DOEM:T1704,DOEM:Pac97290c577bdd4163a61f03,DOEM:L1112a54f31595c77906e0a8f,2025-01-15,investment_map_last_modified,announcement_listed,103,Livingston Energy Group,DOEM:R1704,https://app.energy.gov/mapbox/data.csv
+DOEM:T1705,DOEM:P4bd204cf6f2e1c8d8ac2d63d,DOEM:L6d2306781236dbfcb234bb92,2025-01-15,investment_map_last_modified,announcement_listed,113,Munters,DOEM:R1705,https://app.energy.gov/mapbox/data.csv
+DOEM:T1710,DOEM:P4f4b1d6e610ef598256374e2,DOEM:L5393a631faeab6b97d0612b0,2025-01-15,investment_map_last_modified,announcement_listed,115,GE Vernova,DOEM:R1710,https://app.energy.gov/mapbox/data.csv
+DOEM:T1717,DOEM:Pf980510c499bae9b39d09101,DOEM:Lc86ae4d3354e4f62e2902e21,2025-01-15,investment_map_last_modified,announcement_listed,103,ZF,DOEM:R1717,https://app.energy.gov/mapbox/data.csv
+DOEM:T1719,DOEM:P04cb2bd3c75da0f7916958ae,DOEM:L9edb982f589a1e308b5258db,2025-01-15,investment_map_last_modified,announcement_listed,113,Trane,DOEM:R1719,https://app.energy.gov/mapbox/data.csv
+DOEM:T1720,DOEM:Pe208b0acaa7a0bc3d9b6817b,DOEM:L0068fc4e45aec79131f21498,2025-01-15,investment_map_last_modified,announcement_listed,103,Benteler Automotive,DOEM:R1720,https://app.energy.gov/mapbox/data.csv
+DOEM:T1721,DOEM:Pabf056c254e10dac87c3fdc5,DOEM:Lef60a627132ff22d56b0c3af,2025-01-15,investment_map_last_modified,announcement_listed,103,Magna,DOEM:R1721,https://app.energy.gov/mapbox/data.csv
+DOEM:T1722,DOEM:Pabf056c254e10dac87c3fdc5,DOEM:Lef60a627132ff22d56b0c3af,2025-01-15,investment_map_last_modified,announcement_listed,103,Magna,DOEM:R1722,https://app.energy.gov/mapbox/data.csv
+DOEM:T1730,DOEM:P5aa75fb3e37dfeb0c0327258,DOEM:Le8ed794e27d9639d8c29c947,2025-01-15,investment_map_last_modified,announcement_listed,103,EV Charge Solutions,DOEM:R1730,https://app.energy.gov/mapbox/data.csv
+DOEM:T1731,DOEM:Pdd11608e073ecad515eba793,DOEM:L63b3973a2462f3fa26ce7330,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1731,https://app.energy.gov/mapbox/data.csv
+DOEM:T1732,DOEM:P022fb49f3b437158b92ff038,DOEM:Lf99dd017f57b8bc10f3479c0,2025-01-15,investment_map_last_modified,announcement_listed,113,Johnson Controls,DOEM:R1732,https://app.energy.gov/mapbox/data.csv
+DOEM:T1733,DOEM:P825c7367b996f7423c20f444,DOEM:L49ead32de53b19edaaf5f960,2025-01-15,investment_map_last_modified,announcement_listed,103,Ingeteam,DOEM:R1733,https://app.energy.gov/mapbox/data.csv
+DOEM:T1757,DOEM:Pecd82c8f8decd6ca3b6fcbd5,DOEM:L80f0088fe4d906d81fb37d1b,2025-01-15,investment_map_last_modified,announcement_listed,103,EV Charge Solutions,DOEM:R1757,https://app.energy.gov/mapbox/data.csv
+DOEM:T1758,DOEM:Pfff1c407f32ebca05eb18de0,DOEM:L75f5aab9b74aed8472b38e17,2025-01-15,investment_map_last_modified,announcement_listed,103,Concept Metals Group,DOEM:R1758,https://app.energy.gov/mapbox/data.csv
+DOEM:T1759,DOEM:P18c6375cc4bb74ded1c271a5,DOEM:Lb0d6773020c146a4bb81d798,2025-01-15,investment_map_last_modified,announcement_listed,115,Extruded Aluminum Corporation (Array Technologies),DOEM:R1759,https://app.energy.gov/mapbox/data.csv
+DOEM:T1767,DOEM:P120a8a306e755d8d0faa5a70,DOEM:Lf7e2c31610d71096172636c4,2025-01-15,investment_map_last_modified,announcement_listed,115,Plug Power,DOEM:R1767,https://app.energy.gov/mapbox/data.csv
+DOEM:T1769,DOEM:P012c8924e085c54aa69d5ce8,DOEM:L271c9214eb798729a1abe0c5,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1769,https://app.energy.gov/mapbox/data.csv
+DOEM:T1771,DOEM:P054b83988148944d0150c9b1,DOEM:L41509a7ebdc98e033be7f190,2025-01-15,investment_map_last_modified,announcement_listed,103,General Motors,DOEM:R1771,https://app.energy.gov/mapbox/data.csv
+DOEM:T1783,DOEM:Pa13875670308faa09ebdacde,DOEM:L016b07e2992fcd21cf370604,2025-01-15,investment_map_last_modified,announcement_listed,115,Corning,DOEM:R1783,https://app.energy.gov/mapbox/data.csv
+DOEM:T1796,DOEM:Pa06048cd6a514642c07d2ca4,DOEM:Lbcb7fb5e8eac67849a2e3145,2025-01-15,investment_map_last_modified,announcement_listed,115,Marmen Energy,DOEM:R1796,https://app.energy.gov/mapbox/data.csv
+DOEM:T1801,DOEM:Pb8e5c7368abca290f2958af7,DOEM:L49efad735acb29b631d39e97,2025-01-15,investment_map_last_modified,announcement_listed,103,Heliox (Design Ready Controls),DOEM:R1801,https://app.energy.gov/mapbox/data.csv
+DOEM:T1810,DOEM:P508bc28a94f838c42fc66b50,DOEM:Lb70f87df39cf092a1a30c63a,2025-01-15,investment_map_last_modified,announcement_listed,115,Convalt Energy,DOEM:R1810,https://app.energy.gov/mapbox/data.csv
+DOEM:T1811,DOEM:P508bc28a94f838c42fc66b50,DOEM:Lb70f87df39cf092a1a30c63a,2025-01-15,investment_map_last_modified,announcement_listed,115,Convalt Energy,DOEM:R1811,https://app.energy.gov/mapbox/data.csv
+DOEM:T1812,DOEM:Pc6aa7c20c8dbee65cbf6f07d,DOEM:Ldd9bdd8970b5395153d89bfc,2025-01-15,investment_map_last_modified,announcement_listed,115,Convalt Energy,DOEM:R1812,https://app.energy.gov/mapbox/data.csv
+DOEM:T1831,DOEM:Pb21123590b5a57f558a47b14,DOEM:L95378dec593ad5954be11303,2025-01-15,investment_map_last_modified,announcement_listed,103,BorgWarner,DOEM:R1831,https://app.energy.gov/mapbox/data.csv
+DOEM:T1849,DOEM:Paecfcd9e8053d4a42edbf0db,DOEM:La2740820392dd11096a2fc77,2025-01-15,investment_map_last_modified,announcement_listed,103,BETA Technologies,DOEM:R1849,https://app.energy.gov/mapbox/data.csv
+DOEM:T1850,DOEM:P839f3d5ab40aa2e59a0e3b90,DOEM:Lc38d27f0af1bc97554c2e543,2025-01-15,investment_map_last_modified,announcement_listed,103,DuraMag,DOEM:R1850,https://app.energy.gov/mapbox/data.csv
+DOEM:T1855,DOEM:P6b715580b1dc87f78a7ad4db,DOEM:Lb72ca25689363c5180bae2cc,2025-01-15,investment_map_last_modified,announcement_listed,103,Lear Corp,DOEM:R1855,https://app.energy.gov/mapbox/data.csv
+DOEM:T1856,DOEM:P27b8fa59e86db0f51dccd2b4,DOEM:Ldec293c9a3cd80016cfe3020,2025-01-15,investment_map_last_modified,announcement_listed,103,BETA Technologies,DOEM:R1856,https://app.energy.gov/mapbox/data.csv
+DOEM:T1857,DOEM:P6414ac397f0cd52295095899,DOEM:Ldfbbb8fc08987b6048c9482d,2025-01-15,investment_map_last_modified,announcement_listed,113,Nyle Systems,DOEM:R1857,https://app.energy.gov/mapbox/data.csv
+DOEM:T1858,DOEM:Pfb6e6dcfcf64eb46dde1bf22,DOEM:Lbe3c6fd489050f2078d2a0e2,2025-01-15,investment_map_last_modified,announcement_listed,103,Micro Bird,DOEM:R1858,https://app.energy.gov/mapbox/data.csv
+DOEM:T1864,DOEM:Peee7c9fec2949ec0910dbdce,DOEM:Lc2007aa9eaedd2eac1c4bc1a,2025-01-15,investment_map_last_modified,announcement_listed,103,EvoCharge,DOEM:R1864,https://app.energy.gov/mapbox/data.csv
+DOEM:T1865,DOEM:P8d94c98a94355f8f99292371,DOEM:L7e47f95a475596597a9c2f08,2025-01-15,investment_map_last_modified,announcement_listed,115,WEG,DOEM:R1865,https://app.energy.gov/mapbox/data.csv
+DOEM:T1893,DOEM:P853df555dc0d80e97b5eaf6c,DOEM:L7f0941d80d408adc9a18eeed,2025-01-15,investment_map_last_modified,announcement_listed,115,Heliene/Premier Energies,DOEM:R1893,https://app.energy.gov/mapbox/data.csv
+DOEM:T1894,DOEM:P58d19680037397b02b9694b4,DOEM:L7d6ada99b684cbdcf5516134,2025-01-15,investment_map_last_modified,announcement_listed,115,Heliene,DOEM:R1894,https://app.energy.gov/mapbox/data.csv
+DOEM:T1896,DOEM:P5cf27cd4d54cda383ef5b2ea,DOEM:La576252747b35a495dc9dad2,2025-01-15,investment_map_last_modified,announcement_listed,115,Cummins,DOEM:R1896,https://app.energy.gov/mapbox/data.csv
+DOEM:T1913,DOEM:P7ce7cf1635cc964f96a16733,DOEM:L958ee29839548759c8aff42a,2025-01-15,investment_map_last_modified,announcement_listed,103,Niron Magnetics,DOEM:R1913,https://app.energy.gov/mapbox/data.csv
+DOEM:T1966,DOEM:Pad764c88f252aa86f0f3fb55,DOEM:L57bb97031e19e8ee28f2c103,2025-01-15,investment_map_last_modified,announcement_listed,115,REC Silicon,DOEM:R1966,https://app.energy.gov/mapbox/data.csv
+DOEM:T1973,DOEM:P0f0c356eaad9caf466945ece,DOEM:Le88ed79ce7f026a94e79e0b8,2025-01-15,investment_map_last_modified,announcement_listed,103,Pure Watercraft,DOEM:R1973,https://app.energy.gov/mapbox/data.csv
+DOEM:T1974,DOEM:P5d8099aa42f39d0c0de7670e,DOEM:La9f6e9a64839d1541adabece,2025-01-15,investment_map_last_modified,announcement_listed,115,Heliene,DOEM:R1974,https://app.energy.gov/mapbox/data.csv
+DOEM:T1975,DOEM:P5d8099aa42f39d0c0de7670e,DOEM:La9f6e9a64839d1541adabece,2025-01-15,investment_map_last_modified,announcement_listed,115,Heliene,DOEM:R1975,https://app.energy.gov/mapbox/data.csv
+DOEM:T1976,DOEM:P5d8099aa42f39d0c0de7670e,DOEM:La9f6e9a64839d1541adabece,2025-01-15,investment_map_last_modified,announcement_listed,115,Heliene,DOEM:R1976,https://app.energy.gov/mapbox/data.csv
+DOEM:T1998,DOEM:P623c4f036544fa7a3b6c8865,DOEM:Ld0221d95febd2434ef54d11d,2025-01-15,investment_map_last_modified,announcement_listed,103,Vicinity,DOEM:R1998,https://app.energy.gov/mapbox/data.csv
+DOEM:T2054,DOEM:P54b457dc943e247d3e73dde0,DOEM:L08097a08c12b7f7d02269b47,2025-01-15,investment_map_last_modified,announcement_listed,113,LG,DOEM:R2054,https://app.energy.gov/mapbox/data.csv

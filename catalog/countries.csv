@@ -670,6 +670,7 @@ global_energy_monitor,ZA,South Africa,26
 global_energy_monitor,ZM,Zambia,8
 global_energy_monitor,ZW,Zimbabwe,14
 honda_production,JP,Japan,18
+hong_kong_directory,HK,Hong Kong,263
 in_solar_manufacturing,IN,India,160
 industrial_assets_2022,,,30
 industrial_assets_2022,AE,United Arab Emirates,46
@@ -849,7 +850,7 @@ industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
 korea_industrial_parks,KR,South Korea,2810
 melbourne_clue,AU,Australia,883
-mexico_denue,MX,Mexico,217976
+mexico_denue,MX,Mexico,351549
 nairobi_industries,KE,Kenya,609
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3
@@ -1488,8 +1489,11 @@ supplier_disclosures,US,US,16
 supplier_disclosures,VN,Vietnam,365
 supplier_disclosures,ZA,South Africa,2
 toyota_manufacturing,JP,Japan,11
+tw_factory_register,TW,Taiwan,90833
 us_census_manufactures,US,US,248495
 us_chips_projects,US,US,52
+us_energy_announcements,PR,Puerto Rico,1
+us_energy_announcements,US,US,356
 us_epa_echo,AS,American Samoa,3
 us_epa_echo,GU,Guam,11
 us_epa_echo,MP,Northern Mariana Islands,1

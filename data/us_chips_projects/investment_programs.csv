@@ -1,0 +1,3 @@
+evidence_id,operator_id,announced_usd,geography,coverage
+NIST:D924e69b312da946034d6a663,NIST:R944ecd70ac38e2fedc45b2ad,200000000000,US,national_total_including_R_and_D
+NIST:Dafc1e36e028431133658d393,NIST:R0de9e7bcebe0815ad9b52202,100000000000,US-AZ,additional_multi_facility_commitment

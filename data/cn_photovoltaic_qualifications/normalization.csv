@@ -1,0 +1,6 @@
+variable,transformation
+operator_id,CNPV: plus first 24 lowercase hex digits of SHA-256 of the NFKC full Chinese registration name in UTF-8 with ASCII spaces removed. Romanizations are approximate. The PDF page and serial number resolve the official label.
+subject_date,Document date. A change in registered scope is not a verified production change. No factory address or factory exit inferred.
+source_region,"Issuer reporting jurisdiction. Shenzhen, Ningbo and Xiamen retain distinct labels plus provincial codes."
+listed_products,2023 has multiple rows for some labels and different batches. Unique count is calculated per distinct normalized label and product. Ingots and cast ingots combined.
+possible_label_variant_2025,One legal suffix discrepancy retained in a separate candidate field. It does not create a confirmed identity match.
