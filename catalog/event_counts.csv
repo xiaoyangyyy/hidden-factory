@@ -59,12 +59,12 @@ filing_transfers,production_ended,3
 filing_transfers,relocated,15
 filing_transfers,suspended,1
 filing_transfers,workforce_reduced,1
-foursquare,mapped_category_changed,25
-foursquare,mapped_location_changed,501
-foursquare,mapped_name_changed,271
+foursquare,mapped_category_changed,26
+foursquare,mapped_location_changed,570
+foursquare,mapped_name_changed,306
 foursquare,platform_closure_flag_cleared,9
-foursquare,platform_closure_mark,27073
-foursquare,platform_entry_created,954313
+foursquare,platform_closure_mark,30583
+foursquare,platform_entry_created,1083275
 fr_activity_inventory,registry_activity_end,32
 fr_activity_inventory,registry_activity_start,42
 fr_classified_installations,approved,13671
