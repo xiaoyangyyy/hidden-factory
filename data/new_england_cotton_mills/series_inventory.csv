@@ -1,0 +1,27 @@
+series_id,title,first_source_year,last_source_year,nonmissing_years_used,series_url,csv_sha256
+CPNETOTAL,Total,1815,1860,11,https://fred.stlouisfed.org/series/CPNETOTAL,8bfa1c37d5e5baff3a138aa33889de6415421766494bd792dd86c19971624a70
+CPNEBOSTON,Boston Mill,1815,1860,11,https://fred.stlouisfed.org/series/CPNEBOSTON,e760dc56a03a0c4978c565dfee3cf97edc21fef2e3ced51eb5dbfba5dfefbd95
+CPNEMERRIMACK,Merrimack Mill,1824,1860,11,https://fred.stlouisfed.org/series/CPNEMERRIMACK,dfccfe8a3724c08df270a76fc99a95b2598979f24647330f9a1164328a9e58b8
+CPNEHAMILTON,Hamilton Mill,1828,1860,11,https://fred.stlouisfed.org/series/CPNEHAMILTON,89e94cf235e7b97de04a467e6e988f314ad20984d4be4ded93f8e7bb1a7c22ab
+CPNESUFFOLK,Suffolk Mill,1832,1860,11,https://fred.stlouisfed.org/series/CPNESUFFOLK,a63432998f5a32ece589a4925c4f9711ef385f1bd1ce2ebde741ecfe08240573
+CPNETREMONT,Tremont Mill,1832,1860,11,https://fred.stlouisfed.org/series/CPNETREMONT,4a99189a134161966da9e1e53449c9f5335b7ba9a64dd97ead4d82c9562c06f3
+CPNELAWRENCE,Lawrence Mill,1833,1860,11,https://fred.stlouisfed.org/series/CPNELAWRENCE,d4fe44ee09b36bf2edf6fecedf6a8ab33d8cdbd39f5e35cd31dfb7ddbe86f6d6
+CPNENAUMKEAG,Naumkeag Mill,1848,1860,11,https://fred.stlouisfed.org/series/CPNENAUMKEAG,03ecbc8eed06ef6f5097814caa0538218e0278fb8bbe44241b4d797c6bc6cfd1
+CPNELANCASTER,Lancaster Mill,1847,1860,11,https://fred.stlouisfed.org/series/CPNELANCASTER,05c18d2412ef53c93d79c7d76d7298dcbbf1d8fec772ad0a79a016c1b958e4f9
+CPNEDWIGHTI,Dwight I Mill,1841,1860,11,https://fred.stlouisfed.org/series/CPNEDWIGHTI,37e7e6545b1089e3369f4b07becc6c1e2fdfb11898e858b3b22410cfb034bc41
+CPNEDWIGHTII,Dwight II Mill,1841,1860,11,https://fred.stlouisfed.org/series/CPNEDWIGHTII,31ca5d69e5c974c3e9ad8b164c8205e2fe0a50346ab8fd8e66607340e99b4cbf
+CPNEDWIGHTIII,Dwight III Mill,1845,1860,11,https://fred.stlouisfed.org/series/CPNEDWIGHTIII,14ab765dae417f0c9c6607cec27440060260b5927fd376423a8fcfb302baac32
+CPNELYMANI,Lyman I Mill,1850,1860,11,https://fred.stlouisfed.org/series/CPNELYMANI,6fc74eae7e97318b8f7b5e441cc8682aa3c7dbadd50d2982f9885277281ba5f3
+CPNELYMANII,Lyman II Mill,1852,1860,9,https://fred.stlouisfed.org/series/CPNELYMANII,568d0370bafb61309c16b82d74505211cf0482b7d9b8c5505f85252eeac6fd0a
+CPNENASHUA,Nashua Mill,1826,1860,11,https://fred.stlouisfed.org/series/CPNENASHUA,fe9531c8270aebd75c5362abeffb3c1b42a7eec4da76db6609993cdd67c53d88
+CPNEJACKSON,Jackson Mill,1832,1860,11,https://fred.stlouisfed.org/series/CPNEJACKSON,9a80024f868a6a5133144f72d0af9bbda400427b4ffa2e3b8490d34e89d3c310
+CPNELACONIA,Laconia Mill,1845,1855,6,https://fred.stlouisfed.org/series/CPNELACONIA,08dfcce1ae982bbc707d7dc577c3778462887dbec53187ffcc5c0e2b3e2d2f06
+CPNEPEPPERILL,Pepperill Mill,1850,1860,11,https://fred.stlouisfed.org/series/CPNEPEPPERILL,3ef481e4cd76d0292dfdc1fae6a7f815378f5343bfce8cd708b23b7943437b4b
+CPNEAMOSKEAGI,Amoskeag I Mill,1837,1847,0,https://fred.stlouisfed.org/series/CPNEAMOSKEAGI,8b2623223b38586391a8029ff6e961f67c5e8a527762ec3ec95cda3ae172d73c
+CPNEAMOSKEAGII,Amoskeag II Mill,1837,1860,11,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII,4037342f0bf2ed19e7db3f99a46896e70e45c96a14291c7e7577f128f9888b28
+CPNEAMOSKEAGIII,Amoskeag III Mill,1841,1860,11,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII,cd85e1432163f4c388c21c0382ea355e894bd5920904ae57aa32ad055eef3c69
+CPNERAMPO,Rampo Mill,1821,1833,0,https://fred.stlouisfed.org/series/CPNERAMPO,b0272a8a879d3ef0112bd3396d839597c3d0106467a5da70e27c9ee640e67d4f
+CPNESLATER,Slater Mill,1826,1839,0,https://fred.stlouisfed.org/series/CPNESLATER,cb835f0fbf88083d029886667a6004b3a57207f60b2c0ba44d6d577173f6fb9f
+CPNESLATERTIFFANY,Slater & Tiffany Mill,1827,1837,0,https://fred.stlouisfed.org/series/CPNESLATERTIFFANY,8f9e6daeb5f4866163bc24446a89eed23acc7b7c99b05930e5ea4a8ecfa6de79
+CPNESUTTON,Sutton Mill,1830,1859,10,https://fred.stlouisfed.org/series/CPNESUTTON,2ef0fc90e97e27d1402826a7450d7eacc4ed35544da7c6385727810a17a5913d
+CPNEMETACOMET,Metacomet Mill,1848,1860,11,https://fred.stlouisfed.org/series/CPNEMETACOMET,d58ab04ea912ce1c96111f35b8b3a006ec0516d3e8ac3bcb1ba942d4df2fed3a

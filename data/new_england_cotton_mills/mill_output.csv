@@ -1,0 +1,224 @@
+observation_id,operation_id,series_id,source_mill_label,mill_type,year,thousand_yards,cited_series_url
+a2f60755170db31ed891c361,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1850,3472,https://fred.stlouisfed.org/series/CPNEBOSTON
+8a4b5c6a204fd31b876a542c,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1851,2788,https://fred.stlouisfed.org/series/CPNEBOSTON
+2b210927d668ad5c24b9e346,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1852,2724,https://fred.stlouisfed.org/series/CPNEBOSTON
+62644233490cdf341c091e0a,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1853,2968,https://fred.stlouisfed.org/series/CPNEBOSTON
+0ee572b1ae9fb433731fec4f,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1854,3154,https://fred.stlouisfed.org/series/CPNEBOSTON
+849315d8fb4ca50ef7abfbd8,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1855,3310,https://fred.stlouisfed.org/series/CPNEBOSTON
+8c869964917b958e25c72ea6,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1856,3698,https://fred.stlouisfed.org/series/CPNEBOSTON
+493b8053564d765354a02e21,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1857,3538,https://fred.stlouisfed.org/series/CPNEBOSTON
+524473d0b014dc7c3d663809,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1858,3497,https://fred.stlouisfed.org/series/CPNEBOSTON
+745808f6c7c9572246b42a89,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1859,4166,https://fred.stlouisfed.org/series/CPNEBOSTON
+b5617f5f72272ee441985520,aa27c8e5d13840d3c4e3e0f1,CPNEBOSTON,Boston Mill,Massachusetts type,1860,4573,https://fred.stlouisfed.org/series/CPNEBOSTON
+6ea7851e174e551cfe204c05,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1850,17663,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+94c5a72b07077c0cac173eb3,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1851,19602,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+9ca77909de4071bd46d40028,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1852,19989,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+56765804f89384e38ed400a0,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1853,17862,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+7f3eff9f63ab5d62923144d2,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1854,17354,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+9c55c82939b8a634327ac756,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1855,18553,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+730c3592fb1891e348281f09,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1856,19765,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+47da20baf837f0f579d8ed90,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1857,19029,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+e3b473ccd2c9e170fe72d7f9,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1858,19680,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+e3e89d3a081d6593bb98d06f,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1859,22103,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+74b52ecefc82a2866af6d933,155895e0fb78d9f2c893c0ee,CPNEMERRIMACK,Merrimack Mill,Massachusetts type,1860,22447,https://fred.stlouisfed.org/series/CPNEMERRIMACK
+904a5314375366944f22a1eb,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1850,10208,https://fred.stlouisfed.org/series/CPNEHAMILTON
+52905ca8935c84cbe70ef0dc,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1851,10338,https://fred.stlouisfed.org/series/CPNEHAMILTON
+c5929208f3f705a274a5ecaa,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1852,11696,https://fred.stlouisfed.org/series/CPNEHAMILTON
+deaba7d1c7532057c63c6125,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1853,12058,https://fred.stlouisfed.org/series/CPNEHAMILTON
+264664b25f036347ad891959,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1854,11658,https://fred.stlouisfed.org/series/CPNEHAMILTON
+89cef2eced5d5f7dd753a79a,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1855,11724,https://fred.stlouisfed.org/series/CPNEHAMILTON
+ee141d8f46a5b77b8ba34f36,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1856,11218,https://fred.stlouisfed.org/series/CPNEHAMILTON
+e3c76f520765c8e4e07679e3,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1857,10508,https://fred.stlouisfed.org/series/CPNEHAMILTON
+e43e183d26ea8329d874b510,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1858,10336,https://fred.stlouisfed.org/series/CPNEHAMILTON
+56d3483ba53c570f6f2702d3,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1859,11592,https://fred.stlouisfed.org/series/CPNEHAMILTON
+bbbe993cef15e3873db7055c,d9c523ecfdf9396e0a716da9,CPNEHAMILTON,Hamilton Mill,Massachusetts type,1860,12917,https://fred.stlouisfed.org/series/CPNEHAMILTON
+e6cce6ddcfb32928b8b09249,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1850,4656,https://fred.stlouisfed.org/series/CPNESUFFOLK
+f786081455b06b6ec88b370b,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1851,4695,https://fred.stlouisfed.org/series/CPNESUFFOLK
+b78dfcfdcd59f6482f729447,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1852,6420,https://fred.stlouisfed.org/series/CPNESUFFOLK
+97abc2ae4c2b4726da49f843,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1853,6935,https://fred.stlouisfed.org/series/CPNESUFFOLK
+aca4667a27a9342cd69a35e6,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1854,6709,https://fred.stlouisfed.org/series/CPNESUFFOLK
+0aad362e2b5ccf147c7abe18,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1855,7109,https://fred.stlouisfed.org/series/CPNESUFFOLK
+ebb1d564d2c093b376fcc39f,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1856,8049,https://fred.stlouisfed.org/series/CPNESUFFOLK
+3115091064b24364955ce224,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1857,6523,https://fred.stlouisfed.org/series/CPNESUFFOLK
+6dd1d26d6de3dc9e694f736b,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1858,7361,https://fred.stlouisfed.org/series/CPNESUFFOLK
+5c0ad2425e5775329ff1572c,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1859,8507,https://fred.stlouisfed.org/series/CPNESUFFOLK
+e2c367ad41c86b5479b581c1,2a29144f47421fc260527a1c,CPNESUFFOLK,Suffolk Mill,Massachusetts type,1860,8455,https://fred.stlouisfed.org/series/CPNESUFFOLK
+abed4dbf885c4f8eb14a5795,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1850,5666,https://fred.stlouisfed.org/series/CPNETREMONT
+7548dc9208eb3ad6fa3d4d49,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1851,4235,https://fred.stlouisfed.org/series/CPNETREMONT
+8710f0932d1cdf789dc74476,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1852,7715,https://fred.stlouisfed.org/series/CPNETREMONT
+0db77c09ecdebf765f928214,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1853,8706,https://fred.stlouisfed.org/series/CPNETREMONT
+a450b1a240adabaf49b802d6,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1854,10021,https://fred.stlouisfed.org/series/CPNETREMONT
+0354229af9b57636deb09e56,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1855,8755,https://fred.stlouisfed.org/series/CPNETREMONT
+5c16caf82da91d5791b5bfcc,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1856,10797,https://fred.stlouisfed.org/series/CPNETREMONT
+b7f3c96a8657880526c6b10e,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1857,9602,https://fred.stlouisfed.org/series/CPNETREMONT
+4c92d6cc303762ba7e1ecefe,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1858,8552,https://fred.stlouisfed.org/series/CPNETREMONT
+5cdb2c5d80e6db03923593db,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1859,11003,https://fred.stlouisfed.org/series/CPNETREMONT
+67521abc3319ad119033b7a9,9f58dfc1b4714203078252c4,CPNETREMONT,Tremont Mill,Massachusetts type,1860,11169,https://fred.stlouisfed.org/series/CPNETREMONT
+571723ac5dc9358bb3d52702,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1850,11128,https://fred.stlouisfed.org/series/CPNELAWRENCE
+d616642febe8e4132361a00b,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1851,10859,https://fred.stlouisfed.org/series/CPNELAWRENCE
+f7ad08aabe1de518e45c2336,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1852,13696,https://fred.stlouisfed.org/series/CPNELAWRENCE
+992623abf18c5a682824d2ca,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1853,14743,https://fred.stlouisfed.org/series/CPNELAWRENCE
+9d9ba36cf2441597246c6ed7,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1854,13726,https://fred.stlouisfed.org/series/CPNELAWRENCE
+d38b7f8b336c5e9140b1ad28,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1855,14187,https://fred.stlouisfed.org/series/CPNELAWRENCE
+b97f2656896c62793abe3e15,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1856,15927,https://fred.stlouisfed.org/series/CPNELAWRENCE
+de2f61e914e79f9025489cad,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1857,14696,https://fred.stlouisfed.org/series/CPNELAWRENCE
+10a8b6a322e2cdc76d0870b0,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1858,16371,https://fred.stlouisfed.org/series/CPNELAWRENCE
+ca20e194535025810be34484,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1859,18627,https://fred.stlouisfed.org/series/CPNELAWRENCE
+fa8f051e8b8034d620429201,216ec170b941d097af6f13ba,CPNELAWRENCE,Lawrence Mill,Massachusetts type,1860,19183,https://fred.stlouisfed.org/series/CPNELAWRENCE
+3c15029d176782c6b282138f,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1850,5458,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+12a301c3571843824f8ca545,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1851,5614,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+0adf95c7063a9c739c423aaf,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1852,5701,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+959ccb8336b50d28f550e245,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1853,5294,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+3ebb0820bf552f6ccaf92b5b,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1854,5112,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+86193fec053171cbbaa04be4,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1855,5460,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+4c395610c01b06c44cd7c2b1,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1856,5392,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+14c6e3db575e33bf3b620f7a,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1857,4925,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+5a3abfa8bab59de203baa5c6,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1858,4868,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+e794a8827183a17fd29869c7,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1859,5366,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+f5a39277ba89e1f615790aa0,f001398a375ab1273adcc6a0,CPNENAUMKEAG,Naumkeag Mill,Massachusetts type,1860,5539,https://fred.stlouisfed.org/series/CPNENAUMKEAG
+10c2218559f714868e8dfd25,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1850,4058,https://fred.stlouisfed.org/series/CPNELANCASTER
+412e48456d337d6327163b09,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1851,4102,https://fred.stlouisfed.org/series/CPNELANCASTER
+df8750eef18f4f58fe1199d6,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1852,4369,https://fred.stlouisfed.org/series/CPNELANCASTER
+5e733fb778f841df4b1751a7,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1853,4026,https://fred.stlouisfed.org/series/CPNELANCASTER
+bf9cd26e9e50a9d1e2115c1b,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1854,3869,https://fred.stlouisfed.org/series/CPNELANCASTER
+1fe453f5c40fe53e4be53a14,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1855,4678,https://fred.stlouisfed.org/series/CPNELANCASTER
+263faa8515752c2397f934b5,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1856,5039,https://fred.stlouisfed.org/series/CPNELANCASTER
+61a7d57af6a3a46ae9b62837,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1857,4612,https://fred.stlouisfed.org/series/CPNELANCASTER
+553bbe7855e9975eccebb3d8,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1858,4636,https://fred.stlouisfed.org/series/CPNELANCASTER
+68b086f7f48d46402beff2b7,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1859,5340,https://fred.stlouisfed.org/series/CPNELANCASTER
+3b36bb4d9b69e728eb059680,5dbb8f9a18680fce3d5b5e49,CPNELANCASTER,Lancaster Mill,Massachusetts type,1860,5309,https://fred.stlouisfed.org/series/CPNELANCASTER
+6d931da9d335c059462b1bd3,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1850,1461,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+16982be840baed57275aa275,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1851,1528,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+33e4dae01a1247a2db58e9f7,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1852,1543,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+be2ee90ec107df8fb27ed85a,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1853,1572,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+98fbcf9077cf6ff4136e7769,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1854,1486,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+94697ea196605e96b93424bc,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1855,1679,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+9612defbc3891c93323aa7fd,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1856,1447,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+3609067b8987662bb8fc211f,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1857,1284,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+03ce3398e68f67d9dcf40cef,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1858,1789,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+3d9ad101fc8fb16548ae9631,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1859,1930,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+02494df52ff0490fd96e268b,265a2589022771577dfe8a5f,CPNEDWIGHTI,Dwight I Mill,Massachusetts type,1860,1776,https://fred.stlouisfed.org/series/CPNEDWIGHTI
+05a449106f51bae2db59b2e2,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1850,2185,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+80b9ec66eeb3e17795c97236,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1851,1787,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+c0c81f84b9fa5a72dbf93988,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1852,2356,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+0d231b5db3c722a73338dd9d,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1853,2444,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+519cacfe46e8c32ab933a8e7,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1854,2521,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+7c67a5e1312ff97f0ba816a1,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1855,2486,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+70352dcb8e9a6799f168b634,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1856,2546,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+f58b40750d76fe4f3575fbd0,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1857,2885,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+9f15e2aeab3d2a7c4ff37bb7,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1858,2139,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+e057a157469a3b39cb846d10,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1859,2485,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+6f2926912cc9540eee2c5cee,88c59e44f109b330a2ced072,CPNEDWIGHTII,Dwight II Mill,Massachusetts type,1860,3503,https://fred.stlouisfed.org/series/CPNEDWIGHTII
+98f74c9a776655ff2e851fa3,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1850,1418,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+74d8b8bf9c272c13394162cb,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1851,1384,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+35ff42f8eaadd8c39d1de5a6,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1852,1306,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+ae1c2c84fba13a54d7073376,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1853,1440,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+3ff06b9218ced088fdde0258,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1854,1361,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+4b1ac2011a3b0748728c0445,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1855,1403,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+abdd3a983bcd06e27e58c6e2,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1856,1519,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+3c442440350b0fd1d0444f36,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1857,1154,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+2358e80bdfb9534223b5fa50,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1858,1204,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+8b0f157e7332caf7935c1041,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1859,1342,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+2f25c6ddbc1f1288923cd997,a7ed9bdc25a45b0970e63dc4,CPNEDWIGHTIII,Dwight III Mill,Massachusetts type,1860,1449,https://fred.stlouisfed.org/series/CPNEDWIGHTIII
+59b813f8d3480de43f47344e,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1850,4831,https://fred.stlouisfed.org/series/CPNELYMANI
+76a22984c4f95e75bf211f32,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1851,6574,https://fred.stlouisfed.org/series/CPNELYMANI
+b4c351c26fba71c43858bd94,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1852,8595,https://fred.stlouisfed.org/series/CPNELYMANI
+e0ca689d665327090383b075,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1853,4172,https://fred.stlouisfed.org/series/CPNELYMANI
+609ac3eef05482bdb3b051be,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1854,8202,https://fred.stlouisfed.org/series/CPNELYMANI
+45527b0f095070c88ca7d9fa,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1855,8289,https://fred.stlouisfed.org/series/CPNELYMANI
+084c22d69a3e7e80e6a129e7,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1856,8110,https://fred.stlouisfed.org/series/CPNELYMANI
+3b6792483bb9963ba312f525,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1857,4240,https://fred.stlouisfed.org/series/CPNELYMANI
+7b05f6346e6e68a48c89dc74,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1858,8955,https://fred.stlouisfed.org/series/CPNELYMANI
+ff2bf272ddb34da6f0cf2de5,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1859,8553,https://fred.stlouisfed.org/series/CPNELYMANI
+adcd771debeac04d6f5aeb36,a8e5d68147a0a6ec907c8bbb,CPNELYMANI,Lyman I Mill,Massachusetts type,1860,4309,https://fred.stlouisfed.org/series/CPNELYMANI
+393732a7fcb044f69e173aa9,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1852,324,https://fred.stlouisfed.org/series/CPNELYMANII
+dc9c642492849c1a87b9af5d,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1853,2969,https://fred.stlouisfed.org/series/CPNELYMANII
+e9a11f360655700167921eca,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1854,3446,https://fred.stlouisfed.org/series/CPNELYMANII
+6e4b182459e94178f20d5123,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1855,4006,https://fred.stlouisfed.org/series/CPNELYMANII
+e8b7e65e10486d0150b9eada,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1856,3923,https://fred.stlouisfed.org/series/CPNELYMANII
+6ce880157780117ddf9c0805,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1857,3440,https://fred.stlouisfed.org/series/CPNELYMANII
+65d36bbc8118350bd9b53be7,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1858,4446,https://fred.stlouisfed.org/series/CPNELYMANII
+8e0e648ece6639383850aaa8,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1859,4172,https://fred.stlouisfed.org/series/CPNELYMANII
+013e2bb6100106c52512e5eb,99b921884c4a1dde79486ea2,CPNELYMANII,Lyman II Mill,Massachusetts type,1860,3834,https://fred.stlouisfed.org/series/CPNELYMANII
+e4574fa62781681152dcf0b7,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1850,12548,https://fred.stlouisfed.org/series/CPNENASHUA
+52b9189da968defb2baf1d8e,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1851,9535,https://fred.stlouisfed.org/series/CPNENASHUA
+8c0f5543165425618b72ddff,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1852,10529,https://fred.stlouisfed.org/series/CPNENASHUA
+7078b6c4330297dd0d2a26e1,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1853,11005,https://fred.stlouisfed.org/series/CPNENASHUA
+29c445d5ae9bba80e69a3bfd,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1854,11975,https://fred.stlouisfed.org/series/CPNENASHUA
+d5f46d84e2138879ce1188c4,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1855,12840,https://fred.stlouisfed.org/series/CPNENASHUA
+232c1802817dbdb59de829af,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1856,11689,https://fred.stlouisfed.org/series/CPNENASHUA
+92cec30470ff6aafd210319f,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1857,10430,https://fred.stlouisfed.org/series/CPNENASHUA
+51af7a509450e161fbca5a81,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1858,11834,https://fred.stlouisfed.org/series/CPNENASHUA
+93b23944e89a3eb38d7c0b33,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1859,13881,https://fred.stlouisfed.org/series/CPNENASHUA
+d639ec7e2066b3f15be840ce,25c4cb9df53f5143597261d7,CPNENASHUA,Nashua Mill,Massachusetts type,1860,15265,https://fred.stlouisfed.org/series/CPNENASHUA
+3fc9976e7f52d4a1bcf895a6,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1850,4339,https://fred.stlouisfed.org/series/CPNEJACKSON
+c8a349f242529159f5df8c73,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1851,3713,https://fred.stlouisfed.org/series/CPNEJACKSON
+9dcf5634a606490f6ae82b1e,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1852,4162,https://fred.stlouisfed.org/series/CPNEJACKSON
+a9144c8dd36d556d6824263f,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1853,4818,https://fred.stlouisfed.org/series/CPNEJACKSON
+5c20a3b1f3dac29a3441b5ca,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1854,5000,https://fred.stlouisfed.org/series/CPNEJACKSON
+400f8006153ac4d6a582c3a8,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1855,5098,https://fred.stlouisfed.org/series/CPNEJACKSON
+c8e908b7295bebfba61b3aa2,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1856,6474,https://fred.stlouisfed.org/series/CPNEJACKSON
+5fac17ac21d3a48904054304,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1857,6103,https://fred.stlouisfed.org/series/CPNEJACKSON
+70e101616094b27ebcd2ec58,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1858,6843,https://fred.stlouisfed.org/series/CPNEJACKSON
+2e0257416ffc856e16f23b1f,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1859,8441,https://fred.stlouisfed.org/series/CPNEJACKSON
+0a038569ff4a59bd5ddcb674,ab386bf843ea883f6049427e,CPNEJACKSON,Jackson Mill,Massachusetts type,1860,8568,https://fred.stlouisfed.org/series/CPNEJACKSON
+6ece9b40f6060ee4cea9dc3f,9b9d14a30e5f2b9313e2ec5b,CPNELACONIA,Laconia Mill,Massachusetts type,1850,8111,https://fred.stlouisfed.org/series/CPNELACONIA
+c76f403fd1c1652c99c2ea32,9b9d14a30e5f2b9313e2ec5b,CPNELACONIA,Laconia Mill,Massachusetts type,1851,10937,https://fred.stlouisfed.org/series/CPNELACONIA
+81454e7be910b1332eb992c8,9b9d14a30e5f2b9313e2ec5b,CPNELACONIA,Laconia Mill,Massachusetts type,1852,12296,https://fred.stlouisfed.org/series/CPNELACONIA
+ea46ba7ae2ed22e2d50de195,9b9d14a30e5f2b9313e2ec5b,CPNELACONIA,Laconia Mill,Massachusetts type,1853,10569,https://fred.stlouisfed.org/series/CPNELACONIA
+06ccb71aca57c2fe8cb45ecc,9b9d14a30e5f2b9313e2ec5b,CPNELACONIA,Laconia Mill,Massachusetts type,1854,9571,https://fred.stlouisfed.org/series/CPNELACONIA
+f88eea758acf43e10c25c310,9b9d14a30e5f2b9313e2ec5b,CPNELACONIA,Laconia Mill,Massachusetts type,1855,3811,https://fred.stlouisfed.org/series/CPNELACONIA
+6a1bbcd0958790455d0bc419,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1850,755,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+56cf452e78a916608362866f,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1851,7174,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+b3a99b37802836a9d15c3d0a,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1852,10624,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+529622555395633fbf21a763,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1853,9919,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+557b76c6d746594ecd038dfb,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1854,9794,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+615ab70d5417cebf6c4a6f02,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1855,10707,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+9eb5fca4e386fe52d1374525,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1856,13291,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+b2b537f903ae2b6c5b049d63,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1857,10946,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+4199049f630ead30899e3577,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1858,14768,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+f824bb08a46b480d3de30d13,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1859,14976,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+b11c0ae2dd89a17249f56bf1,289faf1a0d97431d61e472f1,CPNEPEPPERILL,Pepperill Mill,Massachusetts type,1860,15792,https://fred.stlouisfed.org/series/CPNEPEPPERILL
+bd932a81137b2501aced9fb7,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1850,1568,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+77985b0fe028b56299da7c75,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1851,1564,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+12147363e1ac0b7c5f8f1368,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1852,1700,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+13586017d3ea3790f861d602,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1853,1458,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+297b7bf3ab2615a01db864c3,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1854,1452,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+a1012ba1e48a85fd37386e77,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1855,1423,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+b99dd84cbcb05287e28a4a65,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1856,1411,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+f90733d6024aececb6018d2e,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1857,544,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+e5b84f4ea656677839ea0ce2,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1858,504,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+93bcab7fc1d5a81ea050ff25,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1859,1900,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+3c867dfccb5128dc849732e5,7626a3a5222d6cb9c0645638,CPNEAMOSKEAGII,Amoskeag II Mill,Massachusetts type,1860,1681,https://fred.stlouisfed.org/series/CPNEAMOSKEAGII
+389e90d327e618f803214f41,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1850,12996,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+0c9461e80566c121d0d2bfb5,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1851,15816,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+916671903987d8d1ba2a715f,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1852,18295,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+cae0ee8a7826093400a98a34,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1853,17646,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+c133e3b35f3f3482e7e777da,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1854,16460,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+48dfab26c91434313dd965be,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1855,17721,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+02a83821eda71b2f19076d60,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1856,20972,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+47e77f4022b7980149126fd3,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1857,15024,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+b08b5b5a458d4c4abffb4c7e,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1858,22559,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+a355828b062e06520e617da4,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1859,24240,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+a5158dc1789640ef4b4e1a86,fc6cad7723c3215076eddd31,CPNEAMOSKEAGIII,Amoskeag III Mill,Massachusetts type,1860,21863,https://fred.stlouisfed.org/series/CPNEAMOSKEAGIII
+33ac3e4799d2e40a5ceb0dfa,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1850,842,https://fred.stlouisfed.org/series/CPNESUTTON
+f02850ff614c6ce3f8540a26,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1851,875,https://fred.stlouisfed.org/series/CPNESUTTON
+e78cd76b94a98a2ee6c7b3d8,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1852,955,https://fred.stlouisfed.org/series/CPNESUTTON
+957e1b4df198235881b9eabb,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1853,998,https://fred.stlouisfed.org/series/CPNESUTTON
+ce387f77f67a4842717f1659,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1854,757,https://fred.stlouisfed.org/series/CPNESUTTON
+a31fa6b4d9378ad3cbd0ad74,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1855,1286,https://fred.stlouisfed.org/series/CPNESUTTON
+cc60fdfe518e442dbfd7f044,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1856,1000,https://fred.stlouisfed.org/series/CPNESUTTON
+9400981d4dd40817383f895b,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1857,511,https://fred.stlouisfed.org/series/CPNESUTTON
+a960c23557d81044d85703b1,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1858,1645,https://fred.stlouisfed.org/series/CPNESUTTON
+b88b120f19a339a1720af953,6f94a274775a73af599fd320,CPNESUTTON,Sutton Mill,Rhode Island type,1859,1800,https://fred.stlouisfed.org/series/CPNESUTTON
+a1c5e04a5ce7d2f5b1d258cd,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1850,5303,https://fred.stlouisfed.org/series/CPNEMETACOMET
+57025a2e9949edf8e9e9bf16,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1851,3370,https://fred.stlouisfed.org/series/CPNEMETACOMET
+b09bdd71665cca56bac211f1,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1852,4656,https://fred.stlouisfed.org/series/CPNEMETACOMET
+614f63f7158e9bb1dd9f0db5,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1853,5170,https://fred.stlouisfed.org/series/CPNEMETACOMET
+a02741e792cb3b4077584fd5,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1854,5232,https://fred.stlouisfed.org/series/CPNEMETACOMET
+335ee0b678bbc64351ed6f63,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1855,4445,https://fred.stlouisfed.org/series/CPNEMETACOMET
+ae03223eb25aac7fce4bcf44,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1856,5141,https://fred.stlouisfed.org/series/CPNEMETACOMET
+347d654462e58e6d432dc832,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1857,5300,https://fred.stlouisfed.org/series/CPNEMETACOMET
+ea6c51954e43502bc97b1f43,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1858,5820,https://fred.stlouisfed.org/series/CPNEMETACOMET
+5954e5950bff850209365470,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1859,5656,https://fred.stlouisfed.org/series/CPNEMETACOMET
+5eae49aa0f69cb67898d980e,76d7f2a76da4a392d9bbb370,CPNEMETACOMET,Metacomet Mill,Rhode Island type,1860,6130,https://fred.stlouisfed.org/series/CPNEMETACOMET

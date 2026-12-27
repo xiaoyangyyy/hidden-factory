@@ -120,6 +120,7 @@ factories_registers_and_archives.zip,san_francisco_manufacturing,112,20
 factories_registers_and_archives.zip,san_francisco_manufacturing,113,80
 factories_registers_and_archives.zip,san_francisco_manufacturing,114,3
 factories_registers_and_archives.zip,vancouver_food_manufacturing,108,1277
+factory_aberdeen_shipbuilders_1850_1991.zip,aberdeen_shipbuilders,114,28
 factory_australia_npi_1998_2025.zip,au_npi_manufacturing,100,1516
 factory_australia_npi_1998_2025.zip,au_npi_manufacturing,101,77
 factory_australia_npi_1998_2025.zip,au_npi_manufacturing,102,27
@@ -1274,6 +1275,7 @@ factory_mexico_denue_32.zip,mexico_denue,109,122
 factory_mexico_denue_32.zip,mexico_denue,111,4
 factory_mexico_denue_32.zip,mexico_denue,112,5
 factory_mexico_denue_32.zip,mexico_denue,113,88
+factory_new_england_cotton_mills_1850_1860.zip,new_england_cotton_mills,106,21
 factory_openhistoricalmap.zip,openhistoricalmap,100,2003
 factory_openhistoricalmap.zip,openhistoricalmap,101,64
 factory_openhistoricalmap.zip,openhistoricalmap,102,6

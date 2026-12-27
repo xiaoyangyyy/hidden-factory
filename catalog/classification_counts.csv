@@ -1,4 +1,5 @@
 ﻿collection,code,category_en,category_zh,operations
+aberdeen_shipbuilders,114,shipbuilding,造船,28
 au_npi_manufacturing,100,manufacturing_unspecified,制造业未细分,1516
 au_npi_manufacturing,101,iron_and_steel,钢铁,77
 au_npi_manufacturing,102,cement,水泥,27
@@ -311,6 +312,7 @@ nairobi_industries,108,food_and_beverage,食品及饮料,239
 nairobi_industries,109,chemicals,化工,142
 nairobi_industries,112,pharmaceuticals,医药,32
 nairobi_industries,113,machinery,机械,58
+new_england_cotton_mills,106,textiles,纺织,21
 open_supply_hub_2022,100,manufacturing_unspecified,制造业未细分,63440
 open_supply_hub_2022,106,textiles,纺织,16237
 open_supply_hub_2022,107,apparel_and_footwear,服装及制鞋,17059

@@ -1,0 +1,32 @@
+operation_id,operator_id,printed_label,candidate_qid,attribution_basis,vessel_records
+ae87b159153f0ab9d7d4e046,0ef2d521c228e8340adbb38f,ABERDEEN CONCRETE SHIP,,archive_label,3
+46ea2d6dadb966ccd3cdda93,beb87323f0548bcd79f37c30,Aberdeen White Star Line (George Thompson & Co),,archive_label,1
+0a0c2f5c209d567f682c013a,2c4d795a0ad6943c8e8c2f1a,Alexander Hall and Company,,archive_label,1
+d6a7dce4b266bc2b679aece0,f868778866d8dd66c64d3440,Alexander Scorgie,,archive_label,1
+33f487f94a52e23687ff37ab,43d02a66a0674128974903fb,Brands & Scorgie,,archive_label,2
+b29707810890d5c37e9c1b14,02dfdfd888cf254ce935fd38,Burns,,archive_label,3
+d21c3aa3afb03568bffa8b22,66a1584b075c6dcdd83363ad,D. Burns & Co.,,archive_label,2
+913b710a6a811d03dc0cf1bc,cd55271b71bea92bdcd99d5e,DUTHIE,,archive_label,204
+e4b92bff5e87eb19771e729a,d69e10d183796306d33e2966,DUTHIE (MONTROSE?),,archive_label,1
+99057a696f791f8e88917c1f,9794ea943a096caff34719f6,DUTHIE MONTROSE,,archive_label,14
+5cb33f1a2460eb5360384b22,35c203987b7b091a32e23a42,"David Burns, Aberdeen",,archive_label,8
+f553dd30c55d049ff957561c,26c3b45dad4397aeaa1e9118,George Milne and Company,,archive_label,3
+7f70d4df5a6d8fdc13497eb5,baa39a45206eb1c32227125e,George P Milne,,archive_label,1
+0ad900efb9284dde2fc5c810,86f5c50ba3a60dcbde1d8711,HOOD,,archive_label,48
+e5ab2735a0a44f2419269624,381bafcb5abff89fbbdbb605,HUMPHREY,,archive_label,20
+bfebcb203a4c4ccca9f5c39f,b91c33402840996531dd3d01,John Smith,,archive_label,2
+d154b2e557b52efed148bb12,046ddb51107f270ab9736968,"John Smith, Shipbuilder",,archive_label,8
+b4c38ad393519278512a99ca,7b432c9883d5b0d5604fd5da,Leckie,,archive_label,1
+d7f4de9bcdafb7db7eab1d5a,d39d414f4eaeec20556eabce,"Hall, Russell & Company, Limited",Q1571257,contributor_mapping,803
+a88f10a431fcbc5ae0f0c8c0,4650457056336687da93b00d,John Lewis & Sons,Q1700840,contributor_mapping,346
+d6eb1e70913c73afcbbebab1,291cfdda8d2ff0e97421f8c0,A. HALL & Co.,Q4719050,contributor_mapping,585
+d6eb1e70913c73afcbbebab1,291cfdda8d2ff0e97421f8c0,Alex Hall & Co,Q4719050,contributor_mapping,1
+d6eb1e70913c73afcbbebab1,291cfdda8d2ff0e97421f8c0,Alexander Hall,Q4719050,contributor_mapping,1
+ec58b041c1d100f986ffd57a,2a2b3337e8ce96b215c5e5be,Walter Hood and Co,Q90138624,contributor_mapping,13
+551f01c31c4d94eb9cf01afa,636f9e4df617b056a19c8d04,Alexander Duthie and Company,Q90154432,contributor_mapping,1
+f2a7274fdf31eaed5e77fbac,d302c7538a7779438ab80a40,John Duthie and Sons and Company,Q90154854,contributor_mapping,2
+c41d5edcd2d0868804d6149b,44b0dd0f6572f59bf0b19cb0,William Duthie Jnr. & Co.,Q90155273,contributor_mapping,1
+56d5ad3ccd548f6d237f7310,2f9b5daf85bcae9c95fe42eb,DUTHIE TORRY,Q90155277,contributor_mapping,174
+56d5ad3ccd548f6d237f7310,2f9b5daf85bcae9c95fe42eb,John Duthie Torry Shipbuilding Co.,Q90155277,contributor_mapping,2
+c0176931bc51c6df3b35f00e,9c92bcd44b11ff152c3887fd,Thomas Wright,,archive_label,3
+76d69872fc0eb75e6ff87c67,292d1c8e8262e70f2246bdf0,Wood Group,,archive_label,1

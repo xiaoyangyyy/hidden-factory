@@ -1,0 +1,22 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+be55dd27591eefca6a7f2a3d,CPNE,CPNEBOSTON,Boston Mill,US,historical_mill_label_only
+01d75c139e379b47a9eca2c4,CPNE,CPNEMERRIMACK,Merrimack Mill,US,historical_mill_label_only
+176fae3d8c4bf2921d558112,CPNE,CPNEHAMILTON,Hamilton Mill,US,historical_mill_label_only
+e2a7bef12986fd6db035dc18,CPNE,CPNESUFFOLK,Suffolk Mill,US,historical_mill_label_only
+d04b70212cab8f8082b1c711,CPNE,CPNETREMONT,Tremont Mill,US,historical_mill_label_only
+7975a0c0dfe24ab295fac787,CPNE,CPNELAWRENCE,Lawrence Mill,US,historical_mill_label_only
+4f3a0c94e7d4243e9a76ed11,CPNE,CPNENAUMKEAG,Naumkeag Mill,US,historical_mill_label_only
+b2a012759e183eb8162dcf6b,CPNE,CPNELANCASTER,Lancaster Mill,US,historical_mill_label_only
+d644848fcf574d88c7d857cd,CPNE,CPNEDWIGHTI,Dwight I Mill,US,historical_mill_label_only
+f69b434464172d962e3d9735,CPNE,CPNEDWIGHTII,Dwight II Mill,US,historical_mill_label_only
+9d12b09bdb100657b8665abc,CPNE,CPNEDWIGHTIII,Dwight III Mill,US,historical_mill_label_only
+abcd25abc802a46623970e69,CPNE,CPNELYMANI,Lyman I Mill,US,historical_mill_label_only
+3222c0f4586b8d2241a3d5b4,CPNE,CPNELYMANII,Lyman II Mill,US,historical_mill_label_only
+fc1bb0881c83d3cc96bebac6,CPNE,CPNENASHUA,Nashua Mill,US,historical_mill_label_only
+12892f6fe58fdc27c292dbf0,CPNE,CPNEJACKSON,Jackson Mill,US,historical_mill_label_only
+c111e1670aedf128d6daf2fb,CPNE,CPNELACONIA,Laconia Mill,US,historical_mill_label_only
+3a250a714ef43250bbd24bbd,CPNE,CPNEPEPPERILL,Pepperill Mill,US,historical_mill_label_only
+25079b6978fd4725662e44b6,CPNE,CPNEAMOSKEAGII,Amoskeag II Mill,US,historical_mill_label_only
+30b8938772a755f131125a6c,CPNE,CPNEAMOSKEAGIII,Amoskeag III Mill,US,historical_mill_label_only
+9b3aeee70fac38f97324699e,CPNE,CPNESUTTON,Sutton Mill,US,historical_mill_label_only
+dc653cae4eba57da93c01531,CPNE,CPNEMETACOMET,Metacomet Mill,US,historical_mill_label_only

@@ -1,0 +1,29 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+0ef2d521c228e8340adbb38f,ABSV,ABERDEEN CONCRETE SHIP,ABERDEEN CONCRETE SHIP,GB,published_builder_label
+beb87323f0548bcd79f37c30,ABSV,Aberdeen White Star Line (George Thompson & Co),Aberdeen White Star Line (George Thompson & Co),GB,published_builder_label
+2c4d795a0ad6943c8e8c2f1a,ABSV,Alexander Hall and Company,Alexander Hall and Company,GB,published_builder_label
+f868778866d8dd66c64d3440,ABSV,Alexander Scorgie,Alexander Scorgie,GB,published_builder_label
+43d02a66a0674128974903fb,ABSV,Brands & Scorgie,Brands & Scorgie,GB,published_builder_label
+02dfdfd888cf254ce935fd38,ABSV,Burns,Burns,GB,published_builder_label
+66a1584b075c6dcdd83363ad,ABSV,D. Burns & Co.,D. Burns & Co.,GB,published_builder_label
+cd55271b71bea92bdcd99d5e,ABSV,DUTHIE,DUTHIE,GB,published_builder_label
+d69e10d183796306d33e2966,ABSV,DUTHIE (MONTROSE?),DUTHIE (MONTROSE?),GB,published_builder_label
+9794ea943a096caff34719f6,ABSV,DUTHIE MONTROSE,DUTHIE MONTROSE,GB,published_builder_label
+35c203987b7b091a32e23a42,ABSV,"David Burns, Aberdeen","David Burns, Aberdeen",GB,published_builder_label
+26c3b45dad4397aeaa1e9118,ABSV,George Milne and Company,George Milne and Company,GB,published_builder_label
+baa39a45206eb1c32227125e,ABSV,George P Milne,George P Milne,GB,published_builder_label
+86f5c50ba3a60dcbde1d8711,ABSV,HOOD,HOOD,GB,published_builder_label
+381bafcb5abff89fbbdbb605,ABSV,HUMPHREY,HUMPHREY,GB,published_builder_label
+b91c33402840996531dd3d01,ABSV,John Smith,John Smith,GB,published_builder_label
+046ddb51107f270ab9736968,ABSV,"John Smith, Shipbuilder","John Smith, Shipbuilder",GB,published_builder_label
+7b432c9883d5b0d5604fd5da,ABSV,Leckie,Leckie,GB,published_builder_label
+d39d414f4eaeec20556eabce,ABSV,Q1571257,"Hall, Russell & Company, Limited",GB,archive_contributor_qid_candidate
+4650457056336687da93b00d,ABSV,Q1700840,John Lewis & Sons,GB,archive_contributor_qid_candidate
+291cfdda8d2ff0e97421f8c0,ABSV,Q4719050,A. HALL & Co.,GB,archive_contributor_qid_candidate
+2a2b3337e8ce96b215c5e5be,ABSV,Q90138624,Walter Hood and Co,GB,archive_contributor_qid_candidate
+636f9e4df617b056a19c8d04,ABSV,Q90154432,Alexander Duthie and Company,GB,archive_contributor_qid_candidate
+d302c7538a7779438ab80a40,ABSV,Q90154854,John Duthie and Sons and Company,GB,archive_contributor_qid_candidate
+44b0dd0f6572f59bf0b19cb0,ABSV,Q90155273,William Duthie Jnr. & Co.,GB,archive_contributor_qid_candidate
+2f9b5daf85bcae9c95fe42eb,ABSV,Q90155277,DUTHIE TORRY,GB,archive_contributor_qid_candidate
+9c92bcd44b11ff152c3887fd,ABSV,Thomas Wright,Thomas Wright,GB,published_builder_label
+292d1c8e8262e70f2246bdf0,ABSV,Wood Group,Wood Group,GB,published_builder_label
