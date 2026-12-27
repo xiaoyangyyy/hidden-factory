@@ -1,0 +1,446 @@
+archive_id,operation_id,worksheet_row,city,business_name,first_year,end_year,recorded_status,prohibition_annotation,interpretation
+BRW-1,SFBC:BRW-1,2,Vancouver,Parallel 49 Brewing Company,2012,,Active,Not affected,listed
+BRW-2,SFBC:BRW-2,3,Vancouver,Main Street Brewing,2014,,Active,Not affected,listed
+BRW-3,SFBC:BRW-3,4,Vancouver,Brassneck Brewery,2013,,Active,Not affected,listed
+BRW-4,SFBC:BRW-4,5,Vancouver,Steel Toad Brewery,2014,2018,Active,Not affected,active_with_end_year
+BRW-5,SFBC:BRW-5,6,Port Moody,Parkside Brewery,2016,,Active,Not affected,listed
+BRW-6,SFBC:BRW-6,7,Vancouver,Strathcona Beer Company,2016,,Active,Not affected,listed
+BRW-7,SFBC:BRW-7,8,Vancouver,Luppolo Brewing Company,2016,,Active,Not affected,listed
+BRW-8,SFBC:BRW-8,9,Courtenay,Gladstone Brewing Company,2015,,Active,Not affected,listed
+BRW-9,SFBC:BRW-9,10,Campbell River,Beach Fire Brewing Company,2016,,Active,Not affected,listed
+BRW-10,SFBC:BRW-10,11,Port Moody,Yellow Dog Brewing Company,2014,,Active,Not affected,listed
+BRW-11,SFBC:BRW-11,12,Nelson,Nelson Brewing Company,1991,,Active,Not affected,listed
+BRW-12,SFBC:BRW-12,13,Vancouver,Brewhall,2018,,Active,Not affected,listed
+BRW-13,SFBC:BRW-13,14,North Vancouver,Green Leaf Brewing Company,2013,2022,Closed,Not affected,listed
+BRW-14,SFBC:BRW-14,15,Vancouver,Steamworks Brewing Company,1995,,Active,Not affected,listed
+BRW-15,SFBC:BRW-15,16,Squamish,Howe Sound Brewing Company,1996,,Active,Not affected,listed
+BRW-16,SFBC:BRW-16,17,Victoria,Spinnakers Brewpub,1983,,Active,Not affected,listed
+BRW-17,SFBC:BRW-17,18,Victoria,Île Sauvage Brewing Company,2018,,Active,Not affected,listed
+BRW-18,SFBC:BRW-18,19,Sooke,Sooke Brewing Company,2017,,Active,Not affected,listed
+BRW-19,SFBC:BRW-19,20,Port Moody,Fraser Mills Fermentation Company,2020,2023,Closed,Not affected,listed
+BRW-20,SFBC:BRW-20,21,North Vancouver,House of Funk Brewing Company,2019,,Active,Not affected,listed
+BRW-21,SFBC:BRW-21,22,Sechelt,Batch 44 Brewery,2020,,Active,Not affected,listed
+BRW-22,SFBC:BRW-22,23,Gibsons,Tapworks,2017,,Active,Not affected,listed
+BRW-23,SFBC:BRW-23,24,Powell River,Townsite Brewery,2012,,Active,Not affected,listed
+BRW-24,SFBC:BRW-24,25,Victoria,Herald Street Brew Works,2020,,Active,Not affected,listed
+BRW-26,SFBC:BRW-26,26,Cumberland,Cumberland Brewing Company,2014,,Active,Not affected,listed
+BRW-27,SFBC:BRW-27,27,Ladysmith,Bayview Brewing Company,2022,,Active,Not affected,listed
+BRW-28,SFBC:BRW-28,28,Vancouver,Brewing August,2022,,Active,Not affected,listed
+BRW-29,SFBC:BRW-29,29,Sidney,Small Gods Brewing Company,2022,,Active,Not affected,listed
+BRW-30,SFBC:BRW-30,30,Victoria,Driftwood Brewery,2008,,Active,Not affected,listed
+BRW-31,SFBC:BRW-31,31,Port Moody,Brave Brewing,2022,,Active,Not affected,listed
+BRW-32,SFBC:BRW-32,32,Victoria,Victoria-Phoenix / Lucky Lager / Labatt's,1858,1982,Closed,Survived Prohibition,listed
+BRW-33,SFBC:BRW-33,33,Victoria,Colonial Brewery,1859,1897,Closed,Not affected,source_predecessor
+BRW-34,SFBC:BRW-34,34,New Westminster,Picht's Brewery,1860,1867,Closed,Not affected,listed
+BRW-35,SFBC:BRW-35,35,Yale,Steinberger's Brewery,1860,1870,Closed,Not affected,listed
+BRW-36,SFBC:BRW-36,36,New Westminster,Colonial Brewery,1861,1861,Closed,Not affected,single_year
+BRW-37,SFBC:BRW-37,37,Lillooet,Lillooet Brewery,1861,1866,Closed,Not affected,listed
+BRW-38,SFBC:BRW-38,38,Victoria,Halfway House Brewery,1861,1875,Closed,Not affected,listed
+BRW-39,SFBC:BRW-39,39,Victoria,James Bay Brewery,1862,1866,Closed,Not affected,listed
+BRW-40,SFBC:BRW-40,40,Victoria,Lion Brewery,1862,1890,Closed,Not affected,listed
+BRW-41,SFBC:BRW-41,41,New Westminster,Westminster Brewery / Lucky Lager / Labatt's,1879,2005,Closed,Survived Prohibition,listed
+BRW-42,SFBC:BRW-42,42,Victoria,Bavaria Brewery,1863,1894,Closed,Not affected,listed
+BRW-43,SFBC:BRW-43,43,Fisherville,Duhig Brewery,1864,1865,Closed,Not affected,listed
+BRW-44,SFBC:BRW-44,44,Nanaimo,Millstream / Nanaimo Brewery,1864,1879,Closed,Not affected,listed
+BRW-45,SFBC:BRW-45,45,Barkerville,Barkerville Brewery,1864,1880,Closed,Not affected,listed
+BRW-46,SFBC:BRW-46,46,Seymour Arm,Seymour City Brewery (Erb),1865,1865,Closed,Not affected,single_year
+BRW-47,SFBC:BRW-47,47,Seymour Arm,Seymour City Brewery (Steinberger),1865,1865,Closed,Not affected,single_year
+BRW-48,SFBC:BRW-48,48,Quesnel,Quesnelllemouth Brewery,1865,1866,Closed,Not affected,listed
+BRW-49,SFBC:BRW-49,49,Barkerville,Jones and Cahn Brewery,1865,1868,Closed,Not affected,listed
+BRW-50,SFBC:BRW-50,50,Barkerville,Hertlein / Steitz and Edwards Brewers,1865,1869,Closed,Not affected,listed
+BRW-51,SFBC:BRW-51,51,Victoria,R.L. and Company,1866,1875,Closed,Not affected,listed
+BRW-52,SFBC:BRW-52,52,Fisherville,William Jenkins Brewery and Distillery,1867,1867,Closed,Not affected,single_year
+BRW-53,SFBC:BRW-53,53,New Westminster,Woodcock's Brewery,1866,1866,Closed,Not affected,single_year
+BRW-54,SFBC:BRW-54,54,Barkerville,Kerr's / Phoenix Brewery,1867,1871,Closed,Not affected,listed
+BRW-55,SFBC:BRW-55,55,Williams Lake,Pinchbeck's Brewery,1870,1871,Closed,Not affected,listed
+BRW-56,SFBC:BRW-56,56,Barkerville,Dominez the Brewer,1874,1874,Closed,Not affected,single_year
+BRW-57,SFBC:BRW-57,57,Nanaimo,Millstream Brewery (Stuart and Keast),1875,1877,Closed,Not affected,listed
+BRW-58,SFBC:BRW-58,58,New Westminster,City Brewery,1879,1896,Closed,Not affected,listed
+BRW-59,SFBC:BRW-59,59,Victoria,Vancouver / Carter Brothers Brewery,1883,1894,Closed,Not affected,listed
+BRW-60,SFBC:BRW-60,60,Victoria,Pacific Brewery,1884,1885,Closed,Not affected,listed
+BRW-61,SFBC:BRW-61,61,Victoria,Tiger Brewery,1884,1886,Closed,Not affected,source_predecessor
+BRW-62,SFBC:BRW-62,62,Victoria,Empire Brewery,1885,1887,Closed,Not affected,listed
+BRW-63,SFBC:BRW-63,63,Nanaimo,Lansdowne Brewery,1885,1917,Closed,Closed during Prohibition,listed
+BRW-64,SFBC:BRW-64,64,Cedar,Red Lion Brewery,1886,1891,Closed,Not affected,listed
+BRW-65,SFBC:BRW-65,65,Savonas Ferry,Savonas Ferry Brewery,1887,1889,Closed,Not affected,listed
+BRW-66,SFBC:BRW-66,66,Vancouver,Mainland Brewery,1887,1892,Closed,Not affected,listed
+BRW-67,SFBC:BRW-67,67,Vancouver,City / Red Cross Brewery,1887,1900,Closed,Not affected,listed
+BRW-68,SFBC:BRW-68,68,Vancouver,Doering and Marstrand Brewing Company,1888,1990,Closed,Survived Prohibition,source_predecessor
+BRW-69,SFBC:BRW-69,69,Vancouver,San Francisco Brewery,1888,1891,Closed,Not affected,source_predecessor
+BRW-70,SFBC:BRW-70,70,Vancouver,Columbia Brewery,1888,1912,Closed,Not affected,listed
+BRW-71,SFBC:BRW-71,71,Vancouver,North Arm Brewery,1889,1898,Closed,Not affected,listed
+BRW-72,SFBC:BRW-72,72,Revelstoke,Righton / Kootenay Brewery,1890,1918,Closed,Closed during Prohibition,listed
+BRW-73,SFBC:BRW-73,73,Revelstoke,Revelstoke Brewery,1891,1900,Closed,Not affected,listed
+BRW-74,SFBC:BRW-74,74,Nanaimo,Empire Brewery,1891,1917,Closed,Closed during Prohibition,listed
+BRW-75,SFBC:BRW-75,75,Nanaimo,Union Brewing Company,1891,1918,Closed,Not affected,listed
+BRW-76,SFBC:BRW-76,76,Vernon,Vernon Brewery,1891,1917,Closed,Closed during Prohibition,listed
+BRW-77,SFBC:BRW-77,77,Nelson,Walter / Smith / Wills Brewery,1892,1896,Closed,Not affected,listed
+BRW-78,SFBC:BRW-78,78,Nelson,Nelson / Kootenay Brewery,1893,1959,Closed,Survived Prohibition,listed
+BRW-79,,79,Comox,Comox Brewing Company,1895,1895,Did not operate,Not affected,did_not_operate
+BRW-80,SFBC:BRW-80,80,Rossland,Columbia Brewery,1895,1900,Closed,Not affected,listed
+BRW-81,SFBC:BRW-81,81,Rossland,Rossland Spring Brewery,1895,1903,Closed,Not affected,listed
+BRW-82,SFBC:BRW-82,82,Vancouver,Lion Brewing Company,1896,1896,Closed,Not affected,source_predecessor
+BRW-83,SFBC:BRW-83,83,Trail,Trail Brewing Company,1896,1896,Closed,Not affected,single_year
+BRW-84,SFBC:BRW-84,84,Trail,"Kootenay Brewing, Malting and Distilling Company",1896,1897,Closed,Not affected,listed
+BRW-85,SFBC:BRW-85,85,Vancouver,Stanley Park Brewery,1896,1908,Closed,Not affected,listed
+BRW-86,SFBC:BRW-86,86,Grand Forks,Grand Forks Brewery,1896,1918,Closed,Closed during Prohibition,listed
+BRW-87,SFBC:BRW-87,87,Rossland,Lion Brewery,1897,1899,Closed,Not affected,listed
+BRW-88,SFBC:BRW-88,88,Sandon,Sandon Brewery,1897,1901,Closed,Not affected,listed
+BRW-89,SFBC:BRW-89,89,Kaslo,Kaslo Brewery,1897,1902,Closed,Not affected,listed
+BRW-90,SFBC:BRW-90,90,Greenwood,Greenwood Brewery,1897,1902,Closed,Not affected,listed
+BRW-91,SFBC:BRW-91,91,Nelson,Castle Brewery,1897,1905,Closed,Not affected,listed
+BRW-92,SFBC:BRW-92,92,Sandon,New York Brewery,1897,1908,Closed,Not affected,listed
+BRW-93,SFBC:BRW-93,93,Victoria,Fairall's Brewery,1895,1897,Closed,Not affected,listed
+BRW-94,SFBC:BRW-94,94,Trail,Milwaukee / Fluhrer's / Union Brewery,1897,1923,Closed,Survived Prohibition,listed
+BRW-95,SFBC:BRW-95,95,Rossland,Le Roi Brewery,1897,1918,Closed,Closed during Prohibition,listed
+BRW-96,SFBC:BRW-96,96,Kamloops,Imperial Brewing / Rainier of Canada,1897,1921,Closed,Survived Prohibition,listed
+BRW-97,SFBC:BRW-97,97,Revelstoke,Enterprise Brewery Limited,1897,1957,Closed,Survived Prohibition,listed
+BRW-98,SFBC:BRW-98,98,Trail,Yuengling Brewing Company,1898,1900,Closed,Not affected,listed
+BRW-100,SFBC:BRW-100,99,Vancouver,Cedar Cottage Brewery,1898,1906,Closed,Not affected,listed
+BRW-101,SFBC:BRW-101,100,Ymir,Ymir Brewery,1898,1908,Closed,Not affected,listed
+BRW-102,SFBC:BRW-102,101,Moyie,Moyie Brewing Company,1898,1912,Closed,Not affected,listed
+BRW-103,SFBC:BRW-103,102,Grand Forks,Columbia Brewery,1898,1918,Closed,Closed during Prohibition,listed
+BRW-104,SFBC:BRW-104,103,Fernie,Fort Steele / Fernie Brewing Company,1898,1959,Closed,Survived Prohibition,listed
+BRW-105,SFBC:BRW-105,104,Vancouver,Lansdowne Brewing Company,1899,1899,Closed,Not affected,single_year
+BRW-106,SFBC:BRW-106,105,Greenwood,Hartinger / Elkhorn Brewing Company,1898,1908,Closed,Not affected,listed
+BRW-107,SFBC:BRW-107,106,Cranbrook,James Kerrigan and Company,1899,1916,Closed,Not affected,listed
+BRW-108,SFBC:BRW-108,107,Phoenix,Phoenix Brewing Company,1899,1920,Closed,Closed during Prohibition,listed
+BRW-109,SFBC:BRW-109,108,Glenora,Glenora Brewing Company,1900,1900,Closed,Not affected,single_year
+BRW-110,SFBC:BRW-110,109,Phoenix,Mueller Brewery,1900,1900,Closed,Not affected,single_year
+BRW-111,,110,Rossland,Klochmann's Brewery,1900,1900,Did not operate,Not affected,did_not_operate
+BRW-112,SFBC:BRW-112,111,Atlin,Atlin / Northern Brewing Company,1900,1905,Closed,Not affected,listed
+BRW-113,SFBC:BRW-113,112,Nelson,Imperial Brewery,1901,1902,Closed,Not affected,listed
+BRW-114,SFBC:BRW-114,113,Victoria,Lion Brewery,1901,1903,Closed,Not affected,listed
+BRW-115,SFBC:BRW-115,114,Vancouver,Royal Brewing Company,1902,1910,Closed,Not affected,listed
+BRW-116,,115,Vancouver,Stanley Park Brewery Limited,1902,1912,Did not operate,Not affected,did_not_operate
+BRW-117,SFBC:BRW-117,116,Victoria,Silver Spring Brewery Limited,1902,1958,Closed,Survived Prohibition,listed
+BRW-118,SFBC:BRW-118,117,Morrisey,Crow's Nest Brewing Company,1903,1904,Closed,Not affected,listed
+BRW-119,SFBC:BRW-119,118,Fernie,Fernie Brewery,1903,1905,Closed,Not affected,listed
+BRW-120,SFBC:BRW-120,119,Revelstoke,Revelstoke Brewery,1903,1906,Closed,Not affected,listed
+BRW-121,,120,Salt Spring Island,Salt Spring Brewing Company,1904,1904,Did not operate,Not affected,did_not_operate
+BRW-122,SFBC:BRW-122,121,Armstrong,Armstrong Brewery,1904,1906,Closed,Not affected,listed
+BRW-123,SFBC:BRW-123,122,Cranbrook,Cranbrook Brewing and Malting Company,1904,1907,Closed,Not affected,listed
+BRW-124,SFBC:BRW-124,123,Hedley,Hedley Brewing Company,1904,1910,Closed,Not affected,listed
+BRW-125,SFBC:BRW-125,124,Anaconda,Silver Spring Brewery Limited,1904,1916,Closed,Not affected,listed
+BRW-126,SFBC:BRW-126,125,Armstrong,Okanagan Brewery,1905,1906,Closed,Not affected,listed
+BRW-127,SFBC:BRW-127,126,Trout Lake,Lardeau Brewing Company,1905,1910,Closed,Not affected,listed
+BRW-129,SFBC:BRW-129,127,Natal,Elk Valley Brewing Company,1907,1918,Closed,Closed during Prohibition,listed
+BRW-130,SFBC:BRW-130,128,Merritt,Merritt Brewery,1908,1920,Closed,Closed during Prohibition,listed
+BRW-131,SFBC:BRW-131,129,Kelowna,Kelowna Brewing Company,1909,1912,Closed,Not affected,listed
+BRW-132,SFBC:BRW-132,130,Cumberland,Pilsener Brewing Company,1909,1911,Closed,Not affected,listed
+BRW-134,,131,Quesnel,Northern Interior Brewing Company,1910,1910,Did not operate,Not affected,did_not_operate
+BRW-135,,132,North Vancouver,North Vancouver Brewing Company,1910,1912,Did not operate,Not affected,did_not_operate
+BRW-136,SFBC:BRW-136,133,Vancouver,Canadian Brewing and Malting Company,1910,1913,Closed,Not affected,listed
+BRW-137,SFBC:BRW-137,134,Cranbrook,Cranbrook Brewing Company,1912,1956,Closed,Survived Prohibition,listed
+BRW-138,,135,North Vancouver,Park Brewery,1914,1914,Did not operate,Not affected,did_not_operate
+BRW-139,,136,Prince George,Peace River Brewing and Malting Company,1914,1914,Did not operate,Not affected,did_not_operate
+BRW-140,,137,Prince George,Prince George Brewing and Malting Company,1914,1914,Did not operate,Not affected,did_not_operate
+BRW-141,,138,Vancouver,Star Brewing Company,1914,1914,Did not operate,Not affected,did_not_operate
+BRW-142,SFBC:BRW-142,139,Victoria,Esquimalt Brewing Company,1914,1916,Closed,Not affected,listed
+BRW-143,SFBC:BRW-143,140,Victoria,Old English Brewing Company,1922,1923,Closed,Not affected,listed
+BRW-144,SFBC:BRW-144,141,Trail,Columbia Brewery / Nelson / Kootenay Trail Branch,1925,1956,Closed,Not affected,listed
+BRW-145,SFBC:BRW-145,142,Vancouver,Coast Breweries / Luck Lager Breweries,1928,1958,Closed,Not affected,listed
+BRW-147,,143,North Vancouver,Veteran's Brewery Limited,1946,1950,Did not operate,Not affected,did_not_operate
+BRW-148,SFBC:BRW-148,144,Prince George,Caribou / Uncle Ben's / Pacific Western Brewing,1955,1961,Closed,Not affected,source_predecessor
+BRW-149,SFBC:BRW-149,145,Creston,Interior Brewing Company,1957,1972,Active,Not affected,active_with_end_year
+BRW-150,,146,Richmond,Richmond Breweries Limited,1980,1981,Did not operate,Not affected,did_not_operate
+BRW-151,SFBC:BRW-151,147,Surrey,Mountain Ales,1982,1986,Closed,Not affected,listed
+BRW-152,SFBC:BRW-152,148,West Vancouver,Horseshoe Bay Brewing Company,1982,1997,Closed,Not affected,listed
+BRW-153,SFBC:BRW-153,149,Maple Ridge,Bryant Breweries,1983,1986,Closed,Not affected,listed
+BRW-154,SFBC:BRW-154,150,Saanichton,Prairie Inn Pub and Cottage Brewery,1983,1996,Closed,Not affected,listed
+BRW-155,SFBC:BRW-155,151,Vancouver,Granville Island Brewing Company,1984,,Active,Not affected,listed
+BRW-156,SFBC:BRW-156,152,Nanaimo,Terminal Hotel Brewpub,1984,1987,Closed,Not affected,listed
+BRW-157,SFBC:BRW-157,153,Comox,Leeward Pub Brewery,1984,1991,Closed,Not affected,listed
+BRW-158,SFBC:BRW-158,154,Victoria,Vancouver Island Brewing Company,1985,,Active,Not affected,listed
+BRW-159,SFBC:BRW-159,155,Victoria,Victoria Brewing and Malting Company,1985,1986,Closed,Not affected,listed
+BRW-160,SFBC:BRW-160,156,Vernon,Okanagan Spring Brewery Limited,1986,,Active,Not affected,listed
+BRW-161,SFBC:BRW-161,157,Vernon,Shaftebury Brewing Company,1987,,Active,Not affected,listed
+BRW-162,SFBC:BRW-162,158,Richmond,Steveston / Canadian Heritage Brewing Company,1987,1990,Closed,Not affected,listed
+BRW-163,SFBC:BRW-163,159,Victoria,Swans Brewery,1989,,Active,Not affected,listed
+BRW-164,SFBC:BRW-164,160,Kamloops,Whistler Brewing Company,1989,,Active,Not affected,listed
+BRW-165,SFBC:BRW-165,161,Sechelt,Sunshine Coast Brewers Limited,1989,1993,Closed,Not affected,listed
+BRW-166,SFBC:BRW-166,162,Vancouver,Dockside Brewing Company,1992,2015,Closed,Not affected,listed
+BRW-167,SFBC:BRW-167,163,Vancouver,Yaletown Brewing Company,1994,,Active,Not affected,listed
+BRW-168,SFBC:BRW-168,164,Kamloops,Bowen Island Brewing Company,1994,,Active,Not affected,listed
+BRW-169,SFBC:BRW-169,165,Squamish,Tall Ship Ale Company,1994,1999,Closed,Not affected,listed
+BRW-170,SFBC:BRW-170,166,North Vancouver,Sailor Hagar's Brew Pub,1994,2003,Closed,Not affected,listed
+BRW-171,SFBC:BRW-171,167,Vancouver,Storm Brewing Limited,1995,,Active,Not affected,listed
+BRW-172,SFBC:BRW-172,168,Surrey,Russell Brewing Company,1995,,Active,Not affected,listed
+BRW-173,SFBC:BRW-173,169,Penticton,Tin Whistle Brewing Company,1995,,Active,Not affected,listed
+BRW-174,SFBC:BRW-174,170,Nanaimo,Bastion City Brewery,1995,1997,Closed,Not affected,listed
+BRW-175,SFBC:BRW-175,171,Kamloops,Bear Brewing Company,1995,2005,Closed,Not affected,listed
+BRW-176,SFBC:BRW-176,172,Revelstoke,Mount Begbie Brewing Company,1996,,Active,Not affected,listed
+BRW-177,SFBC:BRW-177,173,Kelowna,Tree Brewing Company,1996,,Active,Not affected,listed
+BRW-178,SFBC:BRW-178,174,Mission,Mission Springs Brewing Company,1996,,Active,Not affected,listed
+BRW-179,SFBC:BRW-179,175,Whistler,High Mountain Brewing Company Brewhouse,1996,,Active,Not affected,listed
+BRW-180,SFBC:BRW-180,176,Kelowna,Black Mountain Schoolhouse Brewpub,1996,1997,Closed,Not affected,listed
+BRW-181,SFBC:BRW-181,177,Kimberley,Kimberley Brewing Company,1996,1998,Closed,Not affected,listed
+BRW-182,SFBC:BRW-182,178,Victoria,Canoe Brewpub,1996,2019,Closed,Not affected,listed
+BRW-183,SFBC:BRW-183,179,Vancouver,R&B Brewing Company,1997,,Active,Not affected,listed
+BRW-184,SFBC:BRW-184,180,Penticton,Barley Mill Brewpub,1997,,Active,Not affected,listed
+BRW-185,SFBC:BRW-185,181,Campbell River,Ripple Rock Brewing Company,1998,2006,Closed,Not affected,listed
+BRW-186,SFBC:BRW-186,182,Delta,Coquihalla Brewery,1997,1999,Closed,Not affected,listed
+BRW-187,SFBC:BRW-187,183,Invermere,Windermere Valley Brewing Company,1997,1999,Closed,Not affected,listed
+BRW-188,SFBC:BRW-188,184,Penticton,Wild Horse Brewing Company,1997,1999,Closed,Not affected,listed
+BRW-189,SFBC:BRW-189,185,Prince George,Buffalo Brewing Company,1997,2000,Closed,Not affected,listed
+BRW-190,SFBC:BRW-190,186,Richmond,Big River Brewing,1997,2016,Active,Not affected,active_with_end_year
+BRW-191,SFBC:BRW-191,187,Aldergrove,Backwoods / Dead Frog Brewery,1998,,Active,Not affected,listed
+BRW-192,SFBC:BRW-192,188,Victoria,Lighthouse Brewing Company,1998,,Active,Not affected,listed
+BRW-193,SFBC:BRW-193,189,Salt Spring Island,Salt Spring Brewing Company,1998,,Active,Not affected,listed
+BRW-195,SFBC:BRW-195,190,Vancouver,Beaver Beer Brewing Company,1998,2000,Closed,Not affected,listed
+BRW-196,SFBC:BRW-196,191,Victoria,Hugo's Grill and Brewhouse,1998,2008,Closed,Not affected,listed
+BRW-197,SFBC:BRW-197,192,Vancouver,Dix BBQ and Brewhouse,1998,2010,Closed,Not affected,listed
+BRW-198,SFBC:BRW-198,193,Osoyoos,Ridge Brewhouse,1998,2014,Closed,Not affected,listed
+BRW-199,SFBC:BRW-199,194,Nanaimo,Fat Cat Brewery,1999,2011,Closed,Not affected,listed
+BRW-200,SFBC:BRW-200,195,Kelowna,Fireweed Brewing Company,1999,2021,Closed,Not affected,listed
+BRW-201,SFBC:BRW-201,196,Surrey,Big Ridge Brewing Company,1999,2022,Closed,Not affected,listed
+BRW-202,SFBC:BRW-202,197,Sorrento,Crannog Ales,2000,,Active,Not affected,listed
+BRW-203,SFBC:BRW-203,198,Kelowna,Freddy's Brewpub,2000,,Active,Not affected,listed
+BRW-204,SFBC:BRW-204,199,Nanaimo,Longwood Station Brewpub,2000,,Active,Not affected,listed
+BRW-205,SFBC:BRW-205,200,Chilliwack,Old Yale Brewing Company,1999,,Active,Not affected,listed
+BRW-206,SFBC:BRW-206,201,Penticton,Cannery Brewing Company,2001,,Active,Not affected,listed
+BRW-207,SFBC:BRW-207,202,Victoria,Phillips Brewing and Malting Company,2001,,Active,Not affected,listed
+BRW-208,SFBC:BRW-208,203,Surrey,Central City Brewers and Distillers,2003,,Active,Not affected,listed
+BRW-209,SFBC:BRW-209,204,Fernie,Fernie Brewing Company,2003,,Active,Not affected,listed
+BRW-210,SFBC:BRW-210,205,North Vancouver,Taylor's Crossing,2004,2015,Closed,Not affected,source_predecessor
+BRW-211,SFBC:BRW-211,206,Burnaby,Marine Pub and Brewhouse,2004,2015,Closed,Not affected,listed
+BRW-212,SFBC:BRW-212,207,Duncan,Craig Street Brewpub,2006,,Active,Not affected,listed
+BRW-213,SFBC:BRW-213,208,Salmon Arm,Barley Station Brew Pub,2007,,Active,Not affected,listed
+BRW-214,SFBC:BRW-214,209,Vancouver,Hell's Gate / Turning Point Brewery,2008,2015,Closed,Not affected,listed
+BRW-215,SFBC:BRW-215,210,Delta,Stanley Park Brewing Company,2009,,Active,Not affected,listed
+BRW-216,SFBC:BRW-216,211,Prince Rupert,Triple Island Brewing Company,2009,2010,Closed,Not affected,listed
+BRW-217,SFBC:BRW-217,212,Comox,Surgenor Brewing Company,2009,2011,Closed,Not affected,listed
+BRW-218,SFBC:BRW-218,213,Smithers,Plan B Brewery,2009,2013,Closed,Not affected,listed
+BRW-219,SFBC:BRW-219,214,Vancouver,Hastings Mill Brewing Company,2010,,Active,Not affected,listed
+BRW-220,SFBC:BRW-220,215,Victoria,Moon Under Water Brewery,2010,,Active,Not affected,listed
+BRW-221,SFBC:BRW-221,216,Kamloops,Noble Pig Brewhouse,2010,,Active,Not affected,listed
+BRW-224,SFBC:BRW-224,217,Victoria,Hoyne Brewing Company,2011,,Active,Not affected,listed
+BRW-225,SFBC:BRW-225,218,Tofino,Tofino Brewing Company,2011,,Active,Not affected,listed
+BRW-226,SFBC:BRW-226,219,Nanaimo,Wolf Brewing Company,2011,,Active,Not affected,listed
+BRW-227,SFBC:BRW-227,220,Oliver,Firehall Brewery,2011,,Active,Not affected,listed
+BRW-228,SFBC:BRW-228,221,Vancouver,Coal Harbour Brewing Company,2011,2020,Closed,Not affected,listed
+BRW-229,SFBC:BRW-229,222,Vancouver,Powell Brewery,2012,,Active,Not affected,listed
+BRW-230,SFBC:BRW-230,223,Invermere,Arrowhead Brewing Company,2012,,Active,Not affected,listed
+BRW-231,SFBC:BRW-231,224,North Vancouver,Bridge Brewing Company,2012,,Active,Not affected,listed
+BRW-232,SFBC:BRW-232,225,Rossland,Rossland Beer Company,2012,,Active,Not affected,listed
+BRW-234,SFBC:BRW-234,226,Kimberley,Mozart Brewing Company,2012,2016,Closed,Not affected,listed
+BRW-235,SFBC:BRW-235,227,Vancouver,33 Acres Brewing Company,2013,,Active,Not affected,listed
+BRW-236,SFBC:BRW-236,228,Delta,Four Winds Brewing Company,2013,,Active,Not affected,listed
+BRW-237,SFBC:BRW-237,229,North Vancouver,Deep Cove Brewers and Distillers,2013,2023,Closed,Not affected,listed
+BRW-238,SFBC:BRW-238,230,White Rock,White Rock Beach Beer Company,2013,,Active,Not affected,listed
+BRW-239,SFBC:BRW-239,231,Abbotsford,Old Abbey Ales,2013,,Active,Not affected,listed
+BRW-240,SFBC:BRW-240,232,Gibsons,Persephone Brewing Company,2013,,Active,Not affected,listed
+BRW-241,SFBC:BRW-241,233,Penticton,Bad Tattoo Brewing Company,2013,,Active,Not affected,listed
+BRW-242,SFBC:BRW-242,234,Cranbrook,Fisher Peak Brewing,2013,,Active,Not affected,listed
+BRW-243,SFBC:BRW-243,235,Valemount,Three Ranges Brewing Company,2013,,Active,Not affected,listed
+BRW-244,SFBC:BRW-244,236,Prince Rupert,Wheelhouse Brewing Company,2013,,Active,Not affected,listed
+BRW-245,SFBC:BRW-245,237,Burnaby,Dageraad Brewing Company,2014,,Active,Not affected,listed
+BRW-246,SFBC:BRW-246,238,Vancouver,Strange Fellows Brewing Company,2014,,Active,Not affected,listed
+BRW-247,SFBC:BRW-247,239,New Westminster,Steel and Oak Brewing Company,2014,,Active,Not affected,listed
+BRW-248,SFBC:BRW-248,240,Victoria,4 Mile Brewing Company,2014,,Active,Not affected,listed
+BRW-249,SFBC:BRW-249,241,Vancouver,Bomber Brewing Company,2014,,Active,Not affected,listed
+BRW-250,SFBC:BRW-250,242,North Vancouver,Black Kettle Brewing Company,2014,,Active,Not affected,listed
+BRW-251,SFBC:BRW-251,243,Port Moody,Moody Ales,2014,,Active,Not affected,listed
+BRW-252,SFBC:BRW-252,244,Victoria,Category 12 Brewing Company,2014,,Active,Not affected,listed
+BRW-253,SFBC:BRW-253,245,Quesnel,Barkerville Brewing Company,2014,,Active,Not affected,listed
+BRW-255,SFBC:BRW-255,246,Kamloops,Red Collar Brewing and Distilling Company,2014,,Active,Not affected,listed
+BRW-256,SFBC:BRW-256,247,Terrace,Sherwood Mountain Brewhouse,2014,,Active,Not affected,listed
+BRW-257,SFBC:BRW-257,248,Nelson,Torchlight Brewing Company,2014,,Active,Not affected,listed
+BRW-258,SFBC:BRW-258,249,Abbotsford,Canuck Empire Brewing Company,2014,,Active,Not affected,listed
+BRW-259,SFBC:BRW-259,250,Abbotsford,Surlie Brewing Company,2014,2015,Closed,Not affected,listed
+BRW-260,SFBC:BRW-260,251,Vancouver,Postmark Brewing Company,2014,2018,Active,Not affected,active_with_end_year
+BRW-261,SFBC:BRW-261,252,White Rock,White Rock Brewing Company,2014,2019,Closed,Not affected,listed
+BRW-262,SFBC:BRW-262,253,Vancouver,Red Truck Beer Company,2015,,Active,Not affected,listed
+BRW-263,SFBC:BRW-263,254,Vancouver,Callister Brewing Company,2015,2023,Closed,Not affected,listed
+BRW-264,SFBC:BRW-264,255,Richmond,Fuggles and Warlock Craftworks,2015,,Active,Not affected,listed
+BRW-265,SFBC:BRW-265,256,Nanaimo,White Sails Brewing Company,2015,,Active,Not affected,listed
+BRW-266,SFBC:BRW-266,257,Vancouver,Dogwood Brewing Company,2015,,Active,Not affected,listed
+BRW-267,SFBC:BRW-267,258,Vancouver,Off the Rail Brewing Company,2015,,Active,Not affected,listed
+BRW-268,SFBC:BRW-268,259,Pitt Meadows,Foamers' Folly Brewing Corporation,2015,,Active,Not affected,listed
+BRW-269,SFBC:BRW-269,260,Langley,KPU Brew Lab,2015,,Active,Not affected,listed
+BRW-270,SFBC:BRW-270,261,Maple Ridge,Maple Meadows Brewing Company,2015,,Active,Not affected,listed
+BRW-271,SFBC:BRW-271,262,Port Moody,Twin Sails Brewing Company,2015,,Active,Not affected,listed
+BRW-272,SFBC:BRW-272,263,Maple Ridge,Ridge Brewing Company,2015,,Active,Not affected,listed
+BRW-273,SFBC:BRW-273,264,Abbotsford,Field House Brewing Company,2015,,Active,Not affected,listed
+BRW-274,SFBC:BRW-274,265,Abbotsford,Ravens Brewing Company,2015,,Active,Not affected,listed
+BRW-275,SFBC:BRW-275,266,Duncan,Red Arrow Brewing Company,2015,,Active,Not affected,listed
+BRW-276,SFBC:BRW-276,267,Kelowna,BNA Brewing,2015,,Active,Not affected,listed
+BRW-277,SFBC:BRW-277,268,Vernon,Marten Brewing Company,2015,,Active,Not affected,listed
+BRW-278,SFBC:BRW-278,269,Vancouver,Doan's Craft Brewing Company,2015,2018,Closed,Not affected,listed
+BRW-279,SFBC:BRW-279,270,Courtenay,Forbidden Brewing Company,2015,2019,Closed,Not affected,listed
+BRW-280,SFBC:BRW-280,271,Nanaimo,Axe and Barrel Brewing Company,2015,2020,Closed,Not affected,listed
+BRW-281,SFBC:BRW-281,272,Vancouver,Faculty Brewing Company,2016,,Active,Not affected,listed
+BRW-282,SFBC:BRW-282,273,Richmond,Britannia Brewing Company,2016,,Active,Not affected,listed
+BRW-283,SFBC:BRW-283,274,Squamish,A-Frame Brewing Company,2016,,Active,Not affected,listed
+BRW-284,SFBC:BRW-284,275,Langley,Trading Post Brewing Company,2016,,Active,Not affected,listed
+BRW-285,SFBC:BRW-285,276,Whistler,Coast Mountain Brewing Company,2016,,Active,Not affected,listed
+BRW-286,SFBC:BRW-286,277,Kelowna,Kettle River Brewing Company,2016,,Active,Not affected,listed
+BRW-287,SFBC:BRW-287,278,Mayne Island,Mayne Island Brewing Company,2016,,Active,Not affected,listed
+BRW-288,SFBC:BRW-288,279,Kimberley,Overtime Beer Works,2016,,Active,Not affected,listed
+BRW-289,SFBC:BRW-289,280,Chemainus,Riot Brewing Company,2016,,Active,Not affected,listed
+BRW-290,SFBC:BRW-290,281,Sooke,Sooke Oceanside Brewery,2016,,Active,Not affected,listed
+BRW-291,SFBC:BRW-291,282,Saanich,Twa Dogs Brewery,2016,,Active,Not affected,listed
+BRW-292,SFBC:BRW-292,283,Golden,Whitetooth Brewing Company,2016,,Active,Not affected,listed
+BRW-293,SFBC:BRW-293,284,100 Mile House,Broke 'N Rode Brewing Company,2016,2016,Closed,Not affected,source_predecessor
+BRW-294,SFBC:BRW-294,285,Chilliwack,Chaos and Solace Craft Brewing Company,2016,2018,Closed,Not affected,listed
+BRW-295,SFBC:BRW-295,286,Nelson,Savoy Brewery,2016,2019,Closed,Not affected,listed
+BRW-296,SFBC:BRW-296,287,Kelowna,Boundary Brewing Company,2016,2020,Closed,Not affected,listed
+BRW-297,SFBC:BRW-297,288,Vancouver,East Vancouver Brewing Company,2017,,Active,Not affected,listed
+BRW-298,SFBC:BRW-298,289,Kaslo,Angry Hen Brewing Company,2017,,Active,Not affected,listed
+BRW-299,SFBC:BRW-299,290,White Rock,3 Dogs Brewery,2017,,Active,Not affected,listed
+BRW-300,SFBC:BRW-300,291,Vancouver,Andina Brewing Company,2017,2023,Closed,Not affected,listed
+BRW-301,SFBC:BRW-301,292,Squamish,Backcountry Brewing Company,2017,,Active,Not affected,listed
+BRW-302,SFBC:BRW-302,293,Nelson,Backroads Brewing Company,2017,,Active,Not affected,listed
+BRW-303,SFBC:BRW-303,294,North Vancouver,Beere Brewing Company,2017,,Active,Not affected,listed
+BRW-304,SFBC:BRW-304,295,Coquitlam,Mariner Brewing Company,2017,,Active,Not affected,listed
+BRW-305,SFBC:BRW-305,296,Maple Ridge,Silver Valley Brewing Company,2017,,Active,Not affected,listed
+BRW-306,SFBC:BRW-306,297,Gibsons,101 Brewhouse and Distillery,2017,,Active,Not affected,listed
+BRW-307,SFBC:BRW-307,298,Sooke,Bad Dog Brewing Company,2017,,Active,Not affected,listed
+BRW-308,SFBC:BRW-308,299,Fort St. John,Beard's Brewing Company,2017,,Active,Not affected,listed
+BRW-309,SFBC:BRW-309,300,Prince George,CrossRoads Brewing and Distillery,2017,,Active,Not affected,listed
+BRW-310,SFBC:BRW-310,301,Penticton,Highway 97 Brewery,2017,,Active,Not affected,listed
+BRW-311,SFBC:BRW-311,302,Kamloops,Iron Road Brewing Company,2017,,Active,Not affected,listed
+BRW-312,SFBC:BRW-312,303,Kelowna,Kind Brewing Company,2017,,Active,Not affected,listed
+BRW-313,SFBC:BRW-313,304,Qualicum Beach,LoveShack Libations,2017,,Active,Not affected,listed
+BRW-314,SFBC:BRW-314,305,Parksville,Mount Arrowsmith Brewing Company,2017,,Active,Not affected,listed
+BRW-315,SFBC:BRW-315,306,Kelowna,Red Bird Brewing Company,2017,,Active,Not affected,listed
+BRW-316,SFBC:BRW-316,307,Langley,Smugglers' Trail Caskworks,2017,,Active,Not affected,listed
+BRW-317,SFBC:BRW-317,308,Port Alberni,Twin City Brewing Company,2017,,Active,Not affected,listed
+BRW-318,SFBC:BRW-318,309,Summerland,Detonate Brewing Company,2017,,Active,Not affected,listed
+BRW-319,SFBC:BRW-319,310,Beaverdell,Elevation 57 Brewing Company,2017,,Active,Not affected,listed
+BRW-320,SFBC:BRW-320,311,Trail,Trail Beer Refinery,2017,,Active,Not affected,listed
+BRW-321,SFBC:BRW-321,312,Vancouver,Electric Bicycle Brewing Company,2018,,Active,Not affected,listed
+BRW-322,SFBC:BRW-322,313,Port Coquitlam,Northpaw Brew Company,2018,,Active,Not affected,listed
+BRW-323,SFBC:BRW-323,314,Smithers,Bulkley Valley Brewery,2018,,Active,Not affected,listed
+BRW-324,SFBC:BRW-324,315,Chilliwack,Flashback Brewing Company,2018,2024,Closed,Not affected,listed
+BRW-325,SFBC:BRW-325,316,Hornby Island,Hornby Island Brewing Company,2018,,Active,Not affected,listed
+BRW-326,SFBC:BRW-326,317,North Saanich,Howl Brewing Company,2018,,Active,Not affected,listed
+BRW-327,SFBC:BRW-327,318,Comox,Land and Sea Brewing Company,2018,,Active,Not affected,listed
+BRW-328,SFBC:BRW-328,319,Fort St. John,Mighty Peace Brewing Company,2018,,Active,Not affected,listed
+BRW-329,SFBC:BRW-329,320,Pemberton,Pemberton Brewing Company,2018,,Active,Not affected,listed
+BRW-330,SFBC:BRW-330,321,Duncan,Small Block Brewing Company,2018,,Active,Not affected,listed
+BRW-331,SFBC:BRW-331,322,Smithers,Smithers Brewing Company,2018,,Active,Not affected,listed
+BRW-332,SFBC:BRW-332,323,Prince George,Trench Brewing and Distilling,2018,,Active,Not affected,listed
+BRW-333,SFBC:BRW-333,324,Kelowna,Vice and Virtue Brewing Company,2018,,Active,Not affected,listed
+BRW-334,SFBC:BRW-334,325,Kamloops,Alchemy Brewing Company,2018,,Active,Not affected,listed
+BRW-335,SFBC:BRW-335,326,Abbotsford,Loudmouth Brewing Company,2018,,Active,Not affected,listed
+BRW-336,SFBC:BRW-336,327,Pemberton,The Beer Farmers,2018,,Active,Not affected,listed
+BRW-337,SFBC:BRW-337,328,Kelowna,Wild Ambition Brewing Company,2018,,Active,Not affected,listed
+BRW-338,SFBC:BRW-338,329,Port Coquitlam,Taylight Brewing Company,2018,2021,Closed,Not affected,listed
+BRW-339,SFBC:BRW-339,330,Victoria,Whistle Buoy Brewing Company,2019,,Active,Not affected,listed
+BRW-340,SFBC:BRW-340,331,Nanaimo,Cliffside Brewing Company,2019,2023,Closed,Not affected,listed
+BRW-341,SFBC:BRW-341,332,Vancouver,Container Brewing Company,2019,,Active,Not affected,listed
+BRW-342,SFBC:BRW-342,333,Langley,Farm Country Brewing Company,2019,,Active,Not affected,listed
+BRW-343,SFBC:BRW-343,334,New Westminster,Another Beer Company,2019,,Active,Not affected,listed
+BRW-344,SFBC:BRW-344,335,Courtenay,Ace Brewing Company,2019,,Active,Not affected,listed
+BRW-345,SFBC:BRW-345,336,Port Moody,The Bakery Brewing Company,2019,2022,Closed,Not affected,listed
+BRW-346,SFBC:BRW-346,337,Kelowna,Barn Owl Brewing Company,2019,,Active,Not affected,listed
+BRW-347,SFBC:BRW-347,338,Kamloops,Bright Eye Brewing Company,2019,,Active,Not affected,listed
+BRW-348,SFBC:BRW-348,339,Langley,Camp Beer Company,2019,,Active,Not affected,listed
+BRW-349,SFBC:BRW-349,340,Kelowna,Copper Brewing Company,2019,,Active,Not affected,listed
+BRW-350,SFBC:BRW-350,341,Port Alberni,Dog Mountain Brewing Company,2019,,Active,Not affected,listed
+BRW-351,SFBC:BRW-351,342,Merritt,Empty Keg Brew House,2019,,Active,Not affected,listed
+BRW-352,SFBC:BRW-352,343,Langley,Five Roads Brewing Company,2019,,Active,Not affected,listed
+BRW-353,SFBC:BRW-353,344,Comox,New Tradition Brewing Corporation,2019,,Active,Not affected,listed
+BRW-354,SFBC:BRW-354,345,North Vancouver,North Point Brewing Company,2019,,Active,Not affected,listed
+BRW-355,SFBC:BRW-355,346,Revelstoke,Rumpus Beer Company,2019,,Active,Not affected,listed
+BRW-356,SFBC:BRW-356,347,Kelowna,Rustic Reel Brewing Company,2019,,Active,Not affected,listed
+BRW-357,SFBC:BRW-357,348,Penticton,Slackwater Brewing Company,2019,,Active,Not affected,listed
+BRW-358,SFBC:BRW-358,349,Vancouver,Slow Hand Beer Company,2019,,Active,Not affected,listed
+BRW-359,SFBC:BRW-359,350,North Vancouver,Streetcar Brewing Company,2019,,Active,Not affected,listed
+BRW-360,SFBC:BRW-360,351,Castlegar,Tailout Brewing Company,2019,,Active,Not affected,listed
+BRW-361,SFBC:BRW-361,352,Port Coquitlam,Tinhouse Brewing Company,2019,,Active,Not affected,listed
+BRW-362,SFBC:BRW-362,353,North Vancouver,Wildeye Brewing Company,2019,,Active,Not affected,listed
+BRW-363,SFBC:BRW-363,354,Summerland,Breakaway Brewing Company,2019,2021,Closed,Not affected,listed
+BRW-364,SFBC:BRW-364,355,Delta,Barnside Brewing Company,2020,,Active,Not affected,listed
+BRW-365,SFBC:BRW-365,356,Chilliwack,Bricklayer Brewing Company,2020,2025,Closed,Not affected,listed
+BRW-366,SFBC:BRW-366,357,Salmo,Erie Creek Brewing Company,2020,,Active,Not affected,listed
+BRW-367,SFBC:BRW-367,358,Chilliwack,Farmhouse Brewing Company,2020,,Active,Not affected,listed
+BRW-368,SFBC:BRW-368,359,Williams Lake,Fox Mountain Brewing Company,2020,,Active,Not affected,listed
+BRW-369,SFBC:BRW-369,360,Kelowna,Jackknife Brewing Company,2020,,Active,Not affected,listed
+BRW-370,SFBC:BRW-370,361,North Vancouver,La Cerveceria Astilleros,2020,,Active,Not affected,listed
+BRW-371,SFBC:BRW-371,362,Hope,Mountainview Brewing Company,2020,,Active,Not affected,listed
+BRW-372,SFBC:BRW-372,363,Osoyoos,North Basin Brewing Company,2020,,Active,Not affected,listed
+BRW-373,SFBC:BRW-373,364,Port Coquitlam,Patina Brewing Company Brew House and BBQ,2020,,Active,Not affected,listed
+BRW-374,SFBC:BRW-374,365,Kelowna,Shore Line Brewing Company,2020,,Active,Not affected,listed
+BRW-375,SFBC:BRW-375,366,Vancouver,Superflux Beer Company,2020,,Active,Not affected,listed
+BRW-376,SFBC:BRW-376,367,Ucluelet,Ucluelet Brewing Company,2020,,Active,Not affected,listed
+BRW-377,SFBC:BRW-377,368,Burns Lake,Ursa Minor Brewing Company,2020,2025,Closed,Not affected,listed
+BRW-378,SFBC:BRW-378,369,Victoria,V2V Black Hops Brewing Company,2020,,Active,Not affected,listed
+BRW-379,SFBC:BRW-379,370,Port Alberni,Alberni Brewing Company,2021,,Active,Not affected,listed
+BRW-380,SFBC:BRW-380,371,Sidney,Beacon Brewing Company,2021,,Active,Not affected,listed
+BRW-381,SFBC:BRW-381,372,Port Coquitlam,Boardwalk Brewing Company,2021,,Active,Not affected,listed
+BRW-382,SFBC:BRW-382,373,Port McNeil,Devil's Bath Brewing Company,2021,,Active,Not affected,listed
+BRW-383,SFBC:BRW-383,374,Qualicum Beach,Fern + Cedar Brewing Company,2021,,Active,Not affected,listed
+BRW-384,SFBC:BRW-384,375,White Rock,Galaxie Craft Brewhouse,2021,,Active,Not affected,listed
+BRW-385,SFBC:BRW-385,376,Summerland,Giant's Head Brewing Company,2021,,Active,Not affected,listed
+BRW-386,SFBC:BRW-386,377,Kimberley,Grist and Mash Brewery,2021,,Active,Not affected,listed
+BRW-387,SFBC:BRW-387,378,West Kelowna,Lakesider Brewing Company,2021,,Active,Not affected,listed
+BRW-388,SFBC:BRW-388,379,Langley,Locality Brewing Company,2021,,Active,Not affected,listed
+BRW-389,SFBC:BRW-389,380,Penticton,Neighbourhood Brewing Company,2021,,Active,Not affected,listed
+BRW-390,SFBC:BRW-390,381,Kelowna,The Office Brewery,2021,,Active,Not affected,listed
+BRW-391,SFBC:BRW-391,382,Radium Hot Springs,Radium Brewing Company,2021,,Active,Not affected,listed
+BRW-392,SFBC:BRW-392,383,Creston,Wild North Brewing Company,2021,,Active,Not affected,listed
+BRW-393,SFBC:BRW-393,384,Burnaby,Studio Brewing Company,2021,2023,Closed,Not affected,listed
+BRW-394,SFBC:BRW-394,385,Langley,Brookswood Brewing Company,2022,,Active,Not affected,listed
+BRW-395,SFBC:BRW-395,386,Kelowna,Grey Fox Brewing Company,2022,,Active,Not affected,listed
+BRW-396,SFBC:BRW-396,387,Grand Forks,Home Town Beer Makers,2022,,Active,Not affected,listed
+BRW-397,SFBC:BRW-397,388,Lillooet,Lillooet Brewing Company,2022,,Active,Not affected,listed
+BRW-398,SFBC:BRW-398,389,Nanoose Bay,Rusted Rake Brewing Company,2022,,Active,Not affected,listed
+BRW-399,SFBC:BRW-399,390,North Vancouver,Shaketown Brewing Company,2022,,Active,Not affected,listed
+BRW-400,SFBC:BRW-400,391,Pitt Meadows,Tiki Jon's Tiki Lounge and Brewery,2022,,Active,Not affected,listed
+BRW-401,SFBC:BRW-401,392,Kelowna,Unleashed Brewing Company,2022,,Active,Not affected,listed
+BRW-402,SFBC:BRW-402,393,Chilliwack,Sidekick Brewing Company,2022,,Active,Not affected,listed
+BRW-403,SFBC:BRW-403,394,Kelowna,Railside Brewing Company,2022,,Active,Not affected,listed
+BRW-404,SFBC:BRW-404,395,Penticton,Abandoned Rail Brewing Company,2022,,Active,Not affected,listed
+BRW-407,SFBC:BRW-407,396,North Vancouver,Hearthstone Brewery,2015,2020,Closed,Not affected,listed
+BRW-408,SFBC:BRW-408,397,Richmond,Monkey Nine Brewery Company,2017,,Active,Not affected,listed
+BRW-409,SFBC:BRW-409,398,Vancouver,Van Urban Beer Company,2017,,Active,Not affected,listed
+BRW-412,SFBC:BRW-412,399,Campbell River,Merecroft Village Pub and Restaurant,2007,,Active,Not affected,listed
+BRW-413,SFBC:BRW-413,400,Prince George,Old Fort Brewing Company,1981,1984,Closed,Not affected,listed
+BRW-414,SFBC:BRW-414,401,Prince George,Canadian Gold Brewing Company,1980,1981,Closed,Not affected,listed
+BRW-415,SFBC:BRW-415,402,Prince George,Uncle Ben's Tartan Brewery,1962,1977,Closed,Not affected,listed
+BRW-416,SFBC:BRW-416,403,Prince George,Prince George Breweries Limited,1978,1980,Closed,Not affected,listed
+BRW-418,SFBC:BRW-418,404,Burnaby,O'Keefe Old Vienna Brewing Company,1961,1974,Closed,Not affected,listed
+BRW-419,,405,Kelowna,Welton Brewing Company,2020,,Not determined,Not affected,undetermined
+BRW-420,SFBC:BRW-420,406,Prince George,Pacific Western Brewing Company,1984,,Active,Not affected,listed
+BRW-421,SFBC:BRW-421,407,Campbell River,Cog and Kettle Brewing Company,1997,1998,Closed,Not affected,listed
+BRW-422,SFBC:BRW-422,408,Coquitlam,Coquitlam / Legend's Brewing Company,1998,2001,Closed,Not affected,listed
+BRW-424,SFBC:BRW-424,409,Creston,Columbia Brewing Company,1972,,Active,Not affected,listed
+BRW-425,SFBC:BRW-425,410,Vancouver,Sick's Capilano Brewery / Molson's,1925,2019,Closed,Not affected,listed
+BRW-426,SFBC:BRW-426,411,Victoria,E & N / Excelsior / Fairall Brothers Brewery,1889,1908,Closed,Not affected,listed
+BRW-427,SFBC:BRW-427,412,Kelowna,Buffalo Rouge Brewing Company,2023,,Active,Not affected,listed
+BRW-428,,413,Fernie,Springbrook Brewery,1963,1963,Did not operate,Not affected,did_not_operate
+BRW-429,SFBC:BRW-429,414,Grand Forks,Grand Forks Beer Company,2022,,Active,Not affected,listed
+BRW-430,SFBC:BRW-430,415,Victoria,Swift Brewing Company,2023,,Active,Not affected,listed
+BRW-431,SFBC:BRW-431,416,Victoria,Millstream Beverage Company,2021,,Active,Not affected,listed
+BRW-432,,417,Greenwood,Schmidt's Brewery,1897,1897,Did not operate,Not affected,did_not_operate
+BRW-433,SFBC:BRW-433,418,100 Mile House,Jackson's Social Club,2017,2021,Closed,Not affected,listed
+BRW-434,SFBC:BRW-434,419,100 Mile House,Cask and Cleaver Brewing Company,2022,,Active,Not affected,listed
+BRW-435,SFBC:BRW-435,420,Mission,HUBco Brewing Company,2022,,Active,Not affected,listed
+BRW-436,SFBC:BRW-436,421,Prince George,Deadfall Brewing Company,2022,,Active,Not affected,listed
+BRW-437,SFBC:BRW-437,422,West Kelowna,Hatching Post,2022,,Active,Not affected,listed
+BRW-439,SFBC:BRW-439,423,Victoria,"Cooper, Perkins and Company",1864,1864,Closed,Not affected,single_year
+BRW-441,SFBC:BRW-441,424,Victoria,Phoenix Brewing Co.,1868,1893,Closed,Not affected,listed
+BRW-442,SFBC:BRW-442,425,Kelowna,Kelowna Beer Institute,2014,,Active,Not affected,listed
+BRW-443,SFBC:BRW-443,426,Kelowna,Big Surf Beer Company,2011,2019,Closed,Not affected,listed
+BRW-444,SFBC:BRW-444,427,Campbell River,North Island Brewing Company,1986,1987,Closed,Not affected,listed
+BRW-445,SFBC:BRW-445,428,North Vancouver,Beva Brewing And Blending,2023,,Active,Not affected,listed
+BRW-446,SFBC:BRW-446,429,Vancouver,CowDog Brew Company,2024,2025,Closed,Not affected,listed
+BRW-447,SFBC:BRW-447,430,Langley,Project Hops,2019,,Active,Not affected,listed
+BRW-448,SFBC:BRW-448,431,Richmond,Be Right Back Brewing,2016,2017,Closed,Not affected,listed
+BRW-449,SFBC:BRW-449,432,Kelowna,Big Bear Beer Company,2019,,Active,Not affected,listed
+BRW-450,SFBC:BRW-450,433,Nanaimo,Nanaimo Brewing Co.,1879,1896,Closed,Not affected,listed
+BRW-453,SFBC:BRW-453,434,Vancouver,British Columbia Breweries / Brewers and Distillers of Vancouver,1911,1953,Closed,Survived Prohibition,listed
+BRW-454,,435,Victoria,Milwaukee Brewing Company,1897,1897,Did not operate,Not affected,did_not_operate
+BRW-455,SFBC:BRW-455,436,Victoria,City Brewery,1886,1894,Closed,Not affected,listed
+BRW-456,SFBC:BRW-456,437,Vancouver,Vancouver Breweries / Carling O'Keefe,1900,1990,Closed,Survived Prohibition,listed
+BRW-457,SFBC:BRW-457,438,Vancouver,Red Star Brewery,1889,1891,Closed,Not affected,listed
+BRW-458,,439,Vancouver,Stadler Brewing Company,1898,1896,Closed,Not affected,inverted_source_dates
+BRW-459,SFBC:BRW-459,440,Chilliwack,Molson Coors Fraser Valley Brewery,2019,,Active,,listed
+BRW-460,SFBC:BRW-460,441,Kelowna,Kelowna Brewing Company,2019,2024,Closed,Not affected,listed
+BRW-461,SFBC:BRW-461,442,Princeton,Princeton Brewing Company,1906,1958,Closed,Survived Prohibition,listed
+BRW-462,SFBC:BRW-462,443,Kelowna,Lake Country Brewing,2023,2024,Closed,Not affected,listed
+BRW-463,SFBC:BRW-463,444,Port Moody,Rewind Beer Company,2024,,Active,Not affected,listed
+BRW-464,SFBC:BRW-464,445,Vancouver,Threefold Brewery,2025,,Active,Not affected,listed
+BRW-469,SFBC:BRW-469,446,Richmond,Seven 10 Social at Splitsville,2024,,Active,,listed

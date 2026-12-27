@@ -1,0 +1,429 @@
+observation_id,operation_id,site_id,observed_at,observation_type,status,industry_code,name_at_observation,source_id,evidence
+SFBC:BRW-1/archive,SFBC:BRW-1,SFBC:BRW-1,2025-06-30,retrospective_brewery_timeline,active,108,Parallel 49 Brewing Company,BRW-1,Brewery status reported by SFU archive
+SFBC:BRW-2/archive,SFBC:BRW-2,SFBC:BRW-2,2025-06-30,retrospective_brewery_timeline,active,108,Main Street Brewing,BRW-2,Brewery status reported by SFU archive
+SFBC:BRW-3/archive,SFBC:BRW-3,SFBC:BRW-3,2025-06-30,retrospective_brewery_timeline,active,108,Brassneck Brewery,BRW-3,Brewery status reported by SFU archive
+SFBC:BRW-4/archive,SFBC:BRW-4,SFBC:BRW-4,2025-06-30,retrospective_brewery_timeline,active,108,Steel Toad Brewery,BRW-4,Brewery status reported by SFU archive
+SFBC:BRW-5/archive,SFBC:BRW-5,SFBC:BRW-5,2025-06-30,retrospective_brewery_timeline,active,108,Parkside Brewery,BRW-5,Brewery status reported by SFU archive
+SFBC:BRW-6/archive,SFBC:BRW-6,SFBC:BRW-6,2025-06-30,retrospective_brewery_timeline,active,108,Strathcona Beer Company,BRW-6,Brewery status reported by SFU archive
+SFBC:BRW-7/archive,SFBC:BRW-7,SFBC:BRW-7,2025-06-30,retrospective_brewery_timeline,active,108,Luppolo Brewing Company,BRW-7,Brewery status reported by SFU archive
+SFBC:BRW-8/archive,SFBC:BRW-8,SFBC:BRW-8,2025-06-30,retrospective_brewery_timeline,active,108,Gladstone Brewing Company,BRW-8,Brewery status reported by SFU archive
+SFBC:BRW-9/archive,SFBC:BRW-9,SFBC:BRW-9,2025-06-30,retrospective_brewery_timeline,active,108,Beach Fire Brewing Company,BRW-9,Brewery status reported by SFU archive
+SFBC:BRW-10/archive,SFBC:BRW-10,SFBC:BRW-10,2025-06-30,retrospective_brewery_timeline,active,108,Yellow Dog Brewing Company,BRW-10,Brewery status reported by SFU archive
+SFBC:BRW-11/archive,SFBC:BRW-11,SFBC:BRW-11,2025-06-30,retrospective_brewery_timeline,active,108,Nelson Brewing Company,BRW-11,Brewery status reported by SFU archive
+SFBC:BRW-12/archive,SFBC:BRW-12,SFBC:BRW-12,2025-06-30,retrospective_brewery_timeline,active,108,Brewhall,BRW-12,Brewery status reported by SFU archive
+SFBC:BRW-13/archive,SFBC:BRW-13,SFBC:BRW-13,2025-06-30,retrospective_brewery_timeline,closed,108,Green Leaf Brewing Company,BRW-13,Brewery status reported by SFU archive
+SFBC:BRW-14/archive,SFBC:BRW-14,SFBC:BRW-14,2025-06-30,retrospective_brewery_timeline,active,108,Steamworks Brewing Company,BRW-14,Brewery status reported by SFU archive
+SFBC:BRW-15/archive,SFBC:BRW-15,SFBC:BRW-15,2025-06-30,retrospective_brewery_timeline,active,108,Howe Sound Brewing Company,BRW-15,Brewery status reported by SFU archive
+SFBC:BRW-16/archive,SFBC:BRW-16,SFBC:BRW-16,2025-06-30,retrospective_brewery_timeline,active,108,Spinnakers Brewpub,BRW-16,Brewery status reported by SFU archive
+SFBC:BRW-17/archive,SFBC:BRW-17,SFBC:BRW-17,2025-06-30,retrospective_brewery_timeline,active,108,Île Sauvage Brewing Company,BRW-17,Brewery status reported by SFU archive
+SFBC:BRW-18/archive,SFBC:BRW-18,SFBC:BRW-18,2025-06-30,retrospective_brewery_timeline,active,108,Sooke Brewing Company,BRW-18,Brewery status reported by SFU archive
+SFBC:BRW-19/archive,SFBC:BRW-19,SFBC:BRW-19,2025-06-30,retrospective_brewery_timeline,closed,108,Fraser Mills Fermentation Company,BRW-19,Brewery status reported by SFU archive
+SFBC:BRW-20/archive,SFBC:BRW-20,SFBC:BRW-20,2025-06-30,retrospective_brewery_timeline,active,108,House of Funk Brewing Company,BRW-20,Brewery status reported by SFU archive
+SFBC:BRW-21/archive,SFBC:BRW-21,SFBC:BRW-21,2025-06-30,retrospective_brewery_timeline,active,108,Batch 44 Brewery,BRW-21,Brewery status reported by SFU archive
+SFBC:BRW-22/archive,SFBC:BRW-22,SFBC:BRW-22,2025-06-30,retrospective_brewery_timeline,active,108,Tapworks,BRW-22,Brewery status reported by SFU archive
+SFBC:BRW-23/archive,SFBC:BRW-23,SFBC:BRW-23,2025-06-30,retrospective_brewery_timeline,active,108,Townsite Brewery,BRW-23,Brewery status reported by SFU archive
+SFBC:BRW-24/archive,SFBC:BRW-24,SFBC:BRW-24,2025-06-30,retrospective_brewery_timeline,active,108,Herald Street Brew Works,BRW-24,Brewery status reported by SFU archive
+SFBC:BRW-26/archive,SFBC:BRW-26,SFBC:BRW-26,2025-06-30,retrospective_brewery_timeline,active,108,Cumberland Brewing Company,BRW-26,Brewery status reported by SFU archive
+SFBC:BRW-27/archive,SFBC:BRW-27,SFBC:BRW-27,2025-06-30,retrospective_brewery_timeline,active,108,Bayview Brewing Company,BRW-27,Brewery status reported by SFU archive
+SFBC:BRW-28/archive,SFBC:BRW-28,SFBC:BRW-28,2025-06-30,retrospective_brewery_timeline,active,108,Brewing August,BRW-28,Brewery status reported by SFU archive
+SFBC:BRW-29/archive,SFBC:BRW-29,SFBC:BRW-29,2025-06-30,retrospective_brewery_timeline,active,108,Small Gods Brewing Company,BRW-29,Brewery status reported by SFU archive
+SFBC:BRW-30/archive,SFBC:BRW-30,SFBC:BRW-30,2025-06-30,retrospective_brewery_timeline,active,108,Driftwood Brewery,BRW-30,Brewery status reported by SFU archive
+SFBC:BRW-31/archive,SFBC:BRW-31,SFBC:BRW-31,2025-06-30,retrospective_brewery_timeline,active,108,Brave Brewing,BRW-31,Brewery status reported by SFU archive
+SFBC:BRW-32/archive,SFBC:BRW-32,SFBC:BRW-32,2025-06-30,retrospective_brewery_timeline,closed,108,Victoria-Phoenix / Lucky Lager / Labatt's,BRW-32,Brewery status reported by SFU archive
+SFBC:BRW-33/archive,SFBC:BRW-33,SFBC:BRW-33,2025-06-30,retrospective_brewery_timeline,closed,108,Colonial Brewery,BRW-33,Brewery status reported by SFU archive
+SFBC:BRW-34/archive,SFBC:BRW-34,SFBC:BRW-34,2025-06-30,retrospective_brewery_timeline,closed,108,Picht's Brewery,BRW-34,Brewery status reported by SFU archive
+SFBC:BRW-35/archive,SFBC:BRW-35,SFBC:BRW-35,2025-06-30,retrospective_brewery_timeline,closed,108,Steinberger's Brewery,BRW-35,Brewery status reported by SFU archive
+SFBC:BRW-36/archive,SFBC:BRW-36,SFBC:BRW-36,2025-06-30,retrospective_brewery_timeline,closed,108,Colonial Brewery,BRW-36,Brewery status reported by SFU archive
+SFBC:BRW-37/archive,SFBC:BRW-37,SFBC:BRW-37,2025-06-30,retrospective_brewery_timeline,closed,108,Lillooet Brewery,BRW-37,Brewery status reported by SFU archive
+SFBC:BRW-38/archive,SFBC:BRW-38,SFBC:BRW-38,2025-06-30,retrospective_brewery_timeline,closed,108,Halfway House Brewery,BRW-38,Brewery status reported by SFU archive
+SFBC:BRW-39/archive,SFBC:BRW-39,SFBC:BRW-39,2025-06-30,retrospective_brewery_timeline,closed,108,James Bay Brewery,BRW-39,Brewery status reported by SFU archive
+SFBC:BRW-40/archive,SFBC:BRW-40,SFBC:BRW-40,2025-06-30,retrospective_brewery_timeline,closed,108,Lion Brewery,BRW-40,Brewery status reported by SFU archive
+SFBC:BRW-41/archive,SFBC:BRW-41,SFBC:BRW-41,2025-06-30,retrospective_brewery_timeline,closed,108,Westminster Brewery / Lucky Lager / Labatt's,BRW-41,Brewery status reported by SFU archive
+SFBC:BRW-42/archive,SFBC:BRW-42,SFBC:BRW-42,2025-06-30,retrospective_brewery_timeline,closed,108,Bavaria Brewery,BRW-42,Brewery status reported by SFU archive
+SFBC:BRW-43/archive,SFBC:BRW-43,SFBC:BRW-43,2025-06-30,retrospective_brewery_timeline,closed,108,Duhig Brewery,BRW-43,Brewery status reported by SFU archive
+SFBC:BRW-44/archive,SFBC:BRW-44,SFBC:BRW-44,2025-06-30,retrospective_brewery_timeline,closed,108,Millstream / Nanaimo Brewery,BRW-44,Brewery status reported by SFU archive
+SFBC:BRW-45/archive,SFBC:BRW-45,SFBC:BRW-45,2025-06-30,retrospective_brewery_timeline,closed,108,Barkerville Brewery,BRW-45,Brewery status reported by SFU archive
+SFBC:BRW-46/archive,SFBC:BRW-46,SFBC:BRW-46,2025-06-30,retrospective_brewery_timeline,closed,108,Seymour City Brewery (Erb),BRW-46,Brewery status reported by SFU archive
+SFBC:BRW-47/archive,SFBC:BRW-47,SFBC:BRW-47,2025-06-30,retrospective_brewery_timeline,closed,108,Seymour City Brewery (Steinberger),BRW-47,Brewery status reported by SFU archive
+SFBC:BRW-48/archive,SFBC:BRW-48,SFBC:BRW-48,2025-06-30,retrospective_brewery_timeline,closed,108,Quesnelllemouth Brewery,BRW-48,Brewery status reported by SFU archive
+SFBC:BRW-49/archive,SFBC:BRW-49,SFBC:BRW-49,2025-06-30,retrospective_brewery_timeline,closed,108,Jones and Cahn Brewery,BRW-49,Brewery status reported by SFU archive
+SFBC:BRW-50/archive,SFBC:BRW-50,SFBC:BRW-50,2025-06-30,retrospective_brewery_timeline,closed,108,Hertlein / Steitz and Edwards Brewers,BRW-50,Brewery status reported by SFU archive
+SFBC:BRW-51/archive,SFBC:BRW-51,SFBC:BRW-51,2025-06-30,retrospective_brewery_timeline,closed,108,R.L. and Company,BRW-51,Brewery status reported by SFU archive
+SFBC:BRW-52/archive,SFBC:BRW-52,SFBC:BRW-52,2025-06-30,retrospective_brewery_timeline,closed,108,William Jenkins Brewery and Distillery,BRW-52,Brewery status reported by SFU archive
+SFBC:BRW-53/archive,SFBC:BRW-53,SFBC:BRW-53,2025-06-30,retrospective_brewery_timeline,closed,108,Woodcock's Brewery,BRW-53,Brewery status reported by SFU archive
+SFBC:BRW-54/archive,SFBC:BRW-54,SFBC:BRW-54,2025-06-30,retrospective_brewery_timeline,closed,108,Kerr's / Phoenix Brewery,BRW-54,Brewery status reported by SFU archive
+SFBC:BRW-55/archive,SFBC:BRW-55,SFBC:BRW-55,2025-06-30,retrospective_brewery_timeline,closed,108,Pinchbeck's Brewery,BRW-55,Brewery status reported by SFU archive
+SFBC:BRW-56/archive,SFBC:BRW-56,SFBC:BRW-56,2025-06-30,retrospective_brewery_timeline,closed,108,Dominez the Brewer,BRW-56,Brewery status reported by SFU archive
+SFBC:BRW-57/archive,SFBC:BRW-57,SFBC:BRW-57,2025-06-30,retrospective_brewery_timeline,closed,108,Millstream Brewery (Stuart and Keast),BRW-57,Brewery status reported by SFU archive
+SFBC:BRW-58/archive,SFBC:BRW-58,SFBC:BRW-58,2025-06-30,retrospective_brewery_timeline,closed,108,City Brewery,BRW-58,Brewery status reported by SFU archive
+SFBC:BRW-59/archive,SFBC:BRW-59,SFBC:BRW-59,2025-06-30,retrospective_brewery_timeline,closed,108,Vancouver / Carter Brothers Brewery,BRW-59,Brewery status reported by SFU archive
+SFBC:BRW-60/archive,SFBC:BRW-60,SFBC:BRW-60,2025-06-30,retrospective_brewery_timeline,closed,108,Pacific Brewery,BRW-60,Brewery status reported by SFU archive
+SFBC:BRW-61/archive,SFBC:BRW-61,SFBC:BRW-61,2025-06-30,retrospective_brewery_timeline,closed,108,Tiger Brewery,BRW-61,Brewery status reported by SFU archive
+SFBC:BRW-62/archive,SFBC:BRW-62,SFBC:BRW-62,2025-06-30,retrospective_brewery_timeline,closed,108,Empire Brewery,BRW-62,Brewery status reported by SFU archive
+SFBC:BRW-63/archive,SFBC:BRW-63,SFBC:BRW-63,2025-06-30,retrospective_brewery_timeline,closed,108,Lansdowne Brewery,BRW-63,Brewery status reported by SFU archive
+SFBC:BRW-64/archive,SFBC:BRW-64,SFBC:BRW-64,2025-06-30,retrospective_brewery_timeline,closed,108,Red Lion Brewery,BRW-64,Brewery status reported by SFU archive
+SFBC:BRW-65/archive,SFBC:BRW-65,SFBC:BRW-65,2025-06-30,retrospective_brewery_timeline,closed,108,Savonas Ferry Brewery,BRW-65,Brewery status reported by SFU archive
+SFBC:BRW-66/archive,SFBC:BRW-66,SFBC:BRW-66,2025-06-30,retrospective_brewery_timeline,closed,108,Mainland Brewery,BRW-66,Brewery status reported by SFU archive
+SFBC:BRW-67/archive,SFBC:BRW-67,SFBC:BRW-67,2025-06-30,retrospective_brewery_timeline,closed,108,City / Red Cross Brewery,BRW-67,Brewery status reported by SFU archive
+SFBC:BRW-68/archive,SFBC:BRW-68,SFBC:BRW-68,2025-06-30,retrospective_brewery_timeline,closed,108,Doering and Marstrand Brewing Company,BRW-68,Brewery status reported by SFU archive
+SFBC:BRW-69/archive,SFBC:BRW-69,SFBC:BRW-69,2025-06-30,retrospective_brewery_timeline,closed,108,San Francisco Brewery,BRW-69,Brewery status reported by SFU archive
+SFBC:BRW-70/archive,SFBC:BRW-70,SFBC:BRW-70,2025-06-30,retrospective_brewery_timeline,closed,108,Columbia Brewery,BRW-70,Brewery status reported by SFU archive
+SFBC:BRW-71/archive,SFBC:BRW-71,SFBC:BRW-71,2025-06-30,retrospective_brewery_timeline,closed,108,North Arm Brewery,BRW-71,Brewery status reported by SFU archive
+SFBC:BRW-72/archive,SFBC:BRW-72,SFBC:BRW-72,2025-06-30,retrospective_brewery_timeline,closed,108,Righton / Kootenay Brewery,BRW-72,Brewery status reported by SFU archive
+SFBC:BRW-73/archive,SFBC:BRW-73,SFBC:BRW-73,2025-06-30,retrospective_brewery_timeline,closed,108,Revelstoke Brewery,BRW-73,Brewery status reported by SFU archive
+SFBC:BRW-74/archive,SFBC:BRW-74,SFBC:BRW-74,2025-06-30,retrospective_brewery_timeline,closed,108,Empire Brewery,BRW-74,Brewery status reported by SFU archive
+SFBC:BRW-75/archive,SFBC:BRW-75,SFBC:BRW-75,2025-06-30,retrospective_brewery_timeline,closed,108,Union Brewing Company,BRW-75,Brewery status reported by SFU archive
+SFBC:BRW-76/archive,SFBC:BRW-76,SFBC:BRW-76,2025-06-30,retrospective_brewery_timeline,closed,108,Vernon Brewery,BRW-76,Brewery status reported by SFU archive
+SFBC:BRW-77/archive,SFBC:BRW-77,SFBC:BRW-77,2025-06-30,retrospective_brewery_timeline,closed,108,Walter / Smith / Wills Brewery,BRW-77,Brewery status reported by SFU archive
+SFBC:BRW-78/archive,SFBC:BRW-78,SFBC:BRW-78,2025-06-30,retrospective_brewery_timeline,closed,108,Nelson / Kootenay Brewery,BRW-78,Brewery status reported by SFU archive
+SFBC:BRW-80/archive,SFBC:BRW-80,SFBC:BRW-80,2025-06-30,retrospective_brewery_timeline,closed,108,Columbia Brewery,BRW-80,Brewery status reported by SFU archive
+SFBC:BRW-81/archive,SFBC:BRW-81,SFBC:BRW-81,2025-06-30,retrospective_brewery_timeline,closed,108,Rossland Spring Brewery,BRW-81,Brewery status reported by SFU archive
+SFBC:BRW-82/archive,SFBC:BRW-82,SFBC:BRW-82,2025-06-30,retrospective_brewery_timeline,closed,108,Lion Brewing Company,BRW-82,Brewery status reported by SFU archive
+SFBC:BRW-83/archive,SFBC:BRW-83,SFBC:BRW-83,2025-06-30,retrospective_brewery_timeline,closed,108,Trail Brewing Company,BRW-83,Brewery status reported by SFU archive
+SFBC:BRW-84/archive,SFBC:BRW-84,SFBC:BRW-84,2025-06-30,retrospective_brewery_timeline,closed,108,"Kootenay Brewing, Malting and Distilling Company",BRW-84,Brewery status reported by SFU archive
+SFBC:BRW-85/archive,SFBC:BRW-85,SFBC:BRW-85,2025-06-30,retrospective_brewery_timeline,closed,108,Stanley Park Brewery,BRW-85,Brewery status reported by SFU archive
+SFBC:BRW-86/archive,SFBC:BRW-86,SFBC:BRW-86,2025-06-30,retrospective_brewery_timeline,closed,108,Grand Forks Brewery,BRW-86,Brewery status reported by SFU archive
+SFBC:BRW-87/archive,SFBC:BRW-87,SFBC:BRW-87,2025-06-30,retrospective_brewery_timeline,closed,108,Lion Brewery,BRW-87,Brewery status reported by SFU archive
+SFBC:BRW-88/archive,SFBC:BRW-88,SFBC:BRW-88,2025-06-30,retrospective_brewery_timeline,closed,108,Sandon Brewery,BRW-88,Brewery status reported by SFU archive
+SFBC:BRW-89/archive,SFBC:BRW-89,SFBC:BRW-89,2025-06-30,retrospective_brewery_timeline,closed,108,Kaslo Brewery,BRW-89,Brewery status reported by SFU archive
+SFBC:BRW-90/archive,SFBC:BRW-90,SFBC:BRW-90,2025-06-30,retrospective_brewery_timeline,closed,108,Greenwood Brewery,BRW-90,Brewery status reported by SFU archive
+SFBC:BRW-91/archive,SFBC:BRW-91,SFBC:BRW-91,2025-06-30,retrospective_brewery_timeline,closed,108,Castle Brewery,BRW-91,Brewery status reported by SFU archive
+SFBC:BRW-92/archive,SFBC:BRW-92,SFBC:BRW-92,2025-06-30,retrospective_brewery_timeline,closed,108,New York Brewery,BRW-92,Brewery status reported by SFU archive
+SFBC:BRW-93/archive,SFBC:BRW-93,SFBC:BRW-93,2025-06-30,retrospective_brewery_timeline,closed,108,Fairall's Brewery,BRW-93,Brewery status reported by SFU archive
+SFBC:BRW-94/archive,SFBC:BRW-94,SFBC:BRW-94,2025-06-30,retrospective_brewery_timeline,closed,108,Milwaukee / Fluhrer's / Union Brewery,BRW-94,Brewery status reported by SFU archive
+SFBC:BRW-95/archive,SFBC:BRW-95,SFBC:BRW-95,2025-06-30,retrospective_brewery_timeline,closed,108,Le Roi Brewery,BRW-95,Brewery status reported by SFU archive
+SFBC:BRW-96/archive,SFBC:BRW-96,SFBC:BRW-96,2025-06-30,retrospective_brewery_timeline,closed,108,Imperial Brewing / Rainier of Canada,BRW-96,Brewery status reported by SFU archive
+SFBC:BRW-97/archive,SFBC:BRW-97,SFBC:BRW-97,2025-06-30,retrospective_brewery_timeline,closed,108,Enterprise Brewery Limited,BRW-97,Brewery status reported by SFU archive
+SFBC:BRW-98/archive,SFBC:BRW-98,SFBC:BRW-98,2025-06-30,retrospective_brewery_timeline,closed,108,Yuengling Brewing Company,BRW-98,Brewery status reported by SFU archive
+SFBC:BRW-100/archive,SFBC:BRW-100,SFBC:BRW-100,2025-06-30,retrospective_brewery_timeline,closed,108,Cedar Cottage Brewery,BRW-100,Brewery status reported by SFU archive
+SFBC:BRW-101/archive,SFBC:BRW-101,SFBC:BRW-101,2025-06-30,retrospective_brewery_timeline,closed,108,Ymir Brewery,BRW-101,Brewery status reported by SFU archive
+SFBC:BRW-102/archive,SFBC:BRW-102,SFBC:BRW-102,2025-06-30,retrospective_brewery_timeline,closed,108,Moyie Brewing Company,BRW-102,Brewery status reported by SFU archive
+SFBC:BRW-103/archive,SFBC:BRW-103,SFBC:BRW-103,2025-06-30,retrospective_brewery_timeline,closed,108,Columbia Brewery,BRW-103,Brewery status reported by SFU archive
+SFBC:BRW-104/archive,SFBC:BRW-104,SFBC:BRW-104,2025-06-30,retrospective_brewery_timeline,closed,108,Fort Steele / Fernie Brewing Company,BRW-104,Brewery status reported by SFU archive
+SFBC:BRW-105/archive,SFBC:BRW-105,SFBC:BRW-105,2025-06-30,retrospective_brewery_timeline,closed,108,Lansdowne Brewing Company,BRW-105,Brewery status reported by SFU archive
+SFBC:BRW-106/archive,SFBC:BRW-106,SFBC:BRW-106,2025-06-30,retrospective_brewery_timeline,closed,108,Hartinger / Elkhorn Brewing Company,BRW-106,Brewery status reported by SFU archive
+SFBC:BRW-107/archive,SFBC:BRW-107,SFBC:BRW-107,2025-06-30,retrospective_brewery_timeline,closed,108,James Kerrigan and Company,BRW-107,Brewery status reported by SFU archive
+SFBC:BRW-108/archive,SFBC:BRW-108,SFBC:BRW-108,2025-06-30,retrospective_brewery_timeline,closed,108,Phoenix Brewing Company,BRW-108,Brewery status reported by SFU archive
+SFBC:BRW-109/archive,SFBC:BRW-109,SFBC:BRW-109,2025-06-30,retrospective_brewery_timeline,closed,108,Glenora Brewing Company,BRW-109,Brewery status reported by SFU archive
+SFBC:BRW-110/archive,SFBC:BRW-110,SFBC:BRW-110,2025-06-30,retrospective_brewery_timeline,closed,108,Mueller Brewery,BRW-110,Brewery status reported by SFU archive
+SFBC:BRW-112/archive,SFBC:BRW-112,SFBC:BRW-112,2025-06-30,retrospective_brewery_timeline,closed,108,Atlin / Northern Brewing Company,BRW-112,Brewery status reported by SFU archive
+SFBC:BRW-113/archive,SFBC:BRW-113,SFBC:BRW-113,2025-06-30,retrospective_brewery_timeline,closed,108,Imperial Brewery,BRW-113,Brewery status reported by SFU archive
+SFBC:BRW-114/archive,SFBC:BRW-114,SFBC:BRW-114,2025-06-30,retrospective_brewery_timeline,closed,108,Lion Brewery,BRW-114,Brewery status reported by SFU archive
+SFBC:BRW-115/archive,SFBC:BRW-115,SFBC:BRW-115,2025-06-30,retrospective_brewery_timeline,closed,108,Royal Brewing Company,BRW-115,Brewery status reported by SFU archive
+SFBC:BRW-117/archive,SFBC:BRW-117,SFBC:BRW-117,2025-06-30,retrospective_brewery_timeline,closed,108,Silver Spring Brewery Limited,BRW-117,Brewery status reported by SFU archive
+SFBC:BRW-118/archive,SFBC:BRW-118,SFBC:BRW-118,2025-06-30,retrospective_brewery_timeline,closed,108,Crow's Nest Brewing Company,BRW-118,Brewery status reported by SFU archive
+SFBC:BRW-119/archive,SFBC:BRW-119,SFBC:BRW-119,2025-06-30,retrospective_brewery_timeline,closed,108,Fernie Brewery,BRW-119,Brewery status reported by SFU archive
+SFBC:BRW-120/archive,SFBC:BRW-120,SFBC:BRW-120,2025-06-30,retrospective_brewery_timeline,closed,108,Revelstoke Brewery,BRW-120,Brewery status reported by SFU archive
+SFBC:BRW-122/archive,SFBC:BRW-122,SFBC:BRW-122,2025-06-30,retrospective_brewery_timeline,closed,108,Armstrong Brewery,BRW-122,Brewery status reported by SFU archive
+SFBC:BRW-123/archive,SFBC:BRW-123,SFBC:BRW-123,2025-06-30,retrospective_brewery_timeline,closed,108,Cranbrook Brewing and Malting Company,BRW-123,Brewery status reported by SFU archive
+SFBC:BRW-124/archive,SFBC:BRW-124,SFBC:BRW-124,2025-06-30,retrospective_brewery_timeline,closed,108,Hedley Brewing Company,BRW-124,Brewery status reported by SFU archive
+SFBC:BRW-125/archive,SFBC:BRW-125,SFBC:BRW-125,2025-06-30,retrospective_brewery_timeline,closed,108,Silver Spring Brewery Limited,BRW-125,Brewery status reported by SFU archive
+SFBC:BRW-126/archive,SFBC:BRW-126,SFBC:BRW-126,2025-06-30,retrospective_brewery_timeline,closed,108,Okanagan Brewery,BRW-126,Brewery status reported by SFU archive
+SFBC:BRW-127/archive,SFBC:BRW-127,SFBC:BRW-127,2025-06-30,retrospective_brewery_timeline,closed,108,Lardeau Brewing Company,BRW-127,Brewery status reported by SFU archive
+SFBC:BRW-129/archive,SFBC:BRW-129,SFBC:BRW-129,2025-06-30,retrospective_brewery_timeline,closed,108,Elk Valley Brewing Company,BRW-129,Brewery status reported by SFU archive
+SFBC:BRW-130/archive,SFBC:BRW-130,SFBC:BRW-130,2025-06-30,retrospective_brewery_timeline,closed,108,Merritt Brewery,BRW-130,Brewery status reported by SFU archive
+SFBC:BRW-131/archive,SFBC:BRW-131,SFBC:BRW-131,2025-06-30,retrospective_brewery_timeline,closed,108,Kelowna Brewing Company,BRW-131,Brewery status reported by SFU archive
+SFBC:BRW-132/archive,SFBC:BRW-132,SFBC:BRW-132,2025-06-30,retrospective_brewery_timeline,closed,108,Pilsener Brewing Company,BRW-132,Brewery status reported by SFU archive
+SFBC:BRW-136/archive,SFBC:BRW-136,SFBC:BRW-136,2025-06-30,retrospective_brewery_timeline,closed,108,Canadian Brewing and Malting Company,BRW-136,Brewery status reported by SFU archive
+SFBC:BRW-137/archive,SFBC:BRW-137,SFBC:BRW-137,2025-06-30,retrospective_brewery_timeline,closed,108,Cranbrook Brewing Company,BRW-137,Brewery status reported by SFU archive
+SFBC:BRW-142/archive,SFBC:BRW-142,SFBC:BRW-142,2025-06-30,retrospective_brewery_timeline,closed,108,Esquimalt Brewing Company,BRW-142,Brewery status reported by SFU archive
+SFBC:BRW-143/archive,SFBC:BRW-143,SFBC:BRW-143,2025-06-30,retrospective_brewery_timeline,closed,108,Old English Brewing Company,BRW-143,Brewery status reported by SFU archive
+SFBC:BRW-144/archive,SFBC:BRW-144,SFBC:BRW-144,2025-06-30,retrospective_brewery_timeline,closed,108,Columbia Brewery / Nelson / Kootenay Trail Branch,BRW-144,Brewery status reported by SFU archive
+SFBC:BRW-145/archive,SFBC:BRW-145,SFBC:BRW-145,2025-06-30,retrospective_brewery_timeline,closed,108,Coast Breweries / Luck Lager Breweries,BRW-145,Brewery status reported by SFU archive
+SFBC:BRW-148/archive,SFBC:BRW-148,SFBC:BRW-148,2025-06-30,retrospective_brewery_timeline,closed,108,Caribou / Uncle Ben's / Pacific Western Brewing,BRW-148,Brewery status reported by SFU archive
+SFBC:BRW-149/archive,SFBC:BRW-149,SFBC:BRW-149,2025-06-30,retrospective_brewery_timeline,active,108,Interior Brewing Company,BRW-149,Brewery status reported by SFU archive
+SFBC:BRW-151/archive,SFBC:BRW-151,SFBC:BRW-151,2025-06-30,retrospective_brewery_timeline,closed,108,Mountain Ales,BRW-151,Brewery status reported by SFU archive
+SFBC:BRW-152/archive,SFBC:BRW-152,SFBC:BRW-152,2025-06-30,retrospective_brewery_timeline,closed,108,Horseshoe Bay Brewing Company,BRW-152,Brewery status reported by SFU archive
+SFBC:BRW-153/archive,SFBC:BRW-153,SFBC:BRW-153,2025-06-30,retrospective_brewery_timeline,closed,108,Bryant Breweries,BRW-153,Brewery status reported by SFU archive
+SFBC:BRW-154/archive,SFBC:BRW-154,SFBC:BRW-154,2025-06-30,retrospective_brewery_timeline,closed,108,Prairie Inn Pub and Cottage Brewery,BRW-154,Brewery status reported by SFU archive
+SFBC:BRW-155/archive,SFBC:BRW-155,SFBC:BRW-155,2025-06-30,retrospective_brewery_timeline,active,108,Granville Island Brewing Company,BRW-155,Brewery status reported by SFU archive
+SFBC:BRW-156/archive,SFBC:BRW-156,SFBC:BRW-156,2025-06-30,retrospective_brewery_timeline,closed,108,Terminal Hotel Brewpub,BRW-156,Brewery status reported by SFU archive
+SFBC:BRW-157/archive,SFBC:BRW-157,SFBC:BRW-157,2025-06-30,retrospective_brewery_timeline,closed,108,Leeward Pub Brewery,BRW-157,Brewery status reported by SFU archive
+SFBC:BRW-158/archive,SFBC:BRW-158,SFBC:BRW-158,2025-06-30,retrospective_brewery_timeline,active,108,Vancouver Island Brewing Company,BRW-158,Brewery status reported by SFU archive
+SFBC:BRW-159/archive,SFBC:BRW-159,SFBC:BRW-159,2025-06-30,retrospective_brewery_timeline,closed,108,Victoria Brewing and Malting Company,BRW-159,Brewery status reported by SFU archive
+SFBC:BRW-160/archive,SFBC:BRW-160,SFBC:BRW-160,2025-06-30,retrospective_brewery_timeline,active,108,Okanagan Spring Brewery Limited,BRW-160,Brewery status reported by SFU archive
+SFBC:BRW-161/archive,SFBC:BRW-161,SFBC:BRW-161,2025-06-30,retrospective_brewery_timeline,active,108,Shaftebury Brewing Company,BRW-161,Brewery status reported by SFU archive
+SFBC:BRW-162/archive,SFBC:BRW-162,SFBC:BRW-162,2025-06-30,retrospective_brewery_timeline,closed,108,Steveston / Canadian Heritage Brewing Company,BRW-162,Brewery status reported by SFU archive
+SFBC:BRW-163/archive,SFBC:BRW-163,SFBC:BRW-163,2025-06-30,retrospective_brewery_timeline,active,108,Swans Brewery,BRW-163,Brewery status reported by SFU archive
+SFBC:BRW-164/archive,SFBC:BRW-164,SFBC:BRW-164,2025-06-30,retrospective_brewery_timeline,active,108,Whistler Brewing Company,BRW-164,Brewery status reported by SFU archive
+SFBC:BRW-165/archive,SFBC:BRW-165,SFBC:BRW-165,2025-06-30,retrospective_brewery_timeline,closed,108,Sunshine Coast Brewers Limited,BRW-165,Brewery status reported by SFU archive
+SFBC:BRW-166/archive,SFBC:BRW-166,SFBC:BRW-166,2025-06-30,retrospective_brewery_timeline,closed,108,Dockside Brewing Company,BRW-166,Brewery status reported by SFU archive
+SFBC:BRW-167/archive,SFBC:BRW-167,SFBC:BRW-167,2025-06-30,retrospective_brewery_timeline,active,108,Yaletown Brewing Company,BRW-167,Brewery status reported by SFU archive
+SFBC:BRW-168/archive,SFBC:BRW-168,SFBC:BRW-168,2025-06-30,retrospective_brewery_timeline,active,108,Bowen Island Brewing Company,BRW-168,Brewery status reported by SFU archive
+SFBC:BRW-169/archive,SFBC:BRW-169,SFBC:BRW-169,2025-06-30,retrospective_brewery_timeline,closed,108,Tall Ship Ale Company,BRW-169,Brewery status reported by SFU archive
+SFBC:BRW-170/archive,SFBC:BRW-170,SFBC:BRW-170,2025-06-30,retrospective_brewery_timeline,closed,108,Sailor Hagar's Brew Pub,BRW-170,Brewery status reported by SFU archive
+SFBC:BRW-171/archive,SFBC:BRW-171,SFBC:BRW-171,2025-06-30,retrospective_brewery_timeline,active,108,Storm Brewing Limited,BRW-171,Brewery status reported by SFU archive
+SFBC:BRW-172/archive,SFBC:BRW-172,SFBC:BRW-172,2025-06-30,retrospective_brewery_timeline,active,108,Russell Brewing Company,BRW-172,Brewery status reported by SFU archive
+SFBC:BRW-173/archive,SFBC:BRW-173,SFBC:BRW-173,2025-06-30,retrospective_brewery_timeline,active,108,Tin Whistle Brewing Company,BRW-173,Brewery status reported by SFU archive
+SFBC:BRW-174/archive,SFBC:BRW-174,SFBC:BRW-174,2025-06-30,retrospective_brewery_timeline,closed,108,Bastion City Brewery,BRW-174,Brewery status reported by SFU archive
+SFBC:BRW-175/archive,SFBC:BRW-175,SFBC:BRW-175,2025-06-30,retrospective_brewery_timeline,closed,108,Bear Brewing Company,BRW-175,Brewery status reported by SFU archive
+SFBC:BRW-176/archive,SFBC:BRW-176,SFBC:BRW-176,2025-06-30,retrospective_brewery_timeline,active,108,Mount Begbie Brewing Company,BRW-176,Brewery status reported by SFU archive
+SFBC:BRW-177/archive,SFBC:BRW-177,SFBC:BRW-177,2025-06-30,retrospective_brewery_timeline,active,108,Tree Brewing Company,BRW-177,Brewery status reported by SFU archive
+SFBC:BRW-178/archive,SFBC:BRW-178,SFBC:BRW-178,2025-06-30,retrospective_brewery_timeline,active,108,Mission Springs Brewing Company,BRW-178,Brewery status reported by SFU archive
+SFBC:BRW-179/archive,SFBC:BRW-179,SFBC:BRW-179,2025-06-30,retrospective_brewery_timeline,active,108,High Mountain Brewing Company Brewhouse,BRW-179,Brewery status reported by SFU archive
+SFBC:BRW-180/archive,SFBC:BRW-180,SFBC:BRW-180,2025-06-30,retrospective_brewery_timeline,closed,108,Black Mountain Schoolhouse Brewpub,BRW-180,Brewery status reported by SFU archive
+SFBC:BRW-181/archive,SFBC:BRW-181,SFBC:BRW-181,2025-06-30,retrospective_brewery_timeline,closed,108,Kimberley Brewing Company,BRW-181,Brewery status reported by SFU archive
+SFBC:BRW-182/archive,SFBC:BRW-182,SFBC:BRW-182,2025-06-30,retrospective_brewery_timeline,closed,108,Canoe Brewpub,BRW-182,Brewery status reported by SFU archive
+SFBC:BRW-183/archive,SFBC:BRW-183,SFBC:BRW-183,2025-06-30,retrospective_brewery_timeline,active,108,R&B Brewing Company,BRW-183,Brewery status reported by SFU archive
+SFBC:BRW-184/archive,SFBC:BRW-184,SFBC:BRW-184,2025-06-30,retrospective_brewery_timeline,active,108,Barley Mill Brewpub,BRW-184,Brewery status reported by SFU archive
+SFBC:BRW-185/archive,SFBC:BRW-185,SFBC:BRW-185,2025-06-30,retrospective_brewery_timeline,closed,108,Ripple Rock Brewing Company,BRW-185,Brewery status reported by SFU archive
+SFBC:BRW-186/archive,SFBC:BRW-186,SFBC:BRW-186,2025-06-30,retrospective_brewery_timeline,closed,108,Coquihalla Brewery,BRW-186,Brewery status reported by SFU archive
+SFBC:BRW-187/archive,SFBC:BRW-187,SFBC:BRW-187,2025-06-30,retrospective_brewery_timeline,closed,108,Windermere Valley Brewing Company,BRW-187,Brewery status reported by SFU archive
+SFBC:BRW-188/archive,SFBC:BRW-188,SFBC:BRW-188,2025-06-30,retrospective_brewery_timeline,closed,108,Wild Horse Brewing Company,BRW-188,Brewery status reported by SFU archive
+SFBC:BRW-189/archive,SFBC:BRW-189,SFBC:BRW-189,2025-06-30,retrospective_brewery_timeline,closed,108,Buffalo Brewing Company,BRW-189,Brewery status reported by SFU archive
+SFBC:BRW-190/archive,SFBC:BRW-190,SFBC:BRW-190,2025-06-30,retrospective_brewery_timeline,active,108,Big River Brewing,BRW-190,Brewery status reported by SFU archive
+SFBC:BRW-191/archive,SFBC:BRW-191,SFBC:BRW-191,2025-06-30,retrospective_brewery_timeline,active,108,Backwoods / Dead Frog Brewery,BRW-191,Brewery status reported by SFU archive
+SFBC:BRW-192/archive,SFBC:BRW-192,SFBC:BRW-192,2025-06-30,retrospective_brewery_timeline,active,108,Lighthouse Brewing Company,BRW-192,Brewery status reported by SFU archive
+SFBC:BRW-193/archive,SFBC:BRW-193,SFBC:BRW-193,2025-06-30,retrospective_brewery_timeline,active,108,Salt Spring Brewing Company,BRW-193,Brewery status reported by SFU archive
+SFBC:BRW-195/archive,SFBC:BRW-195,SFBC:BRW-195,2025-06-30,retrospective_brewery_timeline,closed,108,Beaver Beer Brewing Company,BRW-195,Brewery status reported by SFU archive
+SFBC:BRW-196/archive,SFBC:BRW-196,SFBC:BRW-196,2025-06-30,retrospective_brewery_timeline,closed,108,Hugo's Grill and Brewhouse,BRW-196,Brewery status reported by SFU archive
+SFBC:BRW-197/archive,SFBC:BRW-197,SFBC:BRW-197,2025-06-30,retrospective_brewery_timeline,closed,108,Dix BBQ and Brewhouse,BRW-197,Brewery status reported by SFU archive
+SFBC:BRW-198/archive,SFBC:BRW-198,SFBC:BRW-198,2025-06-30,retrospective_brewery_timeline,closed,108,Ridge Brewhouse,BRW-198,Brewery status reported by SFU archive
+SFBC:BRW-199/archive,SFBC:BRW-199,SFBC:BRW-199,2025-06-30,retrospective_brewery_timeline,closed,108,Fat Cat Brewery,BRW-199,Brewery status reported by SFU archive
+SFBC:BRW-200/archive,SFBC:BRW-200,SFBC:BRW-200,2025-06-30,retrospective_brewery_timeline,closed,108,Fireweed Brewing Company,BRW-200,Brewery status reported by SFU archive
+SFBC:BRW-201/archive,SFBC:BRW-201,SFBC:BRW-201,2025-06-30,retrospective_brewery_timeline,closed,108,Big Ridge Brewing Company,BRW-201,Brewery status reported by SFU archive
+SFBC:BRW-202/archive,SFBC:BRW-202,SFBC:BRW-202,2025-06-30,retrospective_brewery_timeline,active,108,Crannog Ales,BRW-202,Brewery status reported by SFU archive
+SFBC:BRW-203/archive,SFBC:BRW-203,SFBC:BRW-203,2025-06-30,retrospective_brewery_timeline,active,108,Freddy's Brewpub,BRW-203,Brewery status reported by SFU archive
+SFBC:BRW-204/archive,SFBC:BRW-204,SFBC:BRW-204,2025-06-30,retrospective_brewery_timeline,active,108,Longwood Station Brewpub,BRW-204,Brewery status reported by SFU archive
+SFBC:BRW-205/archive,SFBC:BRW-205,SFBC:BRW-205,2025-06-30,retrospective_brewery_timeline,active,108,Old Yale Brewing Company,BRW-205,Brewery status reported by SFU archive
+SFBC:BRW-206/archive,SFBC:BRW-206,SFBC:BRW-206,2025-06-30,retrospective_brewery_timeline,active,108,Cannery Brewing Company,BRW-206,Brewery status reported by SFU archive
+SFBC:BRW-207/archive,SFBC:BRW-207,SFBC:BRW-207,2025-06-30,retrospective_brewery_timeline,active,108,Phillips Brewing and Malting Company,BRW-207,Brewery status reported by SFU archive
+SFBC:BRW-208/archive,SFBC:BRW-208,SFBC:BRW-208,2025-06-30,retrospective_brewery_timeline,active,108,Central City Brewers and Distillers,BRW-208,Brewery status reported by SFU archive
+SFBC:BRW-209/archive,SFBC:BRW-209,SFBC:BRW-209,2025-06-30,retrospective_brewery_timeline,active,108,Fernie Brewing Company,BRW-209,Brewery status reported by SFU archive
+SFBC:BRW-210/archive,SFBC:BRW-210,SFBC:BRW-210,2025-06-30,retrospective_brewery_timeline,closed,108,Taylor's Crossing,BRW-210,Brewery status reported by SFU archive
+SFBC:BRW-211/archive,SFBC:BRW-211,SFBC:BRW-211,2025-06-30,retrospective_brewery_timeline,closed,108,Marine Pub and Brewhouse,BRW-211,Brewery status reported by SFU archive
+SFBC:BRW-212/archive,SFBC:BRW-212,SFBC:BRW-212,2025-06-30,retrospective_brewery_timeline,active,108,Craig Street Brewpub,BRW-212,Brewery status reported by SFU archive
+SFBC:BRW-213/archive,SFBC:BRW-213,SFBC:BRW-213,2025-06-30,retrospective_brewery_timeline,active,108,Barley Station Brew Pub,BRW-213,Brewery status reported by SFU archive
+SFBC:BRW-214/archive,SFBC:BRW-214,SFBC:BRW-214,2025-06-30,retrospective_brewery_timeline,closed,108,Hell's Gate / Turning Point Brewery,BRW-214,Brewery status reported by SFU archive
+SFBC:BRW-215/archive,SFBC:BRW-215,SFBC:BRW-215,2025-06-30,retrospective_brewery_timeline,active,108,Stanley Park Brewing Company,BRW-215,Brewery status reported by SFU archive
+SFBC:BRW-216/archive,SFBC:BRW-216,SFBC:BRW-216,2025-06-30,retrospective_brewery_timeline,closed,108,Triple Island Brewing Company,BRW-216,Brewery status reported by SFU archive
+SFBC:BRW-217/archive,SFBC:BRW-217,SFBC:BRW-217,2025-06-30,retrospective_brewery_timeline,closed,108,Surgenor Brewing Company,BRW-217,Brewery status reported by SFU archive
+SFBC:BRW-218/archive,SFBC:BRW-218,SFBC:BRW-218,2025-06-30,retrospective_brewery_timeline,closed,108,Plan B Brewery,BRW-218,Brewery status reported by SFU archive
+SFBC:BRW-219/archive,SFBC:BRW-219,SFBC:BRW-219,2025-06-30,retrospective_brewery_timeline,active,108,Hastings Mill Brewing Company,BRW-219,Brewery status reported by SFU archive
+SFBC:BRW-220/archive,SFBC:BRW-220,SFBC:BRW-220,2025-06-30,retrospective_brewery_timeline,active,108,Moon Under Water Brewery,BRW-220,Brewery status reported by SFU archive
+SFBC:BRW-221/archive,SFBC:BRW-221,SFBC:BRW-221,2025-06-30,retrospective_brewery_timeline,active,108,Noble Pig Brewhouse,BRW-221,Brewery status reported by SFU archive
+SFBC:BRW-224/archive,SFBC:BRW-224,SFBC:BRW-224,2025-06-30,retrospective_brewery_timeline,active,108,Hoyne Brewing Company,BRW-224,Brewery status reported by SFU archive
+SFBC:BRW-225/archive,SFBC:BRW-225,SFBC:BRW-225,2025-06-30,retrospective_brewery_timeline,active,108,Tofino Brewing Company,BRW-225,Brewery status reported by SFU archive
+SFBC:BRW-226/archive,SFBC:BRW-226,SFBC:BRW-226,2025-06-30,retrospective_brewery_timeline,active,108,Wolf Brewing Company,BRW-226,Brewery status reported by SFU archive
+SFBC:BRW-227/archive,SFBC:BRW-227,SFBC:BRW-227,2025-06-30,retrospective_brewery_timeline,active,108,Firehall Brewery,BRW-227,Brewery status reported by SFU archive
+SFBC:BRW-228/archive,SFBC:BRW-228,SFBC:BRW-228,2025-06-30,retrospective_brewery_timeline,closed,108,Coal Harbour Brewing Company,BRW-228,Brewery status reported by SFU archive
+SFBC:BRW-229/archive,SFBC:BRW-229,SFBC:BRW-229,2025-06-30,retrospective_brewery_timeline,active,108,Powell Brewery,BRW-229,Brewery status reported by SFU archive
+SFBC:BRW-230/archive,SFBC:BRW-230,SFBC:BRW-230,2025-06-30,retrospective_brewery_timeline,active,108,Arrowhead Brewing Company,BRW-230,Brewery status reported by SFU archive
+SFBC:BRW-231/archive,SFBC:BRW-231,SFBC:BRW-231,2025-06-30,retrospective_brewery_timeline,active,108,Bridge Brewing Company,BRW-231,Brewery status reported by SFU archive
+SFBC:BRW-232/archive,SFBC:BRW-232,SFBC:BRW-232,2025-06-30,retrospective_brewery_timeline,active,108,Rossland Beer Company,BRW-232,Brewery status reported by SFU archive
+SFBC:BRW-234/archive,SFBC:BRW-234,SFBC:BRW-234,2025-06-30,retrospective_brewery_timeline,closed,108,Mozart Brewing Company,BRW-234,Brewery status reported by SFU archive
+SFBC:BRW-235/archive,SFBC:BRW-235,SFBC:BRW-235,2025-06-30,retrospective_brewery_timeline,active,108,33 Acres Brewing Company,BRW-235,Brewery status reported by SFU archive
+SFBC:BRW-236/archive,SFBC:BRW-236,SFBC:BRW-236,2025-06-30,retrospective_brewery_timeline,active,108,Four Winds Brewing Company,BRW-236,Brewery status reported by SFU archive
+SFBC:BRW-237/archive,SFBC:BRW-237,SFBC:BRW-237,2025-06-30,retrospective_brewery_timeline,closed,108,Deep Cove Brewers and Distillers,BRW-237,Brewery status reported by SFU archive
+SFBC:BRW-238/archive,SFBC:BRW-238,SFBC:BRW-238,2025-06-30,retrospective_brewery_timeline,active,108,White Rock Beach Beer Company,BRW-238,Brewery status reported by SFU archive
+SFBC:BRW-239/archive,SFBC:BRW-239,SFBC:BRW-239,2025-06-30,retrospective_brewery_timeline,active,108,Old Abbey Ales,BRW-239,Brewery status reported by SFU archive
+SFBC:BRW-240/archive,SFBC:BRW-240,SFBC:BRW-240,2025-06-30,retrospective_brewery_timeline,active,108,Persephone Brewing Company,BRW-240,Brewery status reported by SFU archive
+SFBC:BRW-241/archive,SFBC:BRW-241,SFBC:BRW-241,2025-06-30,retrospective_brewery_timeline,active,108,Bad Tattoo Brewing Company,BRW-241,Brewery status reported by SFU archive
+SFBC:BRW-242/archive,SFBC:BRW-242,SFBC:BRW-242,2025-06-30,retrospective_brewery_timeline,active,108,Fisher Peak Brewing,BRW-242,Brewery status reported by SFU archive
+SFBC:BRW-243/archive,SFBC:BRW-243,SFBC:BRW-243,2025-06-30,retrospective_brewery_timeline,active,108,Three Ranges Brewing Company,BRW-243,Brewery status reported by SFU archive
+SFBC:BRW-244/archive,SFBC:BRW-244,SFBC:BRW-244,2025-06-30,retrospective_brewery_timeline,active,108,Wheelhouse Brewing Company,BRW-244,Brewery status reported by SFU archive
+SFBC:BRW-245/archive,SFBC:BRW-245,SFBC:BRW-245,2025-06-30,retrospective_brewery_timeline,active,108,Dageraad Brewing Company,BRW-245,Brewery status reported by SFU archive
+SFBC:BRW-246/archive,SFBC:BRW-246,SFBC:BRW-246,2025-06-30,retrospective_brewery_timeline,active,108,Strange Fellows Brewing Company,BRW-246,Brewery status reported by SFU archive
+SFBC:BRW-247/archive,SFBC:BRW-247,SFBC:BRW-247,2025-06-30,retrospective_brewery_timeline,active,108,Steel and Oak Brewing Company,BRW-247,Brewery status reported by SFU archive
+SFBC:BRW-248/archive,SFBC:BRW-248,SFBC:BRW-248,2025-06-30,retrospective_brewery_timeline,active,108,4 Mile Brewing Company,BRW-248,Brewery status reported by SFU archive
+SFBC:BRW-249/archive,SFBC:BRW-249,SFBC:BRW-249,2025-06-30,retrospective_brewery_timeline,active,108,Bomber Brewing Company,BRW-249,Brewery status reported by SFU archive
+SFBC:BRW-250/archive,SFBC:BRW-250,SFBC:BRW-250,2025-06-30,retrospective_brewery_timeline,active,108,Black Kettle Brewing Company,BRW-250,Brewery status reported by SFU archive
+SFBC:BRW-251/archive,SFBC:BRW-251,SFBC:BRW-251,2025-06-30,retrospective_brewery_timeline,active,108,Moody Ales,BRW-251,Brewery status reported by SFU archive
+SFBC:BRW-252/archive,SFBC:BRW-252,SFBC:BRW-252,2025-06-30,retrospective_brewery_timeline,active,108,Category 12 Brewing Company,BRW-252,Brewery status reported by SFU archive
+SFBC:BRW-253/archive,SFBC:BRW-253,SFBC:BRW-253,2025-06-30,retrospective_brewery_timeline,active,108,Barkerville Brewing Company,BRW-253,Brewery status reported by SFU archive
+SFBC:BRW-255/archive,SFBC:BRW-255,SFBC:BRW-255,2025-06-30,retrospective_brewery_timeline,active,108,Red Collar Brewing and Distilling Company,BRW-255,Brewery status reported by SFU archive
+SFBC:BRW-256/archive,SFBC:BRW-256,SFBC:BRW-256,2025-06-30,retrospective_brewery_timeline,active,108,Sherwood Mountain Brewhouse,BRW-256,Brewery status reported by SFU archive
+SFBC:BRW-257/archive,SFBC:BRW-257,SFBC:BRW-257,2025-06-30,retrospective_brewery_timeline,active,108,Torchlight Brewing Company,BRW-257,Brewery status reported by SFU archive
+SFBC:BRW-258/archive,SFBC:BRW-258,SFBC:BRW-258,2025-06-30,retrospective_brewery_timeline,active,108,Canuck Empire Brewing Company,BRW-258,Brewery status reported by SFU archive
+SFBC:BRW-259/archive,SFBC:BRW-259,SFBC:BRW-259,2025-06-30,retrospective_brewery_timeline,closed,108,Surlie Brewing Company,BRW-259,Brewery status reported by SFU archive
+SFBC:BRW-260/archive,SFBC:BRW-260,SFBC:BRW-260,2025-06-30,retrospective_brewery_timeline,active,108,Postmark Brewing Company,BRW-260,Brewery status reported by SFU archive
+SFBC:BRW-261/archive,SFBC:BRW-261,SFBC:BRW-261,2025-06-30,retrospective_brewery_timeline,closed,108,White Rock Brewing Company,BRW-261,Brewery status reported by SFU archive
+SFBC:BRW-262/archive,SFBC:BRW-262,SFBC:BRW-262,2025-06-30,retrospective_brewery_timeline,active,108,Red Truck Beer Company,BRW-262,Brewery status reported by SFU archive
+SFBC:BRW-263/archive,SFBC:BRW-263,SFBC:BRW-263,2025-06-30,retrospective_brewery_timeline,closed,108,Callister Brewing Company,BRW-263,Brewery status reported by SFU archive
+SFBC:BRW-264/archive,SFBC:BRW-264,SFBC:BRW-264,2025-06-30,retrospective_brewery_timeline,active,108,Fuggles and Warlock Craftworks,BRW-264,Brewery status reported by SFU archive
+SFBC:BRW-265/archive,SFBC:BRW-265,SFBC:BRW-265,2025-06-30,retrospective_brewery_timeline,active,108,White Sails Brewing Company,BRW-265,Brewery status reported by SFU archive
+SFBC:BRW-266/archive,SFBC:BRW-266,SFBC:BRW-266,2025-06-30,retrospective_brewery_timeline,active,108,Dogwood Brewing Company,BRW-266,Brewery status reported by SFU archive
+SFBC:BRW-267/archive,SFBC:BRW-267,SFBC:BRW-267,2025-06-30,retrospective_brewery_timeline,active,108,Off the Rail Brewing Company,BRW-267,Brewery status reported by SFU archive
+SFBC:BRW-268/archive,SFBC:BRW-268,SFBC:BRW-268,2025-06-30,retrospective_brewery_timeline,active,108,Foamers' Folly Brewing Corporation,BRW-268,Brewery status reported by SFU archive
+SFBC:BRW-269/archive,SFBC:BRW-269,SFBC:BRW-269,2025-06-30,retrospective_brewery_timeline,active,108,KPU Brew Lab,BRW-269,Brewery status reported by SFU archive
+SFBC:BRW-270/archive,SFBC:BRW-270,SFBC:BRW-270,2025-06-30,retrospective_brewery_timeline,active,108,Maple Meadows Brewing Company,BRW-270,Brewery status reported by SFU archive
+SFBC:BRW-271/archive,SFBC:BRW-271,SFBC:BRW-271,2025-06-30,retrospective_brewery_timeline,active,108,Twin Sails Brewing Company,BRW-271,Brewery status reported by SFU archive
+SFBC:BRW-272/archive,SFBC:BRW-272,SFBC:BRW-272,2025-06-30,retrospective_brewery_timeline,active,108,Ridge Brewing Company,BRW-272,Brewery status reported by SFU archive
+SFBC:BRW-273/archive,SFBC:BRW-273,SFBC:BRW-273,2025-06-30,retrospective_brewery_timeline,active,108,Field House Brewing Company,BRW-273,Brewery status reported by SFU archive
+SFBC:BRW-274/archive,SFBC:BRW-274,SFBC:BRW-274,2025-06-30,retrospective_brewery_timeline,active,108,Ravens Brewing Company,BRW-274,Brewery status reported by SFU archive
+SFBC:BRW-275/archive,SFBC:BRW-275,SFBC:BRW-275,2025-06-30,retrospective_brewery_timeline,active,108,Red Arrow Brewing Company,BRW-275,Brewery status reported by SFU archive
+SFBC:BRW-276/archive,SFBC:BRW-276,SFBC:BRW-276,2025-06-30,retrospective_brewery_timeline,active,108,BNA Brewing,BRW-276,Brewery status reported by SFU archive
+SFBC:BRW-277/archive,SFBC:BRW-277,SFBC:BRW-277,2025-06-30,retrospective_brewery_timeline,active,108,Marten Brewing Company,BRW-277,Brewery status reported by SFU archive
+SFBC:BRW-278/archive,SFBC:BRW-278,SFBC:BRW-278,2025-06-30,retrospective_brewery_timeline,closed,108,Doan's Craft Brewing Company,BRW-278,Brewery status reported by SFU archive
+SFBC:BRW-279/archive,SFBC:BRW-279,SFBC:BRW-279,2025-06-30,retrospective_brewery_timeline,closed,108,Forbidden Brewing Company,BRW-279,Brewery status reported by SFU archive
+SFBC:BRW-280/archive,SFBC:BRW-280,SFBC:BRW-280,2025-06-30,retrospective_brewery_timeline,closed,108,Axe and Barrel Brewing Company,BRW-280,Brewery status reported by SFU archive
+SFBC:BRW-281/archive,SFBC:BRW-281,SFBC:BRW-281,2025-06-30,retrospective_brewery_timeline,active,108,Faculty Brewing Company,BRW-281,Brewery status reported by SFU archive
+SFBC:BRW-282/archive,SFBC:BRW-282,SFBC:BRW-282,2025-06-30,retrospective_brewery_timeline,active,108,Britannia Brewing Company,BRW-282,Brewery status reported by SFU archive
+SFBC:BRW-283/archive,SFBC:BRW-283,SFBC:BRW-283,2025-06-30,retrospective_brewery_timeline,active,108,A-Frame Brewing Company,BRW-283,Brewery status reported by SFU archive
+SFBC:BRW-284/archive,SFBC:BRW-284,SFBC:BRW-284,2025-06-30,retrospective_brewery_timeline,active,108,Trading Post Brewing Company,BRW-284,Brewery status reported by SFU archive
+SFBC:BRW-285/archive,SFBC:BRW-285,SFBC:BRW-285,2025-06-30,retrospective_brewery_timeline,active,108,Coast Mountain Brewing Company,BRW-285,Brewery status reported by SFU archive
+SFBC:BRW-286/archive,SFBC:BRW-286,SFBC:BRW-286,2025-06-30,retrospective_brewery_timeline,active,108,Kettle River Brewing Company,BRW-286,Brewery status reported by SFU archive
+SFBC:BRW-287/archive,SFBC:BRW-287,SFBC:BRW-287,2025-06-30,retrospective_brewery_timeline,active,108,Mayne Island Brewing Company,BRW-287,Brewery status reported by SFU archive
+SFBC:BRW-288/archive,SFBC:BRW-288,SFBC:BRW-288,2025-06-30,retrospective_brewery_timeline,active,108,Overtime Beer Works,BRW-288,Brewery status reported by SFU archive
+SFBC:BRW-289/archive,SFBC:BRW-289,SFBC:BRW-289,2025-06-30,retrospective_brewery_timeline,active,108,Riot Brewing Company,BRW-289,Brewery status reported by SFU archive
+SFBC:BRW-290/archive,SFBC:BRW-290,SFBC:BRW-290,2025-06-30,retrospective_brewery_timeline,active,108,Sooke Oceanside Brewery,BRW-290,Brewery status reported by SFU archive
+SFBC:BRW-291/archive,SFBC:BRW-291,SFBC:BRW-291,2025-06-30,retrospective_brewery_timeline,active,108,Twa Dogs Brewery,BRW-291,Brewery status reported by SFU archive
+SFBC:BRW-292/archive,SFBC:BRW-292,SFBC:BRW-292,2025-06-30,retrospective_brewery_timeline,active,108,Whitetooth Brewing Company,BRW-292,Brewery status reported by SFU archive
+SFBC:BRW-293/archive,SFBC:BRW-293,SFBC:BRW-293,2025-06-30,retrospective_brewery_timeline,closed,108,Broke 'N Rode Brewing Company,BRW-293,Brewery status reported by SFU archive
+SFBC:BRW-294/archive,SFBC:BRW-294,SFBC:BRW-294,2025-06-30,retrospective_brewery_timeline,closed,108,Chaos and Solace Craft Brewing Company,BRW-294,Brewery status reported by SFU archive
+SFBC:BRW-295/archive,SFBC:BRW-295,SFBC:BRW-295,2025-06-30,retrospective_brewery_timeline,closed,108,Savoy Brewery,BRW-295,Brewery status reported by SFU archive
+SFBC:BRW-296/archive,SFBC:BRW-296,SFBC:BRW-296,2025-06-30,retrospective_brewery_timeline,closed,108,Boundary Brewing Company,BRW-296,Brewery status reported by SFU archive
+SFBC:BRW-297/archive,SFBC:BRW-297,SFBC:BRW-297,2025-06-30,retrospective_brewery_timeline,active,108,East Vancouver Brewing Company,BRW-297,Brewery status reported by SFU archive
+SFBC:BRW-298/archive,SFBC:BRW-298,SFBC:BRW-298,2025-06-30,retrospective_brewery_timeline,active,108,Angry Hen Brewing Company,BRW-298,Brewery status reported by SFU archive
+SFBC:BRW-299/archive,SFBC:BRW-299,SFBC:BRW-299,2025-06-30,retrospective_brewery_timeline,active,108,3 Dogs Brewery,BRW-299,Brewery status reported by SFU archive
+SFBC:BRW-300/archive,SFBC:BRW-300,SFBC:BRW-300,2025-06-30,retrospective_brewery_timeline,closed,108,Andina Brewing Company,BRW-300,Brewery status reported by SFU archive
+SFBC:BRW-301/archive,SFBC:BRW-301,SFBC:BRW-301,2025-06-30,retrospective_brewery_timeline,active,108,Backcountry Brewing Company,BRW-301,Brewery status reported by SFU archive
+SFBC:BRW-302/archive,SFBC:BRW-302,SFBC:BRW-302,2025-06-30,retrospective_brewery_timeline,active,108,Backroads Brewing Company,BRW-302,Brewery status reported by SFU archive
+SFBC:BRW-303/archive,SFBC:BRW-303,SFBC:BRW-303,2025-06-30,retrospective_brewery_timeline,active,108,Beere Brewing Company,BRW-303,Brewery status reported by SFU archive
+SFBC:BRW-304/archive,SFBC:BRW-304,SFBC:BRW-304,2025-06-30,retrospective_brewery_timeline,active,108,Mariner Brewing Company,BRW-304,Brewery status reported by SFU archive
+SFBC:BRW-305/archive,SFBC:BRW-305,SFBC:BRW-305,2025-06-30,retrospective_brewery_timeline,active,108,Silver Valley Brewing Company,BRW-305,Brewery status reported by SFU archive
+SFBC:BRW-306/archive,SFBC:BRW-306,SFBC:BRW-306,2025-06-30,retrospective_brewery_timeline,active,108,101 Brewhouse and Distillery,BRW-306,Brewery status reported by SFU archive
+SFBC:BRW-307/archive,SFBC:BRW-307,SFBC:BRW-307,2025-06-30,retrospective_brewery_timeline,active,108,Bad Dog Brewing Company,BRW-307,Brewery status reported by SFU archive
+SFBC:BRW-308/archive,SFBC:BRW-308,SFBC:BRW-308,2025-06-30,retrospective_brewery_timeline,active,108,Beard's Brewing Company,BRW-308,Brewery status reported by SFU archive
+SFBC:BRW-309/archive,SFBC:BRW-309,SFBC:BRW-309,2025-06-30,retrospective_brewery_timeline,active,108,CrossRoads Brewing and Distillery,BRW-309,Brewery status reported by SFU archive
+SFBC:BRW-310/archive,SFBC:BRW-310,SFBC:BRW-310,2025-06-30,retrospective_brewery_timeline,active,108,Highway 97 Brewery,BRW-310,Brewery status reported by SFU archive
+SFBC:BRW-311/archive,SFBC:BRW-311,SFBC:BRW-311,2025-06-30,retrospective_brewery_timeline,active,108,Iron Road Brewing Company,BRW-311,Brewery status reported by SFU archive
+SFBC:BRW-312/archive,SFBC:BRW-312,SFBC:BRW-312,2025-06-30,retrospective_brewery_timeline,active,108,Kind Brewing Company,BRW-312,Brewery status reported by SFU archive
+SFBC:BRW-313/archive,SFBC:BRW-313,SFBC:BRW-313,2025-06-30,retrospective_brewery_timeline,active,108,LoveShack Libations,BRW-313,Brewery status reported by SFU archive
+SFBC:BRW-314/archive,SFBC:BRW-314,SFBC:BRW-314,2025-06-30,retrospective_brewery_timeline,active,108,Mount Arrowsmith Brewing Company,BRW-314,Brewery status reported by SFU archive
+SFBC:BRW-315/archive,SFBC:BRW-315,SFBC:BRW-315,2025-06-30,retrospective_brewery_timeline,active,108,Red Bird Brewing Company,BRW-315,Brewery status reported by SFU archive
+SFBC:BRW-316/archive,SFBC:BRW-316,SFBC:BRW-316,2025-06-30,retrospective_brewery_timeline,active,108,Smugglers' Trail Caskworks,BRW-316,Brewery status reported by SFU archive
+SFBC:BRW-317/archive,SFBC:BRW-317,SFBC:BRW-317,2025-06-30,retrospective_brewery_timeline,active,108,Twin City Brewing Company,BRW-317,Brewery status reported by SFU archive
+SFBC:BRW-318/archive,SFBC:BRW-318,SFBC:BRW-318,2025-06-30,retrospective_brewery_timeline,active,108,Detonate Brewing Company,BRW-318,Brewery status reported by SFU archive
+SFBC:BRW-319/archive,SFBC:BRW-319,SFBC:BRW-319,2025-06-30,retrospective_brewery_timeline,active,108,Elevation 57 Brewing Company,BRW-319,Brewery status reported by SFU archive
+SFBC:BRW-320/archive,SFBC:BRW-320,SFBC:BRW-320,2025-06-30,retrospective_brewery_timeline,active,108,Trail Beer Refinery,BRW-320,Brewery status reported by SFU archive
+SFBC:BRW-321/archive,SFBC:BRW-321,SFBC:BRW-321,2025-06-30,retrospective_brewery_timeline,active,108,Electric Bicycle Brewing Company,BRW-321,Brewery status reported by SFU archive
+SFBC:BRW-322/archive,SFBC:BRW-322,SFBC:BRW-322,2025-06-30,retrospective_brewery_timeline,active,108,Northpaw Brew Company,BRW-322,Brewery status reported by SFU archive
+SFBC:BRW-323/archive,SFBC:BRW-323,SFBC:BRW-323,2025-06-30,retrospective_brewery_timeline,active,108,Bulkley Valley Brewery,BRW-323,Brewery status reported by SFU archive
+SFBC:BRW-324/archive,SFBC:BRW-324,SFBC:BRW-324,2025-06-30,retrospective_brewery_timeline,closed,108,Flashback Brewing Company,BRW-324,Brewery status reported by SFU archive
+SFBC:BRW-325/archive,SFBC:BRW-325,SFBC:BRW-325,2025-06-30,retrospective_brewery_timeline,active,108,Hornby Island Brewing Company,BRW-325,Brewery status reported by SFU archive
+SFBC:BRW-326/archive,SFBC:BRW-326,SFBC:BRW-326,2025-06-30,retrospective_brewery_timeline,active,108,Howl Brewing Company,BRW-326,Brewery status reported by SFU archive
+SFBC:BRW-327/archive,SFBC:BRW-327,SFBC:BRW-327,2025-06-30,retrospective_brewery_timeline,active,108,Land and Sea Brewing Company,BRW-327,Brewery status reported by SFU archive
+SFBC:BRW-328/archive,SFBC:BRW-328,SFBC:BRW-328,2025-06-30,retrospective_brewery_timeline,active,108,Mighty Peace Brewing Company,BRW-328,Brewery status reported by SFU archive
+SFBC:BRW-329/archive,SFBC:BRW-329,SFBC:BRW-329,2025-06-30,retrospective_brewery_timeline,active,108,Pemberton Brewing Company,BRW-329,Brewery status reported by SFU archive
+SFBC:BRW-330/archive,SFBC:BRW-330,SFBC:BRW-330,2025-06-30,retrospective_brewery_timeline,active,108,Small Block Brewing Company,BRW-330,Brewery status reported by SFU archive
+SFBC:BRW-331/archive,SFBC:BRW-331,SFBC:BRW-331,2025-06-30,retrospective_brewery_timeline,active,108,Smithers Brewing Company,BRW-331,Brewery status reported by SFU archive
+SFBC:BRW-332/archive,SFBC:BRW-332,SFBC:BRW-332,2025-06-30,retrospective_brewery_timeline,active,108,Trench Brewing and Distilling,BRW-332,Brewery status reported by SFU archive
+SFBC:BRW-333/archive,SFBC:BRW-333,SFBC:BRW-333,2025-06-30,retrospective_brewery_timeline,active,108,Vice and Virtue Brewing Company,BRW-333,Brewery status reported by SFU archive
+SFBC:BRW-334/archive,SFBC:BRW-334,SFBC:BRW-334,2025-06-30,retrospective_brewery_timeline,active,108,Alchemy Brewing Company,BRW-334,Brewery status reported by SFU archive
+SFBC:BRW-335/archive,SFBC:BRW-335,SFBC:BRW-335,2025-06-30,retrospective_brewery_timeline,active,108,Loudmouth Brewing Company,BRW-335,Brewery status reported by SFU archive
+SFBC:BRW-336/archive,SFBC:BRW-336,SFBC:BRW-336,2025-06-30,retrospective_brewery_timeline,active,108,The Beer Farmers,BRW-336,Brewery status reported by SFU archive
+SFBC:BRW-337/archive,SFBC:BRW-337,SFBC:BRW-337,2025-06-30,retrospective_brewery_timeline,active,108,Wild Ambition Brewing Company,BRW-337,Brewery status reported by SFU archive
+SFBC:BRW-338/archive,SFBC:BRW-338,SFBC:BRW-338,2025-06-30,retrospective_brewery_timeline,closed,108,Taylight Brewing Company,BRW-338,Brewery status reported by SFU archive
+SFBC:BRW-339/archive,SFBC:BRW-339,SFBC:BRW-339,2025-06-30,retrospective_brewery_timeline,active,108,Whistle Buoy Brewing Company,BRW-339,Brewery status reported by SFU archive
+SFBC:BRW-340/archive,SFBC:BRW-340,SFBC:BRW-340,2025-06-30,retrospective_brewery_timeline,closed,108,Cliffside Brewing Company,BRW-340,Brewery status reported by SFU archive
+SFBC:BRW-341/archive,SFBC:BRW-341,SFBC:BRW-341,2025-06-30,retrospective_brewery_timeline,active,108,Container Brewing Company,BRW-341,Brewery status reported by SFU archive
+SFBC:BRW-342/archive,SFBC:BRW-342,SFBC:BRW-342,2025-06-30,retrospective_brewery_timeline,active,108,Farm Country Brewing Company,BRW-342,Brewery status reported by SFU archive
+SFBC:BRW-343/archive,SFBC:BRW-343,SFBC:BRW-343,2025-06-30,retrospective_brewery_timeline,active,108,Another Beer Company,BRW-343,Brewery status reported by SFU archive
+SFBC:BRW-344/archive,SFBC:BRW-344,SFBC:BRW-344,2025-06-30,retrospective_brewery_timeline,active,108,Ace Brewing Company,BRW-344,Brewery status reported by SFU archive
+SFBC:BRW-345/archive,SFBC:BRW-345,SFBC:BRW-345,2025-06-30,retrospective_brewery_timeline,closed,108,The Bakery Brewing Company,BRW-345,Brewery status reported by SFU archive
+SFBC:BRW-346/archive,SFBC:BRW-346,SFBC:BRW-346,2025-06-30,retrospective_brewery_timeline,active,108,Barn Owl Brewing Company,BRW-346,Brewery status reported by SFU archive
+SFBC:BRW-347/archive,SFBC:BRW-347,SFBC:BRW-347,2025-06-30,retrospective_brewery_timeline,active,108,Bright Eye Brewing Company,BRW-347,Brewery status reported by SFU archive
+SFBC:BRW-348/archive,SFBC:BRW-348,SFBC:BRW-348,2025-06-30,retrospective_brewery_timeline,active,108,Camp Beer Company,BRW-348,Brewery status reported by SFU archive
+SFBC:BRW-349/archive,SFBC:BRW-349,SFBC:BRW-349,2025-06-30,retrospective_brewery_timeline,active,108,Copper Brewing Company,BRW-349,Brewery status reported by SFU archive
+SFBC:BRW-350/archive,SFBC:BRW-350,SFBC:BRW-350,2025-06-30,retrospective_brewery_timeline,active,108,Dog Mountain Brewing Company,BRW-350,Brewery status reported by SFU archive
+SFBC:BRW-351/archive,SFBC:BRW-351,SFBC:BRW-351,2025-06-30,retrospective_brewery_timeline,active,108,Empty Keg Brew House,BRW-351,Brewery status reported by SFU archive
+SFBC:BRW-352/archive,SFBC:BRW-352,SFBC:BRW-352,2025-06-30,retrospective_brewery_timeline,active,108,Five Roads Brewing Company,BRW-352,Brewery status reported by SFU archive
+SFBC:BRW-353/archive,SFBC:BRW-353,SFBC:BRW-353,2025-06-30,retrospective_brewery_timeline,active,108,New Tradition Brewing Corporation,BRW-353,Brewery status reported by SFU archive
+SFBC:BRW-354/archive,SFBC:BRW-354,SFBC:BRW-354,2025-06-30,retrospective_brewery_timeline,active,108,North Point Brewing Company,BRW-354,Brewery status reported by SFU archive
+SFBC:BRW-355/archive,SFBC:BRW-355,SFBC:BRW-355,2025-06-30,retrospective_brewery_timeline,active,108,Rumpus Beer Company,BRW-355,Brewery status reported by SFU archive
+SFBC:BRW-356/archive,SFBC:BRW-356,SFBC:BRW-356,2025-06-30,retrospective_brewery_timeline,active,108,Rustic Reel Brewing Company,BRW-356,Brewery status reported by SFU archive
+SFBC:BRW-357/archive,SFBC:BRW-357,SFBC:BRW-357,2025-06-30,retrospective_brewery_timeline,active,108,Slackwater Brewing Company,BRW-357,Brewery status reported by SFU archive
+SFBC:BRW-358/archive,SFBC:BRW-358,SFBC:BRW-358,2025-06-30,retrospective_brewery_timeline,active,108,Slow Hand Beer Company,BRW-358,Brewery status reported by SFU archive
+SFBC:BRW-359/archive,SFBC:BRW-359,SFBC:BRW-359,2025-06-30,retrospective_brewery_timeline,active,108,Streetcar Brewing Company,BRW-359,Brewery status reported by SFU archive
+SFBC:BRW-360/archive,SFBC:BRW-360,SFBC:BRW-360,2025-06-30,retrospective_brewery_timeline,active,108,Tailout Brewing Company,BRW-360,Brewery status reported by SFU archive
+SFBC:BRW-361/archive,SFBC:BRW-361,SFBC:BRW-361,2025-06-30,retrospective_brewery_timeline,active,108,Tinhouse Brewing Company,BRW-361,Brewery status reported by SFU archive
+SFBC:BRW-362/archive,SFBC:BRW-362,SFBC:BRW-362,2025-06-30,retrospective_brewery_timeline,active,108,Wildeye Brewing Company,BRW-362,Brewery status reported by SFU archive
+SFBC:BRW-363/archive,SFBC:BRW-363,SFBC:BRW-363,2025-06-30,retrospective_brewery_timeline,closed,108,Breakaway Brewing Company,BRW-363,Brewery status reported by SFU archive
+SFBC:BRW-364/archive,SFBC:BRW-364,SFBC:BRW-364,2025-06-30,retrospective_brewery_timeline,active,108,Barnside Brewing Company,BRW-364,Brewery status reported by SFU archive
+SFBC:BRW-365/archive,SFBC:BRW-365,SFBC:BRW-365,2025-06-30,retrospective_brewery_timeline,closed,108,Bricklayer Brewing Company,BRW-365,Brewery status reported by SFU archive
+SFBC:BRW-366/archive,SFBC:BRW-366,SFBC:BRW-366,2025-06-30,retrospective_brewery_timeline,active,108,Erie Creek Brewing Company,BRW-366,Brewery status reported by SFU archive
+SFBC:BRW-367/archive,SFBC:BRW-367,SFBC:BRW-367,2025-06-30,retrospective_brewery_timeline,active,108,Farmhouse Brewing Company,BRW-367,Brewery status reported by SFU archive
+SFBC:BRW-368/archive,SFBC:BRW-368,SFBC:BRW-368,2025-06-30,retrospective_brewery_timeline,active,108,Fox Mountain Brewing Company,BRW-368,Brewery status reported by SFU archive
+SFBC:BRW-369/archive,SFBC:BRW-369,SFBC:BRW-369,2025-06-30,retrospective_brewery_timeline,active,108,Jackknife Brewing Company,BRW-369,Brewery status reported by SFU archive
+SFBC:BRW-370/archive,SFBC:BRW-370,SFBC:BRW-370,2025-06-30,retrospective_brewery_timeline,active,108,La Cerveceria Astilleros,BRW-370,Brewery status reported by SFU archive
+SFBC:BRW-371/archive,SFBC:BRW-371,SFBC:BRW-371,2025-06-30,retrospective_brewery_timeline,active,108,Mountainview Brewing Company,BRW-371,Brewery status reported by SFU archive
+SFBC:BRW-372/archive,SFBC:BRW-372,SFBC:BRW-372,2025-06-30,retrospective_brewery_timeline,active,108,North Basin Brewing Company,BRW-372,Brewery status reported by SFU archive
+SFBC:BRW-373/archive,SFBC:BRW-373,SFBC:BRW-373,2025-06-30,retrospective_brewery_timeline,active,108,Patina Brewing Company Brew House and BBQ,BRW-373,Brewery status reported by SFU archive
+SFBC:BRW-374/archive,SFBC:BRW-374,SFBC:BRW-374,2025-06-30,retrospective_brewery_timeline,active,108,Shore Line Brewing Company,BRW-374,Brewery status reported by SFU archive
+SFBC:BRW-375/archive,SFBC:BRW-375,SFBC:BRW-375,2025-06-30,retrospective_brewery_timeline,active,108,Superflux Beer Company,BRW-375,Brewery status reported by SFU archive
+SFBC:BRW-376/archive,SFBC:BRW-376,SFBC:BRW-376,2025-06-30,retrospective_brewery_timeline,active,108,Ucluelet Brewing Company,BRW-376,Brewery status reported by SFU archive
+SFBC:BRW-377/archive,SFBC:BRW-377,SFBC:BRW-377,2025-06-30,retrospective_brewery_timeline,closed,108,Ursa Minor Brewing Company,BRW-377,Brewery status reported by SFU archive
+SFBC:BRW-378/archive,SFBC:BRW-378,SFBC:BRW-378,2025-06-30,retrospective_brewery_timeline,active,108,V2V Black Hops Brewing Company,BRW-378,Brewery status reported by SFU archive
+SFBC:BRW-379/archive,SFBC:BRW-379,SFBC:BRW-379,2025-06-30,retrospective_brewery_timeline,active,108,Alberni Brewing Company,BRW-379,Brewery status reported by SFU archive
+SFBC:BRW-380/archive,SFBC:BRW-380,SFBC:BRW-380,2025-06-30,retrospective_brewery_timeline,active,108,Beacon Brewing Company,BRW-380,Brewery status reported by SFU archive
+SFBC:BRW-381/archive,SFBC:BRW-381,SFBC:BRW-381,2025-06-30,retrospective_brewery_timeline,active,108,Boardwalk Brewing Company,BRW-381,Brewery status reported by SFU archive
+SFBC:BRW-382/archive,SFBC:BRW-382,SFBC:BRW-382,2025-06-30,retrospective_brewery_timeline,active,108,Devil's Bath Brewing Company,BRW-382,Brewery status reported by SFU archive
+SFBC:BRW-383/archive,SFBC:BRW-383,SFBC:BRW-383,2025-06-30,retrospective_brewery_timeline,active,108,Fern + Cedar Brewing Company,BRW-383,Brewery status reported by SFU archive
+SFBC:BRW-384/archive,SFBC:BRW-384,SFBC:BRW-384,2025-06-30,retrospective_brewery_timeline,active,108,Galaxie Craft Brewhouse,BRW-384,Brewery status reported by SFU archive
+SFBC:BRW-385/archive,SFBC:BRW-385,SFBC:BRW-385,2025-06-30,retrospective_brewery_timeline,active,108,Giant's Head Brewing Company,BRW-385,Brewery status reported by SFU archive
+SFBC:BRW-386/archive,SFBC:BRW-386,SFBC:BRW-386,2025-06-30,retrospective_brewery_timeline,active,108,Grist and Mash Brewery,BRW-386,Brewery status reported by SFU archive
+SFBC:BRW-387/archive,SFBC:BRW-387,SFBC:BRW-387,2025-06-30,retrospective_brewery_timeline,active,108,Lakesider Brewing Company,BRW-387,Brewery status reported by SFU archive
+SFBC:BRW-388/archive,SFBC:BRW-388,SFBC:BRW-388,2025-06-30,retrospective_brewery_timeline,active,108,Locality Brewing Company,BRW-388,Brewery status reported by SFU archive
+SFBC:BRW-389/archive,SFBC:BRW-389,SFBC:BRW-389,2025-06-30,retrospective_brewery_timeline,active,108,Neighbourhood Brewing Company,BRW-389,Brewery status reported by SFU archive
+SFBC:BRW-390/archive,SFBC:BRW-390,SFBC:BRW-390,2025-06-30,retrospective_brewery_timeline,active,108,The Office Brewery,BRW-390,Brewery status reported by SFU archive
+SFBC:BRW-391/archive,SFBC:BRW-391,SFBC:BRW-391,2025-06-30,retrospective_brewery_timeline,active,108,Radium Brewing Company,BRW-391,Brewery status reported by SFU archive
+SFBC:BRW-392/archive,SFBC:BRW-392,SFBC:BRW-392,2025-06-30,retrospective_brewery_timeline,active,108,Wild North Brewing Company,BRW-392,Brewery status reported by SFU archive
+SFBC:BRW-393/archive,SFBC:BRW-393,SFBC:BRW-393,2025-06-30,retrospective_brewery_timeline,closed,108,Studio Brewing Company,BRW-393,Brewery status reported by SFU archive
+SFBC:BRW-394/archive,SFBC:BRW-394,SFBC:BRW-394,2025-06-30,retrospective_brewery_timeline,active,108,Brookswood Brewing Company,BRW-394,Brewery status reported by SFU archive
+SFBC:BRW-395/archive,SFBC:BRW-395,SFBC:BRW-395,2025-06-30,retrospective_brewery_timeline,active,108,Grey Fox Brewing Company,BRW-395,Brewery status reported by SFU archive
+SFBC:BRW-396/archive,SFBC:BRW-396,SFBC:BRW-396,2025-06-30,retrospective_brewery_timeline,active,108,Home Town Beer Makers,BRW-396,Brewery status reported by SFU archive
+SFBC:BRW-397/archive,SFBC:BRW-397,SFBC:BRW-397,2025-06-30,retrospective_brewery_timeline,active,108,Lillooet Brewing Company,BRW-397,Brewery status reported by SFU archive
+SFBC:BRW-398/archive,SFBC:BRW-398,SFBC:BRW-398,2025-06-30,retrospective_brewery_timeline,active,108,Rusted Rake Brewing Company,BRW-398,Brewery status reported by SFU archive
+SFBC:BRW-399/archive,SFBC:BRW-399,SFBC:BRW-399,2025-06-30,retrospective_brewery_timeline,active,108,Shaketown Brewing Company,BRW-399,Brewery status reported by SFU archive
+SFBC:BRW-400/archive,SFBC:BRW-400,SFBC:BRW-400,2025-06-30,retrospective_brewery_timeline,active,108,Tiki Jon's Tiki Lounge and Brewery,BRW-400,Brewery status reported by SFU archive
+SFBC:BRW-401/archive,SFBC:BRW-401,SFBC:BRW-401,2025-06-30,retrospective_brewery_timeline,active,108,Unleashed Brewing Company,BRW-401,Brewery status reported by SFU archive
+SFBC:BRW-402/archive,SFBC:BRW-402,SFBC:BRW-402,2025-06-30,retrospective_brewery_timeline,active,108,Sidekick Brewing Company,BRW-402,Brewery status reported by SFU archive
+SFBC:BRW-403/archive,SFBC:BRW-403,SFBC:BRW-403,2025-06-30,retrospective_brewery_timeline,active,108,Railside Brewing Company,BRW-403,Brewery status reported by SFU archive
+SFBC:BRW-404/archive,SFBC:BRW-404,SFBC:BRW-404,2025-06-30,retrospective_brewery_timeline,active,108,Abandoned Rail Brewing Company,BRW-404,Brewery status reported by SFU archive
+SFBC:BRW-407/archive,SFBC:BRW-407,SFBC:BRW-407,2025-06-30,retrospective_brewery_timeline,closed,108,Hearthstone Brewery,BRW-407,Brewery status reported by SFU archive
+SFBC:BRW-408/archive,SFBC:BRW-408,SFBC:BRW-408,2025-06-30,retrospective_brewery_timeline,active,108,Monkey Nine Brewery Company,BRW-408,Brewery status reported by SFU archive
+SFBC:BRW-409/archive,SFBC:BRW-409,SFBC:BRW-409,2025-06-30,retrospective_brewery_timeline,active,108,Van Urban Beer Company,BRW-409,Brewery status reported by SFU archive
+SFBC:BRW-412/archive,SFBC:BRW-412,SFBC:BRW-412,2025-06-30,retrospective_brewery_timeline,active,108,Merecroft Village Pub and Restaurant,BRW-412,Brewery status reported by SFU archive
+SFBC:BRW-413/archive,SFBC:BRW-413,SFBC:BRW-413,2025-06-30,retrospective_brewery_timeline,closed,108,Old Fort Brewing Company,BRW-413,Brewery status reported by SFU archive
+SFBC:BRW-414/archive,SFBC:BRW-414,SFBC:BRW-414,2025-06-30,retrospective_brewery_timeline,closed,108,Canadian Gold Brewing Company,BRW-414,Brewery status reported by SFU archive
+SFBC:BRW-415/archive,SFBC:BRW-415,SFBC:BRW-415,2025-06-30,retrospective_brewery_timeline,closed,108,Uncle Ben's Tartan Brewery,BRW-415,Brewery status reported by SFU archive
+SFBC:BRW-416/archive,SFBC:BRW-416,SFBC:BRW-416,2025-06-30,retrospective_brewery_timeline,closed,108,Prince George Breweries Limited,BRW-416,Brewery status reported by SFU archive
+SFBC:BRW-418/archive,SFBC:BRW-418,SFBC:BRW-418,2025-06-30,retrospective_brewery_timeline,closed,108,O'Keefe Old Vienna Brewing Company,BRW-418,Brewery status reported by SFU archive
+SFBC:BRW-420/archive,SFBC:BRW-420,SFBC:BRW-420,2025-06-30,retrospective_brewery_timeline,active,108,Pacific Western Brewing Company,BRW-420,Brewery status reported by SFU archive
+SFBC:BRW-421/archive,SFBC:BRW-421,SFBC:BRW-421,2025-06-30,retrospective_brewery_timeline,closed,108,Cog and Kettle Brewing Company,BRW-421,Brewery status reported by SFU archive
+SFBC:BRW-422/archive,SFBC:BRW-422,SFBC:BRW-422,2025-06-30,retrospective_brewery_timeline,closed,108,Coquitlam / Legend's Brewing Company,BRW-422,Brewery status reported by SFU archive
+SFBC:BRW-424/archive,SFBC:BRW-424,SFBC:BRW-424,2025-06-30,retrospective_brewery_timeline,active,108,Columbia Brewing Company,BRW-424,Brewery status reported by SFU archive
+SFBC:BRW-425/archive,SFBC:BRW-425,SFBC:BRW-425,2025-06-30,retrospective_brewery_timeline,closed,108,Sick's Capilano Brewery / Molson's,BRW-425,Brewery status reported by SFU archive
+SFBC:BRW-426/archive,SFBC:BRW-426,SFBC:BRW-426,2025-06-30,retrospective_brewery_timeline,closed,108,E & N / Excelsior / Fairall Brothers Brewery,BRW-426,Brewery status reported by SFU archive
+SFBC:BRW-427/archive,SFBC:BRW-427,SFBC:BRW-427,2025-06-30,retrospective_brewery_timeline,active,108,Buffalo Rouge Brewing Company,BRW-427,Brewery status reported by SFU archive
+SFBC:BRW-429/archive,SFBC:BRW-429,SFBC:BRW-429,2025-06-30,retrospective_brewery_timeline,active,108,Grand Forks Beer Company,BRW-429,Brewery status reported by SFU archive
+SFBC:BRW-430/archive,SFBC:BRW-430,SFBC:BRW-430,2025-06-30,retrospective_brewery_timeline,active,108,Swift Brewing Company,BRW-430,Brewery status reported by SFU archive
+SFBC:BRW-431/archive,SFBC:BRW-431,SFBC:BRW-431,2025-06-30,retrospective_brewery_timeline,active,108,Millstream Beverage Company,BRW-431,Brewery status reported by SFU archive
+SFBC:BRW-433/archive,SFBC:BRW-433,SFBC:BRW-433,2025-06-30,retrospective_brewery_timeline,closed,108,Jackson's Social Club,BRW-433,Brewery status reported by SFU archive
+SFBC:BRW-434/archive,SFBC:BRW-434,SFBC:BRW-434,2025-06-30,retrospective_brewery_timeline,active,108,Cask and Cleaver Brewing Company,BRW-434,Brewery status reported by SFU archive
+SFBC:BRW-435/archive,SFBC:BRW-435,SFBC:BRW-435,2025-06-30,retrospective_brewery_timeline,active,108,HUBco Brewing Company,BRW-435,Brewery status reported by SFU archive
+SFBC:BRW-436/archive,SFBC:BRW-436,SFBC:BRW-436,2025-06-30,retrospective_brewery_timeline,active,108,Deadfall Brewing Company,BRW-436,Brewery status reported by SFU archive
+SFBC:BRW-437/archive,SFBC:BRW-437,SFBC:BRW-437,2025-06-30,retrospective_brewery_timeline,active,108,Hatching Post,BRW-437,Brewery status reported by SFU archive
+SFBC:BRW-439/archive,SFBC:BRW-439,SFBC:BRW-439,2025-06-30,retrospective_brewery_timeline,closed,108,"Cooper, Perkins and Company",BRW-439,Brewery status reported by SFU archive
+SFBC:BRW-441/archive,SFBC:BRW-441,SFBC:BRW-441,2025-06-30,retrospective_brewery_timeline,closed,108,Phoenix Brewing Co.,BRW-441,Brewery status reported by SFU archive
+SFBC:BRW-442/archive,SFBC:BRW-442,SFBC:BRW-442,2025-06-30,retrospective_brewery_timeline,active,108,Kelowna Beer Institute,BRW-442,Brewery status reported by SFU archive
+SFBC:BRW-443/archive,SFBC:BRW-443,SFBC:BRW-443,2025-06-30,retrospective_brewery_timeline,closed,108,Big Surf Beer Company,BRW-443,Brewery status reported by SFU archive
+SFBC:BRW-444/archive,SFBC:BRW-444,SFBC:BRW-444,2025-06-30,retrospective_brewery_timeline,closed,108,North Island Brewing Company,BRW-444,Brewery status reported by SFU archive
+SFBC:BRW-445/archive,SFBC:BRW-445,SFBC:BRW-445,2025-06-30,retrospective_brewery_timeline,active,108,Beva Brewing And Blending,BRW-445,Brewery status reported by SFU archive
+SFBC:BRW-446/archive,SFBC:BRW-446,SFBC:BRW-446,2025-06-30,retrospective_brewery_timeline,closed,108,CowDog Brew Company,BRW-446,Brewery status reported by SFU archive
+SFBC:BRW-447/archive,SFBC:BRW-447,SFBC:BRW-447,2025-06-30,retrospective_brewery_timeline,active,108,Project Hops,BRW-447,Brewery status reported by SFU archive
+SFBC:BRW-448/archive,SFBC:BRW-448,SFBC:BRW-448,2025-06-30,retrospective_brewery_timeline,closed,108,Be Right Back Brewing,BRW-448,Brewery status reported by SFU archive
+SFBC:BRW-449/archive,SFBC:BRW-449,SFBC:BRW-449,2025-06-30,retrospective_brewery_timeline,active,108,Big Bear Beer Company,BRW-449,Brewery status reported by SFU archive
+SFBC:BRW-450/archive,SFBC:BRW-450,SFBC:BRW-450,2025-06-30,retrospective_brewery_timeline,closed,108,Nanaimo Brewing Co.,BRW-450,Brewery status reported by SFU archive
+SFBC:BRW-453/archive,SFBC:BRW-453,SFBC:BRW-453,2025-06-30,retrospective_brewery_timeline,closed,108,British Columbia Breweries / Brewers and Distillers of Vancouver,BRW-453,Brewery status reported by SFU archive
+SFBC:BRW-455/archive,SFBC:BRW-455,SFBC:BRW-455,2025-06-30,retrospective_brewery_timeline,closed,108,City Brewery,BRW-455,Brewery status reported by SFU archive
+SFBC:BRW-456/archive,SFBC:BRW-456,SFBC:BRW-456,2025-06-30,retrospective_brewery_timeline,closed,108,Vancouver Breweries / Carling O'Keefe,BRW-456,Brewery status reported by SFU archive
+SFBC:BRW-457/archive,SFBC:BRW-457,SFBC:BRW-457,2025-06-30,retrospective_brewery_timeline,closed,108,Red Star Brewery,BRW-457,Brewery status reported by SFU archive
+SFBC:BRW-459/archive,SFBC:BRW-459,SFBC:BRW-459,2025-06-30,retrospective_brewery_timeline,active,108,Molson Coors Fraser Valley Brewery,BRW-459,Brewery status reported by SFU archive
+SFBC:BRW-460/archive,SFBC:BRW-460,SFBC:BRW-460,2025-06-30,retrospective_brewery_timeline,closed,108,Kelowna Brewing Company,BRW-460,Brewery status reported by SFU archive
+SFBC:BRW-461/archive,SFBC:BRW-461,SFBC:BRW-461,2025-06-30,retrospective_brewery_timeline,closed,108,Princeton Brewing Company,BRW-461,Brewery status reported by SFU archive
+SFBC:BRW-462/archive,SFBC:BRW-462,SFBC:BRW-462,2025-06-30,retrospective_brewery_timeline,closed,108,Lake Country Brewing,BRW-462,Brewery status reported by SFU archive
+SFBC:BRW-463/archive,SFBC:BRW-463,SFBC:BRW-463,2025-06-30,retrospective_brewery_timeline,active,108,Rewind Beer Company,BRW-463,Brewery status reported by SFU archive
+SFBC:BRW-464/archive,SFBC:BRW-464,SFBC:BRW-464,2025-06-30,retrospective_brewery_timeline,active,108,Threefold Brewery,BRW-464,Brewery status reported by SFU archive
+SFBC:BRW-469/archive,SFBC:BRW-469,SFBC:BRW-469,2025-06-30,retrospective_brewery_timeline,active,108,Seven 10 Social at Splitsville,BRW-469,Brewery status reported by SFU archive

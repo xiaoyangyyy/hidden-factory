@@ -1,0 +1,429 @@
+operator_id,source,source_id,operator_name,country_code,entity_basis
+SFBC:BRW-1,SFBC,BRW-1,Parallel 49 Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-2,SFBC,BRW-2,Main Street Brewing,CA,brewery_label_not_owner
+SFBC:BRW-3,SFBC,BRW-3,Brassneck Brewery,CA,brewery_label_not_owner
+SFBC:BRW-4,SFBC,BRW-4,Steel Toad Brewery,CA,brewery_label_not_owner
+SFBC:BRW-5,SFBC,BRW-5,Parkside Brewery,CA,brewery_label_not_owner
+SFBC:BRW-6,SFBC,BRW-6,Strathcona Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-7,SFBC,BRW-7,Luppolo Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-8,SFBC,BRW-8,Gladstone Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-9,SFBC,BRW-9,Beach Fire Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-10,SFBC,BRW-10,Yellow Dog Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-11,SFBC,BRW-11,Nelson Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-12,SFBC,BRW-12,Brewhall,CA,brewery_label_not_owner
+SFBC:BRW-13,SFBC,BRW-13,Green Leaf Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-14,SFBC,BRW-14,Steamworks Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-15,SFBC,BRW-15,Howe Sound Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-16,SFBC,BRW-16,Spinnakers Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-17,SFBC,BRW-17,Île Sauvage Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-18,SFBC,BRW-18,Sooke Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-19,SFBC,BRW-19,Fraser Mills Fermentation Company,CA,brewery_label_not_owner
+SFBC:BRW-20,SFBC,BRW-20,House of Funk Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-21,SFBC,BRW-21,Batch 44 Brewery,CA,brewery_label_not_owner
+SFBC:BRW-22,SFBC,BRW-22,Tapworks,CA,brewery_label_not_owner
+SFBC:BRW-23,SFBC,BRW-23,Townsite Brewery,CA,brewery_label_not_owner
+SFBC:BRW-24,SFBC,BRW-24,Herald Street Brew Works,CA,brewery_label_not_owner
+SFBC:BRW-26,SFBC,BRW-26,Cumberland Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-27,SFBC,BRW-27,Bayview Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-28,SFBC,BRW-28,Brewing August,CA,brewery_label_not_owner
+SFBC:BRW-29,SFBC,BRW-29,Small Gods Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-30,SFBC,BRW-30,Driftwood Brewery,CA,brewery_label_not_owner
+SFBC:BRW-31,SFBC,BRW-31,Brave Brewing,CA,brewery_label_not_owner
+SFBC:BRW-32,SFBC,BRW-32,Victoria-Phoenix / Lucky Lager / Labatt's,CA,brewery_label_not_owner
+SFBC:BRW-33,SFBC,BRW-33,Colonial Brewery,CA,brewery_label_not_owner
+SFBC:BRW-34,SFBC,BRW-34,Picht's Brewery,CA,brewery_label_not_owner
+SFBC:BRW-35,SFBC,BRW-35,Steinberger's Brewery,CA,brewery_label_not_owner
+SFBC:BRW-36,SFBC,BRW-36,Colonial Brewery,CA,brewery_label_not_owner
+SFBC:BRW-37,SFBC,BRW-37,Lillooet Brewery,CA,brewery_label_not_owner
+SFBC:BRW-38,SFBC,BRW-38,Halfway House Brewery,CA,brewery_label_not_owner
+SFBC:BRW-39,SFBC,BRW-39,James Bay Brewery,CA,brewery_label_not_owner
+SFBC:BRW-40,SFBC,BRW-40,Lion Brewery,CA,brewery_label_not_owner
+SFBC:BRW-41,SFBC,BRW-41,Westminster Brewery / Lucky Lager / Labatt's,CA,brewery_label_not_owner
+SFBC:BRW-42,SFBC,BRW-42,Bavaria Brewery,CA,brewery_label_not_owner
+SFBC:BRW-43,SFBC,BRW-43,Duhig Brewery,CA,brewery_label_not_owner
+SFBC:BRW-44,SFBC,BRW-44,Millstream / Nanaimo Brewery,CA,brewery_label_not_owner
+SFBC:BRW-45,SFBC,BRW-45,Barkerville Brewery,CA,brewery_label_not_owner
+SFBC:BRW-46,SFBC,BRW-46,Seymour City Brewery (Erb),CA,brewery_label_not_owner
+SFBC:BRW-47,SFBC,BRW-47,Seymour City Brewery (Steinberger),CA,brewery_label_not_owner
+SFBC:BRW-48,SFBC,BRW-48,Quesnelllemouth Brewery,CA,brewery_label_not_owner
+SFBC:BRW-49,SFBC,BRW-49,Jones and Cahn Brewery,CA,brewery_label_not_owner
+SFBC:BRW-50,SFBC,BRW-50,Hertlein / Steitz and Edwards Brewers,CA,brewery_label_not_owner
+SFBC:BRW-51,SFBC,BRW-51,R.L. and Company,CA,brewery_label_not_owner
+SFBC:BRW-52,SFBC,BRW-52,William Jenkins Brewery and Distillery,CA,brewery_label_not_owner
+SFBC:BRW-53,SFBC,BRW-53,Woodcock's Brewery,CA,brewery_label_not_owner
+SFBC:BRW-54,SFBC,BRW-54,Kerr's / Phoenix Brewery,CA,brewery_label_not_owner
+SFBC:BRW-55,SFBC,BRW-55,Pinchbeck's Brewery,CA,brewery_label_not_owner
+SFBC:BRW-56,SFBC,BRW-56,Dominez the Brewer,CA,brewery_label_not_owner
+SFBC:BRW-57,SFBC,BRW-57,Millstream Brewery (Stuart and Keast),CA,brewery_label_not_owner
+SFBC:BRW-58,SFBC,BRW-58,City Brewery,CA,brewery_label_not_owner
+SFBC:BRW-59,SFBC,BRW-59,Vancouver / Carter Brothers Brewery,CA,brewery_label_not_owner
+SFBC:BRW-60,SFBC,BRW-60,Pacific Brewery,CA,brewery_label_not_owner
+SFBC:BRW-61,SFBC,BRW-61,Tiger Brewery,CA,brewery_label_not_owner
+SFBC:BRW-62,SFBC,BRW-62,Empire Brewery,CA,brewery_label_not_owner
+SFBC:BRW-63,SFBC,BRW-63,Lansdowne Brewery,CA,brewery_label_not_owner
+SFBC:BRW-64,SFBC,BRW-64,Red Lion Brewery,CA,brewery_label_not_owner
+SFBC:BRW-65,SFBC,BRW-65,Savonas Ferry Brewery,CA,brewery_label_not_owner
+SFBC:BRW-66,SFBC,BRW-66,Mainland Brewery,CA,brewery_label_not_owner
+SFBC:BRW-67,SFBC,BRW-67,City / Red Cross Brewery,CA,brewery_label_not_owner
+SFBC:BRW-68,SFBC,BRW-68,Doering and Marstrand Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-69,SFBC,BRW-69,San Francisco Brewery,CA,brewery_label_not_owner
+SFBC:BRW-70,SFBC,BRW-70,Columbia Brewery,CA,brewery_label_not_owner
+SFBC:BRW-71,SFBC,BRW-71,North Arm Brewery,CA,brewery_label_not_owner
+SFBC:BRW-72,SFBC,BRW-72,Righton / Kootenay Brewery,CA,brewery_label_not_owner
+SFBC:BRW-73,SFBC,BRW-73,Revelstoke Brewery,CA,brewery_label_not_owner
+SFBC:BRW-74,SFBC,BRW-74,Empire Brewery,CA,brewery_label_not_owner
+SFBC:BRW-75,SFBC,BRW-75,Union Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-76,SFBC,BRW-76,Vernon Brewery,CA,brewery_label_not_owner
+SFBC:BRW-77,SFBC,BRW-77,Walter / Smith / Wills Brewery,CA,brewery_label_not_owner
+SFBC:BRW-78,SFBC,BRW-78,Nelson / Kootenay Brewery,CA,brewery_label_not_owner
+SFBC:BRW-80,SFBC,BRW-80,Columbia Brewery,CA,brewery_label_not_owner
+SFBC:BRW-81,SFBC,BRW-81,Rossland Spring Brewery,CA,brewery_label_not_owner
+SFBC:BRW-82,SFBC,BRW-82,Lion Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-83,SFBC,BRW-83,Trail Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-84,SFBC,BRW-84,"Kootenay Brewing, Malting and Distilling Company",CA,brewery_label_not_owner
+SFBC:BRW-85,SFBC,BRW-85,Stanley Park Brewery,CA,brewery_label_not_owner
+SFBC:BRW-86,SFBC,BRW-86,Grand Forks Brewery,CA,brewery_label_not_owner
+SFBC:BRW-87,SFBC,BRW-87,Lion Brewery,CA,brewery_label_not_owner
+SFBC:BRW-88,SFBC,BRW-88,Sandon Brewery,CA,brewery_label_not_owner
+SFBC:BRW-89,SFBC,BRW-89,Kaslo Brewery,CA,brewery_label_not_owner
+SFBC:BRW-90,SFBC,BRW-90,Greenwood Brewery,CA,brewery_label_not_owner
+SFBC:BRW-91,SFBC,BRW-91,Castle Brewery,CA,brewery_label_not_owner
+SFBC:BRW-92,SFBC,BRW-92,New York Brewery,CA,brewery_label_not_owner
+SFBC:BRW-93,SFBC,BRW-93,Fairall's Brewery,CA,brewery_label_not_owner
+SFBC:BRW-94,SFBC,BRW-94,Milwaukee / Fluhrer's / Union Brewery,CA,brewery_label_not_owner
+SFBC:BRW-95,SFBC,BRW-95,Le Roi Brewery,CA,brewery_label_not_owner
+SFBC:BRW-96,SFBC,BRW-96,Imperial Brewing / Rainier of Canada,CA,brewery_label_not_owner
+SFBC:BRW-97,SFBC,BRW-97,Enterprise Brewery Limited,CA,brewery_label_not_owner
+SFBC:BRW-98,SFBC,BRW-98,Yuengling Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-100,SFBC,BRW-100,Cedar Cottage Brewery,CA,brewery_label_not_owner
+SFBC:BRW-101,SFBC,BRW-101,Ymir Brewery,CA,brewery_label_not_owner
+SFBC:BRW-102,SFBC,BRW-102,Moyie Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-103,SFBC,BRW-103,Columbia Brewery,CA,brewery_label_not_owner
+SFBC:BRW-104,SFBC,BRW-104,Fort Steele / Fernie Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-105,SFBC,BRW-105,Lansdowne Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-106,SFBC,BRW-106,Hartinger / Elkhorn Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-107,SFBC,BRW-107,James Kerrigan and Company,CA,brewery_label_not_owner
+SFBC:BRW-108,SFBC,BRW-108,Phoenix Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-109,SFBC,BRW-109,Glenora Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-110,SFBC,BRW-110,Mueller Brewery,CA,brewery_label_not_owner
+SFBC:BRW-112,SFBC,BRW-112,Atlin / Northern Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-113,SFBC,BRW-113,Imperial Brewery,CA,brewery_label_not_owner
+SFBC:BRW-114,SFBC,BRW-114,Lion Brewery,CA,brewery_label_not_owner
+SFBC:BRW-115,SFBC,BRW-115,Royal Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-117,SFBC,BRW-117,Silver Spring Brewery Limited,CA,brewery_label_not_owner
+SFBC:BRW-118,SFBC,BRW-118,Crow's Nest Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-119,SFBC,BRW-119,Fernie Brewery,CA,brewery_label_not_owner
+SFBC:BRW-120,SFBC,BRW-120,Revelstoke Brewery,CA,brewery_label_not_owner
+SFBC:BRW-122,SFBC,BRW-122,Armstrong Brewery,CA,brewery_label_not_owner
+SFBC:BRW-123,SFBC,BRW-123,Cranbrook Brewing and Malting Company,CA,brewery_label_not_owner
+SFBC:BRW-124,SFBC,BRW-124,Hedley Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-125,SFBC,BRW-125,Silver Spring Brewery Limited,CA,brewery_label_not_owner
+SFBC:BRW-126,SFBC,BRW-126,Okanagan Brewery,CA,brewery_label_not_owner
+SFBC:BRW-127,SFBC,BRW-127,Lardeau Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-129,SFBC,BRW-129,Elk Valley Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-130,SFBC,BRW-130,Merritt Brewery,CA,brewery_label_not_owner
+SFBC:BRW-131,SFBC,BRW-131,Kelowna Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-132,SFBC,BRW-132,Pilsener Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-136,SFBC,BRW-136,Canadian Brewing and Malting Company,CA,brewery_label_not_owner
+SFBC:BRW-137,SFBC,BRW-137,Cranbrook Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-142,SFBC,BRW-142,Esquimalt Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-143,SFBC,BRW-143,Old English Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-144,SFBC,BRW-144,Columbia Brewery / Nelson / Kootenay Trail Branch,CA,brewery_label_not_owner
+SFBC:BRW-145,SFBC,BRW-145,Coast Breweries / Luck Lager Breweries,CA,brewery_label_not_owner
+SFBC:BRW-148,SFBC,BRW-148,Caribou / Uncle Ben's / Pacific Western Brewing,CA,brewery_label_not_owner
+SFBC:BRW-149,SFBC,BRW-149,Interior Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-151,SFBC,BRW-151,Mountain Ales,CA,brewery_label_not_owner
+SFBC:BRW-152,SFBC,BRW-152,Horseshoe Bay Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-153,SFBC,BRW-153,Bryant Breweries,CA,brewery_label_not_owner
+SFBC:BRW-154,SFBC,BRW-154,Prairie Inn Pub and Cottage Brewery,CA,brewery_label_not_owner
+SFBC:BRW-155,SFBC,BRW-155,Granville Island Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-156,SFBC,BRW-156,Terminal Hotel Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-157,SFBC,BRW-157,Leeward Pub Brewery,CA,brewery_label_not_owner
+SFBC:BRW-158,SFBC,BRW-158,Vancouver Island Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-159,SFBC,BRW-159,Victoria Brewing and Malting Company,CA,brewery_label_not_owner
+SFBC:BRW-160,SFBC,BRW-160,Okanagan Spring Brewery Limited,CA,brewery_label_not_owner
+SFBC:BRW-161,SFBC,BRW-161,Shaftebury Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-162,SFBC,BRW-162,Steveston / Canadian Heritage Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-163,SFBC,BRW-163,Swans Brewery,CA,brewery_label_not_owner
+SFBC:BRW-164,SFBC,BRW-164,Whistler Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-165,SFBC,BRW-165,Sunshine Coast Brewers Limited,CA,brewery_label_not_owner
+SFBC:BRW-166,SFBC,BRW-166,Dockside Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-167,SFBC,BRW-167,Yaletown Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-168,SFBC,BRW-168,Bowen Island Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-169,SFBC,BRW-169,Tall Ship Ale Company,CA,brewery_label_not_owner
+SFBC:BRW-170,SFBC,BRW-170,Sailor Hagar's Brew Pub,CA,brewery_label_not_owner
+SFBC:BRW-171,SFBC,BRW-171,Storm Brewing Limited,CA,brewery_label_not_owner
+SFBC:BRW-172,SFBC,BRW-172,Russell Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-173,SFBC,BRW-173,Tin Whistle Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-174,SFBC,BRW-174,Bastion City Brewery,CA,brewery_label_not_owner
+SFBC:BRW-175,SFBC,BRW-175,Bear Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-176,SFBC,BRW-176,Mount Begbie Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-177,SFBC,BRW-177,Tree Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-178,SFBC,BRW-178,Mission Springs Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-179,SFBC,BRW-179,High Mountain Brewing Company Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-180,SFBC,BRW-180,Black Mountain Schoolhouse Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-181,SFBC,BRW-181,Kimberley Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-182,SFBC,BRW-182,Canoe Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-183,SFBC,BRW-183,R&B Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-184,SFBC,BRW-184,Barley Mill Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-185,SFBC,BRW-185,Ripple Rock Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-186,SFBC,BRW-186,Coquihalla Brewery,CA,brewery_label_not_owner
+SFBC:BRW-187,SFBC,BRW-187,Windermere Valley Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-188,SFBC,BRW-188,Wild Horse Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-189,SFBC,BRW-189,Buffalo Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-190,SFBC,BRW-190,Big River Brewing,CA,brewery_label_not_owner
+SFBC:BRW-191,SFBC,BRW-191,Backwoods / Dead Frog Brewery,CA,brewery_label_not_owner
+SFBC:BRW-192,SFBC,BRW-192,Lighthouse Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-193,SFBC,BRW-193,Salt Spring Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-195,SFBC,BRW-195,Beaver Beer Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-196,SFBC,BRW-196,Hugo's Grill and Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-197,SFBC,BRW-197,Dix BBQ and Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-198,SFBC,BRW-198,Ridge Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-199,SFBC,BRW-199,Fat Cat Brewery,CA,brewery_label_not_owner
+SFBC:BRW-200,SFBC,BRW-200,Fireweed Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-201,SFBC,BRW-201,Big Ridge Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-202,SFBC,BRW-202,Crannog Ales,CA,brewery_label_not_owner
+SFBC:BRW-203,SFBC,BRW-203,Freddy's Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-204,SFBC,BRW-204,Longwood Station Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-205,SFBC,BRW-205,Old Yale Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-206,SFBC,BRW-206,Cannery Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-207,SFBC,BRW-207,Phillips Brewing and Malting Company,CA,brewery_label_not_owner
+SFBC:BRW-208,SFBC,BRW-208,Central City Brewers and Distillers,CA,brewery_label_not_owner
+SFBC:BRW-209,SFBC,BRW-209,Fernie Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-210,SFBC,BRW-210,Taylor's Crossing,CA,brewery_label_not_owner
+SFBC:BRW-211,SFBC,BRW-211,Marine Pub and Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-212,SFBC,BRW-212,Craig Street Brewpub,CA,brewery_label_not_owner
+SFBC:BRW-213,SFBC,BRW-213,Barley Station Brew Pub,CA,brewery_label_not_owner
+SFBC:BRW-214,SFBC,BRW-214,Hell's Gate / Turning Point Brewery,CA,brewery_label_not_owner
+SFBC:BRW-215,SFBC,BRW-215,Stanley Park Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-216,SFBC,BRW-216,Triple Island Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-217,SFBC,BRW-217,Surgenor Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-218,SFBC,BRW-218,Plan B Brewery,CA,brewery_label_not_owner
+SFBC:BRW-219,SFBC,BRW-219,Hastings Mill Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-220,SFBC,BRW-220,Moon Under Water Brewery,CA,brewery_label_not_owner
+SFBC:BRW-221,SFBC,BRW-221,Noble Pig Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-224,SFBC,BRW-224,Hoyne Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-225,SFBC,BRW-225,Tofino Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-226,SFBC,BRW-226,Wolf Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-227,SFBC,BRW-227,Firehall Brewery,CA,brewery_label_not_owner
+SFBC:BRW-228,SFBC,BRW-228,Coal Harbour Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-229,SFBC,BRW-229,Powell Brewery,CA,brewery_label_not_owner
+SFBC:BRW-230,SFBC,BRW-230,Arrowhead Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-231,SFBC,BRW-231,Bridge Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-232,SFBC,BRW-232,Rossland Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-234,SFBC,BRW-234,Mozart Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-235,SFBC,BRW-235,33 Acres Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-236,SFBC,BRW-236,Four Winds Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-237,SFBC,BRW-237,Deep Cove Brewers and Distillers,CA,brewery_label_not_owner
+SFBC:BRW-238,SFBC,BRW-238,White Rock Beach Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-239,SFBC,BRW-239,Old Abbey Ales,CA,brewery_label_not_owner
+SFBC:BRW-240,SFBC,BRW-240,Persephone Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-241,SFBC,BRW-241,Bad Tattoo Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-242,SFBC,BRW-242,Fisher Peak Brewing,CA,brewery_label_not_owner
+SFBC:BRW-243,SFBC,BRW-243,Three Ranges Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-244,SFBC,BRW-244,Wheelhouse Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-245,SFBC,BRW-245,Dageraad Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-246,SFBC,BRW-246,Strange Fellows Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-247,SFBC,BRW-247,Steel and Oak Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-248,SFBC,BRW-248,4 Mile Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-249,SFBC,BRW-249,Bomber Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-250,SFBC,BRW-250,Black Kettle Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-251,SFBC,BRW-251,Moody Ales,CA,brewery_label_not_owner
+SFBC:BRW-252,SFBC,BRW-252,Category 12 Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-253,SFBC,BRW-253,Barkerville Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-255,SFBC,BRW-255,Red Collar Brewing and Distilling Company,CA,brewery_label_not_owner
+SFBC:BRW-256,SFBC,BRW-256,Sherwood Mountain Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-257,SFBC,BRW-257,Torchlight Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-258,SFBC,BRW-258,Canuck Empire Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-259,SFBC,BRW-259,Surlie Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-260,SFBC,BRW-260,Postmark Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-261,SFBC,BRW-261,White Rock Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-262,SFBC,BRW-262,Red Truck Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-263,SFBC,BRW-263,Callister Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-264,SFBC,BRW-264,Fuggles and Warlock Craftworks,CA,brewery_label_not_owner
+SFBC:BRW-265,SFBC,BRW-265,White Sails Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-266,SFBC,BRW-266,Dogwood Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-267,SFBC,BRW-267,Off the Rail Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-268,SFBC,BRW-268,Foamers' Folly Brewing Corporation,CA,brewery_label_not_owner
+SFBC:BRW-269,SFBC,BRW-269,KPU Brew Lab,CA,brewery_label_not_owner
+SFBC:BRW-270,SFBC,BRW-270,Maple Meadows Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-271,SFBC,BRW-271,Twin Sails Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-272,SFBC,BRW-272,Ridge Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-273,SFBC,BRW-273,Field House Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-274,SFBC,BRW-274,Ravens Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-275,SFBC,BRW-275,Red Arrow Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-276,SFBC,BRW-276,BNA Brewing,CA,brewery_label_not_owner
+SFBC:BRW-277,SFBC,BRW-277,Marten Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-278,SFBC,BRW-278,Doan's Craft Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-279,SFBC,BRW-279,Forbidden Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-280,SFBC,BRW-280,Axe and Barrel Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-281,SFBC,BRW-281,Faculty Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-282,SFBC,BRW-282,Britannia Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-283,SFBC,BRW-283,A-Frame Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-284,SFBC,BRW-284,Trading Post Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-285,SFBC,BRW-285,Coast Mountain Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-286,SFBC,BRW-286,Kettle River Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-287,SFBC,BRW-287,Mayne Island Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-288,SFBC,BRW-288,Overtime Beer Works,CA,brewery_label_not_owner
+SFBC:BRW-289,SFBC,BRW-289,Riot Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-290,SFBC,BRW-290,Sooke Oceanside Brewery,CA,brewery_label_not_owner
+SFBC:BRW-291,SFBC,BRW-291,Twa Dogs Brewery,CA,brewery_label_not_owner
+SFBC:BRW-292,SFBC,BRW-292,Whitetooth Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-293,SFBC,BRW-293,Broke 'N Rode Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-294,SFBC,BRW-294,Chaos and Solace Craft Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-295,SFBC,BRW-295,Savoy Brewery,CA,brewery_label_not_owner
+SFBC:BRW-296,SFBC,BRW-296,Boundary Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-297,SFBC,BRW-297,East Vancouver Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-298,SFBC,BRW-298,Angry Hen Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-299,SFBC,BRW-299,3 Dogs Brewery,CA,brewery_label_not_owner
+SFBC:BRW-300,SFBC,BRW-300,Andina Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-301,SFBC,BRW-301,Backcountry Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-302,SFBC,BRW-302,Backroads Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-303,SFBC,BRW-303,Beere Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-304,SFBC,BRW-304,Mariner Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-305,SFBC,BRW-305,Silver Valley Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-306,SFBC,BRW-306,101 Brewhouse and Distillery,CA,brewery_label_not_owner
+SFBC:BRW-307,SFBC,BRW-307,Bad Dog Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-308,SFBC,BRW-308,Beard's Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-309,SFBC,BRW-309,CrossRoads Brewing and Distillery,CA,brewery_label_not_owner
+SFBC:BRW-310,SFBC,BRW-310,Highway 97 Brewery,CA,brewery_label_not_owner
+SFBC:BRW-311,SFBC,BRW-311,Iron Road Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-312,SFBC,BRW-312,Kind Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-313,SFBC,BRW-313,LoveShack Libations,CA,brewery_label_not_owner
+SFBC:BRW-314,SFBC,BRW-314,Mount Arrowsmith Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-315,SFBC,BRW-315,Red Bird Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-316,SFBC,BRW-316,Smugglers' Trail Caskworks,CA,brewery_label_not_owner
+SFBC:BRW-317,SFBC,BRW-317,Twin City Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-318,SFBC,BRW-318,Detonate Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-319,SFBC,BRW-319,Elevation 57 Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-320,SFBC,BRW-320,Trail Beer Refinery,CA,brewery_label_not_owner
+SFBC:BRW-321,SFBC,BRW-321,Electric Bicycle Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-322,SFBC,BRW-322,Northpaw Brew Company,CA,brewery_label_not_owner
+SFBC:BRW-323,SFBC,BRW-323,Bulkley Valley Brewery,CA,brewery_label_not_owner
+SFBC:BRW-324,SFBC,BRW-324,Flashback Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-325,SFBC,BRW-325,Hornby Island Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-326,SFBC,BRW-326,Howl Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-327,SFBC,BRW-327,Land and Sea Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-328,SFBC,BRW-328,Mighty Peace Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-329,SFBC,BRW-329,Pemberton Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-330,SFBC,BRW-330,Small Block Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-331,SFBC,BRW-331,Smithers Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-332,SFBC,BRW-332,Trench Brewing and Distilling,CA,brewery_label_not_owner
+SFBC:BRW-333,SFBC,BRW-333,Vice and Virtue Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-334,SFBC,BRW-334,Alchemy Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-335,SFBC,BRW-335,Loudmouth Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-336,SFBC,BRW-336,The Beer Farmers,CA,brewery_label_not_owner
+SFBC:BRW-337,SFBC,BRW-337,Wild Ambition Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-338,SFBC,BRW-338,Taylight Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-339,SFBC,BRW-339,Whistle Buoy Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-340,SFBC,BRW-340,Cliffside Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-341,SFBC,BRW-341,Container Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-342,SFBC,BRW-342,Farm Country Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-343,SFBC,BRW-343,Another Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-344,SFBC,BRW-344,Ace Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-345,SFBC,BRW-345,The Bakery Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-346,SFBC,BRW-346,Barn Owl Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-347,SFBC,BRW-347,Bright Eye Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-348,SFBC,BRW-348,Camp Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-349,SFBC,BRW-349,Copper Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-350,SFBC,BRW-350,Dog Mountain Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-351,SFBC,BRW-351,Empty Keg Brew House,CA,brewery_label_not_owner
+SFBC:BRW-352,SFBC,BRW-352,Five Roads Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-353,SFBC,BRW-353,New Tradition Brewing Corporation,CA,brewery_label_not_owner
+SFBC:BRW-354,SFBC,BRW-354,North Point Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-355,SFBC,BRW-355,Rumpus Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-356,SFBC,BRW-356,Rustic Reel Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-357,SFBC,BRW-357,Slackwater Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-358,SFBC,BRW-358,Slow Hand Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-359,SFBC,BRW-359,Streetcar Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-360,SFBC,BRW-360,Tailout Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-361,SFBC,BRW-361,Tinhouse Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-362,SFBC,BRW-362,Wildeye Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-363,SFBC,BRW-363,Breakaway Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-364,SFBC,BRW-364,Barnside Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-365,SFBC,BRW-365,Bricklayer Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-366,SFBC,BRW-366,Erie Creek Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-367,SFBC,BRW-367,Farmhouse Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-368,SFBC,BRW-368,Fox Mountain Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-369,SFBC,BRW-369,Jackknife Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-370,SFBC,BRW-370,La Cerveceria Astilleros,CA,brewery_label_not_owner
+SFBC:BRW-371,SFBC,BRW-371,Mountainview Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-372,SFBC,BRW-372,North Basin Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-373,SFBC,BRW-373,Patina Brewing Company Brew House and BBQ,CA,brewery_label_not_owner
+SFBC:BRW-374,SFBC,BRW-374,Shore Line Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-375,SFBC,BRW-375,Superflux Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-376,SFBC,BRW-376,Ucluelet Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-377,SFBC,BRW-377,Ursa Minor Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-378,SFBC,BRW-378,V2V Black Hops Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-379,SFBC,BRW-379,Alberni Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-380,SFBC,BRW-380,Beacon Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-381,SFBC,BRW-381,Boardwalk Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-382,SFBC,BRW-382,Devil's Bath Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-383,SFBC,BRW-383,Fern + Cedar Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-384,SFBC,BRW-384,Galaxie Craft Brewhouse,CA,brewery_label_not_owner
+SFBC:BRW-385,SFBC,BRW-385,Giant's Head Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-386,SFBC,BRW-386,Grist and Mash Brewery,CA,brewery_label_not_owner
+SFBC:BRW-387,SFBC,BRW-387,Lakesider Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-388,SFBC,BRW-388,Locality Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-389,SFBC,BRW-389,Neighbourhood Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-390,SFBC,BRW-390,The Office Brewery,CA,brewery_label_not_owner
+SFBC:BRW-391,SFBC,BRW-391,Radium Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-392,SFBC,BRW-392,Wild North Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-393,SFBC,BRW-393,Studio Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-394,SFBC,BRW-394,Brookswood Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-395,SFBC,BRW-395,Grey Fox Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-396,SFBC,BRW-396,Home Town Beer Makers,CA,brewery_label_not_owner
+SFBC:BRW-397,SFBC,BRW-397,Lillooet Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-398,SFBC,BRW-398,Rusted Rake Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-399,SFBC,BRW-399,Shaketown Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-400,SFBC,BRW-400,Tiki Jon's Tiki Lounge and Brewery,CA,brewery_label_not_owner
+SFBC:BRW-401,SFBC,BRW-401,Unleashed Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-402,SFBC,BRW-402,Sidekick Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-403,SFBC,BRW-403,Railside Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-404,SFBC,BRW-404,Abandoned Rail Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-407,SFBC,BRW-407,Hearthstone Brewery,CA,brewery_label_not_owner
+SFBC:BRW-408,SFBC,BRW-408,Monkey Nine Brewery Company,CA,brewery_label_not_owner
+SFBC:BRW-409,SFBC,BRW-409,Van Urban Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-412,SFBC,BRW-412,Merecroft Village Pub and Restaurant,CA,brewery_label_not_owner
+SFBC:BRW-413,SFBC,BRW-413,Old Fort Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-414,SFBC,BRW-414,Canadian Gold Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-415,SFBC,BRW-415,Uncle Ben's Tartan Brewery,CA,brewery_label_not_owner
+SFBC:BRW-416,SFBC,BRW-416,Prince George Breweries Limited,CA,brewery_label_not_owner
+SFBC:BRW-418,SFBC,BRW-418,O'Keefe Old Vienna Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-420,SFBC,BRW-420,Pacific Western Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-421,SFBC,BRW-421,Cog and Kettle Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-422,SFBC,BRW-422,Coquitlam / Legend's Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-424,SFBC,BRW-424,Columbia Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-425,SFBC,BRW-425,Sick's Capilano Brewery / Molson's,CA,brewery_label_not_owner
+SFBC:BRW-426,SFBC,BRW-426,E & N / Excelsior / Fairall Brothers Brewery,CA,brewery_label_not_owner
+SFBC:BRW-427,SFBC,BRW-427,Buffalo Rouge Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-429,SFBC,BRW-429,Grand Forks Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-430,SFBC,BRW-430,Swift Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-431,SFBC,BRW-431,Millstream Beverage Company,CA,brewery_label_not_owner
+SFBC:BRW-433,SFBC,BRW-433,Jackson's Social Club,CA,brewery_label_not_owner
+SFBC:BRW-434,SFBC,BRW-434,Cask and Cleaver Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-435,SFBC,BRW-435,HUBco Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-436,SFBC,BRW-436,Deadfall Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-437,SFBC,BRW-437,Hatching Post,CA,brewery_label_not_owner
+SFBC:BRW-439,SFBC,BRW-439,"Cooper, Perkins and Company",CA,brewery_label_not_owner
+SFBC:BRW-441,SFBC,BRW-441,Phoenix Brewing Co.,CA,brewery_label_not_owner
+SFBC:BRW-442,SFBC,BRW-442,Kelowna Beer Institute,CA,brewery_label_not_owner
+SFBC:BRW-443,SFBC,BRW-443,Big Surf Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-444,SFBC,BRW-444,North Island Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-445,SFBC,BRW-445,Beva Brewing And Blending,CA,brewery_label_not_owner
+SFBC:BRW-446,SFBC,BRW-446,CowDog Brew Company,CA,brewery_label_not_owner
+SFBC:BRW-447,SFBC,BRW-447,Project Hops,CA,brewery_label_not_owner
+SFBC:BRW-448,SFBC,BRW-448,Be Right Back Brewing,CA,brewery_label_not_owner
+SFBC:BRW-449,SFBC,BRW-449,Big Bear Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-450,SFBC,BRW-450,Nanaimo Brewing Co.,CA,brewery_label_not_owner
+SFBC:BRW-453,SFBC,BRW-453,British Columbia Breweries / Brewers and Distillers of Vancouver,CA,brewery_label_not_owner
+SFBC:BRW-455,SFBC,BRW-455,City Brewery,CA,brewery_label_not_owner
+SFBC:BRW-456,SFBC,BRW-456,Vancouver Breweries / Carling O'Keefe,CA,brewery_label_not_owner
+SFBC:BRW-457,SFBC,BRW-457,Red Star Brewery,CA,brewery_label_not_owner
+SFBC:BRW-459,SFBC,BRW-459,Molson Coors Fraser Valley Brewery,CA,brewery_label_not_owner
+SFBC:BRW-460,SFBC,BRW-460,Kelowna Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-461,SFBC,BRW-461,Princeton Brewing Company,CA,brewery_label_not_owner
+SFBC:BRW-462,SFBC,BRW-462,Lake Country Brewing,CA,brewery_label_not_owner
+SFBC:BRW-463,SFBC,BRW-463,Rewind Beer Company,CA,brewery_label_not_owner
+SFBC:BRW-464,SFBC,BRW-464,Threefold Brewery,CA,brewery_label_not_owner
+SFBC:BRW-469,SFBC,BRW-469,Seven 10 Social at Splitsville,CA,brewery_label_not_owner

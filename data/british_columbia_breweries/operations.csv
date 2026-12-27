@@ -1,0 +1,429 @@
+operation_id,site_id,source,source_id,operator_id,facility_name,industry_code,industry_raw,first_observed,last_observed,identity_basis
+SFBC:BRW-1,SFBC:BRW-1,SFBC,BRW-1,SFBC:BRW-1,Parallel 49 Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-2,SFBC:BRW-2,SFBC,BRW-2,SFBC:BRW-2,Main Street Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-3,SFBC:BRW-3,SFBC,BRW-3,SFBC:BRW-3,Brassneck Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-4,SFBC:BRW-4,SFBC,BRW-4,SFBC:BRW-4,Steel Toad Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-5,SFBC:BRW-5,SFBC,BRW-5,SFBC:BRW-5,Parkside Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-6,SFBC:BRW-6,SFBC,BRW-6,SFBC:BRW-6,Strathcona Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-7,SFBC:BRW-7,SFBC,BRW-7,SFBC:BRW-7,Luppolo Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-8,SFBC:BRW-8,SFBC,BRW-8,SFBC:BRW-8,Gladstone Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-9,SFBC:BRW-9,SFBC,BRW-9,SFBC:BRW-9,Beach Fire Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-10,SFBC:BRW-10,SFBC,BRW-10,SFBC:BRW-10,Yellow Dog Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-11,SFBC:BRW-11,SFBC,BRW-11,SFBC:BRW-11,Nelson Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-12,SFBC:BRW-12,SFBC,BRW-12,SFBC:BRW-12,Brewhall,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-13,SFBC:BRW-13,SFBC,BRW-13,SFBC:BRW-13,Green Leaf Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-14,SFBC:BRW-14,SFBC,BRW-14,SFBC:BRW-14,Steamworks Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-15,SFBC:BRW-15,SFBC,BRW-15,SFBC:BRW-15,Howe Sound Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-16,SFBC:BRW-16,SFBC,BRW-16,SFBC:BRW-16,Spinnakers Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-17,SFBC:BRW-17,SFBC,BRW-17,SFBC:BRW-17,Île Sauvage Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-18,SFBC:BRW-18,SFBC,BRW-18,SFBC:BRW-18,Sooke Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-19,SFBC:BRW-19,SFBC,BRW-19,SFBC:BRW-19,Fraser Mills Fermentation Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-20,SFBC:BRW-20,SFBC,BRW-20,SFBC:BRW-20,House of Funk Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-21,SFBC:BRW-21,SFBC,BRW-21,SFBC:BRW-21,Batch 44 Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-22,SFBC:BRW-22,SFBC,BRW-22,SFBC:BRW-22,Tapworks,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-23,SFBC:BRW-23,SFBC,BRW-23,SFBC:BRW-23,Townsite Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-24,SFBC:BRW-24,SFBC,BRW-24,SFBC:BRW-24,Herald Street Brew Works,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-26,SFBC:BRW-26,SFBC,BRW-26,SFBC:BRW-26,Cumberland Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-27,SFBC:BRW-27,SFBC,BRW-27,SFBC:BRW-27,Bayview Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-28,SFBC:BRW-28,SFBC,BRW-28,SFBC:BRW-28,Brewing August,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-29,SFBC:BRW-29,SFBC,BRW-29,SFBC:BRW-29,Small Gods Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-30,SFBC:BRW-30,SFBC,BRW-30,SFBC:BRW-30,Driftwood Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-31,SFBC:BRW-31,SFBC,BRW-31,SFBC:BRW-31,Brave Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-32,SFBC:BRW-32,SFBC,BRW-32,SFBC:BRW-32,Victoria-Phoenix / Lucky Lager / Labatt's,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-33,SFBC:BRW-33,SFBC,BRW-33,SFBC:BRW-33,Colonial Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-34,SFBC:BRW-34,SFBC,BRW-34,SFBC:BRW-34,Picht's Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-35,SFBC:BRW-35,SFBC,BRW-35,SFBC:BRW-35,Steinberger's Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-36,SFBC:BRW-36,SFBC,BRW-36,SFBC:BRW-36,Colonial Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-37,SFBC:BRW-37,SFBC,BRW-37,SFBC:BRW-37,Lillooet Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-38,SFBC:BRW-38,SFBC,BRW-38,SFBC:BRW-38,Halfway House Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-39,SFBC:BRW-39,SFBC,BRW-39,SFBC:BRW-39,James Bay Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-40,SFBC:BRW-40,SFBC,BRW-40,SFBC:BRW-40,Lion Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-41,SFBC:BRW-41,SFBC,BRW-41,SFBC:BRW-41,Westminster Brewery / Lucky Lager / Labatt's,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-42,SFBC:BRW-42,SFBC,BRW-42,SFBC:BRW-42,Bavaria Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-43,SFBC:BRW-43,SFBC,BRW-43,SFBC:BRW-43,Duhig Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-44,SFBC:BRW-44,SFBC,BRW-44,SFBC:BRW-44,Millstream / Nanaimo Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-45,SFBC:BRW-45,SFBC,BRW-45,SFBC:BRW-45,Barkerville Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-46,SFBC:BRW-46,SFBC,BRW-46,SFBC:BRW-46,Seymour City Brewery (Erb),108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-47,SFBC:BRW-47,SFBC,BRW-47,SFBC:BRW-47,Seymour City Brewery (Steinberger),108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-48,SFBC:BRW-48,SFBC,BRW-48,SFBC:BRW-48,Quesnelllemouth Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-49,SFBC:BRW-49,SFBC,BRW-49,SFBC:BRW-49,Jones and Cahn Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-50,SFBC:BRW-50,SFBC,BRW-50,SFBC:BRW-50,Hertlein / Steitz and Edwards Brewers,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-51,SFBC:BRW-51,SFBC,BRW-51,SFBC:BRW-51,R.L. and Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-52,SFBC:BRW-52,SFBC,BRW-52,SFBC:BRW-52,William Jenkins Brewery and Distillery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-53,SFBC:BRW-53,SFBC,BRW-53,SFBC:BRW-53,Woodcock's Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-54,SFBC:BRW-54,SFBC,BRW-54,SFBC:BRW-54,Kerr's / Phoenix Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-55,SFBC:BRW-55,SFBC,BRW-55,SFBC:BRW-55,Pinchbeck's Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-56,SFBC:BRW-56,SFBC,BRW-56,SFBC:BRW-56,Dominez the Brewer,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-57,SFBC:BRW-57,SFBC,BRW-57,SFBC:BRW-57,Millstream Brewery (Stuart and Keast),108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-58,SFBC:BRW-58,SFBC,BRW-58,SFBC:BRW-58,City Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-59,SFBC:BRW-59,SFBC,BRW-59,SFBC:BRW-59,Vancouver / Carter Brothers Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-60,SFBC:BRW-60,SFBC,BRW-60,SFBC:BRW-60,Pacific Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-61,SFBC:BRW-61,SFBC,BRW-61,SFBC:BRW-61,Tiger Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-62,SFBC:BRW-62,SFBC,BRW-62,SFBC:BRW-62,Empire Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-63,SFBC:BRW-63,SFBC,BRW-63,SFBC:BRW-63,Lansdowne Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-64,SFBC:BRW-64,SFBC,BRW-64,SFBC:BRW-64,Red Lion Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-65,SFBC:BRW-65,SFBC,BRW-65,SFBC:BRW-65,Savonas Ferry Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-66,SFBC:BRW-66,SFBC,BRW-66,SFBC:BRW-66,Mainland Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-67,SFBC:BRW-67,SFBC,BRW-67,SFBC:BRW-67,City / Red Cross Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-68,SFBC:BRW-68,SFBC,BRW-68,SFBC:BRW-68,Doering and Marstrand Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-69,SFBC:BRW-69,SFBC,BRW-69,SFBC:BRW-69,San Francisco Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-70,SFBC:BRW-70,SFBC,BRW-70,SFBC:BRW-70,Columbia Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-71,SFBC:BRW-71,SFBC,BRW-71,SFBC:BRW-71,North Arm Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-72,SFBC:BRW-72,SFBC,BRW-72,SFBC:BRW-72,Righton / Kootenay Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-73,SFBC:BRW-73,SFBC,BRW-73,SFBC:BRW-73,Revelstoke Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-74,SFBC:BRW-74,SFBC,BRW-74,SFBC:BRW-74,Empire Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-75,SFBC:BRW-75,SFBC,BRW-75,SFBC:BRW-75,Union Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-76,SFBC:BRW-76,SFBC,BRW-76,SFBC:BRW-76,Vernon Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-77,SFBC:BRW-77,SFBC,BRW-77,SFBC:BRW-77,Walter / Smith / Wills Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-78,SFBC:BRW-78,SFBC,BRW-78,SFBC:BRW-78,Nelson / Kootenay Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-80,SFBC:BRW-80,SFBC,BRW-80,SFBC:BRW-80,Columbia Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-81,SFBC:BRW-81,SFBC,BRW-81,SFBC:BRW-81,Rossland Spring Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-82,SFBC:BRW-82,SFBC,BRW-82,SFBC:BRW-82,Lion Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-83,SFBC:BRW-83,SFBC,BRW-83,SFBC:BRW-83,Trail Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-84,SFBC:BRW-84,SFBC,BRW-84,SFBC:BRW-84,"Kootenay Brewing, Malting and Distilling Company",108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-85,SFBC:BRW-85,SFBC,BRW-85,SFBC:BRW-85,Stanley Park Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-86,SFBC:BRW-86,SFBC,BRW-86,SFBC:BRW-86,Grand Forks Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-87,SFBC:BRW-87,SFBC,BRW-87,SFBC:BRW-87,Lion Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-88,SFBC:BRW-88,SFBC,BRW-88,SFBC:BRW-88,Sandon Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-89,SFBC:BRW-89,SFBC,BRW-89,SFBC:BRW-89,Kaslo Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-90,SFBC:BRW-90,SFBC,BRW-90,SFBC:BRW-90,Greenwood Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-91,SFBC:BRW-91,SFBC,BRW-91,SFBC:BRW-91,Castle Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-92,SFBC:BRW-92,SFBC,BRW-92,SFBC:BRW-92,New York Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-93,SFBC:BRW-93,SFBC,BRW-93,SFBC:BRW-93,Fairall's Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-94,SFBC:BRW-94,SFBC,BRW-94,SFBC:BRW-94,Milwaukee / Fluhrer's / Union Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-95,SFBC:BRW-95,SFBC,BRW-95,SFBC:BRW-95,Le Roi Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-96,SFBC:BRW-96,SFBC,BRW-96,SFBC:BRW-96,Imperial Brewing / Rainier of Canada,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-97,SFBC:BRW-97,SFBC,BRW-97,SFBC:BRW-97,Enterprise Brewery Limited,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-98,SFBC:BRW-98,SFBC,BRW-98,SFBC:BRW-98,Yuengling Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-100,SFBC:BRW-100,SFBC,BRW-100,SFBC:BRW-100,Cedar Cottage Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-101,SFBC:BRW-101,SFBC,BRW-101,SFBC:BRW-101,Ymir Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-102,SFBC:BRW-102,SFBC,BRW-102,SFBC:BRW-102,Moyie Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-103,SFBC:BRW-103,SFBC,BRW-103,SFBC:BRW-103,Columbia Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-104,SFBC:BRW-104,SFBC,BRW-104,SFBC:BRW-104,Fort Steele / Fernie Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-105,SFBC:BRW-105,SFBC,BRW-105,SFBC:BRW-105,Lansdowne Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-106,SFBC:BRW-106,SFBC,BRW-106,SFBC:BRW-106,Hartinger / Elkhorn Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-107,SFBC:BRW-107,SFBC,BRW-107,SFBC:BRW-107,James Kerrigan and Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-108,SFBC:BRW-108,SFBC,BRW-108,SFBC:BRW-108,Phoenix Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-109,SFBC:BRW-109,SFBC,BRW-109,SFBC:BRW-109,Glenora Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-110,SFBC:BRW-110,SFBC,BRW-110,SFBC:BRW-110,Mueller Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-112,SFBC:BRW-112,SFBC,BRW-112,SFBC:BRW-112,Atlin / Northern Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-113,SFBC:BRW-113,SFBC,BRW-113,SFBC:BRW-113,Imperial Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-114,SFBC:BRW-114,SFBC,BRW-114,SFBC:BRW-114,Lion Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-115,SFBC:BRW-115,SFBC,BRW-115,SFBC:BRW-115,Royal Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-117,SFBC:BRW-117,SFBC,BRW-117,SFBC:BRW-117,Silver Spring Brewery Limited,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-118,SFBC:BRW-118,SFBC,BRW-118,SFBC:BRW-118,Crow's Nest Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-119,SFBC:BRW-119,SFBC,BRW-119,SFBC:BRW-119,Fernie Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-120,SFBC:BRW-120,SFBC,BRW-120,SFBC:BRW-120,Revelstoke Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-122,SFBC:BRW-122,SFBC,BRW-122,SFBC:BRW-122,Armstrong Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-123,SFBC:BRW-123,SFBC,BRW-123,SFBC:BRW-123,Cranbrook Brewing and Malting Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-124,SFBC:BRW-124,SFBC,BRW-124,SFBC:BRW-124,Hedley Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-125,SFBC:BRW-125,SFBC,BRW-125,SFBC:BRW-125,Silver Spring Brewery Limited,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-126,SFBC:BRW-126,SFBC,BRW-126,SFBC:BRW-126,Okanagan Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-127,SFBC:BRW-127,SFBC,BRW-127,SFBC:BRW-127,Lardeau Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-129,SFBC:BRW-129,SFBC,BRW-129,SFBC:BRW-129,Elk Valley Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-130,SFBC:BRW-130,SFBC,BRW-130,SFBC:BRW-130,Merritt Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-131,SFBC:BRW-131,SFBC,BRW-131,SFBC:BRW-131,Kelowna Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-132,SFBC:BRW-132,SFBC,BRW-132,SFBC:BRW-132,Pilsener Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-136,SFBC:BRW-136,SFBC,BRW-136,SFBC:BRW-136,Canadian Brewing and Malting Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-137,SFBC:BRW-137,SFBC,BRW-137,SFBC:BRW-137,Cranbrook Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-142,SFBC:BRW-142,SFBC,BRW-142,SFBC:BRW-142,Esquimalt Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-143,SFBC:BRW-143,SFBC,BRW-143,SFBC:BRW-143,Old English Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-144,SFBC:BRW-144,SFBC,BRW-144,SFBC:BRW-144,Columbia Brewery / Nelson / Kootenay Trail Branch,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-145,SFBC:BRW-145,SFBC,BRW-145,SFBC:BRW-145,Coast Breweries / Luck Lager Breweries,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-148,SFBC:BRW-148,SFBC,BRW-148,SFBC:BRW-148,Caribou / Uncle Ben's / Pacific Western Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-149,SFBC:BRW-149,SFBC,BRW-149,SFBC:BRW-149,Interior Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-151,SFBC:BRW-151,SFBC,BRW-151,SFBC:BRW-151,Mountain Ales,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-152,SFBC:BRW-152,SFBC,BRW-152,SFBC:BRW-152,Horseshoe Bay Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-153,SFBC:BRW-153,SFBC,BRW-153,SFBC:BRW-153,Bryant Breweries,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-154,SFBC:BRW-154,SFBC,BRW-154,SFBC:BRW-154,Prairie Inn Pub and Cottage Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-155,SFBC:BRW-155,SFBC,BRW-155,SFBC:BRW-155,Granville Island Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-156,SFBC:BRW-156,SFBC,BRW-156,SFBC:BRW-156,Terminal Hotel Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-157,SFBC:BRW-157,SFBC,BRW-157,SFBC:BRW-157,Leeward Pub Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-158,SFBC:BRW-158,SFBC,BRW-158,SFBC:BRW-158,Vancouver Island Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-159,SFBC:BRW-159,SFBC,BRW-159,SFBC:BRW-159,Victoria Brewing and Malting Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-160,SFBC:BRW-160,SFBC,BRW-160,SFBC:BRW-160,Okanagan Spring Brewery Limited,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-161,SFBC:BRW-161,SFBC,BRW-161,SFBC:BRW-161,Shaftebury Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-162,SFBC:BRW-162,SFBC,BRW-162,SFBC:BRW-162,Steveston / Canadian Heritage Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-163,SFBC:BRW-163,SFBC,BRW-163,SFBC:BRW-163,Swans Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-164,SFBC:BRW-164,SFBC,BRW-164,SFBC:BRW-164,Whistler Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-165,SFBC:BRW-165,SFBC,BRW-165,SFBC:BRW-165,Sunshine Coast Brewers Limited,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-166,SFBC:BRW-166,SFBC,BRW-166,SFBC:BRW-166,Dockside Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-167,SFBC:BRW-167,SFBC,BRW-167,SFBC:BRW-167,Yaletown Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-168,SFBC:BRW-168,SFBC,BRW-168,SFBC:BRW-168,Bowen Island Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-169,SFBC:BRW-169,SFBC,BRW-169,SFBC:BRW-169,Tall Ship Ale Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-170,SFBC:BRW-170,SFBC,BRW-170,SFBC:BRW-170,Sailor Hagar's Brew Pub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-171,SFBC:BRW-171,SFBC,BRW-171,SFBC:BRW-171,Storm Brewing Limited,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-172,SFBC:BRW-172,SFBC,BRW-172,SFBC:BRW-172,Russell Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-173,SFBC:BRW-173,SFBC,BRW-173,SFBC:BRW-173,Tin Whistle Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-174,SFBC:BRW-174,SFBC,BRW-174,SFBC:BRW-174,Bastion City Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-175,SFBC:BRW-175,SFBC,BRW-175,SFBC:BRW-175,Bear Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-176,SFBC:BRW-176,SFBC,BRW-176,SFBC:BRW-176,Mount Begbie Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-177,SFBC:BRW-177,SFBC,BRW-177,SFBC:BRW-177,Tree Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-178,SFBC:BRW-178,SFBC,BRW-178,SFBC:BRW-178,Mission Springs Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-179,SFBC:BRW-179,SFBC,BRW-179,SFBC:BRW-179,High Mountain Brewing Company Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-180,SFBC:BRW-180,SFBC,BRW-180,SFBC:BRW-180,Black Mountain Schoolhouse Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-181,SFBC:BRW-181,SFBC,BRW-181,SFBC:BRW-181,Kimberley Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-182,SFBC:BRW-182,SFBC,BRW-182,SFBC:BRW-182,Canoe Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-183,SFBC:BRW-183,SFBC,BRW-183,SFBC:BRW-183,R&B Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-184,SFBC:BRW-184,SFBC,BRW-184,SFBC:BRW-184,Barley Mill Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-185,SFBC:BRW-185,SFBC,BRW-185,SFBC:BRW-185,Ripple Rock Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-186,SFBC:BRW-186,SFBC,BRW-186,SFBC:BRW-186,Coquihalla Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-187,SFBC:BRW-187,SFBC,BRW-187,SFBC:BRW-187,Windermere Valley Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-188,SFBC:BRW-188,SFBC,BRW-188,SFBC:BRW-188,Wild Horse Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-189,SFBC:BRW-189,SFBC,BRW-189,SFBC:BRW-189,Buffalo Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-190,SFBC:BRW-190,SFBC,BRW-190,SFBC:BRW-190,Big River Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-191,SFBC:BRW-191,SFBC,BRW-191,SFBC:BRW-191,Backwoods / Dead Frog Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-192,SFBC:BRW-192,SFBC,BRW-192,SFBC:BRW-192,Lighthouse Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-193,SFBC:BRW-193,SFBC,BRW-193,SFBC:BRW-193,Salt Spring Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-195,SFBC:BRW-195,SFBC,BRW-195,SFBC:BRW-195,Beaver Beer Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-196,SFBC:BRW-196,SFBC,BRW-196,SFBC:BRW-196,Hugo's Grill and Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-197,SFBC:BRW-197,SFBC,BRW-197,SFBC:BRW-197,Dix BBQ and Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-198,SFBC:BRW-198,SFBC,BRW-198,SFBC:BRW-198,Ridge Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-199,SFBC:BRW-199,SFBC,BRW-199,SFBC:BRW-199,Fat Cat Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-200,SFBC:BRW-200,SFBC,BRW-200,SFBC:BRW-200,Fireweed Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-201,SFBC:BRW-201,SFBC,BRW-201,SFBC:BRW-201,Big Ridge Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-202,SFBC:BRW-202,SFBC,BRW-202,SFBC:BRW-202,Crannog Ales,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-203,SFBC:BRW-203,SFBC,BRW-203,SFBC:BRW-203,Freddy's Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-204,SFBC:BRW-204,SFBC,BRW-204,SFBC:BRW-204,Longwood Station Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-205,SFBC:BRW-205,SFBC,BRW-205,SFBC:BRW-205,Old Yale Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-206,SFBC:BRW-206,SFBC,BRW-206,SFBC:BRW-206,Cannery Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-207,SFBC:BRW-207,SFBC,BRW-207,SFBC:BRW-207,Phillips Brewing and Malting Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-208,SFBC:BRW-208,SFBC,BRW-208,SFBC:BRW-208,Central City Brewers and Distillers,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-209,SFBC:BRW-209,SFBC,BRW-209,SFBC:BRW-209,Fernie Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-210,SFBC:BRW-210,SFBC,BRW-210,SFBC:BRW-210,Taylor's Crossing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-211,SFBC:BRW-211,SFBC,BRW-211,SFBC:BRW-211,Marine Pub and Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-212,SFBC:BRW-212,SFBC,BRW-212,SFBC:BRW-212,Craig Street Brewpub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-213,SFBC:BRW-213,SFBC,BRW-213,SFBC:BRW-213,Barley Station Brew Pub,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-214,SFBC:BRW-214,SFBC,BRW-214,SFBC:BRW-214,Hell's Gate / Turning Point Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-215,SFBC:BRW-215,SFBC,BRW-215,SFBC:BRW-215,Stanley Park Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-216,SFBC:BRW-216,SFBC,BRW-216,SFBC:BRW-216,Triple Island Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-217,SFBC:BRW-217,SFBC,BRW-217,SFBC:BRW-217,Surgenor Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-218,SFBC:BRW-218,SFBC,BRW-218,SFBC:BRW-218,Plan B Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-219,SFBC:BRW-219,SFBC,BRW-219,SFBC:BRW-219,Hastings Mill Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-220,SFBC:BRW-220,SFBC,BRW-220,SFBC:BRW-220,Moon Under Water Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-221,SFBC:BRW-221,SFBC,BRW-221,SFBC:BRW-221,Noble Pig Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-224,SFBC:BRW-224,SFBC,BRW-224,SFBC:BRW-224,Hoyne Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-225,SFBC:BRW-225,SFBC,BRW-225,SFBC:BRW-225,Tofino Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-226,SFBC:BRW-226,SFBC,BRW-226,SFBC:BRW-226,Wolf Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-227,SFBC:BRW-227,SFBC,BRW-227,SFBC:BRW-227,Firehall Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-228,SFBC:BRW-228,SFBC,BRW-228,SFBC:BRW-228,Coal Harbour Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-229,SFBC:BRW-229,SFBC,BRW-229,SFBC:BRW-229,Powell Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-230,SFBC:BRW-230,SFBC,BRW-230,SFBC:BRW-230,Arrowhead Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-231,SFBC:BRW-231,SFBC,BRW-231,SFBC:BRW-231,Bridge Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-232,SFBC:BRW-232,SFBC,BRW-232,SFBC:BRW-232,Rossland Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-234,SFBC:BRW-234,SFBC,BRW-234,SFBC:BRW-234,Mozart Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-235,SFBC:BRW-235,SFBC,BRW-235,SFBC:BRW-235,33 Acres Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-236,SFBC:BRW-236,SFBC,BRW-236,SFBC:BRW-236,Four Winds Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-237,SFBC:BRW-237,SFBC,BRW-237,SFBC:BRW-237,Deep Cove Brewers and Distillers,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-238,SFBC:BRW-238,SFBC,BRW-238,SFBC:BRW-238,White Rock Beach Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-239,SFBC:BRW-239,SFBC,BRW-239,SFBC:BRW-239,Old Abbey Ales,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-240,SFBC:BRW-240,SFBC,BRW-240,SFBC:BRW-240,Persephone Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-241,SFBC:BRW-241,SFBC,BRW-241,SFBC:BRW-241,Bad Tattoo Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-242,SFBC:BRW-242,SFBC,BRW-242,SFBC:BRW-242,Fisher Peak Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-243,SFBC:BRW-243,SFBC,BRW-243,SFBC:BRW-243,Three Ranges Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-244,SFBC:BRW-244,SFBC,BRW-244,SFBC:BRW-244,Wheelhouse Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-245,SFBC:BRW-245,SFBC,BRW-245,SFBC:BRW-245,Dageraad Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-246,SFBC:BRW-246,SFBC,BRW-246,SFBC:BRW-246,Strange Fellows Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-247,SFBC:BRW-247,SFBC,BRW-247,SFBC:BRW-247,Steel and Oak Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-248,SFBC:BRW-248,SFBC,BRW-248,SFBC:BRW-248,4 Mile Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-249,SFBC:BRW-249,SFBC,BRW-249,SFBC:BRW-249,Bomber Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-250,SFBC:BRW-250,SFBC,BRW-250,SFBC:BRW-250,Black Kettle Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-251,SFBC:BRW-251,SFBC,BRW-251,SFBC:BRW-251,Moody Ales,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-252,SFBC:BRW-252,SFBC,BRW-252,SFBC:BRW-252,Category 12 Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-253,SFBC:BRW-253,SFBC,BRW-253,SFBC:BRW-253,Barkerville Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-255,SFBC:BRW-255,SFBC,BRW-255,SFBC:BRW-255,Red Collar Brewing and Distilling Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-256,SFBC:BRW-256,SFBC,BRW-256,SFBC:BRW-256,Sherwood Mountain Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-257,SFBC:BRW-257,SFBC,BRW-257,SFBC:BRW-257,Torchlight Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-258,SFBC:BRW-258,SFBC,BRW-258,SFBC:BRW-258,Canuck Empire Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-259,SFBC:BRW-259,SFBC,BRW-259,SFBC:BRW-259,Surlie Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-260,SFBC:BRW-260,SFBC,BRW-260,SFBC:BRW-260,Postmark Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-261,SFBC:BRW-261,SFBC,BRW-261,SFBC:BRW-261,White Rock Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-262,SFBC:BRW-262,SFBC,BRW-262,SFBC:BRW-262,Red Truck Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-263,SFBC:BRW-263,SFBC,BRW-263,SFBC:BRW-263,Callister Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-264,SFBC:BRW-264,SFBC,BRW-264,SFBC:BRW-264,Fuggles and Warlock Craftworks,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-265,SFBC:BRW-265,SFBC,BRW-265,SFBC:BRW-265,White Sails Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-266,SFBC:BRW-266,SFBC,BRW-266,SFBC:BRW-266,Dogwood Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-267,SFBC:BRW-267,SFBC,BRW-267,SFBC:BRW-267,Off the Rail Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-268,SFBC:BRW-268,SFBC,BRW-268,SFBC:BRW-268,Foamers' Folly Brewing Corporation,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-269,SFBC:BRW-269,SFBC,BRW-269,SFBC:BRW-269,KPU Brew Lab,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-270,SFBC:BRW-270,SFBC,BRW-270,SFBC:BRW-270,Maple Meadows Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-271,SFBC:BRW-271,SFBC,BRW-271,SFBC:BRW-271,Twin Sails Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-272,SFBC:BRW-272,SFBC,BRW-272,SFBC:BRW-272,Ridge Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-273,SFBC:BRW-273,SFBC,BRW-273,SFBC:BRW-273,Field House Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-274,SFBC:BRW-274,SFBC,BRW-274,SFBC:BRW-274,Ravens Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-275,SFBC:BRW-275,SFBC,BRW-275,SFBC:BRW-275,Red Arrow Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-276,SFBC:BRW-276,SFBC,BRW-276,SFBC:BRW-276,BNA Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-277,SFBC:BRW-277,SFBC,BRW-277,SFBC:BRW-277,Marten Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-278,SFBC:BRW-278,SFBC,BRW-278,SFBC:BRW-278,Doan's Craft Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-279,SFBC:BRW-279,SFBC,BRW-279,SFBC:BRW-279,Forbidden Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-280,SFBC:BRW-280,SFBC,BRW-280,SFBC:BRW-280,Axe and Barrel Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-281,SFBC:BRW-281,SFBC,BRW-281,SFBC:BRW-281,Faculty Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-282,SFBC:BRW-282,SFBC,BRW-282,SFBC:BRW-282,Britannia Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-283,SFBC:BRW-283,SFBC,BRW-283,SFBC:BRW-283,A-Frame Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-284,SFBC:BRW-284,SFBC,BRW-284,SFBC:BRW-284,Trading Post Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-285,SFBC:BRW-285,SFBC,BRW-285,SFBC:BRW-285,Coast Mountain Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-286,SFBC:BRW-286,SFBC,BRW-286,SFBC:BRW-286,Kettle River Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-287,SFBC:BRW-287,SFBC,BRW-287,SFBC:BRW-287,Mayne Island Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-288,SFBC:BRW-288,SFBC,BRW-288,SFBC:BRW-288,Overtime Beer Works,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-289,SFBC:BRW-289,SFBC,BRW-289,SFBC:BRW-289,Riot Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-290,SFBC:BRW-290,SFBC,BRW-290,SFBC:BRW-290,Sooke Oceanside Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-291,SFBC:BRW-291,SFBC,BRW-291,SFBC:BRW-291,Twa Dogs Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-292,SFBC:BRW-292,SFBC,BRW-292,SFBC:BRW-292,Whitetooth Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-293,SFBC:BRW-293,SFBC,BRW-293,SFBC:BRW-293,Broke 'N Rode Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-294,SFBC:BRW-294,SFBC,BRW-294,SFBC:BRW-294,Chaos and Solace Craft Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-295,SFBC:BRW-295,SFBC,BRW-295,SFBC:BRW-295,Savoy Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-296,SFBC:BRW-296,SFBC,BRW-296,SFBC:BRW-296,Boundary Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-297,SFBC:BRW-297,SFBC,BRW-297,SFBC:BRW-297,East Vancouver Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-298,SFBC:BRW-298,SFBC,BRW-298,SFBC:BRW-298,Angry Hen Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-299,SFBC:BRW-299,SFBC,BRW-299,SFBC:BRW-299,3 Dogs Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-300,SFBC:BRW-300,SFBC,BRW-300,SFBC:BRW-300,Andina Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-301,SFBC:BRW-301,SFBC,BRW-301,SFBC:BRW-301,Backcountry Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-302,SFBC:BRW-302,SFBC,BRW-302,SFBC:BRW-302,Backroads Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-303,SFBC:BRW-303,SFBC,BRW-303,SFBC:BRW-303,Beere Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-304,SFBC:BRW-304,SFBC,BRW-304,SFBC:BRW-304,Mariner Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-305,SFBC:BRW-305,SFBC,BRW-305,SFBC:BRW-305,Silver Valley Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-306,SFBC:BRW-306,SFBC,BRW-306,SFBC:BRW-306,101 Brewhouse and Distillery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-307,SFBC:BRW-307,SFBC,BRW-307,SFBC:BRW-307,Bad Dog Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-308,SFBC:BRW-308,SFBC,BRW-308,SFBC:BRW-308,Beard's Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-309,SFBC:BRW-309,SFBC,BRW-309,SFBC:BRW-309,CrossRoads Brewing and Distillery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-310,SFBC:BRW-310,SFBC,BRW-310,SFBC:BRW-310,Highway 97 Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-311,SFBC:BRW-311,SFBC,BRW-311,SFBC:BRW-311,Iron Road Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-312,SFBC:BRW-312,SFBC,BRW-312,SFBC:BRW-312,Kind Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-313,SFBC:BRW-313,SFBC,BRW-313,SFBC:BRW-313,LoveShack Libations,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-314,SFBC:BRW-314,SFBC,BRW-314,SFBC:BRW-314,Mount Arrowsmith Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-315,SFBC:BRW-315,SFBC,BRW-315,SFBC:BRW-315,Red Bird Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-316,SFBC:BRW-316,SFBC,BRW-316,SFBC:BRW-316,Smugglers' Trail Caskworks,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-317,SFBC:BRW-317,SFBC,BRW-317,SFBC:BRW-317,Twin City Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-318,SFBC:BRW-318,SFBC,BRW-318,SFBC:BRW-318,Detonate Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-319,SFBC:BRW-319,SFBC,BRW-319,SFBC:BRW-319,Elevation 57 Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-320,SFBC:BRW-320,SFBC,BRW-320,SFBC:BRW-320,Trail Beer Refinery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-321,SFBC:BRW-321,SFBC,BRW-321,SFBC:BRW-321,Electric Bicycle Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-322,SFBC:BRW-322,SFBC,BRW-322,SFBC:BRW-322,Northpaw Brew Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-323,SFBC:BRW-323,SFBC,BRW-323,SFBC:BRW-323,Bulkley Valley Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-324,SFBC:BRW-324,SFBC,BRW-324,SFBC:BRW-324,Flashback Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-325,SFBC:BRW-325,SFBC,BRW-325,SFBC:BRW-325,Hornby Island Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-326,SFBC:BRW-326,SFBC,BRW-326,SFBC:BRW-326,Howl Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-327,SFBC:BRW-327,SFBC,BRW-327,SFBC:BRW-327,Land and Sea Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-328,SFBC:BRW-328,SFBC,BRW-328,SFBC:BRW-328,Mighty Peace Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-329,SFBC:BRW-329,SFBC,BRW-329,SFBC:BRW-329,Pemberton Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-330,SFBC:BRW-330,SFBC,BRW-330,SFBC:BRW-330,Small Block Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-331,SFBC:BRW-331,SFBC,BRW-331,SFBC:BRW-331,Smithers Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-332,SFBC:BRW-332,SFBC,BRW-332,SFBC:BRW-332,Trench Brewing and Distilling,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-333,SFBC:BRW-333,SFBC,BRW-333,SFBC:BRW-333,Vice and Virtue Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-334,SFBC:BRW-334,SFBC,BRW-334,SFBC:BRW-334,Alchemy Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-335,SFBC:BRW-335,SFBC,BRW-335,SFBC:BRW-335,Loudmouth Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-336,SFBC:BRW-336,SFBC,BRW-336,SFBC:BRW-336,The Beer Farmers,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-337,SFBC:BRW-337,SFBC,BRW-337,SFBC:BRW-337,Wild Ambition Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-338,SFBC:BRW-338,SFBC,BRW-338,SFBC:BRW-338,Taylight Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-339,SFBC:BRW-339,SFBC,BRW-339,SFBC:BRW-339,Whistle Buoy Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-340,SFBC:BRW-340,SFBC,BRW-340,SFBC:BRW-340,Cliffside Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-341,SFBC:BRW-341,SFBC,BRW-341,SFBC:BRW-341,Container Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-342,SFBC:BRW-342,SFBC,BRW-342,SFBC:BRW-342,Farm Country Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-343,SFBC:BRW-343,SFBC,BRW-343,SFBC:BRW-343,Another Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-344,SFBC:BRW-344,SFBC,BRW-344,SFBC:BRW-344,Ace Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-345,SFBC:BRW-345,SFBC,BRW-345,SFBC:BRW-345,The Bakery Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-346,SFBC:BRW-346,SFBC,BRW-346,SFBC:BRW-346,Barn Owl Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-347,SFBC:BRW-347,SFBC,BRW-347,SFBC:BRW-347,Bright Eye Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-348,SFBC:BRW-348,SFBC,BRW-348,SFBC:BRW-348,Camp Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-349,SFBC:BRW-349,SFBC,BRW-349,SFBC:BRW-349,Copper Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-350,SFBC:BRW-350,SFBC,BRW-350,SFBC:BRW-350,Dog Mountain Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-351,SFBC:BRW-351,SFBC,BRW-351,SFBC:BRW-351,Empty Keg Brew House,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-352,SFBC:BRW-352,SFBC,BRW-352,SFBC:BRW-352,Five Roads Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-353,SFBC:BRW-353,SFBC,BRW-353,SFBC:BRW-353,New Tradition Brewing Corporation,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-354,SFBC:BRW-354,SFBC,BRW-354,SFBC:BRW-354,North Point Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-355,SFBC:BRW-355,SFBC,BRW-355,SFBC:BRW-355,Rumpus Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-356,SFBC:BRW-356,SFBC,BRW-356,SFBC:BRW-356,Rustic Reel Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-357,SFBC:BRW-357,SFBC,BRW-357,SFBC:BRW-357,Slackwater Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-358,SFBC:BRW-358,SFBC,BRW-358,SFBC:BRW-358,Slow Hand Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-359,SFBC:BRW-359,SFBC,BRW-359,SFBC:BRW-359,Streetcar Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-360,SFBC:BRW-360,SFBC,BRW-360,SFBC:BRW-360,Tailout Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-361,SFBC:BRW-361,SFBC,BRW-361,SFBC:BRW-361,Tinhouse Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-362,SFBC:BRW-362,SFBC,BRW-362,SFBC:BRW-362,Wildeye Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-363,SFBC:BRW-363,SFBC,BRW-363,SFBC:BRW-363,Breakaway Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-364,SFBC:BRW-364,SFBC,BRW-364,SFBC:BRW-364,Barnside Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-365,SFBC:BRW-365,SFBC,BRW-365,SFBC:BRW-365,Bricklayer Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-366,SFBC:BRW-366,SFBC,BRW-366,SFBC:BRW-366,Erie Creek Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-367,SFBC:BRW-367,SFBC,BRW-367,SFBC:BRW-367,Farmhouse Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-368,SFBC:BRW-368,SFBC,BRW-368,SFBC:BRW-368,Fox Mountain Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-369,SFBC:BRW-369,SFBC,BRW-369,SFBC:BRW-369,Jackknife Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-370,SFBC:BRW-370,SFBC,BRW-370,SFBC:BRW-370,La Cerveceria Astilleros,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-371,SFBC:BRW-371,SFBC,BRW-371,SFBC:BRW-371,Mountainview Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-372,SFBC:BRW-372,SFBC,BRW-372,SFBC:BRW-372,North Basin Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-373,SFBC:BRW-373,SFBC,BRW-373,SFBC:BRW-373,Patina Brewing Company Brew House and BBQ,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-374,SFBC:BRW-374,SFBC,BRW-374,SFBC:BRW-374,Shore Line Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-375,SFBC:BRW-375,SFBC,BRW-375,SFBC:BRW-375,Superflux Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-376,SFBC:BRW-376,SFBC,BRW-376,SFBC:BRW-376,Ucluelet Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-377,SFBC:BRW-377,SFBC,BRW-377,SFBC:BRW-377,Ursa Minor Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-378,SFBC:BRW-378,SFBC,BRW-378,SFBC:BRW-378,V2V Black Hops Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-379,SFBC:BRW-379,SFBC,BRW-379,SFBC:BRW-379,Alberni Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-380,SFBC:BRW-380,SFBC,BRW-380,SFBC:BRW-380,Beacon Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-381,SFBC:BRW-381,SFBC,BRW-381,SFBC:BRW-381,Boardwalk Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-382,SFBC:BRW-382,SFBC,BRW-382,SFBC:BRW-382,Devil's Bath Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-383,SFBC:BRW-383,SFBC,BRW-383,SFBC:BRW-383,Fern + Cedar Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-384,SFBC:BRW-384,SFBC,BRW-384,SFBC:BRW-384,Galaxie Craft Brewhouse,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-385,SFBC:BRW-385,SFBC,BRW-385,SFBC:BRW-385,Giant's Head Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-386,SFBC:BRW-386,SFBC,BRW-386,SFBC:BRW-386,Grist and Mash Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-387,SFBC:BRW-387,SFBC,BRW-387,SFBC:BRW-387,Lakesider Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-388,SFBC:BRW-388,SFBC,BRW-388,SFBC:BRW-388,Locality Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-389,SFBC:BRW-389,SFBC,BRW-389,SFBC:BRW-389,Neighbourhood Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-390,SFBC:BRW-390,SFBC,BRW-390,SFBC:BRW-390,The Office Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-391,SFBC:BRW-391,SFBC,BRW-391,SFBC:BRW-391,Radium Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-392,SFBC:BRW-392,SFBC,BRW-392,SFBC:BRW-392,Wild North Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-393,SFBC:BRW-393,SFBC,BRW-393,SFBC:BRW-393,Studio Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-394,SFBC:BRW-394,SFBC,BRW-394,SFBC:BRW-394,Brookswood Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-395,SFBC:BRW-395,SFBC,BRW-395,SFBC:BRW-395,Grey Fox Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-396,SFBC:BRW-396,SFBC,BRW-396,SFBC:BRW-396,Home Town Beer Makers,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-397,SFBC:BRW-397,SFBC,BRW-397,SFBC:BRW-397,Lillooet Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-398,SFBC:BRW-398,SFBC,BRW-398,SFBC:BRW-398,Rusted Rake Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-399,SFBC:BRW-399,SFBC,BRW-399,SFBC:BRW-399,Shaketown Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-400,SFBC:BRW-400,SFBC,BRW-400,SFBC:BRW-400,Tiki Jon's Tiki Lounge and Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-401,SFBC:BRW-401,SFBC,BRW-401,SFBC:BRW-401,Unleashed Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-402,SFBC:BRW-402,SFBC,BRW-402,SFBC:BRW-402,Sidekick Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-403,SFBC:BRW-403,SFBC,BRW-403,SFBC:BRW-403,Railside Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-404,SFBC:BRW-404,SFBC,BRW-404,SFBC:BRW-404,Abandoned Rail Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-407,SFBC:BRW-407,SFBC,BRW-407,SFBC:BRW-407,Hearthstone Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-408,SFBC:BRW-408,SFBC,BRW-408,SFBC:BRW-408,Monkey Nine Brewery Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-409,SFBC:BRW-409,SFBC,BRW-409,SFBC:BRW-409,Van Urban Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-412,SFBC:BRW-412,SFBC,BRW-412,SFBC:BRW-412,Merecroft Village Pub and Restaurant,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-413,SFBC:BRW-413,SFBC,BRW-413,SFBC:BRW-413,Old Fort Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-414,SFBC:BRW-414,SFBC,BRW-414,SFBC:BRW-414,Canadian Gold Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-415,SFBC:BRW-415,SFBC,BRW-415,SFBC:BRW-415,Uncle Ben's Tartan Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-416,SFBC:BRW-416,SFBC,BRW-416,SFBC:BRW-416,Prince George Breweries Limited,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-418,SFBC:BRW-418,SFBC,BRW-418,SFBC:BRW-418,O'Keefe Old Vienna Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-420,SFBC:BRW-420,SFBC,BRW-420,SFBC:BRW-420,Pacific Western Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-421,SFBC:BRW-421,SFBC,BRW-421,SFBC:BRW-421,Cog and Kettle Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-422,SFBC:BRW-422,SFBC,BRW-422,SFBC:BRW-422,Coquitlam / Legend's Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-424,SFBC:BRW-424,SFBC,BRW-424,SFBC:BRW-424,Columbia Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-425,SFBC:BRW-425,SFBC,BRW-425,SFBC:BRW-425,Sick's Capilano Brewery / Molson's,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-426,SFBC:BRW-426,SFBC,BRW-426,SFBC:BRW-426,E & N / Excelsior / Fairall Brothers Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-427,SFBC:BRW-427,SFBC,BRW-427,SFBC:BRW-427,Buffalo Rouge Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-429,SFBC:BRW-429,SFBC,BRW-429,SFBC:BRW-429,Grand Forks Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-430,SFBC:BRW-430,SFBC,BRW-430,SFBC:BRW-430,Swift Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-431,SFBC:BRW-431,SFBC,BRW-431,SFBC:BRW-431,Millstream Beverage Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-433,SFBC:BRW-433,SFBC,BRW-433,SFBC:BRW-433,Jackson's Social Club,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-434,SFBC:BRW-434,SFBC,BRW-434,SFBC:BRW-434,Cask and Cleaver Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-435,SFBC:BRW-435,SFBC,BRW-435,SFBC:BRW-435,HUBco Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-436,SFBC:BRW-436,SFBC,BRW-436,SFBC:BRW-436,Deadfall Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-437,SFBC:BRW-437,SFBC,BRW-437,SFBC:BRW-437,Hatching Post,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-439,SFBC:BRW-439,SFBC,BRW-439,SFBC:BRW-439,"Cooper, Perkins and Company",108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-441,SFBC:BRW-441,SFBC,BRW-441,SFBC:BRW-441,Phoenix Brewing Co.,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-442,SFBC:BRW-442,SFBC,BRW-442,SFBC:BRW-442,Kelowna Beer Institute,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-443,SFBC:BRW-443,SFBC,BRW-443,SFBC:BRW-443,Big Surf Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-444,SFBC:BRW-444,SFBC,BRW-444,SFBC:BRW-444,North Island Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-445,SFBC:BRW-445,SFBC,BRW-445,SFBC:BRW-445,Beva Brewing And Blending,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-446,SFBC:BRW-446,SFBC,BRW-446,SFBC:BRW-446,CowDog Brew Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-447,SFBC:BRW-447,SFBC,BRW-447,SFBC:BRW-447,Project Hops,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-448,SFBC:BRW-448,SFBC,BRW-448,SFBC:BRW-448,Be Right Back Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-449,SFBC:BRW-449,SFBC,BRW-449,SFBC:BRW-449,Big Bear Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-450,SFBC:BRW-450,SFBC,BRW-450,SFBC:BRW-450,Nanaimo Brewing Co.,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-453,SFBC:BRW-453,SFBC,BRW-453,SFBC:BRW-453,British Columbia Breweries / Brewers and Distillers of Vancouver,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-455,SFBC:BRW-455,SFBC,BRW-455,SFBC:BRW-455,City Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-456,SFBC:BRW-456,SFBC,BRW-456,SFBC:BRW-456,Vancouver Breweries / Carling O'Keefe,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-457,SFBC:BRW-457,SFBC,BRW-457,SFBC:BRW-457,Red Star Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-459,SFBC:BRW-459,SFBC,BRW-459,SFBC:BRW-459,Molson Coors Fraser Valley Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-460,SFBC:BRW-460,SFBC,BRW-460,SFBC:BRW-460,Kelowna Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-461,SFBC:BRW-461,SFBC,BRW-461,SFBC:BRW-461,Princeton Brewing Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-462,SFBC:BRW-462,SFBC,BRW-462,SFBC:BRW-462,Lake Country Brewing,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-463,SFBC:BRW-463,SFBC,BRW-463,SFBC:BRW-463,Rewind Beer Company,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-464,SFBC:BRW-464,SFBC,BRW-464,SFBC:BRW-464,Threefold Brewery,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier
+SFBC:BRW-469,SFBC:BRW-469,SFBC,BRW-469,SFBC:BRW-469,Seven 10 Social at Splitsville,108,brewery,2025-06-30,2025-06-30,archive_brewery_identifier

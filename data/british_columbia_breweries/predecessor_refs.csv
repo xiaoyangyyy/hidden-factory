@@ -1,0 +1,17 @@
+archive_id,declared_first_predecessor_id,operation_id,source_group_id,relation_basis
+BRW-407,BRW-210,SFBC:BRW-407,BRW-210,source_first_predecessor_not_verified_transfer
+BRW-408,BRW-190,SFBC:BRW-408,BRW-190,source_first_predecessor_not_verified_transfer
+BRW-409,BRW-260,SFBC:BRW-409,BRW-260,source_first_predecessor_not_verified_transfer
+BRW-413,BRW-148,SFBC:BRW-413,BRW-148,source_first_predecessor_not_verified_transfer
+BRW-414,BRW-148,SFBC:BRW-414,BRW-148,source_first_predecessor_not_verified_transfer
+BRW-415,BRW-148,SFBC:BRW-415,BRW-148,source_first_predecessor_not_verified_transfer
+BRW-416,BRW-148,SFBC:BRW-416,BRW-148,source_first_predecessor_not_verified_transfer
+BRW-420,BRW-148,SFBC:BRW-420,BRW-148,source_first_predecessor_not_verified_transfer
+BRW-424,BRW-149,SFBC:BRW-424,BRW-149,source_first_predecessor_not_verified_transfer
+BRW-433,BRW-293,SFBC:BRW-433,BRW-293,source_first_predecessor_not_verified_transfer
+BRW-434,BRW-293,SFBC:BRW-434,BRW-293,source_first_predecessor_not_verified_transfer
+BRW-454,BRW-33,,BRW-33,source_first_predecessor_not_verified_transfer
+BRW-455,BRW-61,SFBC:BRW-455,BRW-61,source_first_predecessor_not_verified_transfer
+BRW-456,BRW-68,SFBC:BRW-456,BRW-68,source_first_predecessor_not_verified_transfer
+BRW-457,BRW-69,SFBC:BRW-457,BRW-69,source_first_predecessor_not_verified_transfer
+BRW-458,BRW-82,,BRW-82,source_first_predecessor_not_verified_transfer
