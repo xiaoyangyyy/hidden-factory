@@ -1,0 +1,19 @@
+disclosure_id,reporting_company,period_start_month,period_end_month,scope,input_number,url,pdf_pages,valid_id_references,unique_ids,repeated_id_references,matched_distinct_ids,close_coordinates_refs,distant_coordinates_refs,suspension_annex_refs
+tuk19,Unilever,2019-01,2019-12,annual_list,3,https://www.tuk.or.id/wp-content/uploads/complaint-mills/complaint-unilever/Unilever_MillList_2019.pdf,22,1523,1523,0,1517,1511,6,0
+tuk20,Unilever,2020-01,2020-12,annual_list,4,https://www.tuk.or.id/wp-content/uploads/complaint-mills/complaint-unilever/Unilever_MillList_2020.pdf,28,1613,1613,0,1602,1597,5,0
+fer20,Ferrero,2020-01,2020-06,acquired_products,5,https://www.ferrero.com/int/sites/ferrero_int/files/2025-04/mills-list-ferrero-acquired-products_january-2020.pdf,16,636,636,0,632,624,5,0
+tuk21,Unilever,2021-01,2021-12,annual_list,6,https://www.tuk.or.id/wp-content/uploads/complaint-mills/complaint-unilever/Unilever_MillList_2021.pdf,19,1392,1392,0,1390,1387,3,0
+tuk22,Unilever,2022-01,2022-12,annual_list,7,https://www.tuk.or.id/wp-content/uploads/complaint-mills/complaint-unilever/Unilever_MillList_2022.pdf,23,1655,1655,0,1650,1647,3,0
+tuk23,Unilever,2023-01,2023-12,annual_list,8,https://www.tuk.or.id/wp-content/uploads/complaint-mills/complaint-unilever/Unilever_MillList_2023.pdf,8,454,454,0,454,453,1,0
+kel23,Kellanova,2023-01,2023-12,annual_list,9,https://filecache.mediaroom.com/mr5mr_betterdayspromise/177985/Kellanova_PalmOilMillList_2023.pdf,26,1550,1550,0,1550,1546,4,0
+pz23,PZ Cussons,2023-07,2023-07,month_on_list,10,https://www.pzcussons.com/wp-content/uploads/2023/09/PZC-Palm-Oil-Supplier-Mill-List-July-2023.pdf,24,1646,1645,1,1641,1586,56,0
+ka232,Kao,2023-07,2023-12,half_year,11,https://www.kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/progress-2023-002.pdf,17,978,978,0,976,943,33,0
+tuk24,Unilever,2024-01,2024-12,annual_list,12,https://www.tuk.or.id/wp-content/uploads/complaint-mills/complaint-unilever/Unilever_MillList_2024.pdf,8,417,417,0,417,416,1,0
+tukk24,Kellanova,2024-01,2024-12,annual_list,13,https://www.tuk.or.id/wp-content/uploads/complaint-mills/complaint-kellogg/Kellanova_PalmOilMillList_2024.pdf,29,1793,1793,0,1792,1790,2,0
+ka241,Kao,2024-01,2024-06,half_year,14,https://www.kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/progress-2024-001.pdf,23,1375,1375,0,1371,1361,10,0
+ka242,Kao,2024-07,2024-12,half_year,15,https://www.kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/progress-2024-002.pdf,27,1592,1592,0,1586,1571,15,0
+pz24,PZ Cussons,2024-09,2024-09,month_on_list,16,https://www.pzcussons.com/wp-content/uploads/2024/09/PZ-Cussons-Palm-Oil-Supplier-Mill-List-September-2024.pdf,22,1703,1703,0,1702,1656,46,0
+wc25,PT Wahana Citra Nabati,2025-01,2025-06,half_year,17,https://wahanacitra.com/wp-content/uploads/2025/07/Palm-Oil-Mill-List-Jan-Jun-2025.pdf,1,23,21,2,21,20,3,0
+ka25,Kao,2025-01,2025-06,half_year,18,https://www.kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/progress-2025-001.pdf,28,1622,1622,0,1615,1603,10,0
+pg26,Procter & Gamble,2026-01,2026-06,half_year,19,https://s204.q4cdn.com/332108499/files/doc_downloads/2026/10/P-G-PALM-OIL-MILL-LIST_GLOBAL_OCT2026.pdf,42,1665,1665,0,1660,1652,8,12
+ka261,Kao,2026-01,2026-06,half_year,20,https://www.kao.com/content/dam/sites/kao/www-kao-com/global/en/sustainability/pdf/progress-2026-001.pdf,28,1717,1717,0,1710,1710,0,0
