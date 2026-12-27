@@ -1,0 +1,192 @@
+site_id,source,country_code,region,locality,postcode,address,unit,latitude,longitude,geometry_basis,identity_basis,address_key
+6609d07bf8c920e5840aa6bd,KZEO,IN,Gujarat,Navsari,,"C/27, Udyog Nagar, Navsari-396445.",,,,,district_and_unit_address_not_parcel,dc00d1fd9ff852f8f5de5cdd
+e54d6a9b56414361a4c79989,KZEO,IN,Gujarat,Navsari,,"Survey No. 80/1, Block No. 144, Near Canal, Navsari-Bardoli Road, Vill: Sisodra(Ganesh), P.O. Kabilpore, Navsari- 396424.",,,,,district_and_unit_address_not_parcel,c219bf5b99e092ddeb8f05b6
+51c85a3cfab16a7be20ab4c6,KZEO,IN,Gujarat,Gandhinagar,,"Sector-25, C-10, Electronics Estate, Gandhinagar",,,,,district_and_unit_address_not_parcel,2ab96418b2ecbc511d547c01
+6b6fc94560f5dbb6777a979c,KZEO,IN,Gujarat,Bharuch,,"Plot No. 9002-9010, Phase-VI, GIDC, Ankleshwar.",,,,,district_and_unit_address_not_parcel,67bef48daf378353904dce3f
+0de467c4fe5ba53ed85312d6,KZEO,IN,Gujarat,Surat,,"GIDC, Ten Road, Bardoli-394601, Dist: Surat",,,,,district_and_unit_address_not_parcel,5a42979005924daeeee09f34
+6f51d1e50667ea08935ed3dd,KZEO,IN,Gujarat,Valsad,,"A-1 Type, Shed No. 244/18, GIDC Umbergoan, Dist: Valsad.",,,,,district_and_unit_address_not_parcel,d1de6e7006046105325d1c8c
+c423ee50c21f9f58671097a9,KZEO,IN,Gujarat,Valsad,,"Plot No. 4305, GIDC, Plastic Zone, Sarigam, Dist: Valsad.",,,,,district_and_unit_address_not_parcel,3f756d361a87d4d9d5f6f5bf
+81f29440a39ecc6350c51cac,KZEO,IN,Gujarat,Panchmahal,,"Boru Road, Katol, Tal:Kalol, Dist: Panchmahal.",,,,,district_and_unit_address_not_parcel,
+7297e39c93a19de304adcade,KZEO,IN,Gujarat,Vadodara,,"207, Vill: Luna, Tal: Padra, Dist: Vadodara",,,,,district_and_unit_address_not_parcel,c017af8c8271ecfadf0d0aa5
+d6f264dcc274fed8541af5da,KZEO,IN,Gujarat,Panchmahal,,"Survey No. 73/1/B Part, Near Narmada Colony, Boru Road, Vill:Kalol, Tal: Kalol, Dist: Panchmahal",,,,,district_and_unit_address_not_parcel,64ae7ff5133f917aaab28933
+53af1488e23179ee9d532b16,KZEO,IN,Gujarat,Bharuch,,"A-1818/1904, GICD Estate, Panoli-394115",,,,,district_and_unit_address_not_parcel,d8fe058e9ff3fe81b5b119d1
+320e308c7d00f728e71d79a3,KZEO,IN,Gujarat,Surat,,"A-1 to A-4, R.S. No. 59, Near Sosyo Circle, Bamroli Road, Off. Udhna Magdalla Road, Surat-395017",,,,,district_and_unit_address_not_parcel,6b06b362ca1e8278c1cccf95
+05572953a4eba73ebf3e5da7,KZEO,IN,Gujarat,Ahmedabad,,"GIDC Estate, Phase-I, Naroda, Ahmedabad- 382330",,,,,district_and_unit_address_not_parcel,35f8ebd2b5808811b9a97bf3
+11e480b69745484a5169387b,KZEO,IN,Gujarat,Kutch,,"Survey No. 287/2, N.H.8, A, Mithi/Kharorohar.",,,,,district_and_unit_address_not_parcel,652fc3e14cefaed56c5ddabb
+0511d343189aed3cd7645335,KZEO,IN,Gujarat,Panchmahal,,"At. Po. Village, Bamesara, R.S. 160, Tal: Halol, Dist:Panchmahals.",,,,,district_and_unit_address_not_parcel,1ec6b54c8c67c5999f46371d
+88f1281c8b6674a1069a860b,KZEO,IN,Gujarat,Jamnagar,,"Vill: Lakhabavad, Survey No. 238/245/246, Plot No. 6, Opp. Vill Naghedi, Post Khodiyar Colony, Jamnagar.",,,,,district_and_unit_address_not_parcel,05d2cbceccd281bd32d6f07e
+24f01b6175b4274ef78338a8,KZEO,IN,Gujarat,Valsad,,"Plot No. 6101/11, GIDC, Phase-IV, Vapi",,,,,district_and_unit_address_not_parcel,ce7aba9242c84e2fe376b971
+60a1e9c43d190f1d8c539468,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 347, GIDC, Phase-II, Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,951a3a84dc2af6da3b9dc13a
+c6a58d8ac3cb582d4c7b3c60,KZEO,IN,Gujarat,Mehsana,,"205/207, GIDC, Mehsana",,,,,district_and_unit_address_not_parcel,fea5c2aec434fb9c03e9fb85
+c5e72c79ebf527c839fe31f1,KZEO,IN,Gujarat,Vadodara,,"Plot No. 817/A, Vill: Kharhadi, Tal: Padra, Dist: Vadodara",,,,,district_and_unit_address_not_parcel,944fdc51affe8f63fe18493b
+abfe02c7cbe781448a6f36b9,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 12 & 14, Vill.- Lakhabaval, Post- Khodiyar Colony, Jamnagar",,,,,district_and_unit_address_not_parcel,163dc052b5b0efa9bb4bb995
+b6d0c4329be58d66abd446c4,KZEO,IN,Gujarat,Bharuch,,"Plot No. 6102/6103/6117 to 6119, GIDC Industrial Estate, Ankleshwar, Dist: Bharuch.",,,,,district_and_unit_address_not_parcel,5d388238975cfaa7a4ce8bdf
+dc0d6e1d7617a09bff0097d9,KZEO,IN,Gujarat,Junagadh,,"130/1, Holiday Home Road, Chorwad, Dist: Junagadh-362250.",,,,,district_and_unit_address_not_parcel,7cee05ca37cfe3a4bdead580
+919be383020cd4d19bf45746,KZEO,IN,Gujarat,Jamnagar,,"478-79, GIDC, Phase- II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,015234e2ec5b5fda9d051ebf
+96550a9cb1c3cfbeda0fd7f2,KZEO,IN,Gujarat,Navsari,,"Post Box No. 69, ""NIF"" Compound, Chhapra Road, Navsari-396445",,,,,district_and_unit_address_not_parcel,c0eb7972776895a29556793e
+7a865ace915fe12a1854e8cd,KZEO,IN,Gujarat,Vadodara,,"Plot No. 866/1, GIDC, Estate, Behind GCEL, Makarpura, Vadodara",,,,,district_and_unit_address_not_parcel,d0e00ee273185bf4f379d756
+59b9f1bb43e1c30937726aee,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 8, Survey 231/234, Post Khodiyar Colony, Vill:Lakhabavad, Jamnagar",,,,,district_and_unit_address_not_parcel,bce9bf51ed010c99f2cebbc4
+f7cbf9a93aebd7263c916912,KZEO,IN,Gujarat,Vadodara,,"Plot No. 84, GIDC Industrial Estate, Ramangamdi, Por. Vadodara",,,,,district_and_unit_address_not_parcel,c72eb9f2efe50a6a59b17f6d
+7daf31b7bff373d0b971275f,KZEO,IN,Gujarat,Valsad,,"Plot No. 808/E/P, 305/6/7, Survey No. 80,81,84,85,86,87,88,9 1,96,97,98,99,130/P & 131 GIDC Vapi, Dist: Valsad, Gujarat 396191.",,,,,district_and_unit_address_not_parcel,7fff8b563908ff605aacebd3
+8af0f7861bfa019a6ffe7610,KZEO,IN,Gujarat,Ahmedabad,,"Plot No. 321/322, Phase-II, GIDC Industrial Estate, Vatva, Ahmedabad.",,,,,district_and_unit_address_not_parcel,662614a564585ef852472940
+ed747040578bd4883143c6e1,KZEO,IN,Gujarat,Jamnagar,,"436-438, GIDC, Phase- II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,61f858ad3249835316e834b6
+0523788521b060e1cee2e7f9,KZEO,IN,Gujarat,Jamnagar,,"251-252, GIDC, Estate, Phase-II, Dared, Dist.-Jamnagar.",,,,,district_and_unit_address_not_parcel,5d4f23f54953d488bb41da79
+8ffd02e5c73c7454a52eaf47,KZEO,IN,Gujarat,Vadodara,,"EPIE Plot, GIDC, Davli, Vill: Savli, Dist: Vadodara",,,,,district_and_unit_address_not_parcel,
+836a9363becb74f848632386,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 287-289, 311 & 312, GIDC, Phase- II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,e46ecf62747bdc6c3cf02322
+540d033e60aabda57a443aa7,KZEO,IN,Gujarat,Surat,,"7/279, Plot No. 15, Moti Raghavji Compound, B/h. Doctor House, Unapani Road, Lal Daewaja, Surat- 395003.",,,,,district_and_unit_address_not_parcel,dd4d62f5968c85ad98e9c898
+01b7da15e72556d87eaa6c8e,KZEO,IN,Gujarat,Vadodara,,"Capiq Engineering Pvt. Ltd; A-1/3, BIDC, Gorwa, Vadodara.",,,,,district_and_unit_address_not_parcel,d570a930932c937dc981d04a
+157ca43b2fe5e95bb1b1a3b2,KZEO,IN,Gujarat,Jamnagar,,"267, GIDC, Phase-II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,29eceeb0a9ad45ac3e6e2941
+b88908cc3003b1fdae96083c,KZEO,IN,Gujarat,Jamnagar,,"618, GIDC, Phase-II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,5659231e169898c75a8156bd
+979a7501067c389fdf39c4ff,KZEO,IN,Gujarat,Jamnagar,,"49, GIDC, Phase-II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,77c67b2666b032245a9b3d31
+406a50cdb598424576efc4d1,KZEO,IN,Gujarat,Jamnagar,,"408/4, GIDC, Shankar Tekri, Udyognagar, Jamnagar",,,,,district_and_unit_address_not_parcel,97666335eb5f77c4d76b0803
+29fddb72accf025537162e63,KZEO,IN,Gujarat,Bharuch,,"Plot No. 138, G.I.D.C., Industrial Estate, Ankleshwar.",,,,,district_and_unit_address_not_parcel,36eba3ad60f029899653697b
+3703b13353e15ca89d2ed1e7,KZEO,IN,Gujarat,Navsari,,"Plot NO. 420- to 422, GIDC Indl. Estate, P.O.Kabilpore, Navsari- 396 424.",,,,,district_and_unit_address_not_parcel,03be769593d47e61f2ddaf79
+c7f140453d5009bff99bd108,KZEO,IN,Gujarat,Gandhinagar,,"C-9, GIDC Electronics Estate, Sector-25, Gandhinagar",,,,,district_and_unit_address_not_parcel,2a28cbf862ae4bddb6cbf4c6
+15357456c8a222e693720c39,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 781, GIDC, Phase-II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,e1ddf6e5c041f041b3efe480
+90277176e1019ac6295a79ec,KZEO,IN,Gujarat,Vadodara,,"903/10, GIDC Industrial Estate, Makarpura, Baroda",,,,,district_and_unit_address_not_parcel,6c3b0042bbe990d5069c3196
+b57f92dcc29df47484fa4c52,KZEO,IN,Gujarat,Vadodara,,"446/447, GIDC Industrial Estate, Por, Ramangamdi, Baroda",,,,,district_and_unit_address_not_parcel,9028a042a1e6e70e1241e6f7
+826c009718864c426b645d76,KZEO,IN,Gujarat,Jamnagar,,"1, GIDC, Phase-II, Near Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,e65d8ca7ad06c4ddf843017a
+6eda1ea3eeb3754601eeb22f,KZEO,IN,Gujarat,Jamnagar,,"Survey No. 79/2, Vill.- Zakhar, Khatia Patia, Khambalia Road, Tal.- Lalpur, Jamnagar",,,,,district_and_unit_address_not_parcel,dee1aa1392762e757171cc54
+3893f11740582af7ddb9fcd2,KZEO,IN,Gujarat,Gandhinagar,,"228/2, Dantali Industrial Estate, Gota- Vadsar Rd., Taluka Kalol, Dist. Gandhinagar.",,,,,district_and_unit_address_not_parcel,23e38581c29e5945777b2cf5
+7503ff4f4eb38c8bfb014cdd,KZEO,IN,Gujarat,Jamnagar,,"A-40, GIDC, Shanker Tekri, Udyog Nagar, Jamnagar",,,,,district_and_unit_address_not_parcel,a835f26227e0c15a3c6c24f8
+33eb95f90854f1da22cfb365,KZEO,IN,Gujarat,Ahmedabad,,"Survey No. 48, Paiki Sab Plot No. 1, Vill.- Lodariya, Tal.-Sanand, Dist.-Ahmedabad",,,,,district_and_unit_address_not_parcel,8ce6e5bc0a822c63e9f9d568
+6909f0152a0f7a306f3b43a0,KZEO,IN,Gujarat,Bharuch,,"629/630, GIDC Estate, Panoli, Dist.-Bharuch",,,,,district_and_unit_address_not_parcel,97e4fae58b4cb5dbd2e309ec
+08a112d0711d59ebad9a2ce0,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 773, GIDC, Phase-II, Dared, Jamnagar",,,,,district_and_unit_address_not_parcel,1a744e9349332b099f19c164
+4bf53cda2a48af39fd70c7a0,KZEO,IN,Gujarat,Ahmedabad,,"Survey No. 47, Paiki Subplot No. 1, Village, Lodariya, Taluko, Sanand, Dist. Ahmedabad.",,,,,district_and_unit_address_not_parcel,e50c129b8213eba1caeabd3b
+92b842866fea2e03a2a1a45f,KZEO,IN,Gujarat,Valsad,,"Plot No. 1608 & 1609, Sarigam Industrial Estate, GIDC, Sarigam, Umergaon Taluka, Dist.- Valsad",,,,,district_and_unit_address_not_parcel,a9dc0c08561b3d2a22a5cec3
+b36e0b4886fc3206318114f9,KZEO,IN,Gujarat,Jamnagar,,"Village Lakhabavad, Survey No.242/243/244, Plot No. 1, Post Khodiyar Colony, Jamnagar-361 006.",,,,,district_and_unit_address_not_parcel,2849195d95da7c12a88b9da4
+092d0ea8790216591fd15523,KZEO,IN,Gujarat,Jamnagar,,"492, G.I.D.C. Industrial Estate, Phase II, Dared Bye Pass, Jamnagar - 3610 004.",,,,,district_and_unit_address_not_parcel,92683a8e2b0bdf77a396aa30
+24eafa9ceb029ff4926a5e6c,KZEO,IN,Gujarat,Porbandar,,"S.No. 182,286,290,299 At village Palakhada, Taluka Porbandar, Dist. Porbandar",,,,,district_and_unit_address_not_parcel,4e1977db5c1e285976e27640
+14cbf2dd8ba373ebbe11dbbb,KZEO,IN,Gujarat,Ahmedabad,,"Block No. 257, Opp. Laxminarayan Petrol Pump, Tal, Sanand, Dist. Ahmedabad, Vill.- Changodar-382213.",,,,,district_and_unit_address_not_parcel,357b3fdd96b0b8755b4743c2
+0232c88379f0e2719f4a776b,KZEO,IN,Gujarat,Ahmedabad,,"Mahalaxmi Compound, Opp. Rustom Mill, Dudheshwar Road, Ahmedabad-380 004",,,,,district_and_unit_address_not_parcel,1a01a5ae2b2a58ee6fe3e945
+bfc59654b61c0d03d4b721b5,KZEO,IN,Gujarat,Bharuch,,"Plot No. 406,44, 445 & 416,GIDC Area, Ankleshwar.",,,,,district_and_unit_address_not_parcel,dedc8975129af1ab44ce121f
+74eb12d96e87726217cc4028,KZEO,IN,Gujarat,Surendranagar,,"Plot No. 2401 & 2305, Phase-IV, GIDC, Wadhwancity-363 035.",,,,,district_and_unit_address_not_parcel,99a001b31c93c31fcde61821
+13eb6df2184d1f89aa20652f,KZEO,IN,Gujarat,Ahmedabad,,"Plot No. 100/A, GIDC Vatva Industrial Estate, Phase-II, Vatva, Ahmedabad-382445.",,,,,district_and_unit_address_not_parcel,4081c8a0d23ef389b293836a
+36b2d035b962e9d13b6e644f,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 109/110, GIDC Phase-11,Dared Bye- pass, Jamnagar- 361004",,,,,district_and_unit_address_not_parcel,0e96613344a9aa28436521f1
+b6633d82564655e873ad743f,KZEO,IN,Gujarat,Anand,,"Plot No. 1802/4, G.I.D.C., Phase-IV, Vithal Udyognagar - 388 121",,,,,district_and_unit_address_not_parcel,dfd1e682a45204ae3f69f794
+4afaf2a7e6bc0b36e5a4a885,KZEO,IN,Gujarat,Jamnagar,,"SP. Shed, 23/1/A,,GIDC, Shanker Tekri, Udyognagar Jamnagar-361004.",,,,,district_and_unit_address_not_parcel,0e9367034909213f4dddbd29
+7591b8e1d61be63fb52ed38f,KZEO,IN,Gujarat,Jamnagar,,"Spl. Shed No. 430, GIDC, Udhyognagar, Jamnagar.",,,,,district_and_unit_address_not_parcel,372b3aa930309ee85fc7ec03
+3d81d91affa7c4144170c056,KZEO,IN,Gujarat,Jamnagar,,"Suraj Recycling Pvt. Ltd; Plot No. 565/566,GIDC-II, Dared, Jamnagar-361 004.",,,,,district_and_unit_address_not_parcel,eae9ba146b39eac7db7db1e5
+86fd130889f347d8593d0da2,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 493, GIDC, Phase-II, Near Dared, Jamnagar-361 005.",,,,,district_and_unit_address_not_parcel,c3474e211df78d72e4b59bcf
+df94c1dafbdccb919f33eff2,KZEO,IN,Gujarat,Ahmedabad,,"Survey No. 415, Village Moraiya, Sarkhej-Bavla Highway, Taluka:Sanand, Ahmedabad-382 213",,,,,district_and_unit_address_not_parcel,d9c3e2898c62baa23d4aa583
+c6f66cac8026a6e2b4d2650a,KZEO,IN,Gujarat,Ahmedabad,,"77,G.V.M.S.Audyogic Vasagat Ltd; Odhav, Ahmedabad-382 415.",,,,,district_and_unit_address_not_parcel,2822c3370c4e44cabbf5a981
+399759f0a90bb97cf1285e8e,KZEO,IN,Gujarat,Vadodara,,"405,/B, Towers, Alkapuri Arcade, R.C.Dutt Road, Baroda- 390007.",,,,,district_and_unit_address_not_parcel,aa60f8fde3145058e0e6e538
+90b0acefc3d9474d9e61ec4e,KZEO,IN,Gujarat,Anand,,"Plot No. 801, Phase-IV, G.I.D.C. Indl. Estate, Vithal Udyognagar,Society, Gorwa, Vallabh Vidyanagar, Anand District.",,,,,district_and_unit_address_not_parcel,3c8a31bab76c43236cf03975
+f35e5491561c7ddf8e5494d0,KZEO,IN,Gujarat,Rajkot,,"Plot No. 2629, Road D- 5, GIDC, Metoda, Dist. Rajkot.",,,,,district_and_unit_address_not_parcel,6e48d5e26ac3cac9b0a9fc54
+ccf2cea7a0842bf80ffa54e7,KZEO,IN,Gujarat,Vadodara,,"Plot No. Ee-59/60/ 61, EPIP Zone, GIDC Manjusar, Vadodara Savli Road, Tal.Savli, Dist.Vadodara",,,,,district_and_unit_address_not_parcel,7b06509b7390dfb9d12562c1
+80ccf57e3301fc84d57528c3,KZEO,IN,Gujarat,Bhavnagar,,"Survey NO. 108-109, Shampara, Khodiyar, Bhavnagar",,,,,district_and_unit_address_not_parcel,95bbe4cc856e95102afbc02f
+34fbf039f3bd2cda0d5b9862,KZEO,IN,Gujarat,Vadodara,,"Plot No.429-423, Karkadi, Village Dudhwada, Tal.Padra, Dist.Vadodara",,,,,district_and_unit_address_not_parcel,712f8958aa5010efea499a84
+5efd53881af8a81c2eded76a,KZEO,IN,Gujarat,Jamnagar,,"Plot no. 220, GIDC, Phase-II, Dared, Jamnagar-361004",,,,,district_and_unit_address_not_parcel,9fdccf098d24454c559b6031
+99081644e0902c4a93ceb07b,KZEO,IN,Gujarat,Ahmedabad,,"Survey No.423, Plot no.1 A/20, Mouje- Moraiya, Taluka- Sanand, Dist. Ahmedabad",,,,,district_and_unit_address_not_parcel,4089864f32c8d503188ddeb1
+e6a001376dda9da5d5a1728c,KZEO,IN,Gujarat,Jamnagar,,"Plot No.# 485,GIDC Phase-II, Near Dared Bye-Pass, Jamnagar- 361 005",,,,,district_and_unit_address_not_parcel,dd6a9d035ec43f8429459897
+1346d93db3e9a4098aecf8c5,KZEO,IN,Gujarat,Anand,,"Survey NO. 263,Golana, Road, Lunej, Khambhat, Gujarat-388 620.",,,,,district_and_unit_address_not_parcel,81325220ed68871cdc16213a
+1dbea7d6f1152d5efda13009,KZEO,IN,Gujarat,Panchmahal,,"Plot No. 43/1, Village Nurpura, P.O.Baska, Tal. Halol-389 350, Panchmahals, Dist. Gujarat.",,,,,district_and_unit_address_not_parcel,ee3f2846746f1394fb07ff84
+489449ea71e9ea74fc0316e9,KZEO,IN,Gujarat,Navsari,,"Pipaldhara, Post- Khaparia, Gandevel Kharel Raod, Taluka- Gandevi-396 450.",,,,,district_and_unit_address_not_parcel,9db9ce820069bf11b135bebf
+7cafa404ac0300131f08e23c,KZEO,IN,Gujarat,Jamnagar,,"129, GIDC, Phase-II, Dared, Jamnagar - 361 004.",,,,,district_and_unit_address_not_parcel,97f87eca390e54a6db4fc2c4
+360cbfeed1ea867cd0461ee0,KZEO,IN,Gujarat,Bhavnagar,,"Plot No. 2302, Hill Drive, Talaja Road, Bhavanagar-364 002.",,,,,district_and_unit_address_not_parcel,0f7e62e3e006814d1ce305f5
+28ccfef99e935588768f7e1a,KZEO,IN,Gujarat,Valsad,,"Survey No.181/1/1A & 183/3, Phase III, GIDC, Umbergaon, Dist.Valsad-396171",,,,,district_and_unit_address_not_parcel,f9abef9fdae59921054f06a5
+ab8d0823aa8d9d9383107046,KZEO,IN,Gujarat,Ahmedabad,,"Plot No. 57, Rajoda, Sarkhej-Bavla Highway, Ahmedabad.",,,,,district_and_unit_address_not_parcel,32ec2c679fc87aa584e844c0
+742d13b0e152c0c261c96ace,KZEO,IN,Gujarat,Jamnagar,,"Plot No.414, G.I.D.C-2, Phase-II, Dared, Jamnagar- 361 004.",,,,,district_and_unit_address_not_parcel,d1cff9c890b1e6fe2c2d2aef
+e785f8bfd0864d5c8baadab5,KZEO,IN,Gujarat,Jamnagar,,"Shed No. 440/441, GIDC Phase-II, Dared, Jamnagar.",,,,,district_and_unit_address_not_parcel,4b431e4740ee4e4c0eb4c8fd
+556887ea87458ccb9abc1bd3,KZEO,IN,Gujarat,Ahmedabad,,"Location Plot No. 1216/11 & 1216/25,GIDC, Phase- IV, Naroda, Ahmedabad.",,,,,district_and_unit_address_not_parcel,f15eb2b0eef19371924cfea2
+062ee8b8bab2fb9cd5cc47bd,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 556-558, GIDC,Phase-II, Dared, Lalpur Bye-Pass, Jamnagar-361 004.",,,,,district_and_unit_address_not_parcel,1167130fec17eb0c356f8a45
+9cf103eacf230138abe1de86,KZEO,IN,Gujarat,Vadodara,,"76, GIDC Estate, Por, Raman Gamdi, Baroda- 391243",,,,,district_and_unit_address_not_parcel,98d5356eb01c0f0c60078779
+db03f607ac5c57406bc91052,KZEO,IN,Gujarat,Valsad,,"Plot No. 69-A, GIDC, Vapi Valsad, Gujarat.",,,,,district_and_unit_address_not_parcel,8962eaa1fdd2715b8fff2d9a
+377ed8f9672fb765edf1938f,KZEO,IN,Gujarat,Bhavnagar,,"207/1-2 & 208/2, Behind GEB Substation, Vartej, Bhavnagar- 364060",,,,,district_and_unit_address_not_parcel,1fb0a385bc5fa831b51a428d
+a940365197c92bd941710745,KZEO,IN,Gujarat,Ahmedabad,,"441, Phase-II, GIDC, Vatva, Ahmedabad- 382445.",,,,,district_and_unit_address_not_parcel,dadf4c66fee8cdf20bdc1aa5
+86f521bb34d95bd0f90a9465,KZEO,IN,Gujarat,Valsad,,"Shed No. A1-1716, III Phase, GIDC, Vapi- 396195.",,,,,district_and_unit_address_not_parcel,c585ff3494e70cebe5575a10
+883adf012ef695a30ba112ef,KZEO,IN,Gujarat,Kheda,,"Block No. 503, Opp. Bharat Gas, Village. Hariyala, dist. Kheda.",,,,,district_and_unit_address_not_parcel,455b5aac8e374b731bd53c64
+98f851864865227ca3396042,KZEO,IN,Gujarat,Gandhinagar,,"Survey No.676/677, P.O.Rancharda, Tal.kalol, Dist.Gandhinagar",,,,,district_and_unit_address_not_parcel,8c8ca0f2135939934503554e
+dff507305db02090a8b966b5,KZEO,IN,Gujarat,Gandhinagar,,"Dantali, Tulk, kalol, Dist. Gandhinagar, Gujrat.",,,,,district_and_unit_address_not_parcel,
+22b91118bcd0aaeb37178872,KZEO,IN,Gujarat,Jamnagar,,"Plot No. 315, G.I.D.C. Phase-II, Dared, Jamnagar-361 004",,,,,district_and_unit_address_not_parcel,15d4b79c527a30615d84170f
+1f1f5a64bd50f2147ecdc5cf,KZEO,IN,Gujarat,Vadodara,,"No.8, J.P. Nagar, Old Padra Road, Vadodara- 390 015",,,,,district_and_unit_address_not_parcel,bde7a4cf134b67573078f30d
+b6c662d276dff7cd6811cad8,KZEO,IN,Gujarat,Vadodara,,"Shed No. 33, G.ID.C,Makarpura, vadodara.",,,,,district_and_unit_address_not_parcel,df5bee9c2b6456dc6d4de539
+7adb6029656644bf0af48a02,KZEO,IN,Gujarat,Jamnagar,,"Plot No.3911,GIDC, Phase-iii, dared, Jamnagar",,,,,district_and_unit_address_not_parcel,a1a1f26aec02a96f7f3afee1
+c193b62d24418aee986dfb48,KZEO,IN,Gujarat,Kheda,,"Shah Paperplast Industries, C-3/4, G.I.D.C. Estate, Mill Road, Nadiad- Dist. Kheda, Gujarat.",,,,,district_and_unit_address_not_parcel,69a041cb84b54500af08be95
+70c6f7a6830db072d128fdcb,KZEO,IN,Gujarat,Ahmedabad,,"Village:Chacharwadi Vasna, Taluka:Sanand, dist. Ahmedabad-382 210 (Gujarat).",,,,,district_and_unit_address_not_parcel,b6ad1cf04d777452cfb1e4df
+c7e418911587eb61ce4ee0dd,KZEO,IN,Gujarat,Bharuch,,"Plot No.8001, Phase- IV, GIDC, Ankleshwar,Dist.Bharuc h-393003",,,,,district_and_unit_address_not_parcel,52ddae532e5d99b730472158
+0dca9ca86c3ee49e9e858aff,KZEO,IN,Gujarat,Bharuch,,"Plot No. 761/A, OF GIDC, Jhagaida Village, Jhagadia, Bharuch Dist.",,,,,district_and_unit_address_not_parcel,99a2bf6ee9702381f1e2ca54
+cee11d0aaebf0cabafb028c5,KZEO,IN,Gujarat,Valsad,,"Plot No. 535, Gundlav Industrial Area, New GIDC,Gundlav, Valsad, Gujarat",,,,,district_and_unit_address_not_parcel,9b50366cd1d4523a82426fb2
+5d908294450241422d55087a,KZEO,IN,Gujarat,Valsad,,"Shed No. A- 1/284,G.ID.C. Umbergon, Dist. Valsad- 396 171.",,,,,district_and_unit_address_not_parcel,8d76031b2107b30b622239b4
+75c15bec52bb28fb02307d69,KZEO,IN,Gujarat,Bharuch,,"Plot No. 3611/1,2,3 GIDC, Industrial Estate, Ankleshwar, Dist. Bharuch, (Gujarat)",,,,,district_and_unit_address_not_parcel,86923d756cbc7ce72aaa8173
+d46fec6939c9422407d012d3,KZEO,IN,Gujarat,Bharuch,,"Plot No.4705/1/2, 4705/13,4705/1/,G.ID. C, Ankleshwar, Gujrat",,,,,district_and_unit_address_not_parcel,a7f9742378ace435e6514b65
+041cb50538c1eb12aa898d78,KZEO,IN,Gujarat,Valsad,,"Plot no. 194, GIDC, Industrial Estate, Vapi",,,,,district_and_unit_address_not_parcel,8cd2b12e1b64b69a8b27c298
+ca41a4289cba0c20c6416ed0,KZEO,IN,Gujarat,Vadodara,,"42/6 & 7, GIDC Estate, Nandesari, Dist. Baroda- 391 340.",,,,,district_and_unit_address_not_parcel,f413093a44bb653d08766280
+d44cc44fd72d3df36b011f1e,KZEO,IN,Gujarat,Valsad,,"Plot No. 4920/21,GIDC, Sarigam Dist. Valsad, Gujarat",,,,,district_and_unit_address_not_parcel,46cef20349612f6487d60b3f
+5edf7335830c63f983bb39cf,KZEO,IN,Gujarat,Ahmedabad,,"Plot No. 320/1 Phase, II, G.I.D.C.Ind. Estate, Vatva, Ahmedabad-382 445.",,,,,district_and_unit_address_not_parcel,acac4045adf71974ba3919a7
+d00b0270e6cecf45ed05804b,KZEO,IN,Gujarat,Bharuch,,"Plot No. 138, G.I.D.C., Ankleshwar, Bharuch- 393002",,,,,district_and_unit_address_not_parcel,b7ae1d5e8f405b9c4fc0e197
+f280a840a17f11991943fa21,KZEO,IN,Gujarat,Jamnagar,,"Plot No.6-7, Naghedi, Post Khodiyar Colony, Vill.Lakhabavad, Dist.Jamnagar",,,,,district_and_unit_address_not_parcel,c1268b6a000493b75a507e79
+c0054648e390b89bb7a76c5b,KZEO,IN,Gujarat,Valsad,,"A/2/2216, III Phase, GIDC, Vapi",,,,,district_and_unit_address_not_parcel,03a21edf3ff7814fd4d4c590
+0d53d8410e81f4e5a215647a,KZEO,IN,Gujarat,Vadodara,,"Block No. 252-253, Village: Dhobikuva-391 440, Opp. Jain irrigation, Padra Jambusar Highway, Tal. Padra, Dist. Vadodara.",,,,,district_and_unit_address_not_parcel,59591625f8e75ec4cf902fa0
+89df5a63ed42ac43ee22d85f,KZEO,IN,Gujarat,Bharuch,,"3102/B, G.I.D.C. Industrial Area, Ankleshwar, Dist. Bharuch, (Gujarat).",,,,,district_and_unit_address_not_parcel,587f8982e920fee0e2e7cb4a
+de67ad16ae7d8760129b286b,KZEO,IN,Gujarat,Vadodara,,"Block No.588, Savli- Karachia Road, Ghotada, Tal.Savli, Dist.Vadodara",,,,,district_and_unit_address_not_parcel,1d42c6ebc99ba493ce00a503
+06df6964ad2562b5ea0d5f68,KZEO,IN,Gujarat,Vadodara,,"Block No.105 & 109/A, GPCL Road, Village Ekalbara, Tal.Padra, Dist.Vadodara-391440",,,,,district_and_unit_address_not_parcel,74fe4990177957ecb57f2894
+224280b0a20d1ded59fc93db,KZEO,IN,Gujarat,Vadodara,,"189,Bahutha, Savli Manjusar Road, Tal.Savli, Vadodara",,,,,district_and_unit_address_not_parcel,d0f446949ea65015f15273c4
+c0efc4e277d989b2346796ba,KZEO,IN,Gujarat,Bharuch,,"Plot No.4616 GIDC, Ankleshwar-393002, Dist.Bharuch",,,,,district_and_unit_address_not_parcel,946e150b3714bd3115ee6e09
+b5f810c6a8a0d7236c3a5bf0,KZEO,IN,Gujarat,Vadodara,,"A-1/3 & 4, B.I.D.C, Indl. Estate, Gorwa, Vadodara.",,,,,district_and_unit_address_not_parcel,cfff3a0624c02f997aa65800
+994cf06241bcc08f5b5da739,KZEO,IN,Gujarat,Bharuch,,"Plot No.3707,GIDC, Ankleshwar-393002, Dist.Bharuch",,,,,district_and_unit_address_not_parcel,af598145025a1387eb998f69
+a81574d994b7b566e25cf893,KZEO,IN,Gujarat,Mehsana,,"Survey No.292/293, Vill.Nandasan, Tal. Kadil, Dist.Mehsana",,,,,district_and_unit_address_not_parcel,4634d1c57053449304316d05
+e49dbd4e5a9acfa9e2c6dc40,KZEO,IN,Gujarat,Vadodara,,"Block No.138B,139 & 1144, Mahuva-Ranu Road, Vill.Ranu, Tal.Padra, Dist. Vadodara-391440",,,,,district_and_unit_address_not_parcel,7528e79ad943fda96bd36039
+c103105b9f91ad7f73a2294a,KZEO,IN,Gujarat,Navsari,,"Plot No.236/237, GIDC,Kapilpore P.O., Vill.Sisodra (Ganesh), Navsari",,,,,district_and_unit_address_not_parcel,c40eb0ed5b00f52162d4602e
+8e081c653fc61041089331b4,KZEO,IN,Gujarat,Vadodara,,"Blcok no.382, Krishna Krupa, NH-8, Padmala, Dist.Vadodara",,,,,district_and_unit_address_not_parcel,0a9bde554d5520dcd24a5cde
+c7744cd0ee1d218ce85dfa90,KZEO,IN,Gujarat,Anand,,"Survey No. 114/115 P, Village - Jahaj, Tal- Khmabhat Dist: Anand- 388430",,,,,district_and_unit_address_not_parcel,2105a5f9c2ceff3805fb9ef2
+ce667d1b015bcccb10b04c66,KZEO,IN,Gujarat,Ahmedabad,,"B/h Ambuja Synthetics, Narol, Daskroi, Dist.Ahmedabad- 382405",,,,,district_and_unit_address_not_parcel,52304cad883a805139a7c277
+50d75c5ab03057c7cfd829ac,KZEO,IN,Gujarat,Amreli,,"Pipavav Port, Post: Ucchaiya, Via-Rajula, Dist. Amreli.",,,,,district_and_unit_address_not_parcel,
+3418bf6679c87c82069ba044,KZEO,IN,Gujarat,Vadodara,,"Plot E-7, Savli GIDC Estate, Manjusar, Dist.Vadodara-391775",,,,,district_and_unit_address_not_parcel,a47c4ebdeeb4da572514c29e
+8eabd4b036fdf79efb44fdfe,KZEO,IN,Gujarat,Vadodara,,"Block No.498,500, 545,577/B,584/B,585 to 589, Vill. Dudhwada, Tal.Padra, Dist. Vadodara-391450",,,,,district_and_unit_address_not_parcel,c5d7183320e81baa5a314393
+46cdef76bc5683927c4fbf8b,KZEO,IN,Gujarat,Vadodara,,"S.No.150/1, Plot No.99, Vill.Dashrath, Baroda District-391740",,,,,district_and_unit_address_not_parcel,466c3ec383d67aea551b25e8
+379ae846d2dd24a3e1ee5fef,KZEO,IN,Gujarat,Gandhinagar,,"Plot No.828,Ambica Indl. Estate, Near Kothari Weigh Bridge, Vill.Santej, Tal.Kalol, Dist. Gandhinagar- 382721",,,,,district_and_unit_address_not_parcel,b507a2e4deb05338a7f20f43
+dc7fc8abd7f45d23bab29133,KZEO,IN,Gujarat,Vadodara,,"Vill.Dumad, Savli Road, Vadodara-391740",,,,,district_and_unit_address_not_parcel,327cbb20c646c313f613ca86
+dd8037b1764d23bbbae24817,KZEO,IN,Gujarat,Anand,,"Survey No.456/1(Part), Opp.Railway Station, Borsad, Kaira, Dist.Anand-388540",,,,,district_and_unit_address_not_parcel,33e93125283d815b5d436ef5
+e4e0b14e39315e9169ba80ee,KZEO,IN,Gujarat,Vadodara,,"Survey No.372, 373, 374/1 & 2, At & PO Mokshi, Sankarda Bhedarva Road, Tal.Savli, Dist.Vadodara",,,,,district_and_unit_address_not_parcel,79298bee67bdfb1cdb474619
+c49bd218a6428e0ddb7e57c4,KZEO,IN,Gujarat,Vadodara,,"E-114,GIDC Savli, At Manjusar, Tal.Savli, Dist.Vadodara",,,,,district_and_unit_address_not_parcel,fe1d46465596d35001c25c19
+76663bc8fd2bb9c740e65048,KZEO,IN,Gujarat,Vadodara,,"Padra-Jambusar Highway, P.O.Dabhasa, Tal.Padra, Dist.Vadodara-391440",,,,,district_and_unit_address_not_parcel,ff8a177ee90d86cfccf488ae
+1c4de0a269f389a94960c70d,KZEO,IN,Gujarat,Ahmedabad,,"1st Floor, Uttam Chambers, Bandhara No Khancho, Manekchawk, Saher Kotda, Ahmedabad- 380001",,,,,district_and_unit_address_not_parcel,2a15fe435ce0e426464c5c33
+67e1f8e752bd573bd78172ce,KZEO,IN,Gujarat,Bharuch,,"Plot No.892, Jhagadia Industrial Estate, Tal.Jhagadia, Dist.Bharuch",,,,,district_and_unit_address_not_parcel,8bd2e68cc3a9305fca35a8d8
+c668c420746c56924f4afdb4,KZEO,IN,Gujarat,Valsad,,"Shed No.A1-302,GIDC, Sarigam, Taluka.Umargam, Dist.Valsad-396155.",,,,,district_and_unit_address_not_parcel,cb27e1404ca717689c138682
+0861a8018f89b797ac757fe8,KZEO,IN,Gujarat,Mehsana,,"Vill. Jetpur, Taluka- Kadi, Dist. Mehsana- 382721.",,,,,district_and_unit_address_not_parcel,c2d573a0268232f24b81d491
+4b89c540bde7e0ddddf040f4,KZEO,IN,Gujarat,Rajkot,,"Plot No.314 & 315, Mithirohar Industrial Estate, Gandhidham .",,,,,district_and_unit_address_not_parcel,1a468e3f5690b401e72dddf5
+c761c3eea42a47ebba4f3955,KZEO,IN,Gujarat,Ahmedabad,,"Block No.187, Opp.Laxminarayan Petrol Pump, Sarkhej- Bavla Road, Changodar, Ahmedabad.",,,,,district_and_unit_address_not_parcel,c1c013f2601101705a9596c9
+82c7dbdbd05a2a9727b2f42a,KZEO,IN,Gujarat,Ahmedabad,,"College Road, Balasinor, Dist.Kheda",,,,,district_and_unit_address_not_parcel,
+6fccc53dbdd6782a245a0cd5,KZEO,IN,Gujarat,Ahmedabad,,"Plot No.170, NIDC Estate, Near Lambha Killage, Post Narol, Ahmedabad-382405.",,,,,district_and_unit_address_not_parcel,bfcee9c7783d2db43e1e1ba5
+52c826c6253931d201854f79,KZEO,IN,Gujarat,Ahmedabad,,"Shed No.1, Survey No. 1310/1, Ahmedabad- Rajkot National Highway No. 8 A, Vill: Bavla, Ahmedabad.",,,,,district_and_unit_address_not_parcel,0db3e5334abc6707884a8316
+0ced3791e2af1e65805f4b3e,KZEO,IN,Gujarat,Ahmedabad,,"Survey No. 769/770, Opposite 66 KVA Station, Simej Rupgadh Road, Vill.Simej, Taluka.Dholka, Ahmedabad-382225.",,,,,district_and_unit_address_not_parcel,8bd76730105fcdf371227ada
+903c2ebb8116332b897a5e60,KZEO,IN,Gujarat,Ahmedabad,,"B/183-184, GIDC Electronic Estate, Sector-25, Gandhinagar- 382024.",,,,,district_and_unit_address_not_parcel,e66659891d5910e2ebc13092
+8f86d70810c35f7891b8ba1b,KZEO,IN,Gujarat,Kutch,,"Survey No. 339/14, At Village Ratadiya, Taluka Mundra, Kutch.",,,,,district_and_unit_address_not_parcel,65d49b1d629933db8b1c4c8f
+20bafc70ddc884a7c4c4f55a,KZEO,IN,Gujarat,Kutch,,"Greater Rann of Kutch, Village-Near Hajipir, Taluka. Bhuj.",,,,,district_and_unit_address_not_parcel,
+41ee3e57e2a4781cec97c7f9,KZEO,IN,Gujarat,Valsad,,"Survey No. 77 & 169/1/3, Village-Tumb, Tal-Umbergaon, Dist. Valsad-396150.",,,,,district_and_unit_address_not_parcel,923b3421fb900dc562efe790
+9f455c3ae025960db58ca9ea,KZEO,IN,Gujarat,Valsad,,"284/5 GIDC Phase-2, Umargam-396170, Gujarat.",,,,,district_and_unit_address_not_parcel,0d3c7c912dee63b4da71a7c8
+5e537ec430acd45f4e81d3d3,KZEO,IN,Gujarat,Jamnagar,,"Plot No.3890, GIDC, Phase-III, Dared, Jamnagar-361004.",,,,,district_and_unit_address_not_parcel,2d8b1ec6129e4180ceeaeb74
+4788a65804b7151e3b3e5d08,KZEO,IN,Gujarat,Bharuch,,"Plot No. D-III/23/&23A, Dahej III Industrial Estate, Taluka-Vagra, Dist.Bharuch-392140.",,,,,district_and_unit_address_not_parcel,985040f5d796f96badfcc8e4
+36043bd9474f0608fc4ad5e1,KZEO,IN,Gujarat,Jamnagar,,"Plot No.3962, GIDC, Phase-III, Dared, Jamnagar-361004.",,,,,district_and_unit_address_not_parcel,2d19741c3e0e1a8fbe02919e
+325cd739a3d4133c2f57e5e7,KZEO,IN,Gujarat,Valsad,,"Plot No. 36/1, Jalaram Mandir Road, Nahuli, Umbergaon, Valsad- 396108.",,,,,district_and_unit_address_not_parcel,ca28a5702f54e59396f392ac
+b73a54e547aff89c5b848c80,KZEO,IN,Gujarat,Ahmedabad,,"Unit-IV, 205/1 Paiki 2, Village Bhavpur, Taluka Himatnagar, Dist. Sabarkanth-383030.",,,,,district_and_unit_address_not_parcel,8a38a8371dfb326cd0ab78a5
+88a827055b2e46654cb93a8f,KZEO,IN,Gujarat,Vadodara,,"2nd Floor, Unit-2, Vemardi Road, Juni Jithardi Village, Karjan Taluka, Vadodara- 391240.",,,,,district_and_unit_address_not_parcel,6a69a9a05abdc1f8e6906151
+80eca77f8a7438d9e00e98bb,KZEO,IN,Gujarat,Ahmedabad,,"Plot No. 101/2, GIDC, Sector No. 28, Gandhinagar-382028.",,,,,district_and_unit_address_not_parcel,e85c38d866ccd594d5f3841e
+af9882214b7814e8e15e54e3,KZEO,IN,Gujarat,Bharuch,,"Plot No. 3101/2, GIDC, Tal-Ankleshwar, Dist. Bharuch, Gujarat State- 393002.",,,,,district_and_unit_address_not_parcel,fcc74eaa8da5e1c3f0b94c4a
+adf39bdbf79ec741930e6da7,KZEO,IN,Gujarat,Vadodara,,"Survey No. 267, 269, 272, Village Vadu, Taluka-Padra, Dist. Vadodara-391440.",,,,,district_and_unit_address_not_parcel,bb3a7220420782ddc0b31f7f
+3538943c35175773da09f263,KZEO,IN,Gujarat,Ahmedabad,,"Block No. 2006/P, Village Virochananagar, Taluka Sanand, Dist. Ahmedabad-380009.",,,,,district_and_unit_address_not_parcel,13c16caa06730e7f2e79e56c
+ccca5cccb1285dc322479597,KZEO,IN,Gujarat,Vadodara,,"Block No. 73 & 76/P, Village Manjusar, Taluka Savli, Dist. Vadodara-391775.",,,,,district_and_unit_address_not_parcel,ed79d06ed9f63e84eb53ae67
+de7c61a8f03cd1db6e4623bb,KZEO,IN,Gujarat,Vadodara,,"E/12, GIDC Industrial Estate, Village Manjusar, Taluka- Savli, Dist. Vadodara- 391775.",,,,,district_and_unit_address_not_parcel,81c49b75f00f368425d2ef65
+f2d135ec3e14180d5df95239,KZEO,IN,Gujarat,Gandhinagar,,"31, Milan Estate, Nr. Arcon Engineering, Opp. Shah Foils, Rajnagar, Santej- Khatraj Road, Santej, Tal. Kalol, Dist. Gandhinagar-382721.",,,,,district_and_unit_address_not_parcel,12245cd9a2d627fb0b7b6f4b
+fa77497eabe091ec4fa98bd3,KZEO,IN,Gujarat,Anand,,"Block No. 277, R. S. No. 166, Village-Raika Old NH No.8, Vadodara-391340.",,,,,district_and_unit_address_not_parcel,27624b44923eeabb87f6b41e
+8410ec1303f3af5750056fb0,KZEO,IN,Gujarat,Vadodara,,"52/A, Jarod-Samalaya Road, Village- Garadhiya, Taluka- Savli, Dist. Vadodara- 391520.",,,,,district_and_unit_address_not_parcel,2973a583ea85ea63ecc6e0d5
+cabba180169a8bfac1837a7c,KZEO,IN,Gujarat,Vadodara,,"229-230, Kalol Notified Area, Kalol, Panchmahal-389330.",,,,,district_and_unit_address_not_parcel,1fe51e50dfb418a68aa1bc03
+f22d27a549f24be8a958313c,KZEO,IN,Gujarat,Kheda,,"Survey No. 536/P, 540/1-3, (Polt-7), GIDC Estate, Kamla Phase-II Kamla, Nadiad- 387001.",,,,,district_and_unit_address_not_parcel,52fd899a150e38b5a24fde46
+efa9ea6a4074601fa0984213,KZEO,IN,Gujarat,Bharuch,,"Plot No. 3501 to 3515, 6301 to 6313 & 16 Mtr. Road/B1 and Plot No. 6008 to 6010, GIDC Industrial Estate, Ankleshwar-393002.",,,,,district_and_unit_address_not_parcel,9f08e1df5392e7beac25a8d0
+a1a707113486cabd0832b28f,KZEO,IN,Gujarat,Vadodara,,"Plot No. 1408, GIDC Estate, Waghodia, Dist. Vadodara- 391760.",,,,,district_and_unit_address_not_parcel,30245aa2f226c584ff62b32b
+2dc495c4e862a049e76639bd,KZEO,IN,Gujarat,Ahmedabad,,"E-306, GIDC Industrial Area-II, Sanand, Dist. Ahmedabad.",,,,,district_and_unit_address_not_parcel,4fe8014a40dd76e154e20abd
+808f3e3c074f603bb97309e4,KZEO,IN,Gujarat,Bharuch,,"Plot 219, Saykha Industrial Estate, Village Juned, Talika Vagra, Bharuch-392140.",,,,,district_and_unit_address_not_parcel,26f62ef5aefdb4b8e4e0262b
+6c5d5a34681777672cdf06e7,KZEO,IN,Gujarat,Ahmedabad,,"Plot No. SM-14, SM-15, SM-16/1, GIDC, Sanand-II, Tal. Sananad, Dist. Ahmedabad Charal- 382110.",,,,,district_and_unit_address_not_parcel,8ac96d4fbb97e95ad68ac399
+df6e7d72befd93a8b413fdfe,KZEO,IN,Gujarat,Anand,,"735/5, Village Shekdadi, Pamdoli Road, Tal. Petlad, Dist. Anand-388450.",,,,,district_and_unit_address_not_parcel,db7362db26dc769ce193ba0a
+baaa85b5e051c9bb5d726b5e,KZEO,IN,Gujarat,Vadodara,,"Plot No. 205, GIDC Halol, Panchmahal- 389350.",,,,,district_and_unit_address_not_parcel,f41d17ae0ef3529af3c8d5d4
+59261fa2a2b3120ad37ae2af,KZEO,IN,Gujarat,Ahmedabad,,"Plot No. 1216/12, 1216/20 to 23, Gayatri Mandir Road, GIDC, Phase-IV, Naroda, Ahmedabad-382330.",,,,,district_and_unit_address_not_parcel,39fc367a2f421ba7f8a563f7
+118edfe42a589475dc99327b,KZEO,IN,Gujarat,Ahmedabad,,"New Survey No. 168P/170P/166P, Simej Rupgadh Road, Post. Simej, Taluka Dholka, Dist. Ahmedabad-382265.",,,,,district_and_unit_address_not_parcel,aee9d035c26e73ced8dac674
+beb86603067c29443ce37b9a,KZEO,IN,Gujarat,Valsad,,"Survey No. 1841, Khadki- Dungari Road, Off. NH No. 48, Village Dunfri, Dist. Valsad- 396125.",,,,,district_and_unit_address_not_parcel,8594d8ba617a3823e306417c
+c736b0f39ccb26cfa76a69a6,KZEO,IN,Gujarat,Valsad,,"1st Floor, Block-B, Survey No. 77 & 169/1/3, Tumb Village, Taluka Umbergaon, Dist. Valsad-396150.",,,,,district_and_unit_address_not_parcel,6d4a1a0e14b3913e90595a2a
+fd92692533f4031bce561c78,KZEO,IN,Gujarat,Rajkot,,"Survey No. 128, Hadamtala Industrial Area, Kotda Sangani, NH-27, Hadamtala, Rajkot- 360311.",,,,,district_and_unit_address_not_parcel,6886f59fef569f67b7abd66d
+78576e691dbaa55f73757261,KZEO,IN,Gujarat,Ahmedabad,,"I-2 & I-4 Industrial & Logistic Park, Bharat Gas Street Vadala Patia, Bareja-Kheda Highway, Kheda-387550.",,,,,district_and_unit_address_not_parcel,0237749061fa892a0158b40c
+379ec3ba3f640ecf322c4d0d,KZEO,IN,Gujarat,Panchmahal,,"Survey No. 366/364, At & Po: Raina,Taluka: Savli- 391780, District: Panchmahal.",,,,,district_and_unit_address_not_parcel,cce44d9d3ace10b397df6f9d
+c0e52fa177c5f648dc9c9917,KZEO,IN,Gujarat,Vadodara,,"Survey No. 209/1p1, 2, 3, 4, 5, 210/5p1, P.O. Chandrapura, Tal. Halol, Dist. Panchmahals- 389350.",,,,,district_and_unit_address_not_parcel,c007fec06d561af3c2a41e00
+07ba64aaf68880757e021805,KZEO,IN,Gujarat,Surendranagar,,"New Survey No.485(Old Survey No. 160/1),Tal. Lakhtar Kadu, Village Kadu, Lakhtar, Surendranagar,Guajarat -382775.",,,,,district_and_unit_address_not_parcel,50087232cddf3d268a512ab2
+7d32aa0a604d31ffe4ec5398,KZEO,IN,Gujarat,Mehsana,,"Survey No,80/P, Meghpar-Borichi, Galpadar Road, Nr. Sharma resort,Taluka Anjar, Dist-Kutch- 370110",,,,,district_and_unit_address_not_parcel,9a933eae633c01da286cfcdc

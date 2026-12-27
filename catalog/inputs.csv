@@ -464,6 +464,11 @@ hong_kong_directory,37,https://hkh-gis.lib.hku.hk/api/download?q=1931,2026-12-27
 hong_kong_directory,38,https://hkh-gis.lib.hku.hk/api/download?q=1932,2026-12-27T05:54:56+00:00,627059,7a4dc5a3dddb1d1bb3ca5534991aa54fa0f2be21278baa5389dd0c14a3ae85a3
 hong_kong_directory,39,https://hkh-gis.lib.hku.hk/api/download?q=1933,2026-12-27T05:52:41+00:00,655584,e67f4a00649634a03486f0628a84d4f2839835e9d958b38500152e5690e796bd
 hong_kong_directory,1,https://hkh-gis.lib.hku.hk/data,2026-12-27T05:52:11+00:00,35202,11c48ede02ae1eec7ba79fd33ccd11c42b72de2659f15ff0d8e927ec16c5183c
+in_export_units,5,https://drive.google.com/uc?export=download&id=1I2J5l2MvjarJSr0mRkMlc_Y48TD98BeI,2026-12-27T07:35:46+00:00,774242,b176d666d3c4210f6428c17e8a62bb022f611148dfa986b20bd184013abf54e4
+in_export_units,1,https://kasez.gov.in/wp-content/uploads/2015/02/EOU_WORKING-UNITS-AS-ON-31.03.2017.pdf,2026-12-27T07:31:11+00:00,261037,6203739acdc76ef0ff00c313df5c327c0ded056e8f716ba092a9f19260c94828
+in_export_units,2,https://kasez.gov.in/wp-content/uploads/2015/02/WORKING-UNITS-AS-ON-31.03.2018.pdf,2026-12-27T07:33:56+00:00,134081,ad729f8bb16fe1d63bce832035079954a7ef47d25f018f674f39eb40d480cae5
+in_export_units,3,https://kasez.gov.in/wp-content/uploads/2015/02/WorkingUnitsupto31032019.pdf,2026-12-27T07:33:57+00:00,634952,fbee234c4157c6292f2575cf7aef3c1906b06ce066cf012a901d6f01f860f39d
+in_export_units,4,https://kasez.gov.in/wp-content/uploads/2025/07/2.5.2-EOUs.pdf,2026-12-27T07:33:59+00:00,628931,ee1ec88246521ad9768a17a8e345d0e52b2b75eeb0cea76bf555c7995829075a
 in_solar_manufacturing,3,https://mnre.gov.in/static/uploads/2026/11/b52514ff612b849ab830d15cc86a8e53.pdf,2026-12-26T18:21:11+00:00,2510097,3e450e047c7e8959f4f6a59124ba25a868f52e1386f210a996538be9a4dbc857
 in_solar_manufacturing,1,https://mnre.gov.in/static/uploads/2026/12/36da09ef88e3a2af4b13a1675504f5dd.pdf,2026-12-26T18:21:08+00:00,377823,092e61097ff502d3f84d7a5966dcc3c1f9b5329028e0e5336db34cbb84e33367
 in_solar_manufacturing,2,https://mnre.gov.in/static/uploads/2026/12/e49a04e3546f3d4fc6f3604e86b18346.pdf,2026-12-26T18:22:35+00:00,2204288,a3fb97ad4d055806f6830930f75c30c84418b5de576130275883c5d51f261a6d
@@ -482,6 +487,17 @@ industrial_transformation_cases,6,https://www3.weforum.org/docs/WEF_The_Global_L
 japan_food_permits,1,https://food.japan-facilities.com/api/facilities-all.csv,2026-12-27T07:00:12+00:00,422774887,0f41ee033656075d54ac0259d85f88811a20beefa3ee0c48eec2a2182b08fcaf
 japan_food_permits,2,https://food.japan-facilities.com/attribution.html,2026-12-27T06:59:23+00:00,107880,3f459a7c9a79b1da4fbba6020aa62a97c07ac9c03e4983667ac122b8d2019e44
 japan_food_permits,3,https://raw.githubusercontent.com/gl20percentclub/japan-food-facilities/main/docs/DATA.md,2026-12-27T07:00:25+00:00,7019,cd2554da59e275955addc8f9e7502e25face02252090943bbae6c073874a9311
+ke_pharmacy_register,2,https://practice.pharmacyboardkenya.org/LicenseStatus?register=facilities&ftype=manufacturer&mtype=MQ==,2026-12-27T07:40:12+00:00,51327,a35a41e3ed97912a7346d0c6e733a9f7c495f997bd604f7fca0f296473b8ca91
+ke_pharmacy_register,4,https://practice.pharmacyboardkenya.org/LicenseStatus?register=facilities&ftype=manufacturer&mtype=Mg==,2026-12-27T07:40:18+00:00,51331,656fb92e5285e7975167e963d2f03baa1e0ef430fd0e0823186024bff18ad214
+ke_pharmacy_register,6,https://practice.pharmacyboardkenya.org/LicenseStatus?register=facilities&ftype=manufacturer&mtype=Mw==,2026-12-27T07:40:25+00:00,51327,56ae2d6852c9ab3ad25b381a73b7350d168980727d16173114142543a693a6a7
+ke_pharmacy_register,8,https://practice.pharmacyboardkenya.org/LicenseStatus?register=facilities&ftype=manufacturer&mtype=NA==,2026-12-27T07:40:32+00:00,51327,1e472b94c266c6ae7cac1cb713e4f0c5137d68e387ece89ee286aa3d37510771
+ke_pharmacy_register,10,https://practice.pharmacyboardkenya.org/LicenseStatus?register=facilities&ftype=manufacturer&mtype=NQ==,2026-12-27T07:40:37+00:00,51325,52a31da17c3cd4b8422399c72fa9538cda7ed9b71576cd33adeb518912188927
+ke_pharmacy_register,1,https://practice.pharmacyboardkenya.org/ajax/public?fetch=facilities&ftype=manufacturer&draw=1&start=0&length=250,2026-12-27T07:41:17+00:00,8295,3206495baef05977e2e94cebb774c5227be585ed27b0962e0868c41d200a7db7
+ke_pharmacy_register,3,https://practice.pharmacyboardkenya.org/ajax/public?fetch=facilities&ftype=manufacturer&mtype=MQ==&draw=1&start=0&length=250,2026-12-27T07:40:15+00:00,5746,7934097edcd56c01f052cc1c267ee10b6c5d902617a0952a9b28295fd84972b0
+ke_pharmacy_register,5,https://practice.pharmacyboardkenya.org/ajax/public?fetch=facilities&ftype=manufacturer&mtype=Mg==&draw=1&start=0&length=250,2026-12-27T07:40:21+00:00,1085,cc5959ed58a4a720fe96e6fdc0acd344c051a194d78fbab2392ecd39be160e16
+ke_pharmacy_register,7,https://practice.pharmacyboardkenya.org/ajax/public?fetch=facilities&ftype=manufacturer&mtype=Mw==&draw=1&start=0&length=250,2026-12-27T07:40:28+00:00,387,dea759f16eb06c504eb781853a9db47c679063b4f70e7609303f35aadcdac731
+ke_pharmacy_register,9,https://practice.pharmacyboardkenya.org/ajax/public?fetch=facilities&ftype=manufacturer&mtype=NA==&draw=1&start=0&length=250,2026-12-27T07:40:34+00:00,373,ab7bd127762bce977c3b92b1571188dac421df6bf4e505f8bc6ed3c0c8a3cbad
+ke_pharmacy_register,11,https://practice.pharmacyboardkenya.org/ajax/public?fetch=facilities&ftype=manufacturer&mtype=NQ==&draw=1&start=0&length=250,2026-12-27T07:40:39+00:00,720,5bae43628f91278ce26161463b8feb2a6065fbd879a7316e9eb5eff231924498
 korea_industrial_parks,1,https://www.data.go.kr/data/15126550/fileData.do,2026-12-26T16:13:19+00:00,1549,bc8b43266af2a52a1350e427f3e468296444b4b1c7fca73c950e93da05ba1187
 korea_industrial_parks,2,https://www.data.go.kr/data/15126552/fileData.do,2026-12-26T16:13:16+00:00,2926,0750e2c43700aaa9c3b7fdfe6f15705391be0500cdfb14ce874982cf459592b6
 korea_industrial_parks,3,https://www.data.go.kr/data/15169726/fileData.do,2026-12-26T16:13:36+00:00,37611,0f5a389aaa29083524f44f02b659ef8758472b81712e834276075591995cff16
@@ -518,6 +534,8 @@ mexico_denue,1,https://www.inegi.org.mx/contenidos/masiva/denue/2010/denue_17_20
 mexico_denue,1,https://www.inegi.org.mx/contenidos/masiva/denue/2010/denue_18_2010_csv.zip,2026-12-27T06:50:29+00:00,2098676,3bf1f565a05a0f62df87d0d8080cf7c7b898f202fa74c504addb50a428ca22a1
 mexico_denue,1,https://www.inegi.org.mx/contenidos/masiva/denue/2010/denue_19_2010_csv.zip,2026-12-27T06:54:15+00:00,7414470,a06e6c031a74392f08b45e6d72b1a9afbed0b9f4eda0fa918c9aca29dac293bb
 mexico_denue,1,https://www.inegi.org.mx/contenidos/masiva/denue/2010/denue_20_2010_csv.zip,2026-12-27T07:04:20+00:00,6622219,16ebb2faa64c81043891eeefe15c80706ce71f1eba4ff8cf8f4f308bb2752d4e
+mexico_denue,1,https://www.inegi.org.mx/contenidos/masiva/denue/2010/denue_21_2010_csv.zip,2026-12-27T07:16:51+00:00,10262305,383c8104017bbb55edd5bdc819fca6213da4c3b4714a016a6e6f4de9ae9a3d79
+mexico_denue,1,https://www.inegi.org.mx/contenidos/masiva/denue/2010/denue_22_2010_csv.zip,2026-12-27T07:34:11+00:00,3078985,677d6169a9518fe5d20843fe6e01a230f7106e836486d875e60ade6eecd3a086
 mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_01_2011_csv.zip,2026-12-26T16:49:15+00:00,2537384,1e9820b242589d4412d662daa650c17f36448be4be0d7869ce33e9601578b52a
 mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_02_2011_csv.zip,2026-12-26T16:55:06+00:00,5088674,3ec2f1f6a897b78c483fb13fe3295dcb05b5f05e777cef06c4264be42de8f4ac
 mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_03_2011_csv.zip,2026-12-26T17:07:48+00:00,1367409,ab0b9a36a57430d0689fbdc0f3513f25e5c7ec0bcf9123da722ea0c6a3af4d32
@@ -538,6 +556,8 @@ mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_17_20
 mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_18_2011_csv.zip,2026-12-27T06:50:34+00:00,2167875,ea72a7df318a9e819935cff30cf88fef8f0e3aced8c876653b8650ab417c01b8
 mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_19_2011_csv.zip,2026-12-27T06:54:28+00:00,8054489,fc1d3ca0750115817ad544b22f671737231b1e622e169d7120852b1de55dec41
 mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_20_2011_csv.zip,2026-12-27T07:04:36+00:00,7236135,91e3bd17328ed8b38788549c6f768505c1350db9b00371635705914e232ad6c8
+mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_21_2011_csv.zip,2026-12-27T07:17:13+00:00,11389106,90a904e9b608a166fee973936f3c997a8c5ff114bfea116512a55581f455b015
+mexico_denue,2,https://www.inegi.org.mx/contenidos/masiva/denue/2011/denue_22_2011_csv.zip,2026-12-27T07:34:18+00:00,3253339,3d66696baff96c2e318b2ecaf2e750622d9698e5bb557ab6012d9e28890fef06
 mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_01_2012_csv.zip,2026-12-26T16:49:26+00:00,5624740,f20b6102e22e8a42617eca8009da10e3ef337a91261e150ef0fee73c0659186b
 mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_02_2012_csv.zip,2026-12-26T16:55:24+00:00,11166175,04f02f69b40b8611a487c026418733da8d9326ec3b019cbdf3bfdc1dd968541c
 mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_03_2012_csv.zip,2026-12-26T17:07:56+00:00,3197810,bdecaa8ae7241ad4f81a0002d00049a455ac7cc8b3dea6249b41c196f5fb512f
@@ -558,6 +578,8 @@ mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_17_20
 mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_18_2012_csv.zip,2026-12-27T06:50:41+00:00,5073566,07120471772efb5ad3cc2aeef42acdfab66e5722519126854eeae84f05fd076d
 mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_19_2012_csv.zip,2026-12-27T06:54:53+00:00,17738896,77e160df3eb00c3a8d4c5c2303cc6121a829180a14f9f549095faf632174f910
 mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_20_2012_csv.zip,2026-12-27T07:04:59+00:00,18617297,9904b292a46384c2576fd24fa6c104f6e03a03ca044fc25bbfc2c00616da6a6f
+mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_21_2012_csv.zip,2026-12-27T07:17:48+00:00,27573094,8136e5c3ad8a5496c03d423e114d810b842819528b3aaf4fd3eea6c3595d32d9
+mexico_denue,3,https://www.inegi.org.mx/contenidos/masiva/denue/2012/denue_22_2012_csv.zip,2026-12-27T07:34:29+00:00,7363219,4463e786f30ec763b9a78629f9b95b4dc75b325692ae4c7e73c3e97e47efbefb
 mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_01_2013_csv.zip,2026-12-26T16:49:37+00:00,3218197,139688d0303c84d49be3351587f88f27636bf122f1cea14dd72334de39d9a3e3
 mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_02_2013_csv.zip,2026-12-26T16:55:46+00:00,6415906,30e2b3e61b4923d4f3a0b724f483d3b37ee001240150c67f5854efc845426908
 mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_03_2013_csv.zip,2026-12-26T17:08:04+00:00,1897920,d110b3f902ecea61e6ee08a8c4a2489c5846c1bf970a6b93169f90a4c30bebf8
@@ -578,6 +600,8 @@ mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue
 mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_18_2013_csv.zip,2026-12-27T06:50:48+00:00,2883195,6b6404203ee6930fd10d00858880bd01fd954dbbe81ba2d373af776bc3cdbc42
 mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_19_2013_csv.zip,2026-12-27T06:55:16+00:00,10081836,a7dd0a74b77dea0c541d50ef1b388e8ce07c3d45ed489bd44b16948a95b1137c
 mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_20_2013_csv.zip,2026-12-27T07:05:21+00:00,10097407,5628ad306a5d57e28e5c600baeb1d1bf174aa523c26ffe3089d1c3e4d174f710
+mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_21_2013_csv.zip,2026-12-27T07:18:19+00:00,15074740,eb15e6309e7b72eed9ca52851a39a635e03eb921a0467de1cc9f5c5186cadf7a
+mexico_denue,4,https://www.inegi.org.mx/contenidos/masiva/denue/2013_JULIO/denue_22_2013_csv.zip,2026-12-27T07:34:39+00:00,4230094,910a7635f722a82f3f98b871f9c5ce91e51cd1e48bedb6bb974a5848f24adbb0
 mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_01_2013_csv.zip,2026-12-26T16:49:46+00:00,4137120,62738fde065e8e0e8267cba1c6f67ed565cd6ba24741e9e5fc395572d52f3995
 mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_02_2013_csv.zip,2026-12-26T16:56:04+00:00,8183270,fc5dd8c8c9c7da77c4d75059696e9a392f133ec59c9851d40aa8ac8bff9d7049
 mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_03_2013_csv.zip,2026-12-26T17:08:14+00:00,2359905,16a7cdfa64193a33935842f7dc0ffe685303eff25e45835bdd521b0d96aa548c
@@ -598,6 +622,8 @@ mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/den
 mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_18_2013_csv.zip,2026-12-27T06:50:55+00:00,3620402,9711fe8c81630541f84853fba14062469ef92b3926f34053934be9db79f748f9
 mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_19_2013_csv.zip,2026-12-27T06:55:33+00:00,12944005,c324f1f5d0707127ea89f23d7abf7665c8cbddf3b0d34ace587eb507da19c3b0
 mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_20_2013_csv.zip,2026-12-27T07:05:40+00:00,12933235,3689a9ce714332640e13934711edbd9aa6554d608b7b484af19500bf805f1417
+mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_21_2013_csv.zip,2026-12-27T07:18:48+00:00,19379021,c72942fbac2f7e7be376945daa0ff5664e789572f927ea71843a7cdc66fd2e37
+mexico_denue,5,https://www.inegi.org.mx/contenidos/masiva/denue/2013_OCTUBRE/denue_22_2013_csv.zip,2026-12-27T07:34:48+00:00,5337870,4f942203aade8a5d5a207c8bdb58cebd2ac7c6cab2060f4968338aa3e5525b15
 mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_01_25022015_csv.zip,2026-12-26T16:49:54+00:00,4353339,aec2246e41018ee87b628e7f7c9ff33a4077204c0fe72f24d97de42aa4809216
 mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_02_25022015_csv.zip,2026-12-26T16:56:20+00:00,9320044,4fbfcef64b2a8fddd55a98074bc1830d4cfecfbe324efab9de071d48089c94f0
 mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_03_25022015_csv.zip,2026-12-26T17:08:20+00:00,2348907,96dcc125dbff54a269bca18d95065f1100ebfb44324ad4388d708fd0e1541a87
@@ -618,6 +644,8 @@ mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_17_25
 mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_18_04062015_csv.zip,2026-12-27T06:51:02+00:00,3783878,811b93a4bdf313d3a6e4912c85f64606781752962aa067cbb31b2e0d430bf213
 mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_19_25022015_csv.zip,2026-12-27T06:55:55+00:00,13453808,8a606b1420d6b4dfb85243246496fcc0b60155f57ba77dd598842f96369f26a3
 mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_20_25022015_csv.zip,2026-12-27T07:05:59+00:00,13794659,8e874be51b9ce450ca0db46f202ecffd382165abd1d21b61738b5f96db796697
+mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_21_25022015_csv.zip,2026-12-27T07:19:22+00:00,21342674,1d7765db32ed6736ca7a08ae2a76018cecac55ffed34fe18b4551628be73300e
+mexico_denue,6,https://www.inegi.org.mx/contenidos/masiva/denue/2015/denue_22_25022015_csv.zip,2026-12-27T07:34:58+00:00,6147580,30c9471fa275094b08e96461201bbb9e5447244ee69c095def0b72497b2165ca
 mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_01_0116_csv.zip,2026-12-26T16:50:05+00:00,4681698,95cbffb424b3bab271dbe63a44a037e44d1bff7499012ca5f8cb63991982596f
 mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_02_0116_csv.zip,2026-12-26T16:56:39+00:00,9308272,555e31a925e3f38a54689d1c7a0e338cd30f994c77e4e9cf1c425b99f4bb85ec
 mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_03_0116_csv.zip,2026-12-26T17:08:26+00:00,2705616,b7e385a803efc78ab0a0f1b7ea0424fc445ce0f1f0053c16a1455a9e9e6d83cf
@@ -638,6 +666,8 @@ mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_17
 mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_18_0116_csv.zip,2026-12-27T06:51:10+00:00,6323593,080e0a2e48d79a91dd1ff18a1be6da72c1865d32e1e5218ccbae4c216bad811e
 mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_19_0116_csv.zip,2026-12-27T06:56:15+00:00,13061779,e9f9b8c71a91bc3e320ec93d694c31b0444e488a35de027f1f2e1af8029c8c4c
 mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_20_0116_csv.zip,2026-12-27T07:06:24+00:00,15549908,1b28e3aedb702384a953c6497d223c86cf191e8254d557893a8fdbdb548ba9dd
+mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_21_0116_csv.zip,2026-12-27T07:20:00+00:00,21219064,1b76a71cb14b896d2e5af04e537bb5ae8a1a50b5b12395e74a3376d4de899083
+mexico_denue,7,https://www.inegi.org.mx/contenidos/masiva/denue/2016_01/denue_22_0116_csv.zip,2026-12-27T07:35:10+00:00,6781935,7b49cad5393a2601778b05991045adc95cd6d183a2205fd6164dfb7a81f7e4ce
 mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_01_1016_csv.zip,2026-12-26T16:50:17+00:00,4701978,669b695396bee29c4cb270beee7f1884a1c0422ff47e03c1b1dc3a3b3c416c91
 mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_02_1016_csv.zip,2026-12-26T16:56:59+00:00,10305756,fba3c14bb75e136319a9e9c9a491a616f3d532c8030ae30e01def2f589dbb826
 mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_03_1016_csv.zip,2026-12-26T17:08:33+00:00,2725131,58ba835bb6fd17b7b262bb43de5e591749e8615f592403d4f2d4f6b6bd639fda
@@ -658,6 +688,8 @@ mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_17
 mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_18_1016_csv.zip,2026-12-27T06:51:18+00:00,4381044,9ceda132959296138c46f59ddb58a8a246987bfc8b63ed6e16cb4ee0e15b0416
 mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_19_1016_csv.zip,2026-12-27T06:56:38+00:00,14537791,299f76a5a329b9e99860704d93d259f4034e540c6ac6c2c98cc6f27755eba6ff
 mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_20_1016_csv.zip,2026-12-27T07:06:49+00:00,15260610,88781830ce86c4fa3d51c18d90485e3aac80cd5463c34320e76262036522b8c0
+mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_21_1016_csv.zip,2026-12-27T07:20:36+00:00,23260091,3a0648f9f22ba4c3968c359e2ba18433edbba6788ee227e8d04a3a8a9e142cf1
+mexico_denue,8,https://www.inegi.org.mx/contenidos/masiva/denue/2016_10/denue_22_1016_csv.zip,2026-12-27T07:35:21+00:00,6884934,2f6843445e21060684888f8be70237e6f27d15beefa24d5916a3d2b6abb6b750
 mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_01_0317_csv.zip,2026-12-26T16:50:28+00:00,4690599,67ae487e5a54db569c3e7b0dd7a99a1a576336fcbce952ef3dc949231e5b23e1
 mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_02_0317_csv.zip,2026-12-26T16:57:17+00:00,10248438,7dd623c53d0efdba12e6a13dbc217365592eb8eacdf55a747656f33bf27df5bf
 mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_03_0317_csv.zip,2026-12-26T17:08:51+00:00,2696163,e871f7d2750b7d0b4cf3873c8e0ae896b54b4e193fe12fae688b2b449ead6e9f
@@ -678,6 +710,8 @@ mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_17
 mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_18_0317_csv.zip,2026-12-27T06:51:25+00:00,4356812,8172b7c30be1e7b8dc67b53dcd60992e38b67f844c49c51347cb592cc2005089
 mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_19_0317_csv.zip,2026-12-27T06:57:03+00:00,13611179,ee33c01b69b38a28ffb10ead23e7dca69611691738b777ac17387a3dd326d89d
 mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_20_0317_csv.zip,2026-12-27T07:07:13+00:00,14099206,6ad1035e2de5ee8608f8650efb364d3e631a8061912ad3faa97a1d12dfb2b7ed
+mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_21_0317_csv.zip,2026-12-27T07:21:12+00:00,23433453,97626f40eadbe364e7f38eb002e3ced7dc00a4c58d90caab8b9762b1ce97b5b2
+mexico_denue,9,https://www.inegi.org.mx/contenidos/masiva/denue/2017_03/denue_22_0317_csv.zip,2026-12-27T07:35:33+00:00,6830815,b2367f440a9de4f3db08386985d74239c9b937f5a5905a7c90e9e2843d636f4d
 mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_01_1117_csv.zip,2026-12-26T16:50:39+00:00,4718824,560530dece320561dbd2ebb72593fb2e9981872accdbeda58fbe1307ff2e13c0
 mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_02_1117_csv.zip,2026-12-26T16:57:36+00:00,10321667,58d17475ad5005831a462eda68db358f9de69eca5e5ba971a062df28d5821718
 mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_03_1117_csv.zip,2026-12-26T17:08:58+00:00,2712559,71af67040fd26fdb51f51f8fe9216c386f13bd5298daef3a5451aedd706d81b3
@@ -698,6 +732,8 @@ mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_1
 mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_18_1117_csv.zip,2026-12-27T06:51:31+00:00,4357811,b260996bd3decde0a5ca5b54e325db197570fec89f8be32dcbe823aaea939950
 mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_19_1117_csv.zip,2026-12-27T06:57:24+00:00,14532657,345a5d4ffe662ed0f8f7efcadbf09fcfd191b1ef4024457928a9ce392e306941
 mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_20_1117_csv.zip,2026-12-27T07:07:38+00:00,15191181,5ddc1c3892c190a99a903d2048d871578afab68b85611d74fb907877e5eaab73
+mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_21_1117_csv.zip,2026-12-27T07:21:49+00:00,23161897,5f08d4da869eaf3968d7a43c215d46e5856469d681ebda910e0c6259d83b9040
+mexico_denue,10,https://www.inegi.org.mx/contenidos/masiva/denue/2017_11/denue_22_1117_csv.zip,2026-12-27T07:35:48+00:00,6924674,e119e96bfc7eadcee1908e3a7d8db0547d7c2df13ab7f6a0b2603d499351b20c
 mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_01_0318_csv.zip,2026-12-26T16:50:51+00:00,4551537,827756151ff1787def72e4acabaed80bdd2ae6153888f32006f8d7bb8559402d
 mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_02_0318_csv.zip,2026-12-26T16:57:56+00:00,9958122,2c10404bcf13186c7428de1f905c297c8467202346dc69c32c69b7378ddaefea
 mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_03_0318_csv.zip,2026-12-26T17:09:09+00:00,2592280,4536e877f6ffbfd5fbf0c9117e2bab17581cf1abf17a9f2e4dddee195ef81600
@@ -719,6 +755,8 @@ mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_1
 mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_18_0318_csv.zip,2026-12-27T06:51:39+00:00,4164638,7c53dfc48b1d27673da2097bbd4244296c6ba26b1a4493bb64299a4ca11d61fc
 mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_19_0318_csv.zip,2026-12-27T06:57:46+00:00,14647782,0c50a6f8cd682f50b7d0cfd9bad35e94ddb81b4d4bfa92d051f8416c2bd1a765
 mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_20_0318_csv.zip,2026-12-27T07:08:03+00:00,15216690,1adef37e2eb8797c8757bfe509dfdd7edbbf1753ba59b3eb9c3616de72a1185a
+mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_21_0318_csv.zip,2026-12-27T07:22:26+00:00,23370280,d622a9f786a7126b1b3b086b65802596dd342092e6bbfd8a658c0a10fb9cd70d
+mexico_denue,11,https://www.inegi.org.mx/contenidos/masiva/denue/2018_03/denue_22_0318_csv.zip,2026-12-27T07:35:59+00:00,6960567,1522f766c6a604be6ac0d1c8d7c0a6f32b79c27b0366820a5799963983c63c47
 mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_01_1118_csv.zip,2026-12-26T16:51:05+00:00,4773524,947ffd2713c29f3b40413862e33818cd51b36998812f4bd2b55ac64014ffcab5
 mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_02_1118_csv.zip,2026-12-26T16:58:13+00:00,10425240,7e240164c7156d9b28b80346070229774fb8e5d5565e5ec81c83999a8db7567e
 mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_03_1118_csv.zip,2026-12-26T17:09:22+00:00,2733414,eb3af75132abe6685cea32a5cf5493eb9d59fdf2ec284061f20515c5c8369802
@@ -740,6 +778,8 @@ mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_1
 mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_18_1118_csv.zip,2026-12-27T06:51:47+00:00,4408407,35d9fe8e29acf0696b8f5c40c1a986e7f4e8a25b13aaba12e7806d348ff6647e
 mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_19_1118_csv.zip,2026-12-27T06:58:07+00:00,14754147,495b61785736541951bacc4d0939fff94d3e98dc3bbd3ae083b8f7d458aeb5ca
 mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_20_1118_csv.zip,2026-12-27T07:08:28+00:00,15551423,b947fed13b4ac045db77bbe88ea9cfd567e1c30d75099aba5071c474279f916b
+mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_21_1118_csv.zip,2026-12-27T07:23:02+00:00,23669547,fd4a66a0a8e70a8bfdf11ead7febbef2785ce61824e4e03b92a8ef098dc3c93a
+mexico_denue,12,https://www.inegi.org.mx/contenidos/masiva/denue/2018_11/denue_22_1118_csv.zip,2026-12-27T07:36:10+00:00,7005156,7b539f1f70fedad08cfb889b0da8ec27e220e93b6bb0e397273e3bfeca375e6c
 mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_01_0419_csv.zip,2026-12-26T16:51:16+00:00,4573257,b44bbb3e502b2efdaa146682a6a91d06f2d2522e9767669aa8834fa3ad2d5f12
 mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_02_0419_csv.zip,2026-12-26T16:58:33+00:00,10038202,d6938f25221873c860aecc403db37b0b1d941c6c579b2abc315e9ab9548aeb23
 mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_03_0419_csv.zip,2026-12-26T17:09:36+00:00,2598925,c4cc3b55fe8e915e612db75240ac02807d98306e478371ac6ba53599bca56cf0
@@ -761,6 +801,8 @@ mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_1
 mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_18_0419_csv.zip,2026-12-27T06:51:54+00:00,4172026,57d465f8251bae189dfec2a2b640498ae12a0adc321966f7a007d21e281ad6d3
 mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_19_0419_csv.zip,2026-12-27T06:58:36+00:00,14276303,8e2c140524ea3ac13f7c210a85747d7ce4a6097995c92a753c9f483ce6b80cc2
 mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_20_0419_csv.zip,2026-12-27T07:08:55+00:00,14477127,4e889a1b0d3a5c2199444b8745b349a2d8a0a1707cd3d463d4072961722175c4
+mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_21_0419_csv.zip,2026-12-27T07:23:36+00:00,22251926,eda8c3646bd0bf49a363db4be95d3e66a8c347bc37686676a21b733e191fbc86
+mexico_denue,13,https://www.inegi.org.mx/contenidos/masiva/denue/2019_04/denue_22_0419_csv.zip,2026-12-27T07:36:22+00:00,6742520,fece9930960d634b7b1512142d93c42ebab740b30d9abfc6c00bcc739c929c86
 mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_01_1119_csv.zip,2026-12-26T16:51:26+00:00,4799426,334617682ba7a7dfc09c34682f54284bc47a3adf35ce535b68492a29c43201a8
 mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_02_1119_csv.zip,2026-12-26T16:58:59+00:00,10486101,a8e2916e54adf4a9becd74105d3247840e66717184f7eb93b350463f409d6971
 mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_03_1119_csv.zip,2026-12-26T17:09:44+00:00,2770174,64346be6dbf1901737ef0290854b364c7a8969a98140e17ec3f44187f0da1350
@@ -782,6 +824,8 @@ mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_1
 mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_18_1119_csv.zip,2026-12-27T06:52:03+00:00,4986087,27c10829e5fab068071f971dbc61f8e86db8bad76ae7d7349e0762dddcbae466
 mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_19_1119_csv.zip,2026-12-27T06:58:58+00:00,15230301,fdd6f4e56a2392ad7324ac96abb269bc18520d34eae2b9deda9cc98ee543be2d
 mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_20_1119_csv.zip,2026-12-27T07:09:22+00:00,18327003,53aa8a03c2f3835a6215ecaffd59e06a0c098c25ef878c4c84b054d330f4f09d
+mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_21_1119_csv.zip,2026-12-27T07:24:15+00:00,25766322,3fffc52bede5ebd80b3e9e54f6a2984e3ac56fe62460793589bc17c69b0ad349
+mexico_denue,14,https://www.inegi.org.mx/contenidos/masiva/denue/2019_11/denue_22_1119_csv.zip,2026-12-27T07:36:37+00:00,7569716,340a20855d02e6bd886853ef4d4c5c3c9955fb04d2c5f45a52e36cde47f6279f
 mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_01_0420_csv.zip,2026-12-26T16:51:43+00:00,5073579,93605b877f2f11af2286b06e861bf65c2f09ee8b4d3dc63debbf37f343672e9e
 mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_02_0420_csv.zip,2026-12-26T16:59:32+00:00,10563571,88b74f0a3bf3ca33b2ae589e849de99b78fe6ff50102aea911b51f5ec377ee7d
 mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_03_0420_csv.zip,2026-12-26T17:09:52+00:00,2794937,d574757bb3fa358469f80d993f2ada639056c4174ff66de51ce9cf90b4b7d930
@@ -803,6 +847,8 @@ mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_1
 mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_18_0420_csv.zip,2026-12-27T06:52:12+00:00,5008641,ff64b35e77002760809f28dac49c09deb91fa9d32976692bb64c924f47f68172
 mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_19_0420_csv.zip,2026-12-27T06:59:21+00:00,15545359,c1fd5b94cc761bd8ddc65d80f58c420aa8cd137f2e7e2fd638b3031acec89e9c
 mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_20_0420_csv.zip,2026-12-27T07:09:53+00:00,18430858,3e360724859567ed0a6402a4325d08e1bbfb340a77a7702f4fc2a90695c1fd36
+mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_21_0420_csv.zip,2026-12-27T07:24:53+00:00,25938422,817494ec9d38d1eca5d1848b084a66fffd1268b10ab3fe81a225a7eeb1334253
+mexico_denue,15,https://www.inegi.org.mx/contenidos/masiva/denue/2020_04/denue_22_0420_csv.zip,2026-12-27T07:36:50+00:00,7635421,bdff708c7dd91578a4d17b5dc1e9624896b303f66de0f92c6d7b389368b89796
 mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_01_1120_csv.zip,2026-12-26T16:51:56+00:00,5141428,866975520e36c1062d297a426fb20566bb96fc01ee29951517902cc718705260
 mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_02_1120_csv.zip,2026-12-26T16:59:56+00:00,10805013,6e08d2a73a70dc84494707f44cdfb2da800106cdbd80f4770e97722f457035a8
 mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_03_1120_csv.zip,2026-12-26T17:10:00+00:00,2879004,e10fba760a7d321aabd3f2afd9a2987eb0da40659227f83fccfbeae183aefb6c
@@ -824,6 +870,8 @@ mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_1
 mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_18_1120_csv.zip,2026-12-27T06:52:21+00:00,5082060,ff17b84af897b6f56bc7f351326041cf3733510466332e86285cc231611dccd9
 mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_19_1120_csv.zip,2026-12-27T06:59:42+00:00,16004660,50d7a6acaa657f72f6d35aa8b5fbd55fff9b2a80fee42d34bc379d0c5aa24682
 mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_20_1120_csv.zip,2026-12-27T07:10:22+00:00,18551598,3226fa771229ed5a548ed8dc0f002a3086725896c720c4ac1522f471da712d12
+mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_21_1120_csv.zip,2026-12-27T07:25:33+00:00,26231476,1d67a24b4d1c2bdbca924fff44ab5edd4b2120d9016213fd9707981f6ebb6bd2
+mexico_denue,16,https://www.inegi.org.mx/contenidos/masiva/denue/2020_11/denue_22_1120_csv.zip,2026-12-27T07:37:05+00:00,7774788,3400b5321effc1c8ca98db5eeee7dbe072c3142c777fe8a8ebf098a38d6bf086
 mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_01_0521_csv.zip,2026-12-26T16:52:19+00:00,5589517,a23e9a09e33170aa307131eb6d67e1be1fc98e532db6995b8e95b51ce3e34339
 mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_02_0521_csv.zip,2026-12-26T17:00:32+00:00,11694248,8aea9a7dc0e3028ed80232170d20aafca70d2f1554d7c337aa95be3eada3c054
 mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_03_0521_csv.zip,2026-12-26T17:10:10+00:00,3032065,c770278369f0dbee0b9a58b988519d2c1adb787896db5e05ebdbf443e4a00636
@@ -845,6 +893,8 @@ mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_1
 mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_18_0521_csv.zip,2026-12-27T06:52:32+00:00,5487376,edd98a6b817a87152278b8c0417ac3a561eb3fd76df703bf0cb1bccef4a158a9
 mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_19_0521_csv.zip,2026-12-27T07:00:06+00:00,17427815,3a7df381176aa2fa7cc9c627b027a5f1e9232bbd502b2269bfaee37d65341c0d
 mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_20_0521_csv.zip,2026-12-27T07:10:56+00:00,20497396,f7eec025460e4f8a5c8d26127a7c21aadb6a9d2690c0758fb56652c848e84879
+mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_21_0521_csv.zip,2026-12-27T07:26:14+00:00,28841571,f29d7431923d343b8e5d0748a33c926c8eaa490005669734ee1f8ae09885766d
+mexico_denue,17,https://www.inegi.org.mx/contenidos/masiva/denue/2021_05/denue_22_0521_csv.zip,2026-12-27T07:37:18+00:00,8448109,3bcbabf76f63bbf5c57e693e6560900e57ae00962ef7508ff753d6226e1a9ed5
 mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_01_1121_csv.zip,2026-12-26T16:52:40+00:00,5851754,0b6f0d4217a9906f5c1292deafc29b884aa3352e9ebbb7c111314e21eb072488
 mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_02_1121_csv.zip,2026-12-26T17:00:56+00:00,12179511,d14cf8c422804409e40c79995245caad03d2105e58b4e5a0e0a5eec74392264a
 mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_03_1121_csv.zip,2026-12-26T17:10:17+00:00,3197155,db0d41e561665acdfb4ec223eb90c4e819450a89289b06df45529faa3d10a75d
@@ -866,6 +916,8 @@ mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_1
 mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_18_1121_csv.zip,2026-12-27T06:52:42+00:00,5826187,e58b494ee59bcc1fec9855659b0ed6b7634e76af7982fa28e8cbc60c090f0dfa
 mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_19_1121_csv.zip,2026-12-27T07:00:29+00:00,18119833,546bf638726f51dbc486e185c3e0f8d7bf30dda5e7b246225cfa224c3133c0c3
 mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_20_1121_csv.zip,2026-12-27T07:11:29+00:00,21713643,fa75e80b92513e740a735778a55c4296d225ce24a41d5c784fb3d6eb24fc2656
+mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_21_1121_csv.zip,2026-12-27T07:27:02+00:00,30438267,e4fb5f94b2ac7e0394a42fbbbfb7783848fb7d0ed2524d7aeb6e7a9a13e74867
+mexico_denue,18,https://www.inegi.org.mx/contenidos/masiva/denue/2021_11/denue_22_1121_csv.zip,2026-12-27T07:37:33+00:00,8789602,5f703fb90f44103514c7dbbcd151b3bab698c457c5a532e32fe4b66fd7ea3584
 mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_01_0522_csv.zip,2026-12-26T16:52:53+00:00,5613579,3fd34e90ca87e79001bf831c2615526df78e70dbb30960587e8eef7b8144da6e
 mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_02_0522_csv.zip,2026-12-26T17:01:26+00:00,11713321,400ecc30a964a64ded571107ac4f78fc36d3e60b82122a01919a35de4a3173ab
 mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_03_0522_csv.zip,2026-12-26T17:10:26+00:00,3051880,284c494c8cf13e003f97e2edd47b489a37eeaa8719be529886933d03d8900fcb
@@ -887,6 +939,8 @@ mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_1
 mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_18_0522_csv.zip,2026-12-27T06:52:52+00:00,5531332,2e22cb4851b8d672321f59582a3392607136ca6fd76bea1b5b0b9e5706337972
 mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_19_0522_csv.zip,2026-12-27T07:00:51+00:00,17409374,f851e972453bd3e2ee126cdc13c0710afe35c1a6d23825734b3e56fa0a1e41eb
 mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_20_0522_csv.zip,2026-12-27T07:12:04+00:00,20573938,6d3b12ec2ef7345f89c76c13fcb1336f4b1797851fe8976e70e7ab75535a74d7
+mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_21_0522_csv.zip,2026-12-27T07:27:43+00:00,28918740,85deacce5a6c306906ab0c1c6155aaa94d0b3a496b484e27fb263e4dc67a3b2e
+mexico_denue,19,https://www.inegi.org.mx/contenidos/masiva/denue/2022_05/denue_22_0522_csv.zip,2026-12-27T07:37:45+00:00,8520267,55b34f2310520e9c8ff71b3b43a308bbb190d13bf4e08baa822c738553ca9d6a
 mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_01_1122_csv.zip,2026-12-26T16:53:07+00:00,5614298,38538a4607fb60319adbf05c92e188093d3c55e696dbe760c2492b63412952a0
 mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_02_1122_csv.zip,2026-12-26T17:01:54+00:00,11709835,d0c64a8cdff8fa1b3fa792c581ce71b2be3a3c83da7187402ca9a48b20b544a6
 mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_03_1122_csv.zip,2026-12-26T17:10:37+00:00,3059353,6b90747095d001c04461f83da50fc855ce62d63129d816e058262219ba6ce0dd
@@ -908,6 +962,8 @@ mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_1
 mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_18_1122_csv.zip,2026-12-27T06:53:01+00:00,5537788,846dd233febbdcf4119ed15921fca59d2b03408379a7266a4a4485956a78863b
 mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_19_1122_csv.zip,2026-12-27T07:01:13+00:00,19186793,7ee6910d8f39d8ed764cde4624b8a8f1bbe773c641087bb1964b65023b120976
 mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_20_1122_csv.zip,2026-12-27T07:12:40+00:00,23196078,0d0693eb351cd565a3b8e87f67e111184882a30ed7c4851dca47a6975c8e8c0d
+mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_21_1122_csv.zip,2026-12-27T07:28:26+00:00,32298837,70b45d5ba055a0d1e1a58c3b4cd27ea7a00938039b263e03a85153e3fecf162b
+mexico_denue,20,https://www.inegi.org.mx/contenidos/masiva/denue/2022_11/denue_22_1122_csv.zip,2026-12-27T07:38:00+00:00,8543055,56692033fccf605833d860675fd2e716e6ab92c4019917ba00fe3642e5647e6f
 mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_01_1123_csv.zip,2026-12-26T16:53:21+00:00,6302844,fb56260e4f1dd75752ebe68d804ac606c37a5c104a524e117a4f30001f429138
 mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_02_1123_csv.zip,2026-12-26T17:02:25+00:00,13218793,00f9812b941b0dc88ece4fd7a7760fe3ac2b1c9b9479fff65b5a5e8358372b28
 mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_03_1123_csv.zip,2026-12-26T17:11:17+00:00,3231212,3337f7ea270a1dbf4f67bb8ec0ce00aeae226135468a849731aba1d3a39bf4a9
@@ -929,6 +985,8 @@ mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_1
 mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_18_1123_csv.zip,2026-12-27T06:53:11+00:00,5846469,c81559f398e638c7adb914228c556c8df16867106449b86cac389c89f6375517
 mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_19_1123_csv.zip,2026-12-27T07:01:47+00:00,19448149,93110c0b436f0a0de254c1019dfad142a558b665eb5bc6cd3d914cadf2ed9d81
 mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_20_1123_csv.zip,2026-12-27T07:13:14+00:00,21803098,e10fe0cdd046fd6ac9324fcbe649beba7faf8ac34392f3cf73e90971eb0051fe
+mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_21_1123_csv.zip,2026-12-27T07:29:13+00:00,32533462,38630c4c2f5c61d0035202e623dd893c9fd759dcc85fd15f6350c912eecf71a4
+mexico_denue,21,https://www.inegi.org.mx/contenidos/masiva/denue/2023_11/denue_22_1123_csv.zip,2026-12-27T07:38:14+00:00,9517792,e82af624287dbf49193b5c06a853def92c9d1c4da1c2e20ea7dd186a1274d67a
 mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_01_0524_csv.zip,2026-12-26T16:53:35+00:00,5753257,332fc1901aeee295b27041e96ae4431945622d50abbee720d1147a30f9ea99de
 mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_02_0524_csv.zip,2026-12-26T17:02:59+00:00,12455776,89e9f5fc05605a211fd2c208fa54f927c26c2c24ee831e748fe613d0b2367b65
 mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_03_0524_csv.zip,2026-12-26T17:11:26+00:00,3274742,a6c37432fdddcc3021c2618cf61af105dbaefa5d9016043a53aa0e38de471a2e
@@ -950,6 +1008,8 @@ mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_1
 mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_18_0524_csv.zip,2026-12-27T06:53:20+00:00,5878800,0b166a7ce0ad586b507ebfd3b1eb27cab65eddd8681c638a40cd9769ccc5f6ff
 mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_19_0524_csv.zip,2026-12-27T07:02:11+00:00,18522652,693536373d7d74f7233728eebd41c1696f9a13e7dac813881efd22234e0e1ac2
 mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_20_0524_csv.zip,2026-12-27T07:13:48+00:00,21832903,4e3341e3e7628351ba22e132d20f97b7e7f532c736cc2d4c63f470db83255cfb
+mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_21_0524_csv.zip,2026-12-27T07:30:00+00:00,30640051,a00799adf1a25bd15faf64f8a5da62092a98574785f5edc4c4ec73032020ca7b
+mexico_denue,22,https://www.inegi.org.mx/contenidos/masiva/denue/2024_05/denue_22_0524_csv.zip,2026-12-27T07:38:30+00:00,9364767,01dd180d2341e5239fcec831de182462ff727c539c56aa9aa14cd6247493e1da
 mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_01_1124_csv.zip,2026-12-26T16:53:50+00:00,6728334,c51d3b5c53f47858fe8f1ea2c24bc8a9f037df5d66ee03c4bb91b482ccf07d60
 mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_02_1124_csv.zip,2026-12-26T17:03:44+00:00,13558269,095390dbfe540862556e8e329324f21ad7afa65684160e4562e5d9fffa6bb102
 mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_03_1124_csv.zip,2026-12-26T17:11:38+00:00,3766462,4f191014912376ee9e966aaa2257d688ded214fd3f8db81b9a96315f7fe70bc8
@@ -971,6 +1031,8 @@ mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_1
 mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_18_1124_csv.zip,2026-12-27T06:53:30+00:00,6469544,962922d4306f55fbad938058db47ba43c19deaba4935abfb3612edb867ad74ec
 mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_19_1124_csv.zip,2026-12-27T07:02:37+00:00,20383806,8437f93fccd1622a9e3bbbc136b7d93f959db6836d8506db6b2527401c60ef1d
 mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_20_1124_csv.zip,2026-12-27T07:14:27+00:00,24457857,e6b22b090f138c0d3407a21497993ce7b78c9e209cc83ed2581fe9dd034615bb
+mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_21_1124_csv.zip,2026-12-27T07:30:53+00:00,37160953,15deb604af0ec751c626773094c52855d75c27c925aa716fc94f73a48aa8f6fb
+mexico_denue,23,https://www.inegi.org.mx/contenidos/masiva/denue/2024_11/denue_22_1124_csv.zip,2026-12-27T07:38:44+00:00,10246172,34f247c23f690ccf3f87c6f3876833907c73802a3ae23b3e3d56190266637951
 mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_01_0525_csv.zip,2026-12-26T16:54:02+00:00,6725560,9fcfb04b78ecad1d2b33e7fc694c321687511b2e9ff5270306a86aed4d6aa83b
 mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_02_0525_csv.zip,2026-12-26T17:07:59+00:00,13518582,41cee84a4097cc57b325f1538fd3ee67a3fd70c9cc990ee22e4326fd1e98a4c1
 mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_03_0525_csv.zip,2026-12-26T17:11:51+00:00,3796337,5768fa6a9eb5357176355b76b937802686d27bc12f9bf4f53c72da53d59fcbad
@@ -992,6 +1054,8 @@ mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_1
 mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_18_0525_csv.zip,2026-12-27T06:53:40+00:00,6542609,e9bf709b34f733fa8c18eb1d312da81680186744f606902e545a5776ddfa12de
 mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_19_0525_csv.zip,2026-12-27T07:03:06+00:00,20640773,3132cfe13ceba8db70b30ffaaa9e1097f7e630c2ed9a8cec5aa8d34d1a1d0333
 mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_20_0525_csv.zip,2026-12-27T07:15:06+00:00,24630226,a25d05e126540672a8a2cfde7376ec28ebe48cc16856a403ca2d98ceaea30bc0
+mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_21_0525_csv.zip,2026-12-27T07:31:48+00:00,36981549,c4d5d1c96ff14516697df0faedb20495b9d197073917b294613a5d232630def8
+mexico_denue,24,https://www.inegi.org.mx/contenidos/masiva/denue/2025_05/denue_22_0525_csv.zip,2026-12-27T07:39:00+00:00,10285150,dc7d317aaf846cf4c58213fdf8d72f8635ade40fee0216a9a145580fa721e0e0
 mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_01_0526_csv.zip,2026-12-26T16:54:18+00:00,6797255,3d50031673673a0683c619a6bbede3edcb97757a6d30244f01d563b7a1207756
 mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_02_0526_csv.zip,2026-12-26T17:06:23+00:00,13719698,2660bfaed6e860a48c587bd42e7cd6c29cde6fa2ffb68998c387a08bac1fe099
 mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_03_0526_csv.zip,2026-12-26T17:12:03+00:00,3893069,51ada17868f8eeda25559d8b3350970fa2bcab792d68a63af5cad038c76c13b4
@@ -1013,6 +1077,8 @@ mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_1
 mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_18_0526_csv.zip,2026-12-27T06:53:53+00:00,6601995,eeee9d5037f47f3832af2ad643934a9b17601041082d8252cbe6d92550e0c64e
 mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_19_0526_csv.zip,2026-12-27T07:03:36+00:00,21475515,ba9963bd99f27b65220f1e249384ab74c744cc665ca134347040ccbd8860ae0f
 mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_20_0526_csv.zip,2026-12-27T07:15:46+00:00,24928890,3dd10addafc615b50f4d2867ec61258c412cfabfae2b7769e9f020190c3cb4d1
+mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_21_0526_csv.zip,2026-12-27T07:32:44+00:00,37421731,814aea797a6fa3d9ed0307d14eeda516806ea765fcaa4fb4f7192c40029210af
+mexico_denue,25,https://www.inegi.org.mx/contenidos/masiva/denue/2026_05/denue_22_0526_csv.zip,2026-12-27T07:39:16+00:00,10382206,2ea1e298086f109cdbdb6a036d6cd3ecfbdfe26123b34248d73b1d06c201304a
 mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_01_csv.zip,2026-12-26T16:54:30+00:00,7233683,20ec111e5ecf9c6013f639a52f68372ca9af6415e4c2b68fee6ef343c37eb87c
 mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_02_csv.zip,2026-12-26T17:07:23+00:00,14564552,edd718aa2868026e193640ab03b086ef154d2e4bcac789ad39c87c27a67548ec
 mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_03_csv.zip,2026-12-26T17:12:15+00:00,4154115,4e28694502c91ed5ddfd66f58a47e22670b5e6fce803d41d22a9682901d1dc34
@@ -1034,6 +1100,8 @@ mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_17_csv.zi
 mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_18_csv.zip,2026-12-27T06:54:04+00:00,7081468,7bd7e29cd28aa9e2cddb18926b03b21dde594ff244f60e8af7bef4d0f79a7c08
 mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_19_csv.zip,2026-12-27T07:04:03+00:00,22796450,c74f5cae5baa22ee8223c3a07dc5a761ba3e96f2c38e545b3e38c5e824f57d07
 mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_20_csv.zip,2026-12-27T07:16:24+00:00,26630273,8bc945b01ea4f7b8fec90959ce2046cf5248c312b984835f7ac6486899f1093a
+mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_21_csv.zip,2026-12-27T07:33:41+00:00,39807119,94103add79efed028f2e0bf08f02f9a9d27749a3ab25b468faf3fd455729196b
+mexico_denue,26,https://www.inegi.org.mx/contenidos/masiva/denue/denue_22_csv.zip,2026-12-27T07:39:33+00:00,11084843,b65fa751f70c098a21ea1a52976f1682db683f60f969bf9a9080767eb99eaa15
 nairobi_industries,1,https://industrialization.go.ke/sites/default/files/2026-08/New%20DIRECTORY%20OF%20INDUSTRIES%20NAIROBI%20COUNTY%202025%2013.04.2026%20%281%29.pdf,2026-12-26T18:44:41+00:00,16456333,a841b588a48c42b985a5926f34a39c4ad917ab22f5dc375233e90319fa95edb8
 open_supply_hub_2022,2,https://zenodo.org/api/records/7804659/files/Documentation%20Compilation%20of%20open%20asset-level%20data%20Dec%202022.pdf/content,2026-12-26T16:08:07+00:00,91278,a011b1deaecb59ae765fc611ab381f2a54ff94f3c47386f60234bf713d742910
 open_supply_hub_2022,1,https://zenodo.org/api/records/7804659/files/assets_cleaned.csv/content,2026-12-26T16:08:31+00:00,52092550,4d27b3b986a388037f684c4191e371add5237bb2644213617f7b3542885f585d

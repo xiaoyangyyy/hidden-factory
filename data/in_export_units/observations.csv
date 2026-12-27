@@ -1,0 +1,794 @@
+observation_id,operation_id,site_id,observed_at,observation_type,status,industry_code,name_at_observation,source_id,evidence
+8bab035346e48a064cad5177,b1ce749467bc9e0306d3a933,6609d07bf8c920e5840aa6bd,2017-03-31,register_as_of,listed_working_unit,107,Goodluck Garments Pvt Ltd.,KZ2017-NAVSARI-1,KASEZ EOU working list p.15
+70d079fa841dc85169f989d1,b1ce749467bc9e0306d3a933,6609d07bf8c920e5840aa6bd,2018-03-31,register_as_of,listed_working_unit,107,Goodluck Garments Pvt Ltd.,KZ2018-NAVSARI-1,KASEZ EOU working list p.14
+386892502e45f22d1879b49c,b1ce749467bc9e0306d3a933,6609d07bf8c920e5840aa6bd,2019-03-31,register_as_of,listed_working_unit,107,Goodluck Garments Pvt Ltd.,KZ2019-NAVSARI-1,KASEZ EOU working list p.14
+749efb11f8a5a95c437fd257,b1ce749467bc9e0306d3a933,6609d07bf8c920e5840aa6bd,2025-03-31,register_as_of,listed_working_unit,107,Goodluck Garments Pvt Ltd.,KZ2025-NAVSARI-1,KASEZ EOU working list p.7
+e35c4b181c2905cb561023cd,b1ce749467bc9e0306d3a933,6609d07bf8c920e5840aa6bd,2026-03-31,register_as_of,listed_working_unit,107,Goodluck Garments Pvt Ltd.,KZ2026-NAVSARI-1,KASEZ EOU working list p.10
+2cc71cc4f4356822f75bcd3d,b9aeb81b0bccb40486c5d27c,e54d6a9b56414361a4c79989,2017-03-31,register_as_of,listed_working_unit,100,Hilti Manufacturing India Pvt.Ltd.,KZ2017-NAVSARI-2,KASEZ EOU working list p.15
+6498399bdf5eab8db51ea318,b9aeb81b0bccb40486c5d27c,e54d6a9b56414361a4c79989,2018-03-31,register_as_of,listed_working_unit,100,Hilti Manufacturing India Pvt.Ltd.,KZ2018-NAVSARI-2,KASEZ EOU working list p.14
+44ef74a40d1b5c015e95c683,b9aeb81b0bccb40486c5d27c,e54d6a9b56414361a4c79989,2019-03-31,register_as_of,listed_working_unit,100,Hilti Manufacturing India Pvt.Ltd.,KZ2019-NAVSARI-2,KASEZ EOU working list p.14
+f1169e751755c693b1cbe178,b9aeb81b0bccb40486c5d27c,e54d6a9b56414361a4c79989,2025-03-31,register_as_of,listed_working_unit,100,Hilti Manufacturing India Pvt.Ltd.,KZ2025-NAVSARI-2,KASEZ EOU working list p.7
+f34711906c5a92693e309207,b9aeb81b0bccb40486c5d27c,e54d6a9b56414361a4c79989,2026-03-31,register_as_of,listed_working_unit,100,Hilti Manufacturing IndiaPvt.Ltd.,KZ2026-NAVSARI-2,KASEZ EOU working list p.10
+5beffcfb5049a1c0982d6725,1673312cf6b59a29a6d80626,51c85a3cfab16a7be20ab4c6,2017-03-31,register_as_of,listed_working_unit,100,Lumen Magnetic Wires Ltd.,KZ2017-GANDHINAGAR-1,KASEZ EOU working list p.8
+0e0fbccfb40dbb256de6213a,1673312cf6b59a29a6d80626,51c85a3cfab16a7be20ab4c6,2018-03-31,register_as_of,listed_working_unit,100,Lumen Magnetic Wires Ltd.,KZ2018-GANDHINAGAR-1,KASEZ EOU working list p.8
+f74fb5e531cfea42075bc340,cc47b58a4017d9db8afe465c,6b6fc94560f5dbb6777a979c,2017-03-31,register_as_of,listed_working_unit,109,Heubach Colours Ltd.,KZ2017-BHARUCH-2,KASEZ EOU working list p.6
+33cf6dc67e7c08343aedb386,cc47b58a4017d9db8afe465c,6b6fc94560f5dbb6777a979c,2018-03-31,register_as_of,listed_working_unit,109,Heubach Colours Ltd.,KZ2018-BHARUCH-2,KASEZ EOU working list p.6
+986bb59e3ccf0b6dd10e8850,cc47b58a4017d9db8afe465c,6b6fc94560f5dbb6777a979c,2019-03-31,register_as_of,listed_working_unit,109,Heubach Colours Ltd.,KZ2019-BHARUCH-2,KASEZ EOU working list p.7
+9f59af7969d8315eec169165,cc47b58a4017d9db8afe465c,6b6fc94560f5dbb6777a979c,2025-03-31,register_as_of,listed_working_unit,109,Heubach Colours Ltd.,KZ2025-BHARUCH-3,KASEZ EOU working list p.4
+169fced177616021432801cb,cc47b58a4017d9db8afe465c,6b6fc94560f5dbb6777a979c,2026-03-31,register_as_of,listed_working_unit,109,Heubach Colours Ltd.,KZ2026-BHARUCH-3,KASEZ EOU working list p.5
+97ffc6696f454010040ebbf2,0e698ceeba3cc7423dcaadad,0de467c4fe5ba53ed85312d6,2017-03-31,register_as_of,listed_working_unit,108,Vimal Agro Products Pvt. Ltd.,KZ2017-SURAT-3,KASEZ EOU working list p.16
+ae419b832b2a2191a3c19918,0e698ceeba3cc7423dcaadad,0de467c4fe5ba53ed85312d6,2018-03-31,register_as_of,listed_working_unit,108,Vimal Agro Products Pvt. Ltd.,KZ2018-SURAT-4,KASEZ EOU working list p.16
+8c2541bdff30f1e524b114cf,0e698ceeba3cc7423dcaadad,0de467c4fe5ba53ed85312d6,2019-03-31,register_as_of,listed_working_unit,108,Vimal Agro Products Pvt. Ltd.,KZ2019-SURAT-4,KASEZ EOU working list p.16
+14d67922d3b009cf0952ac0d,0e698ceeba3cc7423dcaadad,0de467c4fe5ba53ed85312d6,2025-03-31,register_as_of,listed_working_unit,108,Vimal Agro Products Pvt. Ltd.,KZ2025-SURAT-3,KASEZ EOU working list p.8
+b41ac39a6d9267d824ea38af,0e698ceeba3cc7423dcaadad,0de467c4fe5ba53ed85312d6,2026-03-31,register_as_of,listed_working_unit,108,Vimal Agro Products Pvt. Ltd.,KZ2026-SURAT-3,KASEZ EOU working list p.12
+1f62f6a1b8fdc29fc0ce729a,85502e7b16ba94a4f518bdcd,6f51d1e50667ea08935ed3dd,2017-03-31,register_as_of,listed_working_unit,100,PMS Exports Pvt. Ltd.,KZ2017-VALSAD-14,KASEZ EOU working list p.18
+5716947cefcae69dce4969cb,85502e7b16ba94a4f518bdcd,6f51d1e50667ea08935ed3dd,2018-03-31,register_as_of,listed_working_unit,100,PMS Exports Pvt. Ltd.,KZ2018-VALSAD-13,KASEZ EOU working list p.17
+3be08129c77f8c887e697b68,85502e7b16ba94a4f518bdcd,6f51d1e50667ea08935ed3dd,2019-03-31,register_as_of,listed_working_unit,100,PMS Exports Pvt. Ltd.,KZ2019-VALSAD-13,KASEZ EOU working list p.18
+4230da4a69207e4399dc2915,85502e7b16ba94a4f518bdcd,6f51d1e50667ea08935ed3dd,2025-03-31,register_as_of,listed_working_unit,100,PMS Exports Pvt. Ltd.,KZ2025-VALSAD-12,KASEZ EOU working list p.9
+81014b90ab9ad12789fab16e,85502e7b16ba94a4f518bdcd,6f51d1e50667ea08935ed3dd,2026-03-31,register_as_of,listed_working_unit,100,PMS Exports Pvt. Ltd.,KZ2026-VALSAD-12,KASEZ EOU working list p.13
+bbf99bbbcef3c0211e429a23,b897de73c45e192cf1fb682f,c423ee50c21f9f58671097a9,2017-03-31,register_as_of,listed_working_unit,100,Aasu Plastics Pvt Ltd.,KZ2017-VALSAD-13,KASEZ EOU working list p.18
+08b320b4c0698cecb563dac8,b897de73c45e192cf1fb682f,c423ee50c21f9f58671097a9,2018-03-31,register_as_of,listed_working_unit,100,Aasu Plastics Pvt Ltd.,KZ2018-VALSAD-12,KASEZ EOU working list p.17
+eeb73abad1ea1acce25dca2e,b897de73c45e192cf1fb682f,c423ee50c21f9f58671097a9,2019-03-31,register_as_of,listed_working_unit,100,Aasu Plastics Pvt Ltd.,KZ2019-VALSAD-12,KASEZ EOU working list p.17
+6f3dcc6df608963779eb1666,b897de73c45e192cf1fb682f,c423ee50c21f9f58671097a9,2025-03-31,register_as_of,listed_working_unit,100,Aasu Plastics Pvt Ltd.,KZ2025-VALSAD-11,KASEZ EOU working list p.9
+e0a64cf227ffc700b0128a24,b897de73c45e192cf1fb682f,c423ee50c21f9f58671097a9,2026-03-31,register_as_of,listed_working_unit,100,Aasu Plastics Pvt Ltd.,KZ2026-VALSAD-11,KASEZ EOU working list p.13
+10ecf52bd72da49b50b80c02,7eb08ae3febfad882a5cc675,81f29440a39ecc6350c51cac,2017-03-31,register_as_of,listed_working_unit,100,Inox India Pvt. Ltd.,KZ2017-PANCHMAHAL-2,KASEZ EOU working list p.16
+42b0767d4201be4b04acf591,7eb08ae3febfad882a5cc675,81f29440a39ecc6350c51cac,2018-03-31,register_as_of,listed_working_unit,100,Inox India Pvt. Ltd.,KZ2018-PANCHMAHAL-2,KASEZ EOU working list p.15
+7f11db82fee72d4199cc64a8,7eb08ae3febfad882a5cc675,81f29440a39ecc6350c51cac,2019-03-31,register_as_of,listed_working_unit,100,Inox India Pvt. Ltd.,KZ2019-PANCHMAHAL-2,KASEZ EOU working list p.15
+ee3bc88f77910e43c1ed48e4,acdd3d1430fb6568bab2502d,7297e39c93a19de304adcade,2017-03-31,register_as_of,listed_working_unit,109,Admark Polycoats Pvt Ltd.,KZ2017-VADODARA-19,KASEZ EOU working list p.20
+3ac23d6b8fd9da105253e2af,acdd3d1430fb6568bab2502d,7297e39c93a19de304adcade,2018-03-31,register_as_of,listed_working_unit,109,Admark Polycoats Pvt Ltd.,KZ2018-VADODARA-18,KASEZ EOU working list p.20
+22e4f904f6f548c7156da916,acdd3d1430fb6568bab2502d,7297e39c93a19de304adcade,2019-03-31,register_as_of,listed_working_unit,109,Admark Polycoats Pvt Ltd.,KZ2019-VADODARA-17,KASEZ EOU working list p.20
+0460531f04083d96190bf4c4,acdd3d1430fb6568bab2502d,7297e39c93a19de304adcade,2025-03-31,register_as_of,listed_working_unit,109,Admark Polycoats Pvt Ltd.,KZ2025-VADODARA-19,KASEZ EOU working list p.11
+8cdcd7275dbf5448e35eb973,acdd3d1430fb6568bab2502d,7297e39c93a19de304adcade,2026-03-31,register_as_of,listed_working_unit,109,Admark Polycoats Pvt Ltd.,KZ2026-VADODARA-18,KASEZ EOU working list p.16
+616d974369baec4f4ac3dc78,f8a3534bb75eec77df513558,d6f264dcc274fed8541af5da,2017-03-31,register_as_of,listed_working_unit,113,Refron Valves Ltd.,KZ2017-PANCHMAHAL-3,KASEZ EOU working list p.16
+0c23092dd8009b6fe3cafaa9,f8a3534bb75eec77df513558,d6f264dcc274fed8541af5da,2018-03-31,register_as_of,listed_working_unit,113,Refron Valves Ltd.,KZ2018-PANCHMAHAL-3,KASEZ EOU working list p.15
+4df3d31c668a3df48fd48d92,f8a3534bb75eec77df513558,d6f264dcc274fed8541af5da,2019-03-31,register_as_of,listed_working_unit,113,Refron Valves Ltd.,KZ2019-PANCHMAHAL-3,KASEZ EOU working list p.15
+ac833e42922895a9b9da36eb,6e7b1de29bedc925e5d87c50,53af1488e23179ee9d532b16,2017-03-31,register_as_of,listed_working_unit,109,Sulphur Mills Ltd.,KZ2017-BHARUCH-5,KASEZ EOU working list p.7
+90ebbe1a3bd2f8f4b7f94e73,6e7b1de29bedc925e5d87c50,53af1488e23179ee9d532b16,2018-03-31,register_as_of,listed_working_unit,109,Sulphur Mills Ltd.,KZ2018-BHARUCH-5,KASEZ EOU working list p.6
+035e0697394e73f030471e69,6e7b1de29bedc925e5d87c50,53af1488e23179ee9d532b16,2019-03-31,register_as_of,listed_working_unit,109,Sulphur Mills Ltd.,KZ2019-BHARUCH-5,KASEZ EOU working list p.7
+14aed808ec673dcdef246f4e,6e7b1de29bedc925e5d87c50,53af1488e23179ee9d532b16,2025-03-31,register_as_of,listed_working_unit,109,Sulphur Mills Ltd.,KZ2025-BHARUCH-6,KASEZ EOU working list p.4
+d96210daed98ed2fe941c38c,6e7b1de29bedc925e5d87c50,53af1488e23179ee9d532b16,2026-03-31,register_as_of,listed_working_unit,109,Sulphur Mills Ltd.,KZ2026-BHARUCH-6,KASEZ EOU working list p.6
+3003c760c1d02a7b3755c4b5,2728a1b29d0cb0973909040e,320e308c7d00f728e71d79a3,2017-03-31,register_as_of,listed_working_unit,113,Lexus Softmac,KZ2017-SURAT-2,KASEZ EOU working list p.16
+19206edbd1a00fdd72ef0db6,2728a1b29d0cb0973909040e,320e308c7d00f728e71d79a3,2018-03-31,register_as_of,listed_working_unit,113,Lexus Softmac,KZ2018-SURAT-3,KASEZ EOU working list p.16
+a52cf19ace9e8dede5c10a4c,2728a1b29d0cb0973909040e,320e308c7d00f728e71d79a3,2019-03-31,register_as_of,listed_working_unit,113,Lexus Softmac,KZ2019-SURAT-3,KASEZ EOU working list p.16
+28430a81ecaf74e036112a2b,cb8f3b87eba2b5f826602514,05572953a4eba73ebf3e5da7,2017-03-31,register_as_of,listed_working_unit,109,Asiatic Colour- Chem Ind. Ltd.,KZ2017-AHMEDABAD-16,KASEZ EOU working list p.2
+e852ad89d39d55cd12718579,cb8f3b87eba2b5f826602514,05572953a4eba73ebf3e5da7,2018-03-31,register_as_of,listed_working_unit,109,Asiatic Colour- Chem Ind. Ltd.,KZ2018-AHMEDABAD-16,KASEZ EOU working list p.2
+9c477d9e73db4fe0de1ada67,cb8f3b87eba2b5f826602514,05572953a4eba73ebf3e5da7,2019-03-31,register_as_of,listed_working_unit,109,Asiatic Colour- Chem Ind. Ltd.,KZ2019-AHMEDABAD-16,KASEZ EOU working list p.2
+4fe8aa143ed5f974c3bb47af,cb8f3b87eba2b5f826602514,05572953a4eba73ebf3e5da7,2025-03-31,register_as_of,listed_working_unit,109,Asiatic Colour- Chem Ind. Ltd.,KZ2025-AHMEDABAD-14,KASEZ EOU working list p.1
+f9f74bf4be173c53d7298d20,cb8f3b87eba2b5f826602514,05572953a4eba73ebf3e5da7,2026-03-31,register_as_of,listed_working_unit,109,Asiatic Colour- Chem Ind. Ltd.,KZ2026-AHMEDABAD-14,KASEZ EOU working list p.2
+663bd7f7ae83cf23f39f6437,80c082584a7749ca71113d6b,11e480b69745484a5169387b,2017-03-31,register_as_of,listed_working_unit,100,Shail Shakti Impex,KZ2017-KUTCH-1,KASEZ EOU working list p.14
+0e3938ffec95cb8f3b7a4b69,80c082584a7749ca71113d6b,11e480b69745484a5169387b,2018-03-31,register_as_of,listed_working_unit,100,Shail Shakti Impex,KZ2018-KUTCH-1,KASEZ EOU working list p.13
+fee101541b3e1f2b3ce4eac8,80c082584a7749ca71113d6b,11e480b69745484a5169387b,2019-03-31,register_as_of,listed_working_unit,100,Shail Shakti Impex,KZ2019-KUTCH-1,KASEZ EOU working list p.13
+29830992612c621df35296c7,80c082584a7749ca71113d6b,11e480b69745484a5169387b,2025-03-31,register_as_of,listed_working_unit,100,Shail Shakti Impex,KZ2025-KUTCH-1,KASEZ EOU working list p.7
+d99eea0cf0c603dae9789b06,80c082584a7749ca71113d6b,11e480b69745484a5169387b,2026-03-31,register_as_of,listed_working_unit,100,Shail Shakti Impex,KZ2026-KUTCH-1,KASEZ EOU working list p.10
+07cc5fdded82d760f1925f8c,0cf93200b3781837781ff4b6,0511d343189aed3cd7645335,2017-03-31,register_as_of,listed_working_unit,106,Geetanjali Woollens Pvt. Ltd.,KZ2017-PANCHMAHAL-1,KASEZ EOU working list p.15
+2b27fee7bfc1a8f08efbc868,0cf93200b3781837781ff4b6,0511d343189aed3cd7645335,2018-03-31,register_as_of,listed_working_unit,106,Geetanjali Woollens Pvt. Ltd.,KZ2018-PANCHMAHAL-1,KASEZ EOU working list p.15
+e196ef7be69f6d578d5c39b9,0cf93200b3781837781ff4b6,0511d343189aed3cd7645335,2019-03-31,register_as_of,listed_working_unit,106,Geetanjali Woollens Pvt. Ltd.,KZ2019-PANCHMAHAL-1,KASEZ EOU working list p.15
+b9ea6fc5521092a21f2d1671,0cf93200b3781837781ff4b6,0511d343189aed3cd7645335,2025-03-31,register_as_of,listed_working_unit,106,Geetanjali Woollens Pvt. Ltd.,KZ2025-PANCHMAHAL-1,KASEZ EOU working list p.8
+9ec6feaf5e6063bece54d1a0,0cf93200b3781837781ff4b6,0511d343189aed3cd7645335,2026-03-31,register_as_of,listed_working_unit,106,Geetanjali Woollens Pvt. Ltd.,KZ2026-PANCHMAHAL-1,KASEZ EOU working list p.11
+8a5bdc02b2e170d96f17da68,5070f56c1d8509407d9dacda,88f1281c8b6674a1069a860b,2017-03-31,register_as_of,listed_working_unit,109,Prime Exporters,KZ2017-JAMNAGAR-34,KASEZ EOU working list p.13
+bae98e3fe062cf8c58099e8c,5070f56c1d8509407d9dacda,88f1281c8b6674a1069a860b,2018-03-31,register_as_of,listed_working_unit,109,Prime Exporters,KZ2018-JAMNAGAR-35,KASEZ EOU working list p.13
+d170577890f57a11b7428b66,5070f56c1d8509407d9dacda,88f1281c8b6674a1069a860b,2019-03-31,register_as_of,listed_working_unit,109,Prime Exporters,KZ2019-JAMNAGAR-34,KASEZ EOU working list p.13
+5940b26881d4e77296224a7c,5070f56c1d8509407d9dacda,88f1281c8b6674a1069a860b,2025-03-31,register_as_of,listed_working_unit,109,Prime Exporters,KZ2025-JAMNAGAR-29,KASEZ EOU working list p.6
+eeff02078e002f42a8b6c566,5070f56c1d8509407d9dacda,88f1281c8b6674a1069a860b,2026-03-31,register_as_of,listed_working_unit,109,Prime Exporters,KZ2026-JAMNAGAR-29,KASEZ EOU working list p.9
+ede6fdf7504ab7e1395321d5,fef59aa341239d24bfc279c5,24f01b6175b4274ef78338a8,2017-03-31,register_as_of,listed_working_unit,109,CS Specialty Chemicals Pvt.Ltd.,KZ2017-VALSAD-7,KASEZ EOU working list p.17
+2adfb079b3f620b131a691bd,fef59aa341239d24bfc279c5,24f01b6175b4274ef78338a8,2018-03-31,register_as_of,listed_working_unit,109,CS Specialty Chemicals Pvt.Ltd.,KZ2018-VALSAD-6,KASEZ EOU working list p.17
+3c3357b3568561c5077cac5c,fef59aa341239d24bfc279c5,24f01b6175b4274ef78338a8,2019-03-31,register_as_of,listed_working_unit,109,CS Specialty Chemicals Pvt.Ltd.,KZ2019-VALSAD-6,KASEZ EOU working list p.17
+b141bedc1ac78ee5eccd61c3,fef59aa341239d24bfc279c5,24f01b6175b4274ef78338a8,2025-03-31,register_as_of,listed_working_unit,109,CS Fine Interchem Pvt. Ltd.,KZ2025-VALSAD-5,KASEZ EOU working list p.9
+506d5e7bf74144b8e47cc178,fef59aa341239d24bfc279c5,24f01b6175b4274ef78338a8,2026-03-31,register_as_of,listed_working_unit,109,CS Fine Interchem Pvt. Ltd.,KZ2026-VALSAD-5,KASEZ EOU working list p.13
+f706f70602e3d6dc7f1c1e29,960e00d6a9433e7ccc22b002,60a1e9c43d190f1d8c539468,2017-03-31,register_as_of,listed_working_unit,100,Royal Recycling Industries,KZ2017-JAMNAGAR-16,KASEZ EOU working list p.11
+00e2203b8f1f2dbdb186b559,960e00d6a9433e7ccc22b002,60a1e9c43d190f1d8c539468,2018-03-31,register_as_of,listed_working_unit,100,Royal Recycling Industries,KZ2018-JAMNAGAR-17,KASEZ EOU working list p.11
+3d0565a2b34eda281cd1b22a,960e00d6a9433e7ccc22b002,60a1e9c43d190f1d8c539468,2019-03-31,register_as_of,listed_working_unit,100,Royal Recycling Industries,KZ2019-JAMNAGAR-16,KASEZ EOU working list p.11
+38f2fc7264db8d2cba6828c1,960e00d6a9433e7ccc22b002,60a1e9c43d190f1d8c539468,2025-03-31,register_as_of,listed_working_unit,100,Royal Recycling Industries,KZ2025-JAMNAGAR-13,KASEZ EOU working list p.5
+ef1d3093734731d58c71025f,960e00d6a9433e7ccc22b002,60a1e9c43d190f1d8c539468,2026-03-31,register_as_of,listed_working_unit,100,Royal Recycling Industries,KZ2026-JAMNAGAR-13,KASEZ EOU working list p.8
+ba67bd4258b744c4bf6ee8ad,3a5406d14269c250e54208ff,c6a58d8ac3cb582d4c7b3c60,2017-03-31,register_as_of,listed_working_unit,108,Kadam Exports Pvt Ltd.,KZ2017-MEHSANA-2,KASEZ EOU working list p.14
+bdbe76b473802298e0e5bf64,3a5406d14269c250e54208ff,c6a58d8ac3cb582d4c7b3c60,2018-03-31,register_as_of,listed_working_unit,108,Kadam Exports Pvt Ltd.,KZ2018-MEHSANA-2,KASEZ EOU working list p.14
+aa94f29c93a4fcaece163303,3a5406d14269c250e54208ff,c6a58d8ac3cb582d4c7b3c60,2019-03-31,register_as_of,listed_working_unit,108,Kadam Exports Pvt Ltd.,KZ2019-MEHSANA-2,KASEZ EOU working list p.14
+4a65721df5b057da9f79ad45,3a5406d14269c250e54208ff,c6a58d8ac3cb582d4c7b3c60,2025-03-31,register_as_of,listed_working_unit,108,Kadam Exports Pvt Ltd.,KZ2025-MEHSANA-3,KASEZ EOU working list p.7
+603ece5615cf698e15f8fd1f,3a5406d14269c250e54208ff,c6a58d8ac3cb582d4c7b3c60,2026-03-31,register_as_of,listed_working_unit,108,Kadam Exports Pvt Ltd.,KZ2026-MEHSANA-4,KASEZ EOU working list p.10
+0d8085a4c0ecca5ba5d878ee,8478b8cd2a97717496498e69,c5e72c79ebf527c839fe31f1,2017-03-31,register_as_of,listed_working_unit,112,Sun Pharmaceutical Indus.Ltd.,KZ2017-VADODARA-21,KASEZ EOU working list p.20
+95b7bed624172f607eb899f5,8478b8cd2a97717496498e69,c5e72c79ebf527c839fe31f1,2018-03-31,register_as_of,listed_working_unit,112,Sun Pharmaceutical Indus.Ltd.,KZ2018-VADODARA-20,KASEZ EOU working list p.20
+9f4703e9a5994df80870e8a1,8478b8cd2a97717496498e69,c5e72c79ebf527c839fe31f1,2019-03-31,register_as_of,listed_working_unit,112,Sun Pharmaceutical Indus.Ltd.,KZ2019-VADODARA-19,KASEZ EOU working list p.20
+cd01e31312209d667e4c4c21,197992e92af7ffce1d7b474d,abfe02c7cbe781448a6f36b9,2017-03-31,register_as_of,listed_working_unit,100,Siyaram Metal Pvt. Ltd.,KZ2017-JAMNAGAR-21,KASEZ EOU working list p.12
+d84c125dd5b4db2b8292f8a0,197992e92af7ffce1d7b474d,abfe02c7cbe781448a6f36b9,2018-03-31,register_as_of,listed_working_unit,100,Siyaram Metal Pvt. Ltd.,KZ2018-JAMNAGAR-22,KASEZ EOU working list p.11
+53f31708af0f66eb975b0678,197992e92af7ffce1d7b474d,abfe02c7cbe781448a6f36b9,2019-03-31,register_as_of,listed_working_unit,100,Siyaram Metal Pvt. Ltd.,KZ2019-JAMNAGAR-21,KASEZ EOU working list p.11
+8c2e1f96b2b1051a6f28f1c0,197992e92af7ffce1d7b474d,abfe02c7cbe781448a6f36b9,2025-03-31,register_as_of,listed_working_unit,100,Siyaram Metal Pvt. Ltd.,KZ2025-JAMNAGAR-17,KASEZ EOU working list p.6
+c0dee97b21e9deafd023a589,197992e92af7ffce1d7b474d,abfe02c7cbe781448a6f36b9,2026-03-31,register_as_of,listed_working_unit,100,Siyaram Metal Pvt. Ltd.,KZ2026-JAMNAGAR-17,KASEZ EOU working list p.8
+d6b786e8644779550ef0fc75,d0527c5c3851823beba3d6dd,b6d0c4329be58d66abd446c4,2017-03-31,register_as_of,listed_working_unit,109,Sajjan India Pvt Ltd.,KZ2017-BHARUCH-4,KASEZ EOU working list p.6
+020c4788066dca3d5180caf6,d0527c5c3851823beba3d6dd,b6d0c4329be58d66abd446c4,2018-03-31,register_as_of,listed_working_unit,109,Sajjan India Pvt Ltd.,KZ2018-BHARUCH-4,KASEZ EOU working list p.6
+3dc7bdfc9e1b2fd4b81befb5,d0527c5c3851823beba3d6dd,b6d0c4329be58d66abd446c4,2019-03-31,register_as_of,listed_working_unit,109,Sajjan India Pvt Ltd.,KZ2019-BHARUCH-4,KASEZ EOU working list p.7
+89afce55ca0f171232b79c0d,d0527c5c3851823beba3d6dd,b6d0c4329be58d66abd446c4,2025-03-31,register_as_of,listed_working_unit,109,Sajjan India Pvt Ltd.,KZ2025-BHARUCH-5,KASEZ EOU working list p.4
+eace3753f120db33dc20292d,d0527c5c3851823beba3d6dd,b6d0c4329be58d66abd446c4,2026-03-31,register_as_of,listed_working_unit,109,Cohizon Life Science Ltd.,KZ2026-BHARUCH-5,KASEZ EOU working list p.6
+c1e2a53379b1af02f9c89cd1,a5987eac44f573cd6134922c,dc0d6e1d7617a09bff0097d9,2017-03-31,register_as_of,listed_working_unit,108,Gadre Marine Export Pvt. Ltd.,KZ2017-JUNAGADH-1,KASEZ EOU working list p.13
+4598228c0d5df67048e8bf1b,a5987eac44f573cd6134922c,dc0d6e1d7617a09bff0097d9,2018-03-31,register_as_of,listed_working_unit,108,Gadre Marine Export Pvt. Ltd.,KZ2018-JUNAGADH-1,KASEZ EOU working list p.13
+7c0e679c5db58c9453714825,a5987eac44f573cd6134922c,dc0d6e1d7617a09bff0097d9,2019-03-31,register_as_of,listed_working_unit,108,Gadre Marine Export Pvt. Ltd.,KZ2019-JUNAGADH-1,KASEZ EOU working list p.13
+d08ca0dbfd9ca1b8ccd7272f,a5987eac44f573cd6134922c,dc0d6e1d7617a09bff0097d9,2025-03-31,register_as_of,listed_working_unit,108,Gadre Marine Export Pvt. Ltd.,KZ2025-JUNAGADH-1,KASEZ EOU working list p.6
+0bb3961e4152b2e7d1cb821e,a5987eac44f573cd6134922c,dc0d6e1d7617a09bff0097d9,2026-03-31,register_as_of,listed_working_unit,108,Gadre Marine Export Pvt. Ltd.,KZ2026-JUNAGADH-1,KASEZ EOU working list p.9
+b2f1a6e0206375f923e8c172,0e894f356614cdbffbd4070c,919be383020cd4d19bf45746,2017-03-31,register_as_of,listed_working_unit,100,Shree Krishna Enterprise,KZ2017-JAMNAGAR-18,KASEZ EOU working list p.11
+b6e489c81d6b1f867119f412,0e894f356614cdbffbd4070c,919be383020cd4d19bf45746,2018-03-31,register_as_of,listed_working_unit,100,Shree Krishna Enterprise,KZ2018-JAMNAGAR-19,KASEZ EOU working list p.11
+6277c9a5feaea79d30c09a9e,0e894f356614cdbffbd4070c,919be383020cd4d19bf45746,2019-03-31,register_as_of,listed_working_unit,100,Shree Krishna Enterprise,KZ2019-JAMNAGAR-18,KASEZ EOU working list p.11
+67602e603f7eab8fc0a8df34,0e894f356614cdbffbd4070c,919be383020cd4d19bf45746,2025-03-31,register_as_of,listed_working_unit,100,Shree Krishna Enterprise,KZ2025-JAMNAGAR-15,KASEZ EOU working list p.6
+a5c1bd0fa917e8b998327a78,0e894f356614cdbffbd4070c,919be383020cd4d19bf45746,2026-03-31,register_as_of,listed_working_unit,100,Shree Krishna Enterprise,KZ2026-JAMNAGAR-15,KASEZ EOU working list p.8
+de95f663bfd0225eb472a518,7146417dfe13a2162ce38d24,96550a9cb1c3cfbeda0fd7f2,2017-03-31,register_as_of,listed_working_unit,100,Pradip Polyfils Pvt Ltd.,KZ2017-NAVSARI-5,KASEZ EOU working list p.15
+6c18fb8ade6d63afc8771647,7146417dfe13a2162ce38d24,96550a9cb1c3cfbeda0fd7f2,2018-03-31,register_as_of,listed_working_unit,100,Pradip Polyfils Pvt Ltd.,KZ2018-NAVSARI-5,KASEZ EOU working list p.14
+c504669e40fcecb0311399ac,7146417dfe13a2162ce38d24,96550a9cb1c3cfbeda0fd7f2,2019-03-31,register_as_of,listed_working_unit,100,Pradip Polyfils Pvt Ltd.,KZ2019-NAVSARI-5,KASEZ EOU working list p.15
+d3ccbe67b3f3d8a18963f03f,7146417dfe13a2162ce38d24,96550a9cb1c3cfbeda0fd7f2,2025-03-31,register_as_of,listed_working_unit,100,Pradip Polyfils Pvt Ltd.,KZ2025-NAVSARI-5,KASEZ EOU working list p.7
+38a65e52dfdd55d571a331b8,fdfa4b6f8144f3a8175a1734,7a865ace915fe12a1854e8cd,2017-03-31,register_as_of,listed_working_unit,100,Kaizen Switchgear Products,KZ2017-VADODARA-4,KASEZ EOU working list p.19
+82d90da76ae86e7eba5c0dfa,fdfa4b6f8144f3a8175a1734,7a865ace915fe12a1854e8cd,2018-03-31,register_as_of,listed_working_unit,100,Kaizen Switchgear Products,KZ2018-VADODARA-5,KASEZ EOU working list p.18
+74b365db4f2e646d4958605b,fdfa4b6f8144f3a8175a1734,7a865ace915fe12a1854e8cd,2019-03-31,register_as_of,listed_working_unit,100,Kaizen Switchgear Products,KZ2019-VADODARA-5,KASEZ EOU working list p.19
+5269c89165d1454399d5884c,fdfa4b6f8144f3a8175a1734,7a865ace915fe12a1854e8cd,2025-03-31,register_as_of,listed_working_unit,100,Kaizen Switchgear Products,KZ2025-VADODARA-5,KASEZ EOU working list p.10
+704a1028e6fbd839c6c6b31d,fdfa4b6f8144f3a8175a1734,7a865ace915fe12a1854e8cd,2026-03-31,register_as_of,listed_working_unit,100,Kaizen Switchgear Products,KZ2026-VADODARA-5,KASEZ EOU working list p.14
+dcb4961450455454030ee4f1,b525e64edfb447ddd34f7ecb,59b9f1bb43e1c30937726aee,2017-03-31,register_as_of,listed_working_unit,100,Western Impex,KZ2017-JAMNAGAR-24,KASEZ EOU working list p.12
+82ea6d009bd9f59934f9db6f,b525e64edfb447ddd34f7ecb,59b9f1bb43e1c30937726aee,2018-03-31,register_as_of,listed_working_unit,100,Western Impex,KZ2018-JAMNAGAR-25,KASEZ EOU working list p.11
+d5adac932d5b4701d3c36691,b525e64edfb447ddd34f7ecb,59b9f1bb43e1c30937726aee,2019-03-31,register_as_of,listed_working_unit,100,Western Impex,KZ2019-JAMNAGAR-24,KASEZ EOU working list p.12
+c318d26afd56dce1d4688f8b,b525e64edfb447ddd34f7ecb,59b9f1bb43e1c30937726aee,2025-03-31,register_as_of,listed_working_unit,100,Western Impex,KZ2025-JAMNAGAR-19,KASEZ EOU working list p.6
+71a49d868420d24f8d267489,b525e64edfb447ddd34f7ecb,59b9f1bb43e1c30937726aee,2026-03-31,register_as_of,listed_working_unit,100,Western Impex,KZ2026-JAMNAGAR-19,KASEZ EOU working list p.8
+cf997b08331237c330e73a16,a60e7d6d9c63d5472b0cfd0c,f7cbf9a93aebd7263c916912,2017-03-31,register_as_of,listed_working_unit,100,Aishwarya Plast Exports Pvt Ltd.,KZ2017-VADODARA-16,KASEZ EOU working list p.20
+68e491a6d8c6b75d08898cea,a60e7d6d9c63d5472b0cfd0c,f7cbf9a93aebd7263c916912,2018-03-31,register_as_of,listed_working_unit,100,Aishwarya Plast Exports Pvt Ltd.,KZ2018-VADODARA-14,KASEZ EOU working list p.19
+a14095ca3e6f7c2547d04f8e,a60e7d6d9c63d5472b0cfd0c,f7cbf9a93aebd7263c916912,2019-03-31,register_as_of,listed_working_unit,100,Aishwarya Plast Exports Pvt Ltd.,KZ2019-VADODARA-12,KASEZ EOU working list p.19
+6b9b5a6be9b0ce443ed79bb9,a60e7d6d9c63d5472b0cfd0c,f7cbf9a93aebd7263c916912,2025-03-31,register_as_of,listed_working_unit,100,Aaacorp Exim India Pvt. Ltd.,KZ2025-VADODARA-14,KASEZ EOU working list p.10
+a7f0256a0fd3c645f63ec1d8,a60e7d6d9c63d5472b0cfd0c,f7cbf9a93aebd7263c916912,2026-03-31,register_as_of,listed_working_unit,100,Aaacorp Exim India Pvt. Ltd.,KZ2026-VADODARA-13,KASEZ EOU working list p.15
+847c4bc6d0e64ec79843381d,b2abc17f1139f542f12251e2,7daf31b7bff373d0b971275f,2017-03-31,register_as_of,listed_working_unit,109,Hubergroup India Pvt. Ltd.,KZ2017-VALSAD-8,KASEZ EOU working list p.17
+e147f9e74a2c1d3dd1922d85,b2abc17f1139f542f12251e2,7daf31b7bff373d0b971275f,2018-03-31,register_as_of,listed_working_unit,109,Hubergroup India Pvt. Ltd.,KZ2018-VALSAD-7,KASEZ EOU working list p.17
+3df3b03ddc3a86919368cc69,b2abc17f1139f542f12251e2,7daf31b7bff373d0b971275f,2019-03-31,register_as_of,listed_working_unit,109,Hubergroup India Pvt. Ltd.,KZ2019-VALSAD-7,KASEZ EOU working list p.17
+13d956def1d86b133b68d817,b2abc17f1139f542f12251e2,7daf31b7bff373d0b971275f,2025-03-31,register_as_of,listed_working_unit,109,Hubergroup India Pvt. Ltd.,KZ2025-VALSAD-6,KASEZ EOU working list p.9
+787f98e177153ff2f4712922,b2abc17f1139f542f12251e2,7daf31b7bff373d0b971275f,2026-03-31,register_as_of,listed_working_unit,109,Hubergroup India Pvt. Ltd.,KZ2026-VALSAD-6,KASEZ EOU working list p.13
+9ff4a845e0af247280902230,71d9e6da8342e17a05881fe8,8af0f7861bfa019a6ffe7610,2017-03-31,register_as_of,listed_working_unit,109,Choksi Colour Pvt Ltd.,KZ2017-AHMEDABAD-17,KASEZ EOU working list p.2
+4b20c26352542d8037429255,71d9e6da8342e17a05881fe8,8af0f7861bfa019a6ffe7610,2018-03-31,register_as_of,listed_working_unit,109,Choksi Colour Pvt Ltd.,KZ2018-AHMEDABAD-17,KASEZ EOU working list p.2
+d6b0fb4b4b9dbecf3be813fe,71d9e6da8342e17a05881fe8,8af0f7861bfa019a6ffe7610,2019-03-31,register_as_of,listed_working_unit,109,Choksi Colour Pvt Ltd.,KZ2019-AHMEDABAD-17,KASEZ EOU working list p.2
+437c3bcd405a7805221d53c2,71d9e6da8342e17a05881fe8,8af0f7861bfa019a6ffe7610,2025-03-31,register_as_of,listed_working_unit,109,Choksi Colour Pvt Ltd.,KZ2025-AHMEDABAD-15,KASEZ EOU working list p.1
+cdbe0fd3ff1355e7d746eac9,9e5f25cf08334773359d6fc2,ed747040578bd4883143c6e1,2017-03-31,register_as_of,listed_working_unit,113,Shekhar Impex,KZ2017-JAMNAGAR-17,KASEZ EOU working list p.11
+ad82c83ef0071212f3a93411,9e5f25cf08334773359d6fc2,ed747040578bd4883143c6e1,2018-03-31,register_as_of,listed_working_unit,113,Shekhar Impex,KZ2018-JAMNAGAR-18,KASEZ EOU working list p.11
+0d8d65baee0ecc86f2698717,9e5f25cf08334773359d6fc2,ed747040578bd4883143c6e1,2019-03-31,register_as_of,listed_working_unit,113,Shekhar Impex,KZ2019-JAMNAGAR-17,KASEZ EOU working list p.11
+7df5e685ec7e04e46f3b92e2,9e5f25cf08334773359d6fc2,ed747040578bd4883143c6e1,2025-03-31,register_as_of,listed_working_unit,113,Shekhar Impex,KZ2025-JAMNAGAR-14,KASEZ EOU working list p.6
+b68f1dc40363580af197f518,9e5f25cf08334773359d6fc2,ed747040578bd4883143c6e1,2026-03-31,register_as_of,listed_working_unit,113,Shekhar Impex,KZ2026-JAMNAGAR-14,KASEZ EOU working list p.8
+8e2784c2491a0f9bc0d0a451,c9b76cc52dff46c6341ce0a5,0523788521b060e1cee2e7f9,2017-03-31,register_as_of,listed_working_unit,100,Woodgrip Industries Pvt. Ltd.,KZ2017-JAMNAGAR-25,KASEZ EOU working list p.12
+284240e87b935d36ddd45934,c9b76cc52dff46c6341ce0a5,0523788521b060e1cee2e7f9,2018-03-31,register_as_of,listed_working_unit,100,Woodgrip Industries Pvt. Ltd.,KZ2018-JAMNAGAR-26,KASEZ EOU working list p.12
+d800d9c4f3b36dfe2a2f6bc5,c9b76cc52dff46c6341ce0a5,0523788521b060e1cee2e7f9,2019-03-31,register_as_of,listed_working_unit,100,Woodgrip Industries Pvt. Ltd.,KZ2019-JAMNAGAR-25,KASEZ EOU working list p.12
+8847b452bb398d28d6dd935c,c9b76cc52dff46c6341ce0a5,0523788521b060e1cee2e7f9,2025-03-31,register_as_of,listed_working_unit,100,Woodgrip Industries Pvt. Ltd.,KZ2025-JAMNAGAR-20,KASEZ EOU working list p.6
+8a604673d9e543880eac81bd,c9b76cc52dff46c6341ce0a5,0523788521b060e1cee2e7f9,2026-03-31,register_as_of,listed_working_unit,100,Woodgrip Industries Pvt. Ltd.,KZ2026-JAMNAGAR-20,KASEZ EOU working list p.8
+a7c17ed34b7cdf8c1c224d9f,bd043a0094b9fec98abb585f,8ffd02e5c73c7454a52eaf47,2017-03-31,register_as_of,listed_working_unit,104,Fineline Circuit Company,KZ2017-VADODARA-3,KASEZ EOU working list p.19
+d109747ec20105c3af7a03ab,bd043a0094b9fec98abb585f,8ffd02e5c73c7454a52eaf47,2018-03-31,register_as_of,listed_working_unit,104,Fineline Circuit Company,KZ2018-VADODARA-4,KASEZ EOU working list p.18
+0ab94d537d24f814bfbc782f,bd043a0094b9fec98abb585f,8ffd02e5c73c7454a52eaf47,2019-03-31,register_as_of,listed_working_unit,104,Fineline Circuit Company,KZ2019-VADODARA-4,KASEZ EOU working list p.18
+43032a80f70569e7b1a35864,bd043a0094b9fec98abb585f,8ffd02e5c73c7454a52eaf47,2025-03-31,register_as_of,listed_working_unit,104,Fineline Circuit Company,KZ2025-VADODARA-4,KASEZ EOU working list p.10
+08aac81ed095c59b0af0dda9,bd043a0094b9fec98abb585f,8ffd02e5c73c7454a52eaf47,2026-03-31,register_as_of,listed_working_unit,104,Fineline Circuit Company,KZ2026-VADODARA-4,KASEZ EOU working list p.14
+bcf1b6720e3f608fe55dbc24,610ddb9f2826d9657adf01b3,836a9363becb74f848632386,2017-03-31,register_as_of,listed_working_unit,100,Mitesh Impex,KZ2017-JAMNAGAR-12,KASEZ EOU working list p.11
+47f487b3f414d17cb33d8e50,610ddb9f2826d9657adf01b3,836a9363becb74f848632386,2018-03-31,register_as_of,listed_working_unit,100,Mitesh Impex,KZ2018-JAMNAGAR-13,KASEZ EOU working list p.10
+c2396987ff5c80d0f292159c,610ddb9f2826d9657adf01b3,836a9363becb74f848632386,2019-03-31,register_as_of,listed_working_unit,100,Mitesh Impex,KZ2019-JAMNAGAR-12,KASEZ EOU working list p.10
+52a64aa632d198f52635cb2d,610ddb9f2826d9657adf01b3,836a9363becb74f848632386,2025-03-31,register_as_of,listed_working_unit,100,Mitesh Impex,KZ2025-JAMNAGAR-10,KASEZ EOU working list p.5
+abd774a04ac2d051c07540cf,610ddb9f2826d9657adf01b3,836a9363becb74f848632386,2026-03-31,register_as_of,listed_working_unit,100,Mitesh Impex,KZ2026-JAMNAGAR-10,KASEZ EOU working list p.8
+4b6c7cabbf2caf876cb81d70,dcabd55a75f517b38ab860ff,540d033e60aabda57a443aa7,2018-03-31,register_as_of,listed_working_unit,107,Motal Enterprise,KZ2018-SURAT-1,KASEZ EOU working list p.16
+b2b536650fcc24d5baf131c4,dcabd55a75f517b38ab860ff,540d033e60aabda57a443aa7,2019-03-31,register_as_of,listed_working_unit,107,Motal Enterprise,KZ2019-SURAT-1,KASEZ EOU working list p.16
+038e7924cf36411d30bc5049,dcabd55a75f517b38ab860ff,540d033e60aabda57a443aa7,2025-03-31,register_as_of,listed_working_unit,107,Motal Enterprise,KZ2025-SURAT-1,KASEZ EOU working list p.8
+e7d321512fc636098cc4f60f,dcabd55a75f517b38ab860ff,540d033e60aabda57a443aa7,2026-03-31,register_as_of,listed_working_unit,107,Motal Enterprise,KZ2026-SURAT-1,KASEZ EOU working list p.12
+81ab3689c4ff67724799b6ea,baaad62baa15a8098509469a,01b7da15e72556d87eaa6c8e,2017-03-31,register_as_of,listed_working_unit,100,Capiq Engineering Pvt. Ltd,KZ2017-VADODARA-2,KASEZ EOU working list p.19
+14c74427ba14a967959f7d6e,baaad62baa15a8098509469a,01b7da15e72556d87eaa6c8e,2018-03-31,register_as_of,listed_working_unit,100,Capiq Engineering Pvt. Ltd,KZ2018-VADODARA-3,KASEZ EOU working list p.18
+a301fcbb044a49f2bba3a651,baaad62baa15a8098509469a,01b7da15e72556d87eaa6c8e,2019-03-31,register_as_of,listed_working_unit,100,Capiq Engineering Pvt. Ltd,KZ2019-VADODARA-3,KASEZ EOU working list p.18
+a5a5a857b69b76fcfd2845f1,baaad62baa15a8098509469a,01b7da15e72556d87eaa6c8e,2025-03-31,register_as_of,listed_working_unit,100,Capiq Engineering Pvt. Ltd,KZ2025-VADODARA-3,KASEZ EOU working list p.10
+00f4476579f670baeef095a7,baaad62baa15a8098509469a,01b7da15e72556d87eaa6c8e,2026-03-31,register_as_of,listed_working_unit,100,Capiq Engineering Pvt. Ltd,KZ2026-VADODARA-3,KASEZ EOU working list p.14
+f7e23be9dba8f4f8008d6f80,f0a8a389ccf3a3a13e22aa5f,157ca43b2fe5e95bb1b1a3b2,2017-03-31,register_as_of,listed_working_unit,100,Sigma Recycling Industries,KZ2017-JAMNAGAR-20,KASEZ EOU working list p.12
+4450334efe7d8c834a288d96,f0a8a389ccf3a3a13e22aa5f,157ca43b2fe5e95bb1b1a3b2,2018-03-31,register_as_of,listed_working_unit,100,Sigma Recycling Industries,KZ2018-JAMNAGAR-21,KASEZ EOU working list p.11
+a34c97d58f92d44cda0dd102,f0a8a389ccf3a3a13e22aa5f,157ca43b2fe5e95bb1b1a3b2,2019-03-31,register_as_of,listed_working_unit,100,Sigma Recycling Industries,KZ2019-JAMNAGAR-20,KASEZ EOU working list p.11
+a376ef73f315720edf6e4658,10f4aa162fd9225e814decf7,b88908cc3003b1fdae96083c,2017-03-31,register_as_of,listed_working_unit,100,Meridian Impex,KZ2017-JAMNAGAR-11,KASEZ EOU working list p.11
+302cda3f58efcae12c30ca2e,10f4aa162fd9225e814decf7,b88908cc3003b1fdae96083c,2018-03-31,register_as_of,listed_working_unit,100,Meridian Impex,KZ2018-JAMNAGAR-12,KASEZ EOU working list p.10
+439da770843e52be4527b53d,1f4fc0c5bf8a0b3cb5836a52,979a7501067c389fdf39c4ff,2017-03-31,register_as_of,listed_working_unit,100,Marvel Metal Corporation,KZ2017-JAMNAGAR-10,KASEZ EOU working list p.10
+6047c091b51cc0335886c220,1f4fc0c5bf8a0b3cb5836a52,979a7501067c389fdf39c4ff,2018-03-31,register_as_of,listed_working_unit,100,Marvel Metal Corporation,KZ2018-JAMNAGAR-11,KASEZ EOU working list p.10
+e385e991b5deff914051b1b6,1f4fc0c5bf8a0b3cb5836a52,979a7501067c389fdf39c4ff,2019-03-31,register_as_of,listed_working_unit,100,Marvel Metal Corporation,KZ2019-JAMNAGAR-11,KASEZ EOU working list p.10
+32f2dfda61c298ae8321a00c,1f4fc0c5bf8a0b3cb5836a52,979a7501067c389fdf39c4ff,2025-03-31,register_as_of,listed_working_unit,100,Marvel Metal Corporation,KZ2025-JAMNAGAR-9,KASEZ EOU working list p.5
+8fa606dd29be1a03b88e29ef,1f4fc0c5bf8a0b3cb5836a52,979a7501067c389fdf39c4ff,2026-03-31,register_as_of,listed_working_unit,100,Marvel Metal Corporation,KZ2026-JAMNAGAR-9,KASEZ EOU working list p.8
+a30377516765755c7590ba94,7384c5a8b3c1d177bf358a9f,406a50cdb598424576efc4d1,2017-03-31,register_as_of,listed_working_unit,100,Sterling Enterprises,KZ2017-JAMNAGAR-22,KASEZ EOU working list p.12
+8e8d689d4f2181dcc45a2ef2,7384c5a8b3c1d177bf358a9f,406a50cdb598424576efc4d1,2018-03-31,register_as_of,listed_working_unit,100,Sterling Enterprises,KZ2018-JAMNAGAR-23,KASEZ EOU working list p.11
+810a08b95a2f28f130e7afc0,7384c5a8b3c1d177bf358a9f,406a50cdb598424576efc4d1,2019-03-31,register_as_of,listed_working_unit,100,Sterling Enterprises,KZ2019-JAMNAGAR-22,KASEZ EOU working list p.11
+32832d356dbd531e53a16bba,5de02875ed65e4a7968660db,29fddb72accf025537162e63,2017-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2017-BHARUCH-6,KASEZ EOU working list p.7
+eeb63e0366e22f5120a0254b,5de02875ed65e4a7968660db,29fddb72accf025537162e63,2018-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2018-BHARUCH-6,KASEZ EOU working list p.7
+a50203f27217ff6a17e020b8,5de02875ed65e4a7968660db,29fddb72accf025537162e63,2019-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2019-BHARUCH-6,KASEZ EOU working list p.7
+0963589304944e00ccf028ef,5de02875ed65e4a7968660db,29fddb72accf025537162e63,2025-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2025-BHARUCH-7,KASEZ EOU working list p.4
+13e2316c9dcc2f8b76e392b2,5de02875ed65e4a7968660db,29fddb72accf025537162e63,2026-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2026-BHARUCH-7,KASEZ EOU working list p.6
+21b95982e8beaa9cc93b4069,e96ab58c666e44c70c063d47,3703b13353e15ca89d2ed1e7,2017-03-31,register_as_of,listed_working_unit,113,Indocean Tools Pvt. Ltd.,KZ2017-NAVSARI-3,KASEZ EOU working list p.15
+2381f3ff63d968eaa743bb1e,e96ab58c666e44c70c063d47,3703b13353e15ca89d2ed1e7,2018-03-31,register_as_of,listed_working_unit,113,Indocean Tools Pvt. Ltd.,KZ2018-NAVSARI-3,KASEZ EOU working list p.14
+5d88b82310020fa5b7289c66,e96ab58c666e44c70c063d47,3703b13353e15ca89d2ed1e7,2019-03-31,register_as_of,listed_working_unit,113,Indocean Tools Pvt. Ltd.,KZ2019-NAVSARI-3,KASEZ EOU working list p.14
+bbd703a2f503e481f6506b87,e96ab58c666e44c70c063d47,3703b13353e15ca89d2ed1e7,2025-03-31,register_as_of,listed_working_unit,113,Indocean Tools Pvt. Ltd.,KZ2025-NAVSARI-3,KASEZ EOU working list p.7
+2d9633be2821a9873cbbb331,e96ab58c666e44c70c063d47,3703b13353e15ca89d2ed1e7,2026-03-31,register_as_of,listed_working_unit,113,Indocean Tools Pvt. Ltd.,KZ2026-NAVSARI-3,KASEZ EOU working list p.11
+ccd5e34f02c7522168bc8d68,de885f6b413027227ac2b257,c7f140453d5009bff99bd108,2017-03-31,register_as_of,listed_working_unit,104,Sonic Technology(India),KZ2017-GANDHINAGAR-2,KASEZ EOU working list p.9
+661d926227292231545e8098,767424f12c9215d849b7d9b6,15357456c8a222e693720c39,2017-03-31,register_as_of,listed_working_unit,100,Padmavati Impex Pvt. Ltd.,KZ2017-JAMNAGAR-13,KASEZ EOU working list p.11
+09a9333036efe9f641ecc9d6,767424f12c9215d849b7d9b6,15357456c8a222e693720c39,2018-03-31,register_as_of,listed_working_unit,100,Padmavati Impex Pvt. Ltd.,KZ2018-JAMNAGAR-14,KASEZ EOU working list p.10
+51f2abd04f8373bcdc20e36f,767424f12c9215d849b7d9b6,15357456c8a222e693720c39,2019-03-31,register_as_of,listed_working_unit,100,Padmavati Impex Pvt. Ltd.,KZ2019-JAMNAGAR-13,KASEZ EOU working list p.11
+3856381004411597704e679b,f6996decb80c3720f46650a3,90277176e1019ac6295a79ec,2017-03-31,register_as_of,listed_working_unit,100,E-Clipse Global Pvt. Ltd.,KZ2017-VADODARA-5,KASEZ EOU working list p.19
+2e42420af253c3948bb3af75,f6996decb80c3720f46650a3,90277176e1019ac6295a79ec,2018-03-31,register_as_of,listed_working_unit,100,E-Clipse Global Pvt. Ltd.,KZ2018-VADODARA-6,KASEZ EOU working list p.19
+86b5f610326b480b8b5c5275,ff9ae40696db001e53e42904,b57f92dcc29df47484fa4c52,2017-03-31,register_as_of,listed_working_unit,100,Bilpower Limited,KZ2017-VADODARA-1,KASEZ EOU working list p.18
+94f2e138d4e7c2b556bdcb39,ff9ae40696db001e53e42904,b57f92dcc29df47484fa4c52,2018-03-31,register_as_of,listed_working_unit,100,Bilpower Limited,KZ2018-VADODARA-2,KASEZ EOU working list p.18
+da0472ad9b8feafcdfa6ffb0,ff9ae40696db001e53e42904,b57f92dcc29df47484fa4c52,2019-03-31,register_as_of,listed_working_unit,100,Bilpower Limited,KZ2019-VADODARA-2,KASEZ EOU working list p.18
+5e0e2c3d6676fc2d6c0230bb,ff9ae40696db001e53e42904,b57f92dcc29df47484fa4c52,2025-03-31,register_as_of,listed_working_unit,100,Bilpower Limited,KZ2025-VADODARA-2,KASEZ EOU working list p.10
+8007592865615866dded6245,ff9ae40696db001e53e42904,b57f92dcc29df47484fa4c52,2026-03-31,register_as_of,listed_working_unit,100,Bilpower Limited,KZ2026-VADODARA-2,KASEZ EOU working list p.14
+336f5d808b7d83b25599e340,259c10ba7f95132b8a6d211f,826c009718864c426b645d76,2017-03-31,register_as_of,listed_working_unit,100,Pooja Metal Industries,KZ2017-JAMNAGAR-14,KASEZ EOU working list p.11
+db963343c93e3a1dba651710,259c10ba7f95132b8a6d211f,826c009718864c426b645d76,2018-03-31,register_as_of,listed_working_unit,100,Pooja Metal Industries,KZ2018-JAMNAGAR-15,KASEZ EOU working list p.11
+fb72043ec57358c5b9849bc2,259c10ba7f95132b8a6d211f,826c009718864c426b645d76,2019-03-31,register_as_of,listed_working_unit,100,Pooja Metal Industries,KZ2019-JAMNAGAR-14,KASEZ EOU working list p.11
+38309007c1aa12f609bdfb61,259c10ba7f95132b8a6d211f,826c009718864c426b645d76,2025-03-31,register_as_of,listed_working_unit,100,Pooja Metal Industries,KZ2025-JAMNAGAR-11,KASEZ EOU working list p.5
+e0886f03049a4012f64a15aa,259c10ba7f95132b8a6d211f,826c009718864c426b645d76,2026-03-31,register_as_of,listed_working_unit,100,Pooja Metal Industries,KZ2026-JAMNAGAR-11,KASEZ EOU working list p.8
+198cbee7b949e2bbff3e7c81,a11dbef1877b57ba6f75b42e,6eda1ea3eeb3754601eeb22f,2017-03-31,register_as_of,listed_working_unit,100,Balaji International,KZ2017-JAMNAGAR-3,KASEZ EOU working list p.10
+04641e30e88fb00b016059df,a11dbef1877b57ba6f75b42e,6eda1ea3eeb3754601eeb22f,2018-03-31,register_as_of,listed_working_unit,100,Balaji International,KZ2018-JAMNAGAR-4,KASEZ EOU working list p.9
+ff3ac50e5fc4949569909e80,a11dbef1877b57ba6f75b42e,6eda1ea3eeb3754601eeb22f,2019-03-31,register_as_of,listed_working_unit,100,Balaji International,KZ2019-JAMNAGAR-4,KASEZ EOU working list p.10
+ac7b39b381f1416a7099b556,a11dbef1877b57ba6f75b42e,6eda1ea3eeb3754601eeb22f,2025-03-31,register_as_of,listed_working_unit,100,Balaji International,KZ2025-JAMNAGAR-4,KASEZ EOU working list p.5
+5023d6de9096d1f77d639869,a11dbef1877b57ba6f75b42e,6eda1ea3eeb3754601eeb22f,2026-03-31,register_as_of,listed_working_unit,100,Balaji International,KZ2026-JAMNAGAR-4,KASEZ EOU working list p.7
+6dea97a9d8a31dfe2921df93,80508b442116c6d7742d81c2,3893f11740582af7ddb9fcd2,2017-03-31,register_as_of,listed_working_unit,108,Deepkiran Foods Pvt Ltd.,KZ2017-GANDHINAGAR-4,KASEZ EOU working list p.9
+ce606e631e7c283f5de76162,80508b442116c6d7742d81c2,3893f11740582af7ddb9fcd2,2018-03-31,register_as_of,listed_working_unit,108,Deepkiran Foods Pvt Ltd.,KZ2018-GANDHINAGAR-3,KASEZ EOU working list p.9
+0fbf3bf00c468881319aba07,80508b442116c6d7742d81c2,3893f11740582af7ddb9fcd2,2019-03-31,register_as_of,listed_working_unit,108,Deepkiran Foods Pvt Ltd.,KZ2019-GANDHINAGAR-2,KASEZ EOU working list p.9
+b31535fbb7cc5814d484cc0c,6fe42f6e2b285bda27674a25,7503ff4f4eb38c8bfb014cdd,2017-03-31,register_as_of,listed_working_unit,100,Shree Super Industries,KZ2017-JAMNAGAR-19,KASEZ EOU working list p.11
+3095875dfe4994d0e9b10dda,6fe42f6e2b285bda27674a25,7503ff4f4eb38c8bfb014cdd,2018-03-31,register_as_of,listed_working_unit,100,Shree Super Industries,KZ2018-JAMNAGAR-20,KASEZ EOU working list p.11
+780cb32f8ac976b3e916e9d9,6fe42f6e2b285bda27674a25,7503ff4f4eb38c8bfb014cdd,2019-03-31,register_as_of,listed_working_unit,100,Shree Super Industries,KZ2019-JAMNAGAR-19,KASEZ EOU working list p.11
+ccb623f5d590e7bb40d96ae5,6fe42f6e2b285bda27674a25,7503ff4f4eb38c8bfb014cdd,2025-03-31,register_as_of,listed_working_unit,100,Shree Super Industries,KZ2025-JAMNAGAR-16,KASEZ EOU working list p.6
+ea6bd458b28e010ed3ecafa5,6fe42f6e2b285bda27674a25,7503ff4f4eb38c8bfb014cdd,2026-03-31,register_as_of,listed_working_unit,100,Shree Super Industries,KZ2026-JAMNAGAR-16,KASEZ EOU working list p.8
+5366f8d036c8fe4dbb8fc935,0fb9b714bb22b24813847f74,33eb95f90854f1da22cfb365,2017-03-31,register_as_of,listed_working_unit,112,Schutz Dishman Biotech Pvt. Ltd.,KZ2017-AHMEDABAD-22,KASEZ EOU working list p.3
+966b762d286122e8b45e72dd,0fb9b714bb22b24813847f74,33eb95f90854f1da22cfb365,2018-03-31,register_as_of,listed_working_unit,112,Schutz Dishman Biotech Pvt. Ltd.,KZ2018-AHMEDABAD-22,KASEZ EOU working list p.3
+2cbf916d9364425b26af18b1,0fb9b714bb22b24813847f74,33eb95f90854f1da22cfb365,2019-03-31,register_as_of,listed_working_unit,112,Schutz Dishman Biotech Pvt. Ltd.,KZ2019-AHMEDABAD-22,KASEZ EOU working list p.3
+88c81ca43bb919a301469610,b72b97f2214d72644da7ca45,6909f0152a0f7a306f3b43a0,2017-03-31,register_as_of,listed_working_unit,109,Hikal Limited,KZ2017-BHARUCH-3,KASEZ EOU working list p.6
+1528e91f2407e71952864876,b72b97f2214d72644da7ca45,6909f0152a0f7a306f3b43a0,2018-03-31,register_as_of,listed_working_unit,109,Hikal Limited,KZ2018-BHARUCH-3,KASEZ EOU working list p.6
+8e39905b2af4363d3000bac8,b72b97f2214d72644da7ca45,6909f0152a0f7a306f3b43a0,2019-03-31,register_as_of,listed_working_unit,109,Hikal Limited,KZ2019-BHARUCH-3,KASEZ EOU working list p.7
+3f25428c4ceb562ad9edd639,b72b97f2214d72644da7ca45,6909f0152a0f7a306f3b43a0,2025-03-31,register_as_of,listed_working_unit,109,Hikal Limited,KZ2025-BHARUCH-4,KASEZ EOU working list p.4
+16359f98710c30bcbc2e5d3e,b72b97f2214d72644da7ca45,6909f0152a0f7a306f3b43a0,2026-03-31,register_as_of,listed_working_unit,109,Hikal Limited,KZ2026-BHARUCH-4,KASEZ EOU working list p.5
+309ed37dfa2a965fada1145f,cef3e8b5aa4e81b5ce455b5b,08a112d0711d59ebad9a2ce0,2017-03-31,register_as_of,listed_working_unit,100,Deep Recycling Industries,KZ2017-JAMNAGAR-6,KASEZ EOU working list p.10
+b455a4eb112495ba89d73f6c,cef3e8b5aa4e81b5ce455b5b,08a112d0711d59ebad9a2ce0,2018-03-31,register_as_of,listed_working_unit,100,Deep Recycling Industries,KZ2018-JAMNAGAR-7,KASEZ EOU working list p.10
+2fca9d6faaa3548925ffce8c,cef3e8b5aa4e81b5ce455b5b,08a112d0711d59ebad9a2ce0,2019-03-31,register_as_of,listed_working_unit,100,Deep Recycling Industries,KZ2019-JAMNAGAR-7,KASEZ EOU working list p.10
+b2e677b0468752d2a0ab937f,761cb54ea997c431d7c3cc09,4bf53cda2a48af39fd70c7a0,2017-03-31,register_as_of,listed_working_unit,112,Dishman Pharmaceuticals & Chemicals Limited,KZ2017-AHMEDABAD-19,KASEZ EOU working list p.3
+e7134981754d1d06922d0ce2,761cb54ea997c431d7c3cc09,4bf53cda2a48af39fd70c7a0,2018-03-31,register_as_of,listed_working_unit,112,Dishman Pharmaceuticals & Chemicals Limited,KZ2018-AHMEDABAD-19,KASEZ EOU working list p.3
+76397b433534b6b5f1fdadbb,761cb54ea997c431d7c3cc09,4bf53cda2a48af39fd70c7a0,2019-03-31,register_as_of,listed_working_unit,112,Dishman Pharmaceuticals & Chemicals Limited,KZ2019-AHMEDABAD-19,KASEZ EOU working list p.3
+55143f2aeb2e99bb07d153a1,761cb54ea997c431d7c3cc09,4bf53cda2a48af39fd70c7a0,2025-03-31,register_as_of,listed_working_unit,112,Dishman Carbogen Amcis Ltd,KZ2025-AHMEDABAD-17,KASEZ EOU working list p.2
+b1ebaa47765fa4946d7f328a,761cb54ea997c431d7c3cc09,4bf53cda2a48af39fd70c7a0,2026-03-31,register_as_of,listed_working_unit,112,Dishman Carbogen Amcis Ltd,KZ2026-AHMEDABAD-16,KASEZ EOU working list p.2
+5e543fb2e18fb35be9435f19,b7544ef52dc3ec74f9d600ff,92b842866fea2e03a2a1a45f,2017-03-31,register_as_of,listed_working_unit,112,Famy Care Ltd.,KZ2017-VALSAD-6,KASEZ EOU working list p.17
+ad10521aa583effce07f8098,b7544ef52dc3ec74f9d600ff,92b842866fea2e03a2a1a45f,2018-03-31,register_as_of,listed_working_unit,112,Famy Care Ltd.,KZ2018-VALSAD-5,KASEZ EOU working list p.17
+9e58e7619a8e0a02f97911d8,b7544ef52dc3ec74f9d600ff,92b842866fea2e03a2a1a45f,2019-03-31,register_as_of,listed_working_unit,112,Famy Care Ltd.,KZ2019-VALSAD-5,KASEZ EOU working list p.17
+de77620756090235749a6942,b7544ef52dc3ec74f9d600ff,92b842866fea2e03a2a1a45f,2025-03-31,register_as_of,listed_working_unit,112,Mylan Laboratories Ltd.,KZ2025-VALSAD-4,KASEZ EOU working list p.9
+fdbbea6b99ae15052394037c,b7544ef52dc3ec74f9d600ff,92b842866fea2e03a2a1a45f,2026-03-31,register_as_of,listed_working_unit,112,Mylan Laboratories Ltd.,KZ2026-VALSAD-4,KASEZ EOU working list p.13
+160fe050e80b4f82e9f3dced,630e29cbfe379a72c1b17ed1,b36e0b4886fc3206318114f9,2017-03-31,register_as_of,listed_working_unit,112,Sparsh Bio-Tech Pvt. Ltd,KZ2017-JAMNAGAR-33,KASEZ EOU working list p.13
+b5cb2f6f52adc5a98d4a0c3a,630e29cbfe379a72c1b17ed1,b36e0b4886fc3206318114f9,2018-03-31,register_as_of,listed_working_unit,112,Sparsh Bio-Tech Pvt. Ltd,KZ2018-JAMNAGAR-34,KASEZ EOU working list p.12
+bf516303dcad3d2be383777e,630e29cbfe379a72c1b17ed1,b36e0b4886fc3206318114f9,2019-03-31,register_as_of,listed_working_unit,112,Sparsh Bio-Tech Pvt. Ltd,KZ2019-JAMNAGAR-33,KASEZ EOU working list p.13
+0c520580cec2d4ff8a8e155a,630e29cbfe379a72c1b17ed1,b36e0b4886fc3206318114f9,2025-03-31,register_as_of,listed_working_unit,112,Sparsh Bio-Tech Pvt. Ltd,KZ2025-JAMNAGAR-28,KASEZ EOU working list p.6
+26986af01d91c609406bdca8,630e29cbfe379a72c1b17ed1,b36e0b4886fc3206318114f9,2026-03-31,register_as_of,listed_working_unit,112,Sparsh Bio-Tech Pvt. Ltd,KZ2026-JAMNAGAR-28,KASEZ EOU working list p.9
+44e3c8883998f99075242139,f80f8ed80ccdb9e0faee555c,092d0ea8790216591fd15523,2017-03-31,register_as_of,listed_working_unit,100,Jakap Metind Pvt.Ltd.,KZ2017-JAMNAGAR-8,KASEZ EOU working list p.10
+21bdfc8061fe4c89755efc05,f80f8ed80ccdb9e0faee555c,092d0ea8790216591fd15523,2018-03-31,register_as_of,listed_working_unit,100,Jakap Metind Pvt.Ltd.,KZ2018-JAMNAGAR-9,KASEZ EOU working list p.10
+e9b384622561dfb17e615736,f80f8ed80ccdb9e0faee555c,092d0ea8790216591fd15523,2019-03-31,register_as_of,listed_working_unit,100,Jakap Metind Pvt.Ltd.,KZ2019-JAMNAGAR-9,KASEZ EOU working list p.10
+25bc954334ab9644c569b1f7,3045ae6fa6e7b12fb3ebf6cd,24eafa9ceb029ff4926a5e6c,2017-03-31,register_as_of,listed_working_unit,100,Rawmin Mining and Industries Pvt. Ltd.,KZ2017-PORBANDAR-1,KASEZ EOU working list p.15
+0b904305e6be7aa69d3f4fbd,3045ae6fa6e7b12fb3ebf6cd,24eafa9ceb029ff4926a5e6c,2018-03-31,register_as_of,listed_working_unit,100,Rawmin Mining and Industries Pvt. Ltd.,KZ2018-PORBANDAR-1,KASEZ EOU working list p.15
+f2f8e8ec22f0d9aa774f0135,3045ae6fa6e7b12fb3ebf6cd,24eafa9ceb029ff4926a5e6c,2019-03-31,register_as_of,listed_working_unit,100,Rawmin Mining and Industries Pvt. Ltd.,KZ2019-PORBANDAR-1,KASEZ EOU working list p.15
+e62371957d1b3de7250b4557,9a4c144f1139f8ce22c44779,14cbf2dd8ba373ebbe11dbbb,2017-03-31,register_as_of,listed_working_unit,100,Sigma corporation,KZ2017-AHMEDABAD-1,KASEZ EOU working list p.1
+91ca58f7dbb9a526c929a8c5,9a4c144f1139f8ce22c44779,14cbf2dd8ba373ebbe11dbbb,2018-03-31,register_as_of,listed_working_unit,100,Sigma corporation,KZ2018-AHMEDABAD-1,KASEZ EOU working list p.1
+9d6c04fe8fef2c938afb8349,9a4c144f1139f8ce22c44779,14cbf2dd8ba373ebbe11dbbb,2019-03-31,register_as_of,listed_working_unit,100,Sigma corporation,KZ2019-AHMEDABAD-1,KASEZ EOU working list p.1
+144d3abc25eb1cda102f24eb,f82ff1040a686bbe1bb59a87,0232c88379f0e2719f4a776b,2017-03-31,register_as_of,listed_working_unit,109,Adgums Pvt. Ltd,KZ2017-AHMEDABAD-15,KASEZ EOU working list p.2
+8501893eda01eb5580a3f271,f82ff1040a686bbe1bb59a87,0232c88379f0e2719f4a776b,2018-03-31,register_as_of,listed_working_unit,109,Adgums Pvt. Ltd,KZ2018-AHMEDABAD-15,KASEZ EOU working list p.2
+6429676845935ad9581d0f6a,f82ff1040a686bbe1bb59a87,0232c88379f0e2719f4a776b,2019-03-31,register_as_of,listed_working_unit,109,Adgums Pvt. Ltd,KZ2019-AHMEDABAD-15,KASEZ EOU working list p.2
+be02b0e316871d881b8a1abb,f82ff1040a686bbe1bb59a87,0232c88379f0e2719f4a776b,2025-03-31,register_as_of,listed_working_unit,109,Adgums Pvt. Ltd,KZ2025-AHMEDABAD-13,KASEZ EOU working list p.1
+377dce94bfa4bc359200688a,f82ff1040a686bbe1bb59a87,0232c88379f0e2719f4a776b,2026-03-31,register_as_of,listed_working_unit,109,Adgums Pvt. Ltd,KZ2026-AHMEDABAD-13,KASEZ EOU working list p.2
+d48b7f2cea7078a9a9f73a81,2246b58223d59872b9e15f74,bfc59654b61c0d03d4b721b5,2017-03-31,register_as_of,listed_working_unit,109,Heubach Colours Pvt.Ltd. (Unit-II),KZ2017-BHARUCH-7,KASEZ EOU working list p.7
+9bced1782c529cbad40a6066,fd3c450a2fc84c74f0a1cabc,74eb12d96e87726217cc4028,2017-03-31,register_as_of,listed_working_unit,100,Shrijikrupa Exports,KZ2017-SURENDRANAGAR-1,KASEZ EOU working list p.16
+26de86b911c7ea62eace452c,fd3c450a2fc84c74f0a1cabc,74eb12d96e87726217cc4028,2018-03-31,register_as_of,listed_working_unit,100,Shrijikrupa Exports,KZ2018-SURENDRANAGAR-1,KASEZ EOU working list p.16
+044b108cd25b6d857d85b89f,fd3c450a2fc84c74f0a1cabc,74eb12d96e87726217cc4028,2019-03-31,register_as_of,listed_working_unit,100,Shrijikrupa Exports,KZ2019-SURENDRANAGAR-1,KASEZ EOU working list p.16
+7c05a381d5ed2edba74c9ccd,fd3c450a2fc84c74f0a1cabc,74eb12d96e87726217cc4028,2025-03-31,register_as_of,listed_working_unit,100,Shrijikrupa Exports,KZ2025-SURENDRANAGAR-1,KASEZ EOU working list p.8
+b422b93e17ab1b5895998e78,fd3c450a2fc84c74f0a1cabc,74eb12d96e87726217cc4028,2026-03-31,register_as_of,listed_working_unit,100,Shrijikrupa Exports,KZ2026-SURENDRANAGAR-1,KASEZ EOU working list p.12
+9200887bf4a9360ebc112cfa,81aa5dee8926898efd23e6c9,13eb6df2184d1f89aa20652f,2017-03-31,register_as_of,listed_working_unit,109,Meghmani Dyes & Intermediates Ltd.,KZ2017-AHMEDABAD-27,KASEZ EOU working list p.4
+7497811ee54066eb2d6105e7,addf1163181bb5d6a8751270,36b2d035b962e9d13b6e644f,2017-03-31,register_as_of,listed_working_unit,100,D & G Metal Inc.,KZ2017-JAMNAGAR-5,KASEZ EOU working list p.10
+6ac2b4eebd3a28c108013b67,addf1163181bb5d6a8751270,36b2d035b962e9d13b6e644f,2018-03-31,register_as_of,listed_working_unit,100,D & G Metal Inc.,KZ2018-JAMNAGAR-6,KASEZ EOU working list p.10
+1f81f62d343b35b3494276ca,addf1163181bb5d6a8751270,36b2d035b962e9d13b6e644f,2019-03-31,register_as_of,listed_working_unit,100,D & G Metal Inc.,KZ2019-JAMNAGAR-6,KASEZ EOU working list p.10
+c0a7fb53d5590738e6047cd3,addf1163181bb5d6a8751270,36b2d035b962e9d13b6e644f,2025-03-31,register_as_of,listed_working_unit,100,D & G Metal Inc.,KZ2025-JAMNAGAR-6,KASEZ EOU working list p.5
+b8a7bf04b4b327c45687b658,addf1163181bb5d6a8751270,36b2d035b962e9d13b6e644f,2026-03-31,register_as_of,listed_working_unit,100,D & G Metal Inc.,KZ2026-JAMNAGAR-6,KASEZ EOU working list p.7
+d8328524dad6b33c8ed5040d,4be472502b0e8297e4459825,b6633d82564655e873ad743f,2017-03-31,register_as_of,listed_working_unit,100,BC Instruments India Pvt. Ltd.,KZ2017-ANAND-1,KASEZ EOU working list p.6
+ec4f3d0f21b08b8077fdd4bb,4be472502b0e8297e4459825,b6633d82564655e873ad743f,2018-03-31,register_as_of,listed_working_unit,100,BC Instruments India Pvt. Ltd.,KZ2018-ANAND-1,KASEZ EOU working list p.5
+9e54bb6061dd9f1fbf1c30a4,4be472502b0e8297e4459825,b6633d82564655e873ad743f,2019-03-31,register_as_of,listed_working_unit,100,BC Instruments India Pvt. Ltd.,KZ2019-ANAND-1,KASEZ EOU working list p.6
+65cb4230a9d6821225b230b3,4be472502b0e8297e4459825,b6633d82564655e873ad743f,2025-03-31,register_as_of,listed_working_unit,100,BC Instruments India Pvt. Ltd.,KZ2025-ANAND-1,KASEZ EOU working list p.3
+27b68c45b1d13af389867a9e,4be472502b0e8297e4459825,b6633d82564655e873ad743f,2026-03-31,register_as_of,listed_working_unit,100,BC Instruments India Pvt. Ltd.,KZ2026-ANAND-1,KASEZ EOU working list p.4
+67ab367b55cf82879c6f99a0,7e635273e7f587b70c869089,4afaf2a7e6bc0b36e5a4a885,2017-03-31,register_as_of,listed_working_unit,100,Indu Overseas Pvt. Ldt. SP. Shed,KZ2017-JAMNAGAR-7,KASEZ EOU working list p.10
+ee928482e6b9b00db7701d0e,7e635273e7f587b70c869089,4afaf2a7e6bc0b36e5a4a885,2018-03-31,register_as_of,listed_working_unit,100,Indu Overseas Pvt. Ldt. SP. Shed,KZ2018-JAMNAGAR-8,KASEZ EOU working list p.10
+62ec77709f42fc95ef6ee85b,7e635273e7f587b70c869089,4afaf2a7e6bc0b36e5a4a885,2019-03-31,register_as_of,listed_working_unit,100,Indu Overseas Pvt. Ldt. SP. Shed,KZ2019-JAMNAGAR-8,KASEZ EOU working list p.10
+0acd178e06b811454656332a,7e635273e7f587b70c869089,4afaf2a7e6bc0b36e5a4a885,2025-03-31,register_as_of,listed_working_unit,100,Indu Overseas Pvt. Ldt. SP. Shed,KZ2025-JAMNAGAR-7,KASEZ EOU working list p.5
+6d43892e998d5f6e3f5345ae,7e635273e7f587b70c869089,4afaf2a7e6bc0b36e5a4a885,2026-03-31,register_as_of,listed_working_unit,100,Indu Overseas Pvt. Ldt. SP. Shed,KZ2026-JAMNAGAR-7,KASEZ EOU working list p.7
+3bd340914bad7e1c86d0143c,b871130c129914559c3a92cb,7591b8e1d61be63fb52ed38f,2017-03-31,register_as_of,listed_working_unit,100,Maheshwari Overseas,KZ2017-JAMNAGAR-9,KASEZ EOU working list p.10
+f22277e5cbe06fba63f99d70,b871130c129914559c3a92cb,7591b8e1d61be63fb52ed38f,2018-03-31,register_as_of,listed_working_unit,100,Maheshwari Overseas,KZ2018-JAMNAGAR-10,KASEZ EOU working list p.10
+4e41268a94c6a308b91f4e68,b871130c129914559c3a92cb,7591b8e1d61be63fb52ed38f,2019-03-31,register_as_of,listed_working_unit,100,Maheshwari Overseas,KZ2019-JAMNAGAR-10,KASEZ EOU working list p.10
+a879a90ce087b5075f20c4d5,b871130c129914559c3a92cb,7591b8e1d61be63fb52ed38f,2025-03-31,register_as_of,listed_working_unit,100,Maheshwari Overseas,KZ2025-JAMNAGAR-8,KASEZ EOU working list p.5
+c85d2035f82811d0195ccabf,b871130c129914559c3a92cb,7591b8e1d61be63fb52ed38f,2026-03-31,register_as_of,listed_working_unit,100,Maheshwari Overseas,KZ2026-JAMNAGAR-8,KASEZ EOU working list p.7
+50e91c14fa48bef00b1a1568,18cacb45eb1791477169df62,3d81d91affa7c4144170c056,2017-03-31,register_as_of,listed_working_unit,100,Suraj Recycling Pvt. Ltd,KZ2017-JAMNAGAR-23,KASEZ EOU working list p.12
+1071a68d63e6277a478f09e5,18cacb45eb1791477169df62,3d81d91affa7c4144170c056,2018-03-31,register_as_of,listed_working_unit,100,Suraj Recycling Pvt. Ltd,KZ2018-JAMNAGAR-24,KASEZ EOU working list p.11
+7c48d934f89f823749ca7d50,18cacb45eb1791477169df62,3d81d91affa7c4144170c056,2019-03-31,register_as_of,listed_working_unit,100,Suraj Recycling Pvt. Ltd,KZ2019-JAMNAGAR-23,KASEZ EOU working list p.12
+c641fd8f507991cc9bc5f4ef,18cacb45eb1791477169df62,3d81d91affa7c4144170c056,2025-03-31,register_as_of,listed_working_unit,100,Suraj Recycling Pvt. Ltd,KZ2025-JAMNAGAR-18,KASEZ EOU working list p.6
+96f7fff24296ec714df6567a,18cacb45eb1791477169df62,3d81d91affa7c4144170c056,2026-03-31,register_as_of,listed_working_unit,100,Suraj Recycling Pvt. Ltd,KZ2026-JAMNAGAR-18,KASEZ EOU working list p.8
+4377b1420bada74ba08ae6aa,b97a066bd35255aca6f814d5,86fd130889f347d8593d0da2,2017-03-31,register_as_of,listed_working_unit,100,Agarwal Exports,KZ2017-JAMNAGAR-1,KASEZ EOU working list p.9
+220d9bcd9b471359d6a6005a,b97a066bd35255aca6f814d5,86fd130889f347d8593d0da2,2018-03-31,register_as_of,listed_working_unit,100,Agarwal Exports,KZ2018-JAMNAGAR-1,KASEZ EOU working list p.9
+bba343f9636f6d9a973779f1,b97a066bd35255aca6f814d5,86fd130889f347d8593d0da2,2019-03-31,register_as_of,listed_working_unit,100,Agarwal Exports,KZ2019-JAMNAGAR-1,KASEZ EOU working list p.9
+aba21344a6a110bad4522cb9,b97a066bd35255aca6f814d5,86fd130889f347d8593d0da2,2025-03-31,register_as_of,listed_working_unit,100,Agarwal Exports,KZ2025-JAMNAGAR-1,KASEZ EOU working list p.5
+0d1c86f2aa2cc96d81451fea,b97a066bd35255aca6f814d5,86fd130889f347d8593d0da2,2026-03-31,register_as_of,listed_working_unit,100,Agarwal Exports,KZ2026-JAMNAGAR-1,KASEZ EOU working list p.7
+d781e34c931f3b9dd865e76c,a4458be56f14bdf73c49dfb9,df94c1dafbdccb919f33eff2,2017-03-31,register_as_of,listed_working_unit,100,Trivedi Tectonics,KZ2017-AHMEDABAD-35,KASEZ EOU working list p.5
+5e67748327c147b515f0cc54,a4458be56f14bdf73c49dfb9,df94c1dafbdccb919f33eff2,2018-03-31,register_as_of,listed_working_unit,100,Trivedi Tectonics,KZ2018-AHMEDABAD-34,KASEZ EOU working list p.4
+e587acb591dac8e7283bccf0,a4458be56f14bdf73c49dfb9,df94c1dafbdccb919f33eff2,2019-03-31,register_as_of,listed_working_unit,100,Trivedi Tectonics,KZ2019-AHMEDABAD-35,KASEZ EOU working list p.5
+8cd4de7e14debd077b2ab11c,a4458be56f14bdf73c49dfb9,df94c1dafbdccb919f33eff2,2025-03-31,register_as_of,listed_working_unit,100,Trivedi Tectonics,KZ2025-AHMEDABAD-35,KASEZ EOU working list p.3
+fd131a5dd1ca24d60ba770ed,a4458be56f14bdf73c49dfb9,df94c1dafbdccb919f33eff2,2026-03-31,register_as_of,listed_working_unit,100,Trivedi Tectonics,KZ2026-AHMEDABAD-33,KASEZ EOU working list p.4
+ae74be2f79e1d93862f3e181,226f8e3a80483dea8bf8caaa,c6f66cac8026a6e2b4d2650a,2017-03-31,register_as_of,listed_working_unit,109,Synpol International,KZ2017-AHMEDABAD-23,KASEZ EOU working list p.3
+ada8502f2fae756e4a2a1061,226f8e3a80483dea8bf8caaa,c6f66cac8026a6e2b4d2650a,2018-03-31,register_as_of,listed_working_unit,109,Synpol International,KZ2018-AHMEDABAD-23,KASEZ EOU working list p.3
+0f0d4d7d0c9a0d883ba31be7,226f8e3a80483dea8bf8caaa,c6f66cac8026a6e2b4d2650a,2019-03-31,register_as_of,listed_working_unit,109,Synpol International,KZ2019-AHMEDABAD-23,KASEZ EOU working list p.3
+993f9ac5b72eceb04727b24f,226f8e3a80483dea8bf8caaa,c6f66cac8026a6e2b4d2650a,2025-03-31,register_as_of,listed_working_unit,109,Synpol International,KZ2025-AHMEDABAD-20,KASEZ EOU working list p.2
+3c1a5fb661f501de923cfc88,226f8e3a80483dea8bf8caaa,c6f66cac8026a6e2b4d2650a,2026-03-31,register_as_of,listed_working_unit,109,Synpol International,KZ2026-AHMEDABAD-19,KASEZ EOU working list p.2
+8f329e77078e35a98d3664ed,76844795d8f5d09b74d765cc,399759f0a90bb97cf1285e8e,2018-03-31,register_as_of,listed_working_unit,106,Prayas Wollens Pvt. Ltd,KZ2018-VADODARA-1,KASEZ EOU working list p.18
+a73fdd45f542e6e1ed39e190,76844795d8f5d09b74d765cc,399759f0a90bb97cf1285e8e,2019-03-31,register_as_of,listed_working_unit,106,Prayas Wollens Pvt. Ltd,KZ2019-VADODARA-1,KASEZ EOU working list p.18
+ddfb68368a679e3360f6b2b1,76844795d8f5d09b74d765cc,399759f0a90bb97cf1285e8e,2025-03-31,register_as_of,listed_working_unit,106,Prayas Wollens Pvt. Ltd,KZ2025-VADODARA-1,KASEZ EOU working list p.9
+cdf28727ef3a6d05d470d628,76844795d8f5d09b74d765cc,399759f0a90bb97cf1285e8e,2026-03-31,register_as_of,listed_working_unit,106,Prayas Wollens Pvt.Ltd,KZ2026-VADODARA-1,KASEZ EOU working list p.14
+fa6f4ea0c493f8f5583039ff,56a11ae8bdb8c82649b1f42f,90b0acefc3d9474d9e61ec4e,2017-03-31,register_as_of,listed_working_unit,100,Margen Impex Ltd.,KZ2017-ANAND-2,KASEZ EOU working list p.6
+83d84c858acffed6ecb4a260,56a11ae8bdb8c82649b1f42f,90b0acefc3d9474d9e61ec4e,2018-03-31,register_as_of,listed_working_unit,100,Margen Impex Ltd.,KZ2018-ANAND-2,KASEZ EOU working list p.5
+1dc863cafc6ad0821268ed22,56a11ae8bdb8c82649b1f42f,90b0acefc3d9474d9e61ec4e,2019-03-31,register_as_of,listed_working_unit,100,Margen Impex Ltd.,KZ2019-ANAND-2,KASEZ EOU working list p.6
+6aaf7d49f19bd33e0e4b6dc1,56a11ae8bdb8c82649b1f42f,90b0acefc3d9474d9e61ec4e,2025-03-31,register_as_of,listed_working_unit,100,Margen Impex Ltd.,KZ2025-ANAND-2,KASEZ EOU working list p.3
+2f202bc6e9079a0631eb096f,56a11ae8bdb8c82649b1f42f,90b0acefc3d9474d9e61ec4e,2026-03-31,register_as_of,listed_working_unit,100,Margen Impex Ltd.,KZ2026-ANAND-2,KASEZ EOU working list p.5
+14bfb3fecc82500267fb7225,c847f45f33d7dc5617dbe422,f35e5491561c7ddf8e5494d0,2017-03-31,register_as_of,listed_working_unit,100,SRV Metals Pvt. Ltd,KZ2017-RAJKOT-1,KASEZ EOU working list p.16
+80a338ceda44f3c669bc9285,c847f45f33d7dc5617dbe422,f35e5491561c7ddf8e5494d0,2018-03-31,register_as_of,listed_working_unit,100,SRV Metals Pvt. Ltd,KZ2018-RAJKOT-1,KASEZ EOU working list p.15
+8a634c88353bdf9066231c08,c847f45f33d7dc5617dbe422,f35e5491561c7ddf8e5494d0,2019-03-31,register_as_of,listed_working_unit,100,SRV Metals Pvt. Ltd,KZ2019-RAJKOT-1,KASEZ EOU working list p.15
+fd70cf5009e2322544bc498a,c847f45f33d7dc5617dbe422,f35e5491561c7ddf8e5494d0,2025-03-31,register_as_of,listed_working_unit,100,SRV Metals Pvt. Ltd,KZ2025-RAJKOT-1,KASEZ EOU working list p.8
+786ccbe6a7aa912e4db643f2,c847f45f33d7dc5617dbe422,f35e5491561c7ddf8e5494d0,2026-03-31,register_as_of,listed_working_unit,100,SRV Metals Pvt. Ltd,KZ2026-RAJKOT-1,KASEZ EOU working list p.11
+5be975778d06d5149258117b,1b4610fa215570ba4fdc705d,ccf2cea7a0842bf80ffa54e7,2017-03-31,register_as_of,listed_working_unit,104,Schurter Electronics (India) Pvt. Ltd.,KZ2017-VADODARA-6,KASEZ EOU working list p.19
+b1858b38505035a1362a6d52,1b4610fa215570ba4fdc705d,ccf2cea7a0842bf80ffa54e7,2018-03-31,register_as_of,listed_working_unit,104,Schurter Electronics (India) Pvt. Ltd.,KZ2018-VADODARA-7,KASEZ EOU working list p.19
+c10d340db006980c64ef31fd,1b4610fa215570ba4fdc705d,ccf2cea7a0842bf80ffa54e7,2019-03-31,register_as_of,listed_working_unit,104,Schurter Electronics (India) Pvt. Ltd.,KZ2019-VADODARA-6,KASEZ EOU working list p.19
+ea8568a1656659583ad436e8,1b4610fa215570ba4fdc705d,ccf2cea7a0842bf80ffa54e7,2025-03-31,register_as_of,listed_working_unit,104,Schurter Electronics (India) Pvt. Ltd.,KZ2025-VADODARA-6,KASEZ EOU working list p.10
+8e8d6c42bb0fe5dc0abe6daa,1b4610fa215570ba4fdc705d,ccf2cea7a0842bf80ffa54e7,2026-03-31,register_as_of,listed_working_unit,104,Schurter Electronics (India) Pvt. Ltd.,KZ2026-VADODARA-6,KASEZ EOU working list p.15
+68abce54932f06d77c3e8890,1c74f090b0c0af9db7be091d,80ccf57e3301fc84d57528c3,2017-03-31,register_as_of,listed_working_unit,100,I-Tech Plast India Pvt. Ltd,KZ2017-BHAVNAGAR-2,KASEZ EOU working list p.8
+beffb5e28ddddba1542d7bfe,e83775e5c638257d7a0b8e78,34fbf039f3bd2cda0d5b9862,2017-03-31,register_as_of,listed_working_unit,109,Asahi Songwon Colors Ltd.,KZ2017-VADODARA-20,KASEZ EOU working list p.20
+1a0dbe2db7470d84de37ec8e,e83775e5c638257d7a0b8e78,34fbf039f3bd2cda0d5b9862,2018-03-31,register_as_of,listed_working_unit,109,Asahi Songwon Colors Ltd.,KZ2018-VADODARA-19,KASEZ EOU working list p.20
+0839866a3a63942f961e8edd,e83775e5c638257d7a0b8e78,34fbf039f3bd2cda0d5b9862,2019-03-31,register_as_of,listed_working_unit,109,Asahi Songwon Colors Ltd.,KZ2019-VADODARA-18,KASEZ EOU working list p.20
+53976cac8893240fd76cc550,e83775e5c638257d7a0b8e78,34fbf039f3bd2cda0d5b9862,2025-03-31,register_as_of,listed_working_unit,109,Asahi Songwon Colors Ltd.,KZ2025-VADODARA-20,KASEZ EOU working list p.11
+ab53a2002bd1b8fa0334dcd9,e83775e5c638257d7a0b8e78,34fbf039f3bd2cda0d5b9862,2026-03-31,register_as_of,listed_working_unit,109,Asahi Songwon Colors Ltd.,KZ2026-VADODARA-19,KASEZ EOU working list p.16
+4546414089f10c8d1575a283,8fbaf6ec9468f532301f3d36,5efd53881af8a81c2eded76a,2018-03-31,register_as_of,listed_working_unit,100,Abhishek Exports,KZ2018-JAMNAGAR-2,KASEZ EOU working list p.9
+591644c6b91469a1fdaba4e6,8fbaf6ec9468f532301f3d36,5efd53881af8a81c2eded76a,2019-03-31,register_as_of,listed_working_unit,100,Abhishek Exports,KZ2019-JAMNAGAR-2,KASEZ EOU working list p.9
+3580334c7e4456a8912c39bf,8fbaf6ec9468f532301f3d36,5efd53881af8a81c2eded76a,2025-03-31,register_as_of,listed_working_unit,100,Abhishek Exports,KZ2025-JAMNAGAR-2,KASEZ EOU working list p.5
+86199d425979bc358243a7dc,8fbaf6ec9468f532301f3d36,5efd53881af8a81c2eded76a,2026-03-31,register_as_of,listed_working_unit,100,Abhishek Exports,KZ2026-JAMNAGAR-2,KASEZ EOU working list p.7
+0beb62fbcdaf1a26f0b0cfdc,e673a66e4e6d63f77ce9dbe3,99081644e0902c4a93ceb07b,2017-03-31,register_as_of,listed_working_unit,106,Skaps Industries Pvt. Ltd.,KZ2017-AHMEDABAD-33,KASEZ EOU working list p.4
+c916dd57ac7bce061844e6d2,e673a66e4e6d63f77ce9dbe3,99081644e0902c4a93ceb07b,2018-03-31,register_as_of,listed_working_unit,106,Skaps Industries Pvt. Ltd.,KZ2018-AHMEDABAD-32,KASEZ EOU working list p.4
+e38a6bfd3437dca56f292b02,e673a66e4e6d63f77ce9dbe3,99081644e0902c4a93ceb07b,2019-03-31,register_as_of,listed_working_unit,106,Skaps Industries Pvt. Ltd.,KZ2019-AHMEDABAD-33,KASEZ EOU working list p.4
+cb1ff5800356484ab693dfa9,e673a66e4e6d63f77ce9dbe3,99081644e0902c4a93ceb07b,2025-03-31,register_as_of,listed_working_unit,106,Skaps Industries Pvt. Ltd.,KZ2025-AHMEDABAD-34,KASEZ EOU working list p.3
+8c8aa5056af6be881b3a3da6,e673a66e4e6d63f77ce9dbe3,99081644e0902c4a93ceb07b,2026-03-31,register_as_of,listed_working_unit,106,Skaps Industries Pvt. Ltd.,KZ2026-AHMEDABAD-32,KASEZ EOU working list p.4
+8c5d76f5c4b562e4dd1ad877,0a2103c58ac50d848bd0ffbd,e6a001376dda9da5d5a1728c,2017-03-31,register_as_of,listed_working_unit,100,R.R. Exports,KZ2017-JAMNAGAR-15,KASEZ EOU working list p.11
+f2e5cfc0eed7889b79d36ae0,0a2103c58ac50d848bd0ffbd,e6a001376dda9da5d5a1728c,2018-03-31,register_as_of,listed_working_unit,100,R.R. Exports,KZ2018-JAMNAGAR-16,KASEZ EOU working list p.11
+9289f7a2326412e3c555bd4b,0a2103c58ac50d848bd0ffbd,e6a001376dda9da5d5a1728c,2019-03-31,register_as_of,listed_working_unit,100,R.R. Exports,KZ2019-JAMNAGAR-15,KASEZ EOU working list p.11
+121f407d14af539ab31d38cf,0a2103c58ac50d848bd0ffbd,e6a001376dda9da5d5a1728c,2025-03-31,register_as_of,listed_working_unit,100,R.R. Exports,KZ2025-JAMNAGAR-12,KASEZ EOU working list p.5
+a5f197dbde2bef447ca4dca6,0a2103c58ac50d848bd0ffbd,e6a001376dda9da5d5a1728c,2026-03-31,register_as_of,listed_working_unit,100,R.R.Exports,KZ2026-JAMNAGAR-12,KASEZ EOU working list p.8
+4d63c8702b3feee42162d85f,18aeff361069667ff96420f2,1346d93db3e9a4098aecf8c5,2017-03-31,register_as_of,listed_working_unit,100,Transatlantic Packaging Pvt. Ltd,KZ2017-ANAND-4,KASEZ EOU working list p.6
+1580283f147f0df1ad589ae9,18aeff361069667ff96420f2,1346d93db3e9a4098aecf8c5,2018-03-31,register_as_of,listed_working_unit,100,Transatlantic Packaging Pvt. Ltd,KZ2018-ANAND-5,KASEZ EOU working list p.6
+6c2dcec11dc4f8d8a4b12e81,18aeff361069667ff96420f2,1346d93db3e9a4098aecf8c5,2019-03-31,register_as_of,listed_working_unit,100,Transatlantic Packaging Pvt. Ltd,KZ2019-ANAND-5,KASEZ EOU working list p.6
+6fa9467ac5d9c7769a64b417,18aeff361069667ff96420f2,1346d93db3e9a4098aecf8c5,2025-03-31,register_as_of,listed_working_unit,100,Transatlantic Packaging Pvt. Ltd,KZ2025-ANAND-5,KASEZ EOU working list p.3
+f0953e10029d377a8ed613d1,18aeff361069667ff96420f2,1346d93db3e9a4098aecf8c5,2026-03-31,register_as_of,listed_working_unit,100,Transatlantic Packaging Pvt. Ltd,KZ2026-ANAND-5,KASEZ EOU working list p.5
+1873620b7153e638b73c69e5,33906f50263932c3d3cda83c,1dbea7d6f1152d5efda13009,2017-03-31,register_as_of,listed_working_unit,108,Patak Foods India (Division of Oracle Trading Co.Pvt.Ltd.),KZ2017-PANCHMAHAL-4,KASEZ EOU working list p.16
+9f6664c4bc7897581ef398fd,33906f50263932c3d3cda83c,1dbea7d6f1152d5efda13009,2018-03-31,register_as_of,listed_working_unit,108,Patak Foods India (Division of Oracle Trading Co.Pvt.Ltd.),KZ2018-PANCHMAHAL-4,KASEZ EOU working list p.15
+f359ec29202b6d8c2ff33a26,33906f50263932c3d3cda83c,1dbea7d6f1152d5efda13009,2019-03-31,register_as_of,listed_working_unit,108,Patak Foods India (Division of Oracle Trading Co.Pvt.Ltd.),KZ2019-PANCHMAHAL-4,KASEZ EOU working list p.15
+a90e566cbbb014588eacfc92,33906f50263932c3d3cda83c,1dbea7d6f1152d5efda13009,2025-03-31,register_as_of,listed_working_unit,108,Patak Foods India (Division of Oracle Trading Co.Pvt.Ltd.),KZ2025-PANCHMAHAL-2,KASEZ EOU working list p.8
+543b6e795fc137d3f9e4df26,33906f50263932c3d3cda83c,1dbea7d6f1152d5efda13009,2026-03-31,register_as_of,listed_working_unit,108,Patak Foods India (Division of Oracle Trading Co.Pvt.Ltd.),KZ2026-PANCHMAHAL-2,KASEZ EOU working list p.11
+5ae0d0a5b2d13e9a4e3d5c98,b7fe4b241ae752829fc89f38,489449ea71e9ea74fc0316e9,2017-03-31,register_as_of,listed_working_unit,100,United Brothers Stone & Mines Pvt. Ltd.,KZ2017-NAVSARI-6,KASEZ EOU working list p.15
+a9659630890cfb94927694cd,b7fe4b241ae752829fc89f38,489449ea71e9ea74fc0316e9,2018-03-31,register_as_of,listed_working_unit,100,United Brothers Stone & Mines Pvt. Ltd.,KZ2018-NAVSARI-6,KASEZ EOU working list p.15
+0d6b86d69a44a949ec8063fb,b7fe4b241ae752829fc89f38,489449ea71e9ea74fc0316e9,2019-03-31,register_as_of,listed_working_unit,100,United Brothers Stone & Mines Pvt. Ltd.,KZ2019-NAVSARI-6,KASEZ EOU working list p.15
+353216edadeb2fb93789c4d9,b7fe4b241ae752829fc89f38,489449ea71e9ea74fc0316e9,2025-03-31,register_as_of,listed_working_unit,100,United Brothers Stone & Mines Pvt. Ltd.,KZ2025-NAVSARI-6,KASEZ EOU working list p.8
+da0ad7416babfa521c82b8d1,b7fe4b241ae752829fc89f38,489449ea71e9ea74fc0316e9,2026-03-31,register_as_of,listed_working_unit,100,United Brothers Stone & Mines Pvt. Ltd.,KZ2026-NAVSARI-5,KASEZ EOU working list p.11
+93d111bf79aeb41d0e650e60,1db4d17c5e20ca180e1213d4,7cafa404ac0300131f08e23c,2017-03-31,register_as_of,listed_working_unit,100,Bhavin Impex Pvt. Ltd.,KZ2017-JAMNAGAR-4,KASEZ EOU working list p.10
+2d354216286dd66e77f58d60,1db4d17c5e20ca180e1213d4,7cafa404ac0300131f08e23c,2018-03-31,register_as_of,listed_working_unit,100,Bhavin Impex Pvt. Ltd.,KZ2018-JAMNAGAR-5,KASEZ EOU working list p.10
+810924655cd5ee00de072959,1db4d17c5e20ca180e1213d4,7cafa404ac0300131f08e23c,2019-03-31,register_as_of,listed_working_unit,100,Bhavin Impex Pvt. Ltd.,KZ2019-JAMNAGAR-5,KASEZ EOU working list p.10
+36694447b80ed67692354499,1db4d17c5e20ca180e1213d4,7cafa404ac0300131f08e23c,2025-03-31,register_as_of,listed_working_unit,100,Bhavin Impex Pvt. Ltd.,KZ2025-JAMNAGAR-5,KASEZ EOU working list p.5
+a5fc269962f744afda7e7262,1db4d17c5e20ca180e1213d4,7cafa404ac0300131f08e23c,2026-03-31,register_as_of,listed_working_unit,100,Bhavin Impex Pvt. Ltd.,KZ2026-JAMNAGAR-5,KASEZ EOU working list p.7
+6a7494a754021f59453ddcd8,332d2e91465d18ae9b465877,360cbfeed1ea867cd0461ee0,2017-03-31,register_as_of,listed_working_unit,100,Renaissance Jewellery Pvt. Ltd,KZ2017-BHAVNAGAR-3,KASEZ EOU working list p.8
+ad16a76f212434672ddaf745,332d2e91465d18ae9b465877,360cbfeed1ea867cd0461ee0,2018-03-31,register_as_of,listed_working_unit,100,Renaissance Jewellery Pvt. Ltd,KZ2018-BHAVNAGAR-2,KASEZ EOU working list p.8
+e8382b7388fd2a6e197958a0,332d2e91465d18ae9b465877,360cbfeed1ea867cd0461ee0,2019-03-31,register_as_of,listed_working_unit,100,Renaissance Jewellery Pvt. Ltd,KZ2019-BHAVNAGAR-2,KASEZ EOU working list p.8
+2c85b17a601fcbc1ec0f5abb,332d2e91465d18ae9b465877,360cbfeed1ea867cd0461ee0,2025-03-31,register_as_of,listed_working_unit,100,Renaissance Global Ltd,KZ2025-BHAVNAGAR-2,KASEZ EOU working list p.5
+2432ed670618b046d7059966,332d2e91465d18ae9b465877,360cbfeed1ea867cd0461ee0,2026-03-31,register_as_of,listed_working_unit,100,Renaissance Global Ltd,KZ2026-BHAVNAGAR-1,KASEZ EOU working list p.7
+bc0469893214f517b841864c,c16ebde6d3f9ba9b91b0ab55,28ccfef99e935588768f7e1a,2017-03-31,register_as_of,listed_working_unit,100,Billets Elektro Werke Pvt. Ltd.,KZ2017-VALSAD-3,KASEZ EOU working list p.17
+2f0733c985b934aaad0d3974,c16ebde6d3f9ba9b91b0ab55,28ccfef99e935588768f7e1a,2018-03-31,register_as_of,listed_working_unit,100,Billets Elektro Werke Pvt. Ltd.,KZ2018-VALSAD-2,KASEZ EOU working list p.16
+2ebcb0151bc269df0f4fd1b5,c16ebde6d3f9ba9b91b0ab55,28ccfef99e935588768f7e1a,2019-03-31,register_as_of,listed_working_unit,100,Billets Elektro Werke Pvt. Ltd.,KZ2019-VALSAD-2,KASEZ EOU working list p.16
+0cf290c9628bdfc748a63ae8,c16ebde6d3f9ba9b91b0ab55,28ccfef99e935588768f7e1a,2025-03-31,register_as_of,listed_working_unit,100,Billets Elektro Werke Pvt. Ltd.,KZ2025-VALSAD-1,KASEZ EOU working list p.8
+12685c761e86b90f64f14e14,c16ebde6d3f9ba9b91b0ab55,28ccfef99e935588768f7e1a,2026-03-31,register_as_of,listed_working_unit,100,Billets Elektro Werke Pvt. Ltd.,KZ2026-VALSAD-1,KASEZ EOU working list p.12
+cbbf7314e4d3827d4169d054,daecc9d182ca35f4e561ace4,ab8d0823aa8d9d9383107046,2017-03-31,register_as_of,listed_working_unit,112,Astra Lifecare (india) Ltd,KZ2017-AHMEDABAD-21,KASEZ EOU working list p.3
+616d9dc498a8d7ba7bba3bc3,daecc9d182ca35f4e561ace4,ab8d0823aa8d9d9383107046,2018-03-31,register_as_of,listed_working_unit,112,Astra Lifecare (india) Ltd,KZ2018-AHMEDABAD-21,KASEZ EOU working list p.3
+d78222db47509d917f675f43,daecc9d182ca35f4e561ace4,ab8d0823aa8d9d9383107046,2019-03-31,register_as_of,listed_working_unit,112,Astra Lifecare (india) Ltd,KZ2019-AHMEDABAD-21,KASEZ EOU working list p.3
+a21c1c233344cdfd013027f3,daecc9d182ca35f4e561ace4,ab8d0823aa8d9d9383107046,2025-03-31,register_as_of,listed_working_unit,112,Astra Lifecare (india) Pvt. Ltd,KZ2025-AHMEDABAD-19,KASEZ EOU working list p.2
+bc7a4b02a509c330f88059a4,daecc9d182ca35f4e561ace4,ab8d0823aa8d9d9383107046,2026-03-31,register_as_of,listed_working_unit,112,Astra Lifecare (india) Pvt. Ltd,KZ2026-AHMEDABAD-18,KASEZ EOU working list p.2
+67b25f6c205ed237b221c85a,e48affacfc210f735c757cc7,742d13b0e152c0c261c96ace,2017-03-31,register_as_of,listed_working_unit,100,Amardeep Export,KZ2017-JAMNAGAR-2,KASEZ EOU working list p.10
+0e189b1e30fa15e8ca41f836,e48affacfc210f735c757cc7,742d13b0e152c0c261c96ace,2018-03-31,register_as_of,listed_working_unit,100,Amardeep Export,KZ2018-JAMNAGAR-3,KASEZ EOU working list p.9
+da3b49be08f8244db6a97276,e48affacfc210f735c757cc7,742d13b0e152c0c261c96ace,2019-03-31,register_as_of,listed_working_unit,100,Amardeep Export,KZ2019-JAMNAGAR-3,KASEZ EOU working list p.10
+cf4a8a004a6a42224af29300,e48affacfc210f735c757cc7,742d13b0e152c0c261c96ace,2025-03-31,register_as_of,listed_working_unit,100,Amardeep Export,KZ2025-JAMNAGAR-3,KASEZ EOU working list p.5
+21115d2ec0e86b3987050071,e48affacfc210f735c757cc7,742d13b0e152c0c261c96ace,2026-03-31,register_as_of,listed_working_unit,100,Amardeep Export,KZ2026-JAMNAGAR-3,KASEZ EOU working list p.7
+7faf4d43b1278c297f1d96bc,5f403571a967e4f2f3373b28,e785f8bfd0864d5c8baadab5,2017-03-31,register_as_of,listed_working_unit,100,Divine Impex,KZ2017-JAMNAGAR-26,KASEZ EOU working list p.12
+70ca724229a4b42561f6eafd,5f403571a967e4f2f3373b28,e785f8bfd0864d5c8baadab5,2018-03-31,register_as_of,listed_working_unit,100,Divine Impex,KZ2018-JAMNAGAR-27,KASEZ EOU working list p.12
+a924b0cf0fe2a4fc315e5884,5f403571a967e4f2f3373b28,e785f8bfd0864d5c8baadab5,2019-03-31,register_as_of,listed_working_unit,100,Divine Impex,KZ2019-JAMNAGAR-26,KASEZ EOU working list p.12
+90b4c90196c690225cc5c7a2,5f403571a967e4f2f3373b28,e785f8bfd0864d5c8baadab5,2025-03-31,register_as_of,listed_working_unit,100,Divine Impex,KZ2025-JAMNAGAR-21,KASEZ EOU working list p.6
+1eedc902bdb7aba8ad38aa59,5f403571a967e4f2f3373b28,e785f8bfd0864d5c8baadab5,2026-03-31,register_as_of,listed_working_unit,100,Divine Impex,KZ2026-JAMNAGAR-21,KASEZ EOU working list p.8
+8026adcc17cb95e4f20cc4c3,29413aa69ec1b7787dfcd2bc,556887ea87458ccb9abc1bd3,2017-03-31,register_as_of,listed_working_unit,109,Dishman Pharmaceuticals & Chemicals Limited,KZ2017-AHMEDABAD-20,KASEZ EOU working list p.3
+3975eda54d8ba3155f857e37,29413aa69ec1b7787dfcd2bc,556887ea87458ccb9abc1bd3,2018-03-31,register_as_of,listed_working_unit,109,Dishman Pharmaceuticals & Chemicals Limited,KZ2018-AHMEDABAD-20,KASEZ EOU working list p.3
+39501f5f13305c463f44d573,983177c00589e6568a74ff60,062ee8b8bab2fb9cd5cc47bd,2017-03-31,register_as_of,listed_working_unit,100,Brass World Metalinks,KZ2017-JAMNAGAR-28,KASEZ EOU working list p.13
+dc5bb6e91305507fa7d83852,983177c00589e6568a74ff60,062ee8b8bab2fb9cd5cc47bd,2018-03-31,register_as_of,listed_working_unit,100,Brass World Metalinks,KZ2018-JAMNAGAR-29,KASEZ EOU working list p.12
+b5c5a1d4c9add11d992e2fe3,983177c00589e6568a74ff60,062ee8b8bab2fb9cd5cc47bd,2019-03-31,register_as_of,listed_working_unit,100,Brass World Metalinks,KZ2019-JAMNAGAR-28,KASEZ EOU working list p.12
+0b2cb2e21727085cd691dbd7,983177c00589e6568a74ff60,062ee8b8bab2fb9cd5cc47bd,2025-03-31,register_as_of,listed_working_unit,100,Brass World Metalinks,KZ2025-JAMNAGAR-23,KASEZ EOU working list p.6
+91135977232ec4cb73e4cf39,983177c00589e6568a74ff60,062ee8b8bab2fb9cd5cc47bd,2026-03-31,register_as_of,listed_working_unit,100,Brass World Metalinks,KZ2026-JAMNAGAR-23,KASEZ EOU working list p.8
+b5e1752765dc166ed9fb29d5,e9fc35b51090cfdca24c241f,9cf103eacf230138abe1de86,2017-03-31,register_as_of,listed_working_unit,113,S.K. Industries,KZ2017-VADODARA-7,KASEZ EOU working list p.19
+478b98ccb42c5a6b0b4734a2,2ad1ac7b99c1e3e7de38bad4,db03f607ac5c57406bc91052,2017-03-31,register_as_of,listed_working_unit,112,Richter Themis Medicare (India) Pvt. Ltd,KZ2017-VALSAD-9,KASEZ EOU working list p.17
+b12f7dfdf2c8ae93040bf850,2ad1ac7b99c1e3e7de38bad4,db03f607ac5c57406bc91052,2018-03-31,register_as_of,listed_working_unit,112,Richter Themis Medicare (India) Pvt. Ltd,KZ2018-VALSAD-8,KASEZ EOU working list p.17
+40b4954663a8cf55c4516d44,2ad1ac7b99c1e3e7de38bad4,db03f607ac5c57406bc91052,2019-03-31,register_as_of,listed_working_unit,112,Richter Themis Medicare (India) Pvt. Ltd,KZ2019-VALSAD-8,KASEZ EOU working list p.17
+32b3e176fe8d496b7d5ca4c3,2ad1ac7b99c1e3e7de38bad4,db03f607ac5c57406bc91052,2025-03-31,register_as_of,listed_working_unit,112,Richter Themis Medicare (India) Pvt. Ltd,KZ2025-VALSAD-7,KASEZ EOU working list p.9
+05d8414e33115561d18a8663,2ad1ac7b99c1e3e7de38bad4,db03f607ac5c57406bc91052,2026-03-31,register_as_of,listed_working_unit,112,Richter Themis Medicare (India) Pvt. Ltd,KZ2026-VALSAD-7,KASEZ EOU working list p.13
+f24e0b52360369081e97f058,e7fd3084ab55c760b65c0576,377ed8f9672fb765edf1938f,2017-03-31,register_as_of,listed_working_unit,100,Tamboli Castings Ltd.,KZ2017-BHAVNAGAR-1,KASEZ EOU working list p.8
+a2d203e9fd23b12804ee7166,e7fd3084ab55c760b65c0576,377ed8f9672fb765edf1938f,2018-03-31,register_as_of,listed_working_unit,100,Tamboli Castings Ltd.,KZ2018-BHAVNAGAR-1,KASEZ EOU working list p.8
+184fad5ba355774e7c5fab75,e7fd3084ab55c760b65c0576,377ed8f9672fb765edf1938f,2019-03-31,register_as_of,listed_working_unit,100,Tamboli Castings Ltd.,KZ2019-BHAVNAGAR-1,KASEZ EOU working list p.8
+e846516344c9cebb21c3d6e0,e7fd3084ab55c760b65c0576,377ed8f9672fb765edf1938f,2025-03-31,register_as_of,listed_working_unit,100,Tamboli Castings Ltd.,KZ2025-BHAVNAGAR-1,KASEZ EOU working list p.4
+f6f27bf2a6e2ed96566abaa5,87bb4361d3ceb4f166dfcff1,a940365197c92bd941710745,2017-03-31,register_as_of,listed_working_unit,109,Aries Organics Pvt Ltd.,KZ2017-AHMEDABAD-24,KASEZ EOU working list p.3
+5014e3cd4e2b8fb88ccb228a,87bb4361d3ceb4f166dfcff1,a940365197c92bd941710745,2018-03-31,register_as_of,listed_working_unit,109,Aries Organics Pvt Ltd.,KZ2018-AHMEDABAD-24,KASEZ EOU working list p.3
+d74fe5b0db498b49db36a0c4,87bb4361d3ceb4f166dfcff1,a940365197c92bd941710745,2019-03-31,register_as_of,listed_working_unit,109,Aries Organics Pvt Ltd.,KZ2019-AHMEDABAD-24,KASEZ EOU working list p.3
+79dece77747e59a73e19531d,87bb4361d3ceb4f166dfcff1,a940365197c92bd941710745,2025-03-31,register_as_of,listed_working_unit,109,Aries Organics Pvt Ltd.,KZ2025-AHMEDABAD-21,KASEZ EOU working list p.2
+ca78e88aaf8de51131d0d4b7,87bb4361d3ceb4f166dfcff1,a940365197c92bd941710745,2026-03-31,register_as_of,listed_working_unit,109,Aries Organics Pvt Ltd.,KZ2026-AHMEDABAD-20,KASEZ EOU working list p.2
+29cb27f8df8b2803bd7ffd1d,0a65d6bf7989fae7cc3925ad,86f521bb34d95bd0f90a9465,2017-03-31,register_as_of,listed_working_unit,107,Douceur Sportswear Mfg. Co. Pvt Ltd.,KZ2017-VALSAD-2,KASEZ EOU working list p.17
+eb9ab5bfcceb5d2254ee5d34,0a65d6bf7989fae7cc3925ad,86f521bb34d95bd0f90a9465,2018-03-31,register_as_of,listed_working_unit,107,Douceur Sportswear Mfg. Co. Pvt Ltd.,KZ2018-VALSAD-1,KASEZ EOU working list p.16
+f0dab578f04be2baf2a6fd06,0a65d6bf7989fae7cc3925ad,86f521bb34d95bd0f90a9465,2019-03-31,register_as_of,listed_working_unit,107,Douceur Sportswear Mfg. Co. Pvt Ltd.,KZ2019-VALSAD-1,KASEZ EOU working list p.16
+8d4f69d5ba5d92f022d72927,7a1cbc2a30550b49992545cf,883adf012ef695a30ba112ef,2017-03-31,register_as_of,listed_working_unit,106,Shri Ambica Polymer Pvt. Ltd.,KZ2017-KHEDA-2,KASEZ EOU working list p.14
+d4c49191698b4949414c0d19,7a1cbc2a30550b49992545cf,883adf012ef695a30ba112ef,2018-03-31,register_as_of,listed_working_unit,106,Shri Ambica Polymer Pvt. Ltd.,KZ2018-KHEDA-2,KASEZ EOU working list p.13
+6124fda9fa5aa23d776587cf,7a1cbc2a30550b49992545cf,883adf012ef695a30ba112ef,2019-03-31,register_as_of,listed_working_unit,106,Shri Ambica Polymer Pvt. Ltd.,KZ2019-KHEDA-2,KASEZ EOU working list p.13
+4e8ba52d8c30444af1bf759e,7a1cbc2a30550b49992545cf,883adf012ef695a30ba112ef,2025-03-31,register_as_of,listed_working_unit,106,Shri Ambica Polymer Pvt. Ltd.,KZ2025-KHEDA-3,KASEZ EOU working list p.7
+68fb59a72c61ef3bb0d3d00f,7a1cbc2a30550b49992545cf,883adf012ef695a30ba112ef,2026-03-31,register_as_of,listed_working_unit,106,Shri Ambica Polymer Pvt. Ltd.,KZ2026-KHEDA-3,KASEZ EOU working list p.9
+04aa52cd53cdd18e39c0a095,0986ecadb8b3edb57f1944a7,98f851864865227ca3396042,2017-03-31,register_as_of,listed_working_unit,108,Gujarat Agri-Product Export Co.,KZ2017-GANDHINAGAR-5,KASEZ EOU working list p.9
+d1bd0c9034118ceb64829e3d,0986ecadb8b3edb57f1944a7,98f851864865227ca3396042,2018-03-31,register_as_of,listed_working_unit,108,Gujarat Agri-Product Export Co.,KZ2018-GANDHINAGAR-4,KASEZ EOU working list p.9
+920152132147037cb2c33949,0986ecadb8b3edb57f1944a7,98f851864865227ca3396042,2019-03-31,register_as_of,listed_working_unit,108,Gujarat Agri-Product Export Co.,KZ2019-GANDHINAGAR-3,KASEZ EOU working list p.9
+afed1baf666d68a6d8a6350e,0986ecadb8b3edb57f1944a7,98f851864865227ca3396042,2025-03-31,register_as_of,listed_working_unit,108,Gujarat Agri-Product Export Co.,KZ2025-GANDHINAGAR-2,KASEZ EOU working list p.5
+439b8e62e45e0758d21670bc,0986ecadb8b3edb57f1944a7,98f851864865227ca3396042,2026-03-31,register_as_of,listed_working_unit,108,Gujarat Agri-Product ExportCo.,KZ2026-GANDHINAGAR-1,KASEZ EOU working list p.7
+d835f05ce15db6e0515ba74b,5cfcffcf12138047867198e5,dff507305db02090a8b966b5,2017-03-31,register_as_of,listed_working_unit,100,Fine Care Bio- Systems,KZ2017-GANDHINAGAR-3,KASEZ EOU working list p.9
+556e65ec9559df8df4bf89bd,5cfcffcf12138047867198e5,dff507305db02090a8b966b5,2018-03-31,register_as_of,listed_working_unit,100,Fine Care Bio- Systems,KZ2018-GANDHINAGAR-2,KASEZ EOU working list p.8
+27698af5a5c04212339b5c1d,5cfcffcf12138047867198e5,dff507305db02090a8b966b5,2019-03-31,register_as_of,listed_working_unit,100,Fine Care Bio- Systems,KZ2019-GANDHINAGAR-1,KASEZ EOU working list p.8
+e426946d4ea58ec10b5169e6,5cfcffcf12138047867198e5,dff507305db02090a8b966b5,2025-03-31,register_as_of,listed_working_unit,100,Accumax Lab Devices Pvt. Ltd.,KZ2025-GANDHINAGAR-1,KASEZ EOU working list p.5
+337bbec40aa3a50a81b87870,f418f0683a67fbac1efe0017,22b91118bcd0aaeb37178872,2017-03-31,register_as_of,listed_working_unit,100,Monarch Overseas,KZ2017-JAMNAGAR-27,KASEZ EOU working list p.13
+ec031b674c068ee39be88388,f418f0683a67fbac1efe0017,22b91118bcd0aaeb37178872,2018-03-31,register_as_of,listed_working_unit,100,Monarch Overseas,KZ2018-JAMNAGAR-28,KASEZ EOU working list p.12
+04949edfe400275e2fd70006,f418f0683a67fbac1efe0017,22b91118bcd0aaeb37178872,2019-03-31,register_as_of,listed_working_unit,100,Monarch Overseas,KZ2019-JAMNAGAR-27,KASEZ EOU working list p.12
+2c113fa5813aa86d912f5c10,f418f0683a67fbac1efe0017,22b91118bcd0aaeb37178872,2025-03-31,register_as_of,listed_working_unit,100,Monarch Overseas,KZ2025-JAMNAGAR-22,KASEZ EOU working list p.6
+718ea24764b06c405162dee5,f418f0683a67fbac1efe0017,22b91118bcd0aaeb37178872,2026-03-31,register_as_of,listed_working_unit,100,Monarch Overseas,KZ2026-JAMNAGAR-22,KASEZ EOU working list p.8
+79b50ceefac999c43965ae70,cabca47a9d3cdf03a01211c9,1f1f5a64bd50f2147ecdc5cf,2017-03-31,register_as_of,listed_working_unit,100,Shaily Engineering Plastic Limited,KZ2017-VADODARA-15,KASEZ EOU working list p.20
+18e1f69be1f139e8ab89bd8a,cabca47a9d3cdf03a01211c9,1f1f5a64bd50f2147ecdc5cf,2018-03-31,register_as_of,listed_working_unit,100,Shaily Engineering Plastic Limited,KZ2018-VADODARA-13,KASEZ EOU working list p.19
+25cd216157246cebc6320442,cabca47a9d3cdf03a01211c9,1f1f5a64bd50f2147ecdc5cf,2019-03-31,register_as_of,listed_working_unit,100,Shaily Engineering Plastic Limited,KZ2019-VADODARA-11,KASEZ EOU working list p.19
+6454c20028f10992181fb3da,cabca47a9d3cdf03a01211c9,1f1f5a64bd50f2147ecdc5cf,2025-03-31,register_as_of,listed_working_unit,100,Shaily Engineering Plastic Limited(Unit-I),KZ2025-VADODARA-12,KASEZ EOU working list p.10
+5286e0911f24aaa6736e46f7,cabca47a9d3cdf03a01211c9,1f1f5a64bd50f2147ecdc5cf,2026-03-31,register_as_of,listed_working_unit,100,Shaily Engineering Plastic Limited(Unit- I),KZ2026-VADODARA-11,KASEZ EOU working list p.15
+00e0247a4e7f5eaaccef283c,e8383402a13f1234f7463d90,b6c662d276dff7cd6811cad8,2017-03-31,register_as_of,listed_working_unit,113,JVS Engineers,KZ2017-VADODARA-8,KASEZ EOU working list p.19
+80f45f3f628d152c4918047d,e8383402a13f1234f7463d90,b6c662d276dff7cd6811cad8,2018-03-31,register_as_of,listed_working_unit,113,JVS Engineers,KZ2018-VADODARA-8,KASEZ EOU working list p.19
+e1c05fe30c6c991dea1a6601,e8383402a13f1234f7463d90,b6c662d276dff7cd6811cad8,2019-03-31,register_as_of,listed_working_unit,113,JVS Engineers,KZ2019-VADODARA-7,KASEZ EOU working list p.19
+1763b335091e14a67347337a,e8383402a13f1234f7463d90,b6c662d276dff7cd6811cad8,2025-03-31,register_as_of,listed_working_unit,113,JVS Engineers,KZ2025-VADODARA-7,KASEZ EOU working list p.10
+03258925ce4cbac0bbc0266d,e8383402a13f1234f7463d90,b6c662d276dff7cd6811cad8,2026-03-31,register_as_of,listed_working_unit,113,JVS Engineers,KZ2026-VADODARA-7,KASEZ EOU working list p.15
+d8f06be35b89badcab6961e7,a4f6b09f96144f6aea29cf28,7adb6029656644bf0af48a02,2017-03-31,register_as_of,listed_working_unit,100,Haria Overseas,KZ2017-JAMNAGAR-29,KASEZ EOU working list p.13
+61f6acf7de5a74398374ac71,a4f6b09f96144f6aea29cf28,7adb6029656644bf0af48a02,2018-03-31,register_as_of,listed_working_unit,100,Haria Overseas,KZ2018-JAMNAGAR-30,KASEZ EOU working list p.12
+73b7d70f3ef9cf664506a24f,a4f6b09f96144f6aea29cf28,7adb6029656644bf0af48a02,2019-03-31,register_as_of,listed_working_unit,100,Haria Overseas,KZ2019-JAMNAGAR-29,KASEZ EOU working list p.12
+4c125afee1ae7b1439dfa7f2,a4f6b09f96144f6aea29cf28,7adb6029656644bf0af48a02,2025-03-31,register_as_of,listed_working_unit,100,Haria Overseas,KZ2025-JAMNAGAR-24,KASEZ EOU working list p.6
+9ec6ff7f24d3a237a4b80135,a4f6b09f96144f6aea29cf28,7adb6029656644bf0af48a02,2026-03-31,register_as_of,listed_working_unit,100,Haria Overseas,KZ2026-JAMNAGAR-24,KASEZ EOU working list p.9
+64700d6013f637adbff99ffa,3508a84695aaa6c28a790717,c193b62d24418aee986dfb48,2017-03-31,register_as_of,listed_working_unit,100,Shah Paperplast Industries Ltd.,KZ2017-KHEDA-1,KASEZ EOU working list p.14
+0002236700e1eeeffd52e1a1,3508a84695aaa6c28a790717,c193b62d24418aee986dfb48,2018-03-31,register_as_of,listed_working_unit,100,Shah Paperplast Industries Ltd.,KZ2018-KHEDA-1,KASEZ EOU working list p.13
+7085c137212d1d2c5a550987,3508a84695aaa6c28a790717,c193b62d24418aee986dfb48,2019-03-31,register_as_of,listed_working_unit,100,Shah Paperplast Industries Ltd.,KZ2019-KHEDA-1,KASEZ EOU working list p.13
+fc9943a31ea6068bd4dd9935,3508a84695aaa6c28a790717,c193b62d24418aee986dfb48,2025-03-31,register_as_of,listed_working_unit,100,Shah Paperplast Industries Ltd.,KZ2025-KHEDA-1,KASEZ EOU working list p.6
+cf1f067cb9b47c23078001f4,3508a84695aaa6c28a790717,c193b62d24418aee986dfb48,2026-03-31,register_as_of,listed_working_unit,100,Shah Paper plast IndustriesL td.,KZ2026-KHEDA-1,KASEZ EOU working list p.9
+3c8697b21ea9466a7e6ec23d,b9ceaf072ec227c43a0da83d,70c6f7a6830db072d128fdcb,2017-03-31,register_as_of,listed_working_unit,112,Claris Injectables Limited,KZ2017-AHMEDABAD-25,KASEZ EOU working list p.3
+f128c4ecbc3a20c7a5b89eae,b9ceaf072ec227c43a0da83d,70c6f7a6830db072d128fdcb,2018-03-31,register_as_of,listed_working_unit,112,Claris Injectables Limited,KZ2018-AHMEDABAD-25,KASEZ EOU working list p.3
+d77da8a5def274a40fb7e725,b9ceaf072ec227c43a0da83d,70c6f7a6830db072d128fdcb,2019-03-31,register_as_of,listed_working_unit,112,Claris Injectables Limited,KZ2019-AHMEDABAD-25,KASEZ EOU working list p.3
+1cc0862e5c1fc951a3420e78,b9ceaf072ec227c43a0da83d,70c6f7a6830db072d128fdcb,2025-03-31,register_as_of,listed_working_unit,112,Baxter Pharmaceuticals India Pvt. Ltd.,KZ2025-AHMEDABAD-22,KASEZ EOU working list p.2
+257f25d1cce9151bf374cec2,b9ceaf072ec227c43a0da83d,70c6f7a6830db072d128fdcb,2026-03-31,register_as_of,listed_working_unit,112,Baxter Pharmaceuticals India Pvt. Ltd.,KZ2026-AHMEDABAD-21,KASEZ EOU working list p.3
+13e91b8b2d4495c75c893575,7193b8e84e56503840823065,c7e418911587eb61ce4ee0dd,2017-03-31,register_as_of,listed_working_unit,109,BASF India Ltd.(Unit- II),KZ2017-BHARUCH-9,KASEZ EOU working list p.7
+5080bb80959da8e168061ea3,7193b8e84e56503840823065,c7e418911587eb61ce4ee0dd,2018-03-31,register_as_of,listed_working_unit,109,BASF India Ltd.(Unit- II),KZ2018-BHARUCH-8,KASEZ EOU working list p.7
+f8b1068d5c883e40e94ca444,7193b8e84e56503840823065,c7e418911587eb61ce4ee0dd,2019-03-31,register_as_of,listed_working_unit,109,Solenis Chemicals India Pvt. Ltd.,KZ2019-BHARUCH-8,KASEZ EOU working list p.7
+24758423ebf2ef7945017ccc,7193b8e84e56503840823065,c7e418911587eb61ce4ee0dd,2025-03-31,register_as_of,listed_working_unit,109,Solenis Chemicals India Pvt. Ltd.,KZ2025-BHARUCH-9,KASEZ EOU working list p.4
+fbf1518ce23f6aface8bd141,7193b8e84e56503840823065,c7e418911587eb61ce4ee0dd,2026-03-31,register_as_of,listed_working_unit,109,Solenis Chemicals Indi Pvt. Ltd.,KZ2026-BHARUCH-9,KASEZ EOU working list p.6
+1f9109f196689dc83d5168e1,1c3d7375f974fa6c4e2419e6,0dca9ca86c3ee49e9e858aff,2017-03-31,register_as_of,listed_working_unit,109,Gulbrandsen Technologies (India) Pvt Ltd.,KZ2017-BHARUCH-8,KASEZ EOU working list p.7
+815de9fa0d10b03dd7cb4486,1c3d7375f974fa6c4e2419e6,0dca9ca86c3ee49e9e858aff,2018-03-31,register_as_of,listed_working_unit,109,Gulbrandsen Technologies (India) Pvt Ltd.,KZ2018-BHARUCH-7,KASEZ EOU working list p.7
+7797e05a71b908990c6204dd,1c3d7375f974fa6c4e2419e6,0dca9ca86c3ee49e9e858aff,2019-03-31,register_as_of,listed_working_unit,109,Gulbrandsen Technologies (India) Pvt Ltd.,KZ2019-BHARUCH-7,KASEZ EOU working list p.7
+1d9f7123699a2611fc8a466d,1c3d7375f974fa6c4e2419e6,0dca9ca86c3ee49e9e858aff,2025-03-31,register_as_of,listed_working_unit,109,Gulbrandsen Technologies (India) Pvt Ltd.,KZ2025-BHARUCH-8,KASEZ EOU working list p.4
+3ae9bc6275e134bb851b5027,1c3d7375f974fa6c4e2419e6,0dca9ca86c3ee49e9e858aff,2026-03-31,register_as_of,listed_working_unit,109,Gulbrandsen Technologies (India) Pvt Ltd.,KZ2026-BHARUCH-8,KASEZ EOU working list p.6
+81a2e1ef61841fee1057fa34,3b0fc516ed52774dd7fe1102,cee11d0aaebf0cabafb028c5,2017-03-31,register_as_of,listed_working_unit,109,Raveshia Colours Pvt. Ltd,KZ2017-VALSAD-10,KASEZ EOU working list p.18
+af5e710269c1d1fbdd1818fb,3b0fc516ed52774dd7fe1102,cee11d0aaebf0cabafb028c5,2018-03-31,register_as_of,listed_working_unit,109,Raveshia Colours Pvt. Ltd,KZ2018-VALSAD-9,KASEZ EOU working list p.17
+fd81829cb4d8bdbb579271a3,3b0fc516ed52774dd7fe1102,cee11d0aaebf0cabafb028c5,2019-03-31,register_as_of,listed_working_unit,109,Raveshia Colours Pvt. Ltd,KZ2019-VALSAD-9,KASEZ EOU working list p.17
+0418dadf514022cd256cec69,3b0fc516ed52774dd7fe1102,cee11d0aaebf0cabafb028c5,2025-03-31,register_as_of,listed_working_unit,109,Raveshia Colours Pvt. Ltd,KZ2025-VALSAD-8,KASEZ EOU working list p.9
+50d4534a6a0e797a49f1db75,3b0fc516ed52774dd7fe1102,cee11d0aaebf0cabafb028c5,2026-03-31,register_as_of,listed_working_unit,109,Raveshia Colours Pvt. Ltd,KZ2026-VALSAD-8,KASEZ EOU working list p.13
+547285763549c3186966b5fe,8d89877d4c5bfc3b74e2ac8d,5d908294450241422d55087a,2017-03-31,register_as_of,listed_working_unit,109,Bharat Resins Pvt. Ltd (Unit No.III),KZ2017-VALSAD-11,KASEZ EOU working list p.18
+1e7753a4b64ec97540f1db9e,8d89877d4c5bfc3b74e2ac8d,5d908294450241422d55087a,2018-03-31,register_as_of,listed_working_unit,109,Bharat Resins Pvt. Ltd (Unit No.III),KZ2018-VALSAD-10,KASEZ EOU working list p.17
+8d66b71354b9966597d01359,8d89877d4c5bfc3b74e2ac8d,5d908294450241422d55087a,2019-03-31,register_as_of,listed_working_unit,109,Bharat Resins Pvt. Ltd (Unit No.III),KZ2019-VALSAD-10,KASEZ EOU working list p.17
+52acc9e1dd7376cd49be132a,8d89877d4c5bfc3b74e2ac8d,5d908294450241422d55087a,2025-03-31,register_as_of,listed_working_unit,109,Bharat Resins Pvt. Ltd (Unit No.III),KZ2025-VALSAD-9,KASEZ EOU working list p.9
+24b7466cb9688b035403df61,8d89877d4c5bfc3b74e2ac8d,5d908294450241422d55087a,2026-03-31,register_as_of,listed_working_unit,109,Bharat Resins Pvt.Ltd (Unit No.III),KZ2026-VALSAD-9,KASEZ EOU working list p.13
+960646d784c1d34c0ddf234a,3a45f6f0e7be7b569d0937a4,75c15bec52bb28fb02307d69,2017-03-31,register_as_of,listed_working_unit,112,SPC Life Sciences Pvt. Ltd.,KZ2017-BHARUCH-10,KASEZ EOU working list p.7
+3666fac9c99c3bddb99ae430,3a45f6f0e7be7b569d0937a4,75c15bec52bb28fb02307d69,2018-03-31,register_as_of,listed_working_unit,112,SPC Life Sciences Pvt. Ltd.,KZ2018-BHARUCH-9,KASEZ EOU working list p.7
+dfd5f41697dfae0e91e908c8,46959c8ea4ed62012cd0b025,d46fec6939c9422407d012d3,2017-03-31,register_as_of,listed_working_unit,109,Jayshree Aromatics Pvt. Ltd.,KZ2017-BHARUCH-11,KASEZ EOU working list p.7
+b8881cf0188beb9f5ce6dba2,46959c8ea4ed62012cd0b025,d46fec6939c9422407d012d3,2018-03-31,register_as_of,listed_working_unit,109,Jayshree Aromatics Pvt. Ltd.,KZ2018-BHARUCH-10,KASEZ EOU working list p.7
+6e4e948fed66a8ced47fc1e9,46959c8ea4ed62012cd0b025,d46fec6939c9422407d012d3,2019-03-31,register_as_of,listed_working_unit,109,Jayshree Aromatics Pvt. Ltd.,KZ2019-BHARUCH-9,KASEZ EOU working list p.7
+0202f0bb829608bdfe5475cf,faad10c33ae283b5c276516b,041cb50538c1eb12aa898d78,2017-03-31,register_as_of,listed_working_unit,107,Permeshwar Fashion Impex (p) . LTd.,KZ2017-VALSAD-1,KASEZ EOU working list p.17
+85749e7d580ea601b7f1415d,a57f160e0df67b423e3ef3b3,ca41a4289cba0c20c6416ed0,2017-03-31,register_as_of,listed_working_unit,109,Sujag Fine Chemicals Pvt. Ltd,KZ2017-VADODARA-22,KASEZ EOU working list p.20
+7ce22385c3951e575cb29640,a57f160e0df67b423e3ef3b3,ca41a4289cba0c20c6416ed0,2018-03-31,register_as_of,listed_working_unit,109,Sujag Fine Chemicals Pvt. Ltd,KZ2018-VADODARA-21,KASEZ EOU working list p.20
+1de2eff5a549a5e1dbf5a975,a57f160e0df67b423e3ef3b3,ca41a4289cba0c20c6416ed0,2019-03-31,register_as_of,listed_working_unit,109,Sujag Fine Chemicals Pvt. Ltd,KZ2019-VADODARA-20,KASEZ EOU working list p.20
+4daf007e05cad7e2f5255a5f,a57f160e0df67b423e3ef3b3,ca41a4289cba0c20c6416ed0,2025-03-31,register_as_of,listed_working_unit,109,Sujag Fine Chemicals Pvt. Ltd,KZ2025-VADODARA-22,KASEZ EOU working list p.11
+8fee499c73bbea7a22bb94e0,a57f160e0df67b423e3ef3b3,ca41a4289cba0c20c6416ed0,2026-03-31,register_as_of,listed_working_unit,109,Sujag Fine Chemicals Pvt. Ltd,KZ2026-VADODARA-20,KASEZ EOU working list p.16
+f5e093eb68559c2953cc55ef,c8fabe64b5d95af0b190d6b2,d44cc44fd72d3df36b011f1e,2017-03-31,register_as_of,listed_working_unit,106,Technotarp & Polymers Pvt. Ltd,KZ2017-VALSAD-15,KASEZ EOU working list p.18
+25d6ea695311a0ecd749099e,c8fabe64b5d95af0b190d6b2,d44cc44fd72d3df36b011f1e,2018-03-31,register_as_of,listed_working_unit,106,Technotarp & Polymers Pvt. Ltd,KZ2018-VALSAD-14,KASEZ EOU working list p.18
+2e19cc36a3c8540d9be56be5,c8fabe64b5d95af0b190d6b2,d44cc44fd72d3df36b011f1e,2019-03-31,register_as_of,listed_working_unit,106,Technotarp & Polymers Pvt. Ltd,KZ2019-VALSAD-14,KASEZ EOU working list p.18
+a69acac1c51dc5c661c42c78,c8fabe64b5d95af0b190d6b2,d44cc44fd72d3df36b011f1e,2025-03-31,register_as_of,listed_working_unit,106,Technotarp & Polymers Pvt. Ltd,KZ2025-VALSAD-13,KASEZ EOU working list p.9
+31faa1558be8f66ffbc74267,c8fabe64b5d95af0b190d6b2,d44cc44fd72d3df36b011f1e,2026-03-31,register_as_of,listed_working_unit,106,Technotarp & Polymers Pvt. Ltd,KZ2026-VALSAD-13,KASEZ EOU working list p.14
+7a194024268edd094aac0bb3,7a114a0114aaca8a69de8233,5edf7335830c63f983bb39cf,2017-03-31,register_as_of,listed_working_unit,109,Choksi Organics Pvt. Ltd,KZ2017-AHMEDABAD-18,KASEZ EOU working list p.3
+2be5ed9a24c86ef70d37f2c4,7a114a0114aaca8a69de8233,5edf7335830c63f983bb39cf,2018-03-31,register_as_of,listed_working_unit,109,Choksi Organics Pvt. Ltd,KZ2018-AHMEDABAD-18,KASEZ EOU working list p.3
+de8678b3eb2edda037d281c6,7a114a0114aaca8a69de8233,5edf7335830c63f983bb39cf,2019-03-31,register_as_of,listed_working_unit,109,Choksi Organics Pvt. Ltd,KZ2019-AHMEDABAD-18,KASEZ EOU working list p.3
+3db61d4d9b53ba770a606a6f,7a114a0114aaca8a69de8233,5edf7335830c63f983bb39cf,2025-03-31,register_as_of,listed_working_unit,109,Choksi Organics Pvt. Ltd,KZ2025-AHMEDABAD-16,KASEZ EOU working list p.2
+63c00d7091b691e7fcb60f3c,7a114a0114aaca8a69de8233,5edf7335830c63f983bb39cf,2026-03-31,register_as_of,listed_working_unit,109,Choksi Organics Pvt. Ltd,KZ2026-AHMEDABAD-15,KASEZ EOU working list p.2
+6ed69a2f9247d4b4b53b9857,d767e0ac65e9cfa55b422330,d00b0270e6cecf45ed05804b,2017-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2017-BHARUCH-12,KASEZ EOU working list p.7
+65aec1376a868e66bd2804dd,d767e0ac65e9cfa55b422330,d00b0270e6cecf45ed05804b,2018-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2018-BHARUCH-11,KASEZ EOU working list p.7
+6d2bf111a27e300ba790f2c9,d767e0ac65e9cfa55b422330,d00b0270e6cecf45ed05804b,2019-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2019-BHARUCH-10,KASEZ EOU working list p.7
+aecca2c6d5398793d542601a,d767e0ac65e9cfa55b422330,d00b0270e6cecf45ed05804b,2025-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2025-BHARUCH-10,KASEZ EOU working list p.4
+abf6ab9167195877d2e97757,d767e0ac65e9cfa55b422330,d00b0270e6cecf45ed05804b,2026-03-31,register_as_of,listed_working_unit,112,Wockhardt Limited,KZ2026-BHARUCH-10,KASEZ EOU working list p.6
+50f27d1d9fe1142546ffc777,04619473bd92387c0ad17b7a,f280a840a17f11991943fa21,2017-03-31,register_as_of,listed_working_unit,100,Siyaram Impex Pvt.Ltd.,KZ2017-JAMNAGAR-30,KASEZ EOU working list p.13
+2dc83222a361f3eadcf8f053,04619473bd92387c0ad17b7a,f280a840a17f11991943fa21,2018-03-31,register_as_of,listed_working_unit,100,Siyaram Impex Pvt.Ltd.,KZ2018-JAMNAGAR-31,KASEZ EOU working list p.12
+95984c47bf42afb316e9768f,04619473bd92387c0ad17b7a,f280a840a17f11991943fa21,2019-03-31,register_as_of,listed_working_unit,100,Siyaram Impex Pvt.Ltd.,KZ2019-JAMNAGAR-30,KASEZ EOU working list p.12
+1be83fb0804dd134eb7385cd,04619473bd92387c0ad17b7a,f280a840a17f11991943fa21,2025-03-31,register_as_of,listed_working_unit,100,Siyaram Impex Pvt.Ltd.,KZ2025-JAMNAGAR-25,KASEZ EOU working list p.6
+18f7f8c58217a7b227c57a2c,04619473bd92387c0ad17b7a,f280a840a17f11991943fa21,2026-03-31,register_as_of,listed_working_unit,100,Siyaram Impex Pvt.Ltd.,KZ2026-JAMNAGAR-25,KASEZ EOU working list p.9
+759e745cabdfea93c789058a,bbaf83a7fd9a51ffe53c1ef0,c0054648e390b89bb7a76c5b,2017-03-31,register_as_of,listed_working_unit,100,STI Industries,KZ2017-VALSAD-4,KASEZ EOU working list p.17
+a26411f60e2f571c43d995a7,bbaf83a7fd9a51ffe53c1ef0,c0054648e390b89bb7a76c5b,2018-03-31,register_as_of,listed_working_unit,100,STI Industries,KZ2018-VALSAD-3,KASEZ EOU working list p.16
+78ecad260d99c6db0ba9655f,bbaf83a7fd9a51ffe53c1ef0,c0054648e390b89bb7a76c5b,2019-03-31,register_as_of,listed_working_unit,100,STI Industries,KZ2019-VALSAD-3,KASEZ EOU working list p.16
+01e55176ce1a896b61a29266,bbaf83a7fd9a51ffe53c1ef0,c0054648e390b89bb7a76c5b,2025-03-31,register_as_of,listed_working_unit,100,STI Industries,KZ2025-VALSAD-2,KASEZ EOU working list p.8
+11fac198c47957b804f20e18,bbaf83a7fd9a51ffe53c1ef0,c0054648e390b89bb7a76c5b,2026-03-31,register_as_of,listed_working_unit,100,STIIndustries,KZ2026-VALSAD-2,KASEZ EOU working list p.12
+f78fbfa453d390d970150740,131b0a5638032614c4cd87be,0d53d8410e81f4e5a215647a,2017-03-31,register_as_of,listed_working_unit,112,Apicore Pharmaceuticals Pvt. Ltd,KZ2017-VADODARA-23,KASEZ EOU working list p.20
+d690887017430bd992d89aca,131b0a5638032614c4cd87be,0d53d8410e81f4e5a215647a,2018-03-31,register_as_of,listed_working_unit,112,Apicore Pharmaceuticals Pvt. Ltd,KZ2018-VADODARA-22,KASEZ EOU working list p.20
+a5f12af03c2f724a21138437,131b0a5638032614c4cd87be,0d53d8410e81f4e5a215647a,2019-03-31,register_as_of,listed_working_unit,112,Apicore Pharmaceuticals Pvt. Ltd,KZ2019-VADODARA-21,KASEZ EOU working list p.20
+2b5b8dfc950aa6747a56011e,131b0a5638032614c4cd87be,0d53d8410e81f4e5a215647a,2025-03-31,register_as_of,listed_working_unit,112,Apicore Pharmaceuticals Pvt. Ltd,KZ2025-VADODARA-23,KASEZ EOU working list p.11
+587f2a97b6f9ef9e422a4c62,131b0a5638032614c4cd87be,0d53d8410e81f4e5a215647a,2026-03-31,register_as_of,listed_working_unit,112,Apicore Pharmaceuticals Pvt.Ltd,KZ2026-VADODARA-21,KASEZ EOU working list p.16
+9739ecd149d4f5831b4c4af1,97f6bbb98e729056161737d7,89df5a63ed42ac43ee22d85f,2017-03-31,register_as_of,listed_working_unit,112,ZCL Chemicals Ltd.,KZ2017-BHARUCH-13,KASEZ EOU working list p.7
+44a3389127009498bfdc01ed,97f6bbb98e729056161737d7,89df5a63ed42ac43ee22d85f,2018-03-31,register_as_of,listed_working_unit,112,ZCL Chemicals Ltd.,KZ2018-BHARUCH-12,KASEZ EOU working list p.7
+fbb4e515317226160aeb3285,97f6bbb98e729056161737d7,89df5a63ed42ac43ee22d85f,2019-03-31,register_as_of,listed_working_unit,112,ZCL Chemicals Ltd.,KZ2019-BHARUCH-11,KASEZ EOU working list p.7
+4d1c61854016b4b0face1a73,97f6bbb98e729056161737d7,89df5a63ed42ac43ee22d85f,2025-03-31,register_as_of,listed_working_unit,112,ZCL Chemicals Ltd.,KZ2025-BHARUCH-11,KASEZ EOU working list p.4
+3954c313cc3b4595e5b3296d,9be52315cdd3eb5f6f1be446,de67ad16ae7d8760129b286b,2017-03-31,register_as_of,listed_working_unit,112,Bajaj Healthcare Ltd.,KZ2017-VADODARA-24,KASEZ EOU working list p.21
+3a8931653af921a89f3a9b55,9be52315cdd3eb5f6f1be446,de67ad16ae7d8760129b286b,2018-03-31,register_as_of,listed_working_unit,112,Bajaj Healthcare Ltd.,KZ2018-VADODARA-23,KASEZ EOU working list p.20
+677070a67663eb816a2db897,9be52315cdd3eb5f6f1be446,de67ad16ae7d8760129b286b,2019-03-31,register_as_of,listed_working_unit,112,Bajaj Healthcare Ltd.,KZ2019-VADODARA-22,KASEZ EOU working list p.20
+932738f08cbc38917dcbd4f5,9be52315cdd3eb5f6f1be446,de67ad16ae7d8760129b286b,2025-03-31,register_as_of,listed_working_unit,112,Bajaj Healthcare Ltd.,KZ2025-VADODARA-24,KASEZ EOU working list p.11
+b413df28e3b3509663ee0c10,9be52315cdd3eb5f6f1be446,de67ad16ae7d8760129b286b,2026-03-31,register_as_of,listed_working_unit,112,Bajaj Healthcare Ltd.,KZ2026-VADODARA-22,KASEZ EOU working list p.16
+78fb015f422567d029c997bd,54a49e31a6a56178220facc4,06df6964ad2562b5ea0d5f68,2017-03-31,register_as_of,listed_working_unit,109,Loxim Industries Ltd.,KZ2017-VADODARA-25,KASEZ EOU working list p.21
+ccb54edd9808f431afc9bfe3,54a49e31a6a56178220facc4,06df6964ad2562b5ea0d5f68,2018-03-31,register_as_of,listed_working_unit,109,Loxim Industries Ltd.,KZ2018-VADODARA-24,KASEZ EOU working list p.20
+c39fca1eff35960ad10a4729,54a49e31a6a56178220facc4,06df6964ad2562b5ea0d5f68,2019-03-31,register_as_of,listed_working_unit,109,Loxim Industries Ltd.,KZ2019-VADODARA-23,KASEZ EOU working list p.20
+794ad58b9291f96ae1c7bb43,54a49e31a6a56178220facc4,06df6964ad2562b5ea0d5f68,2025-03-31,register_as_of,listed_working_unit,109,Loxim Industries Ltd.,KZ2025-VADODARA-25,KASEZ EOU working list p.11
+9f0c3d8bd4aa0c59938f48fc,54a49e31a6a56178220facc4,06df6964ad2562b5ea0d5f68,2026-03-31,register_as_of,listed_working_unit,109,Loxim Industries Ltd.,KZ2026-VADODARA-23,KASEZ EOU working list p.16
+f7159028c51be59f8e5fd50a,3ad009136a50cb6c8623db32,224280b0a20d1ded59fc93db,2017-03-31,register_as_of,listed_working_unit,100,Kaal Flex Pvt.Ltd.,KZ2017-VADODARA-18,KASEZ EOU working list p.20
+82a04edac41f92d128dfba5e,3ad009136a50cb6c8623db32,224280b0a20d1ded59fc93db,2018-03-31,register_as_of,listed_working_unit,100,Kaal Flex Pvt.Ltd.,KZ2018-VADODARA-16,KASEZ EOU working list p.20
+f3df1501f0af41b88d76f8b3,3ad009136a50cb6c8623db32,224280b0a20d1ded59fc93db,2019-03-31,register_as_of,listed_working_unit,100,Kaal Flex Pvt.Ltd.,KZ2019-VADODARA-14,KASEZ EOU working list p.19
+a0642ddf75e75e89c4522141,3ad009136a50cb6c8623db32,224280b0a20d1ded59fc93db,2025-03-31,register_as_of,listed_working_unit,100,Kaal Flex Pvt.Ltd.,KZ2025-VADODARA-16,KASEZ EOU working list p.10
+90a5c46e699562f421db4c12,3ad009136a50cb6c8623db32,224280b0a20d1ded59fc93db,2026-03-31,register_as_of,listed_working_unit,100,Kaal Flex Pvt.Ltd.,KZ2026-VADODARA-15,KASEZ EOU working list p.15
+42d609fcafd23143849f08cd,f4bf7c6832eeff49e4f929a7,c0efc4e277d989b2346796ba,2017-03-31,register_as_of,listed_working_unit,109,Q V Labs Pvt.Ltd.,KZ2017-BHARUCH-14,KASEZ EOU working list p.8
+db71e5831d91bf823d929ab2,f4bf7c6832eeff49e4f929a7,c0efc4e277d989b2346796ba,2018-03-31,register_as_of,listed_working_unit,109,Q V Labs Pvt.Ltd.,KZ2018-BHARUCH-13,KASEZ EOU working list p.7
+dbd29ebcaec55c3cae74190e,f4bf7c6832eeff49e4f929a7,c0efc4e277d989b2346796ba,2019-03-31,register_as_of,listed_working_unit,109,Q V Labs Pvt.Ltd.,KZ2019-BHARUCH-12,KASEZ EOU working list p.8
+39e75d85d77ced6f054eaaf8,f4bf7c6832eeff49e4f929a7,c0efc4e277d989b2346796ba,2025-03-31,register_as_of,listed_working_unit,109,Q V Labs Pvt.Ltd.,KZ2025-BHARUCH-12,KASEZ EOU working list p.4
+13305cef608475a4b7fb2f7b,f4bf7c6832eeff49e4f929a7,c0efc4e277d989b2346796ba,2026-03-31,register_as_of,listed_working_unit,109,Q V Labs Pvt.Ltd.,KZ2026-BHARUCH-11,KASEZ EOU working list p.6
+9d3e1479cc339f3b7c88b509,166e74211c5ada7b7d38450a,b5f810c6a8a0d7236c3a5bf0,2017-03-31,register_as_of,listed_working_unit,115,Greenbrilliance Energy Pvt. Ltd,KZ2017-VADODARA-12,KASEZ EOU working list p.19
+42fbfff3d61a17cc5b33f397,166e74211c5ada7b7d38450a,b5f810c6a8a0d7236c3a5bf0,2018-03-31,register_as_of,listed_working_unit,115,Greenbrilliance Energy Pvt. Ltd,KZ2018-VADODARA-11,KASEZ EOU working list p.19
+754be3d1c0318b2eea2bae70,166e74211c5ada7b7d38450a,b5f810c6a8a0d7236c3a5bf0,2019-03-31,register_as_of,listed_working_unit,115,Greenbrilliance Energy Pvt. Ltd,KZ2019-VADODARA-10,KASEZ EOU working list p.19
+6635b41e36909d7ff28fb9ed,166e74211c5ada7b7d38450a,b5f810c6a8a0d7236c3a5bf0,2025-03-31,register_as_of,listed_working_unit,115,Greenbrilliance Energy Pvt. Ltd,KZ2025-VADODARA-10,KASEZ EOU working list p.10
+08c368f63abfc9f13e09975a,4bab68f3eef7832b8157cbde,994cf06241bcc08f5b5da739,2017-03-31,register_as_of,listed_working_unit,112,BGP Healthcare P.Ltd.,KZ2017-BHARUCH-15,KASEZ EOU working list p.8
+932aa3a974b6d52d1d362261,4bab68f3eef7832b8157cbde,994cf06241bcc08f5b5da739,2018-03-31,register_as_of,listed_working_unit,112,BGP Healthcare P.Ltd.,KZ2018-BHARUCH-14,KASEZ EOU working list p.7
+63bb624d53309e91f39ea5d6,4bab68f3eef7832b8157cbde,994cf06241bcc08f5b5da739,2019-03-31,register_as_of,listed_working_unit,112,BGP Healthcare P.Ltd.,KZ2019-BHARUCH-13,KASEZ EOU working list p.8
+191ad8683ce1634ac13bac9d,7cedbb7d665bbc7180746271,a81574d994b7b566e25cf893,2017-03-31,register_as_of,listed_working_unit,109,Gujarat Microwax P.Ltd.,KZ2017-MEHSANA-1,KASEZ EOU working list p.14
+6fc5217a778a6ba00349ded5,7cedbb7d665bbc7180746271,a81574d994b7b566e25cf893,2018-03-31,register_as_of,listed_working_unit,109,Gujarat Microwax P.Ltd.,KZ2018-MEHSANA-1,KASEZ EOU working list p.14
+4e9201139491b5dd030f49e5,7cedbb7d665bbc7180746271,a81574d994b7b566e25cf893,2019-03-31,register_as_of,listed_working_unit,109,Gujarat Microwax P.Ltd.,KZ2019-MEHSANA-1,KASEZ EOU working list p.14
+869e181ce7b141b90f8fd37d,7cedbb7d665bbc7180746271,a81574d994b7b566e25cf893,2025-03-31,register_as_of,listed_working_unit,109,JRS Pharma & Gujarat Microwax P.Ltd.,KZ2025-MEHSANA-1,KASEZ EOU working list p.7
+21ef880c1355b88f728d77f5,7cedbb7d665bbc7180746271,a81574d994b7b566e25cf893,2026-03-31,register_as_of,listed_working_unit,109,JRS Pharma & Gujarat Microwax P.Ltd.,KZ2026-MEHSANA-1,KASEZ EOU working list p.10
+3847a933488062cab6dc2285,0d0f2808c23843cd92737623,e49dbd4e5a9acfa9e2c6dc40,2017-03-31,register_as_of,listed_working_unit,100,Rishi Fibc Solution Pvt. Ltd.,KZ2017-VADODARA-17,KASEZ EOU working list p.20
+b362a1340f140144c301172c,0d0f2808c23843cd92737623,e49dbd4e5a9acfa9e2c6dc40,2018-03-31,register_as_of,listed_working_unit,100,Rishi Fibc Solution Pvt. Ltd.,KZ2018-VADODARA-15,KASEZ EOU working list p.19
+af0cd09fe6aef977534e31c5,0d0f2808c23843cd92737623,e49dbd4e5a9acfa9e2c6dc40,2019-03-31,register_as_of,listed_working_unit,100,Rishi Fibc Solution Pvt. Ltd.,KZ2019-VADODARA-13,KASEZ EOU working list p.19
+78670ec07c365ae0ee21483e,0d0f2808c23843cd92737623,e49dbd4e5a9acfa9e2c6dc40,2025-03-31,register_as_of,listed_working_unit,100,Rishi Fibc Solution Pvt. Ltd.,KZ2025-VADODARA-15,KASEZ EOU working list p.10
+554da544ce52ec4b6dfd41ba,0d0f2808c23843cd92737623,e49dbd4e5a9acfa9e2c6dc40,2026-03-31,register_as_of,listed_working_unit,100,Rishi Fibc Solution Pvt. Ltd.,KZ2026-VADODARA-14,KASEZ EOU working list p.15
+832113cafb8e7f4e86b784ec,599deba91f70b15044b969c3,c103105b9f91ad7f73a2294a,2017-03-31,register_as_of,listed_working_unit,113,Newkut Industries P.Ltd.,KZ2017-NAVSARI-4,KASEZ EOU working list p.15
+08573b7de947aa9b25e29d99,599deba91f70b15044b969c3,c103105b9f91ad7f73a2294a,2018-03-31,register_as_of,listed_working_unit,113,Newkut Industries P.Ltd.,KZ2018-NAVSARI-4,KASEZ EOU working list p.14
+2da7051fdd524749b7d3b8e6,599deba91f70b15044b969c3,c103105b9f91ad7f73a2294a,2019-03-31,register_as_of,listed_working_unit,113,Newkut Industries P.Ltd.,KZ2019-NAVSARI-4,KASEZ EOU working list p.14
+f493691e1571f579e8219422,599deba91f70b15044b969c3,c103105b9f91ad7f73a2294a,2025-03-31,register_as_of,listed_working_unit,113,Newkut Industries P.Ltd.,KZ2025-NAVSARI-4,KASEZ EOU working list p.7
+62e1f42264b67d161acdbd18,599deba91f70b15044b969c3,c103105b9f91ad7f73a2294a,2026-03-31,register_as_of,listed_working_unit,113,Newkut Industries P.Ltd.,KZ2026-NAVSARI-4,KASEZ EOU working list p.11
+b3e5b8ff22bd7d84322878cd,1233c058a85279728d6794f8,8e081c653fc61041089331b4,2017-03-31,register_as_of,listed_working_unit,100,Lucy Electric India P.Ltd.,KZ2017-VADODARA-9,KASEZ EOU working list p.19
+677f7bf6bfa161bad89091f8,be5cc8291e8b9f10f9f9ad5a,c7744cd0ee1d218ce85dfa90,2017-03-31,register_as_of,listed_working_unit,109,Nisol Manufacturing Co. Pvt. Ltd.,KZ2017-ANAND-3,KASEZ EOU working list p.6
+b2312b171dffd46fe0688d48,be5cc8291e8b9f10f9f9ad5a,c7744cd0ee1d218ce85dfa90,2018-03-31,register_as_of,listed_working_unit,109,Nisol Manufacturing Co. Pvt. Ltd.,KZ2018-ANAND-4,KASEZ EOU working list p.6
+1b9d9e67c329ad019c8284c9,be5cc8291e8b9f10f9f9ad5a,c7744cd0ee1d218ce85dfa90,2019-03-31,register_as_of,listed_working_unit,109,Nisol Manufacturing Co. Pvt. Ltd.,KZ2019-ANAND-4,KASEZ EOU working list p.6
+6a55fe1439efb644da318157,be5cc8291e8b9f10f9f9ad5a,c7744cd0ee1d218ce85dfa90,2025-03-31,register_as_of,listed_working_unit,109,Nisol Manufacturing Co. Pvt. Ltd.,KZ2025-ANAND-4,KASEZ EOU working list p.3
+00510fd98b0e47e50b5f390b,be5cc8291e8b9f10f9f9ad5a,c7744cd0ee1d218ce85dfa90,2026-03-31,register_as_of,listed_working_unit,109,Nisol Manufacturing Co. Pvt.Ltd.,KZ2026-ANAND-4,KASEZ EOU working list p.5
+bb2a7634fd3fa72ca949f212,781054391627a4122f78a9c2,ce667d1b015bcccb10b04c66,2017-03-31,register_as_of,listed_working_unit,109,Vibfast Pigments,KZ2017-AHMEDABAD-26,KASEZ EOU working list p.4
+3740d62f69c152523275b2ce,781054391627a4122f78a9c2,ce667d1b015bcccb10b04c66,2018-03-31,register_as_of,listed_working_unit,109,Vibfast Pigments,KZ2018-AHMEDABAD-26,KASEZ EOU working list p.3
+933cb69d15a1f1b6fd46d492,781054391627a4122f78a9c2,ce667d1b015bcccb10b04c66,2019-03-31,register_as_of,listed_working_unit,109,Vibfast Pigments,KZ2019-AHMEDABAD-26,KASEZ EOU working list p.3
+9606b39cd57a745eeae71219,05d23fe3965f299ee12366db,50d75c5ab03057c7cfd829ac,2017-03-31,register_as_of,listed_working_unit,114,Reliance Defence and Engineering Ltd,KZ2017-AMRELI-1,KASEZ EOU working list p.5
+4bf7090fe0c87a52c987d418,05d23fe3965f299ee12366db,50d75c5ab03057c7cfd829ac,2018-03-31,register_as_of,listed_working_unit,114,Reliance Defence and Engineering Ltd,KZ2018-AMRELI-1,KASEZ EOU working list p.5
+441ebb0d8d0327af92c4291f,05d23fe3965f299ee12366db,50d75c5ab03057c7cfd829ac,2019-03-31,register_as_of,listed_working_unit,114,Reliance Defence and Engineering Ltd,KZ2019-AMRELI-1,KASEZ EOU working list p.5
+fc4cc62ba5b47c1364d769d9,05d23fe3965f299ee12366db,50d75c5ab03057c7cfd829ac,2025-03-31,register_as_of,listed_working_unit,114,Reliance Defence and Engineering Ltd,KZ2025-AMRELI-1,KASEZ EOU working list p.3
+5050986ef9391c539adf8f42,05d23fe3965f299ee12366db,50d75c5ab03057c7cfd829ac,2026-03-31,register_as_of,listed_working_unit,114,Swan Defence and Heavy Industries Ltd,KZ2026-AMRELI-1,KASEZ EOU working list p.4
+a7102303262bdfb62d61e260,64b73d07d973b369eebc22d6,3418bf6679c87c82069ba044,2017-03-31,register_as_of,listed_working_unit,103,Amvian Automotive P.Ltd.,KZ2017-VADODARA-10,KASEZ EOU working list p.19
+c79c5fcc4743667c896f9d8d,64b73d07d973b369eebc22d6,3418bf6679c87c82069ba044,2018-03-31,register_as_of,listed_working_unit,103,Amvian Automotive P.Ltd.,KZ2018-VADODARA-9,KASEZ EOU working list p.19
+7541317f533febbdc0c6742b,64b73d07d973b369eebc22d6,3418bf6679c87c82069ba044,2019-03-31,register_as_of,listed_working_unit,103,Amvian Automotive P.Ltd.,KZ2019-VADODARA-8,KASEZ EOU working list p.19
+a433e3c19b89652201817d7a,64b73d07d973b369eebc22d6,3418bf6679c87c82069ba044,2025-03-31,register_as_of,listed_working_unit,103,Amvian Automotive P.Ltd.,KZ2025-VADODARA-8,KASEZ EOU working list p.10
+20de12673ef66ef1e183793e,64b73d07d973b369eebc22d6,3418bf6679c87c82069ba044,2026-03-31,register_as_of,listed_working_unit,103,Amvian Automotive P.Ltd.,KZ2026-VADODARA-8,KASEZ EOU working list p.15
+ae13ece14904abbc54627581,fd74a29c051b536f46e1d49c,8eabd4b036fdf79efb44fdfe,2017-03-31,register_as_of,listed_working_unit,109,Lonsen Kiri Chemicals Industries Ltd.,KZ2017-VADODARA-26,KASEZ EOU working list p.21
+84e6efea266526ee399cde1c,fd74a29c051b536f46e1d49c,8eabd4b036fdf79efb44fdfe,2018-03-31,register_as_of,listed_working_unit,109,Lonsen Kiri Chemicals Industries Ltd.,KZ2018-VADODARA-25,KASEZ EOU working list p.20
+948c2f6ab58add9558b0e8c9,fd74a29c051b536f46e1d49c,8eabd4b036fdf79efb44fdfe,2019-03-31,register_as_of,listed_working_unit,109,Lonsen Kiri Chemicals Industries Ltd.,KZ2019-VADODARA-24,KASEZ EOU working list p.21
+d160369cd5422784cab4b2bb,fd74a29c051b536f46e1d49c,8eabd4b036fdf79efb44fdfe,2025-03-31,register_as_of,listed_working_unit,109,Lonsen Kiri Chemicals Industries Ltd.,KZ2025-VADODARA-26,KASEZ EOU working list p.11
+e6b75335ab853a70bb4779f4,fd74a29c051b536f46e1d49c,8eabd4b036fdf79efb44fdfe,2026-03-31,register_as_of,listed_working_unit,109,Lonsen Kiri ChemicalsIndustries Ltd.,KZ2026-VADODARA-24,KASEZ EOU working list p.16
+0549958df53d4d2fd1137c88,1c761f054a88283dc0aeec19,46cdef76bc5683927c4fbf8b,2017-03-31,register_as_of,listed_working_unit,100,R.M.Dhariwal (HUF),KZ2017-VADODARA-30,KASEZ EOU working list p.21
+193477aa65eb585e43fa41ed,1c761f054a88283dc0aeec19,46cdef76bc5683927c4fbf8b,2018-03-31,register_as_of,listed_working_unit,100,R.M.Dhariwal (HUF),KZ2018-VADODARA-30,KASEZ EOU working list p.21
+84bc6b23ddf6f1117c780f72,1c761f054a88283dc0aeec19,46cdef76bc5683927c4fbf8b,2019-03-31,register_as_of,listed_working_unit,100,R.M.Dhariwal (HUF),KZ2019-VADODARA-31,KASEZ EOU working list p.21
+bfdd96cb90172d1286e3b2bd,1c761f054a88283dc0aeec19,46cdef76bc5683927c4fbf8b,2025-03-31,register_as_of,listed_working_unit,100,R.M.Dhariwal (HUF),KZ2025-VADODARA-32,KASEZ EOU working list p.11
+0ccc4c585a0777876903f29d,1c761f054a88283dc0aeec19,46cdef76bc5683927c4fbf8b,2026-03-31,register_as_of,listed_working_unit,100,R.M.Dhariwal (HUF),KZ2026-VADODARA-29,KASEZ EOU working list p.17
+8e01f15c3cef8dea94b9df3f,2091f2ebcef98b32a6090253,379ae846d2dd24a3e1ee5fef,2017-03-31,register_as_of,listed_working_unit,106,Oswal Extrusion Ltd. (Unit-II),KZ2017-GANDHINAGAR-6,KASEZ EOU working list p.9
+1c5c2d59aa67ccfbca5b835d,2091f2ebcef98b32a6090253,379ae846d2dd24a3e1ee5fef,2018-03-31,register_as_of,listed_working_unit,106,Oswal Extrusion Ltd. (Unit-II),KZ2018-GANDHINAGAR-5,KASEZ EOU working list p.9
+9ea5924c8ebd321699c61b2f,2091f2ebcef98b32a6090253,379ae846d2dd24a3e1ee5fef,2019-03-31,register_as_of,listed_working_unit,106,Oswal Extrusion Ltd. (Unit-II),KZ2019-GANDHINAGAR-4,KASEZ EOU working list p.9
+03afd6e43ce926e52764b7f7,15b42d5b11a28e75d1e37d95,dc7fc8abd7f45d23bab29133,2017-03-31,register_as_of,listed_working_unit,113,GEA Pharma Systems (India) Pvt.Ltd.,KZ2017-VADODARA-11,KASEZ EOU working list p.19
+84100e3cbe4f3f364f62c23b,15b42d5b11a28e75d1e37d95,dc7fc8abd7f45d23bab29133,2018-03-31,register_as_of,listed_working_unit,113,GEA Pharma Systems (India) Pvt.Ltd.,KZ2018-VADODARA-10,KASEZ EOU working list p.19
+94f2d93c8103c0b312074a99,15b42d5b11a28e75d1e37d95,dc7fc8abd7f45d23bab29133,2019-03-31,register_as_of,listed_working_unit,113,GEA Pharma Systems (India) Pvt.Ltd.,KZ2019-VADODARA-9,KASEZ EOU working list p.19
+aaf1574f79317677ca3dfd08,15b42d5b11a28e75d1e37d95,dc7fc8abd7f45d23bab29133,2025-03-31,register_as_of,listed_working_unit,113,GEA Process Engineering (India) Pvt. Ltd.,KZ2025-VADODARA-9,KASEZ EOU working list p.10
+3c7e71ee420f06950b97f783,15b42d5b11a28e75d1e37d95,dc7fc8abd7f45d23bab29133,2026-03-31,register_as_of,listed_working_unit,113,GEA Process Engineering(India) Pvt. Ltd.,KZ2026-VADODARA-9,KASEZ EOU working list p.15
+610030fee57664a7482cb312,de1fd6b6c334a82d04ed202e,dd8037b1764d23bbbae24817,2017-03-31,register_as_of,listed_working_unit,100,Sopariwala Exports Pvt. Ltd.,KZ2017-ANAND-5,KASEZ EOU working list p.6
+506db240218b663996a24f6f,de1fd6b6c334a82d04ed202e,dd8037b1764d23bbbae24817,2018-03-31,register_as_of,listed_working_unit,100,Sopariwala Exports Pvt. Ltd.,KZ2018-ANAND-6,KASEZ EOU working list p.6
+2b4b5c87c200214c5e21c404,de1fd6b6c334a82d04ed202e,dd8037b1764d23bbbae24817,2019-03-31,register_as_of,listed_working_unit,100,Sopariwala Exports Pvt. Ltd.,KZ2019-ANAND-6,KASEZ EOU working list p.6
+7deeb7d9fc0c1ef90d80ba43,de1fd6b6c334a82d04ed202e,dd8037b1764d23bbbae24817,2025-03-31,register_as_of,listed_working_unit,100,Sopariwala Exports Pvt. Ltd.,KZ2025-ANAND-6,KASEZ EOU working list p.3
+d8c36de97737b66f6d5e5e18,de1fd6b6c334a82d04ed202e,dd8037b1764d23bbbae24817,2026-03-31,register_as_of,listed_working_unit,100,Sopariwala Exports Pvt. Ltd.,KZ2026-ANAND-6,KASEZ EOU working list p.5
+adfd9a7dacd456354b14fa99,ac8462320014f395921198f7,e4e0b14e39315e9169ba80ee,2017-03-31,register_as_of,listed_working_unit,109,Makevale Acrylics Pvt.Ltd.,KZ2017-VADODARA-27,KASEZ EOU working list p.21
+c578cf006c976e18232bede7,ac8462320014f395921198f7,e4e0b14e39315e9169ba80ee,2018-03-31,register_as_of,listed_working_unit,109,Makevale Acrylics Pvt.Ltd.,KZ2018-VADODARA-26,KASEZ EOU working list p.21
+2ce647cfcc88222684c9cd08,ac8462320014f395921198f7,e4e0b14e39315e9169ba80ee,2019-03-31,register_as_of,listed_working_unit,109,Makevale Acrylics Pvt.Ltd.,KZ2019-VADODARA-25,KASEZ EOU working list p.21
+e0334cd07ccd325421be966a,ac8462320014f395921198f7,e4e0b14e39315e9169ba80ee,2025-03-31,register_as_of,listed_working_unit,109,Makevale Acrylics Pvt.Ltd.,KZ2025-VADODARA-27,KASEZ EOU working list p.11
+d3caacebd6724bd36d6d2849,ac8462320014f395921198f7,e4e0b14e39315e9169ba80ee,2026-03-31,register_as_of,listed_working_unit,109,Makevale Acrylics Pvt.Ltd.,KZ2026-VADODARA-25,KASEZ EOU working list p.16
+0309b008c36c20a226b65103,708ac14cc621b59077f606d2,c49bd218a6428e0ddb7e57c4,2017-03-31,register_as_of,listed_working_unit,100,Soma Tech Pvt.Ltd.,KZ2017-VADODARA-13,KASEZ EOU working list p.20
+8afe9add0ba7ceab76254cd1,f9a85df7405c5691aa179f74,76663bc8fd2bb9c740e65048,2017-03-31,register_as_of,listed_working_unit,112,Apothecon Pharmaceuticals Pvt.Ltd.,KZ2017-VADODARA-29,KASEZ EOU working list p.21
+2f4bd8511a938123f503ecd6,f9a85df7405c5691aa179f74,76663bc8fd2bb9c740e65048,2018-03-31,register_as_of,listed_working_unit,112,Apothecon Pharmaceuticals Pvt.Ltd.,KZ2018-VADODARA-28,KASEZ EOU working list p.21
+37c02e1e01a83688621cac14,f9a85df7405c5691aa179f74,76663bc8fd2bb9c740e65048,2019-03-31,register_as_of,listed_working_unit,112,Apothecon Pharmaceuticals Pvt.Ltd.,KZ2019-VADODARA-27,KASEZ EOU working list p.21
+c0b0f7652d26606fb9e4a3f2,f9a85df7405c5691aa179f74,76663bc8fd2bb9c740e65048,2025-03-31,register_as_of,listed_working_unit,112,Apothecon Pharmaceuticals Pvt.Ltd.,KZ2025-VADODARA-29,KASEZ EOU working list p.11
+e8f7b48e69740ee238f138e0,f9a85df7405c5691aa179f74,76663bc8fd2bb9c740e65048,2026-03-31,register_as_of,listed_working_unit,112,ApotheconPharmaceu ticalsPvt.Ltd.,KZ2026-VADODARA-26,KASEZ EOU working list p.16
+749c3d1297b215bd2e309d64,c0c959dd7ebe9e0547c2a495,1c4de0a269f389a94960c70d,2017-03-31,register_as_of,listed_working_unit,100,Anjaiya Jewellery Pvt.Ltd.,KZ2017-AHMEDABAD-38,KASEZ EOU working list p.5
+e9a6f97e450029ea8f958466,c0c959dd7ebe9e0547c2a495,1c4de0a269f389a94960c70d,2018-03-31,register_as_of,listed_working_unit,100,Anjaiya Jewellery Pvt.Ltd.,KZ2018-AHMEDABAD-37,KASEZ EOU working list p.5
+e059a02dc07d05948d4d9f6a,c0c959dd7ebe9e0547c2a495,1c4de0a269f389a94960c70d,2019-03-31,register_as_of,listed_working_unit,100,Anjaiya Jewellery Pvt.Ltd.,KZ2019-AHMEDABAD-38,KASEZ EOU working list p.5
+649e0cc2b30ff00d77926ac1,c0c959dd7ebe9e0547c2a495,1c4de0a269f389a94960c70d,2025-03-31,register_as_of,listed_working_unit,100,Anjaiya Jewellery Pvt.Ltd.,KZ2025-AHMEDABAD-37,KASEZ EOU working list p.3
+5d17ea69ea24aace4d7597ac,c0c959dd7ebe9e0547c2a495,1c4de0a269f389a94960c70d,2026-03-31,register_as_of,listed_working_unit,100,Anjaiya Jewellery Pvt.Ltd.,KZ2026-AHMEDABAD-35,KASEZ EOU working list p.4
+3ce49216533a82a0384f5455,296d212561ed2bfb19bdcdff,67e1f8e752bd573bd78172ce,2017-03-31,register_as_of,listed_working_unit,109,Galaxy Surfactants Ltd.,KZ2017-BHARUCH-17,KASEZ EOU working list p.8
+6d769d40ff6c60cac0be27b5,296d212561ed2bfb19bdcdff,67e1f8e752bd573bd78172ce,2018-03-31,register_as_of,listed_working_unit,109,Galaxy Surfactants Ltd.,KZ2018-BHARUCH-16,KASEZ EOU working list p.8
+c41ef728f1b762ebe4bf5fda,296d212561ed2bfb19bdcdff,67e1f8e752bd573bd78172ce,2019-03-31,register_as_of,listed_working_unit,109,Galaxy Surfactants Ltd.,KZ2019-BHARUCH-15,KASEZ EOU working list p.8
+0bb7c715fa03434314af7708,8cede61bd67cd69b10547a7b,c668c420746c56924f4afdb4,2017-03-31,register_as_of,listed_working_unit,100,Premier Medical Corpn. Ltd,KZ2017-VALSAD-12,KASEZ EOU working list p.18
+65a6712c87f4a0efc64c8c48,8cede61bd67cd69b10547a7b,c668c420746c56924f4afdb4,2018-03-31,register_as_of,listed_working_unit,100,Premier Medical Corpn. Ltd,KZ2018-VALSAD-11,KASEZ EOU working list p.17
+4cb6e0f140ccc431ece4c368,8cede61bd67cd69b10547a7b,c668c420746c56924f4afdb4,2019-03-31,register_as_of,listed_working_unit,100,Premier Medical Corpn. Ltd,KZ2019-VALSAD-11,KASEZ EOU working list p.17
+68adc7df01f1dbd945dbab10,8cede61bd67cd69b10547a7b,c668c420746c56924f4afdb4,2025-03-31,register_as_of,listed_working_unit,100,Premier Medical Corpn. Ltd,KZ2025-VALSAD-10,KASEZ EOU working list p.9
+71e1a4120ae62cd1c2a71ea2,8cede61bd67cd69b10547a7b,c668c420746c56924f4afdb4,2026-03-31,register_as_of,listed_working_unit,100,Premier MedicalCorpn.Ltd,KZ2026-VALSAD-10,KASEZ EOU working list p.13
+40387a1448f0e5ebed081bfe,1a54486198f44afa5819b691,0861a8018f89b797ac757fe8,2017-03-31,register_as_of,listed_working_unit,109,GMM Coatings Pvt. Ltd.,KZ2017-MEHSANA-3,KASEZ EOU working list p.14
+1b1ad47b4576cc68526fffc7,1a54486198f44afa5819b691,0861a8018f89b797ac757fe8,2018-03-31,register_as_of,listed_working_unit,109,GMM Coatings Pvt. Ltd.,KZ2018-MEHSANA-3,KASEZ EOU working list p.14
+f0aa91eae2acb600cc2eb983,1a54486198f44afa5819b691,0861a8018f89b797ac757fe8,2019-03-31,register_as_of,listed_working_unit,109,GMM Coatings Pvt. Ltd.,KZ2019-MEHSANA-3,KASEZ EOU working list p.14
+31d1b97014ef4230c9442826,1a54486198f44afa5819b691,0861a8018f89b797ac757fe8,2025-03-31,register_as_of,listed_working_unit,109,GMM Coatings Pvt. Ltd.,KZ2025-MEHSANA-2,KASEZ EOU working list p.7
+52ad405939e9cd05c8bad9ee,1a54486198f44afa5819b691,0861a8018f89b797ac757fe8,2026-03-31,register_as_of,listed_working_unit,109,GMM Coatings Pvt. Ltd.,KZ2026-MEHSANA-2,KASEZ EOU working list p.10
+df015cdc3753980256866bc4,94c3f091722df49535320dd0,4b89c540bde7e0ddddf040f4,2017-03-31,register_as_of,listed_working_unit,100,Primacy Industries Ltd,KZ2017-RAJKOT-2,KASEZ EOU working list p.16
+bdc265896327224dc6cb8ec7,94c3f091722df49535320dd0,4b89c540bde7e0ddddf040f4,2018-03-31,register_as_of,listed_working_unit,100,Primacy Industries Ltd,KZ2018-RAJKOT-2,KASEZ EOU working list p.15
+49dac407e534c19c7c4f1a96,94c3f091722df49535320dd0,4b89c540bde7e0ddddf040f4,2019-03-31,register_as_of,listed_working_unit,100,Primacy Industries Ltd,KZ2019-RAJKOT-2,KASEZ EOU working list p.16
+7bf1eedd04b7abd87a526736,94c3f091722df49535320dd0,4b89c540bde7e0ddddf040f4,2025-03-31,register_as_of,listed_working_unit,100,Primacy Industries Ltd,KZ2025-RAJKOT-3,KASEZ EOU working list p.8
+47c4b00d18d771dcc436c840,94c3f091722df49535320dd0,4b89c540bde7e0ddddf040f4,2026-03-31,register_as_of,listed_working_unit,100,Primacy IndustriesLtd,KZ2026-RAJKOT-3,KASEZ EOU working list p.12
+59a44585fc2a3a589fe9c055,7de6a68ea45bec0729ca09dc,c761c3eea42a47ebba4f3955,2017-03-31,register_as_of,listed_working_unit,115,Lucent Clean Energy Pvt. Ltd.,KZ2017-AHMEDABAD-37,KASEZ EOU working list p.5
+7f8a59d6729fb155efc253eb,7de6a68ea45bec0729ca09dc,c761c3eea42a47ebba4f3955,2018-03-31,register_as_of,listed_working_unit,115,Lucent Clean Energy Pvt. Ltd.,KZ2018-AHMEDABAD-36,KASEZ EOU working list p.5
+09760f6f270af631788a5251,7de6a68ea45bec0729ca09dc,c761c3eea42a47ebba4f3955,2019-03-31,register_as_of,listed_working_unit,115,Lucent Clean Energy Pvt. Ltd.,KZ2019-AHMEDABAD-37,KASEZ EOU working list p.5
+92d72949c7513b7cb1aedb21,fc67f9c024a3d83818a899cc,82c7dbdbd05a2a9727b2f42a,2017-03-31,register_as_of,listed_working_unit,112,True Care Biomedix,KZ2017-AHMEDABAD-28,KASEZ EOU working list p.4
+b49dfc2dc7e207677de33754,fc67f9c024a3d83818a899cc,82c7dbdbd05a2a9727b2f42a,2018-03-31,register_as_of,listed_working_unit,112,True Care Biomedix,KZ2018-AHMEDABAD-27,KASEZ EOU working list p.3
+f8d02d473201753ef7e5250f,fc67f9c024a3d83818a899cc,82c7dbdbd05a2a9727b2f42a,2019-03-31,register_as_of,listed_working_unit,112,True Care Biomedix,KZ2019-AHMEDABAD-27,KASEZ EOU working list p.3
+02ac1aa9ba8af1dbfe708863,fc67f9c024a3d83818a899cc,82c7dbdbd05a2a9727b2f42a,2025-03-31,register_as_of,listed_working_unit,112,True Care Biomedix,KZ2025-AHMEDABAD-23,KASEZ EOU working list p.2
+876d7330a3ef7ca04815f3af,fc67f9c024a3d83818a899cc,82c7dbdbd05a2a9727b2f42a,2026-03-31,register_as_of,listed_working_unit,112,True Care Biomedix,KZ2026-AHMEDABAD-22,KASEZ EOU working list p.3
+4dcfbca2dce769b25a5aa416,6be4e41cf847a92ef58a2580,6fccc53dbdd6782a245a0cd5,2017-03-31,register_as_of,listed_working_unit,113,Kostwein India Company Pvt. Ltd.,KZ2017-AHMEDABAD-2,KASEZ EOU working list p.1
+5c5d2e332a2c59cf8a71719a,6be4e41cf847a92ef58a2580,6fccc53dbdd6782a245a0cd5,2018-03-31,register_as_of,listed_working_unit,113,Kostwein India Company Pvt. Ltd.,KZ2018-AHMEDABAD-2,KASEZ EOU working list p.1
+b8fa5d4aebd9df2b250c76ca,6be4e41cf847a92ef58a2580,6fccc53dbdd6782a245a0cd5,2019-03-31,register_as_of,listed_working_unit,113,Kostwein India Company Pvt. Ltd.,KZ2019-AHMEDABAD-2,KASEZ EOU working list p.1
+fa94aa6034f804764c5759d8,6be4e41cf847a92ef58a2580,6fccc53dbdd6782a245a0cd5,2025-03-31,register_as_of,listed_working_unit,113,Kostwein India Company Pvt. Ltd.,KZ2025-AHMEDABAD-1,KASEZ EOU working list p.1
+9032ec6475d3c9022128daea,6be4e41cf847a92ef58a2580,6fccc53dbdd6782a245a0cd5,2026-03-31,register_as_of,listed_working_unit,113,Kostwein India Company Pvt. Ltd.,KZ2026-AHMEDABAD-1,KASEZ EOU working list p.1
+f19199a1619d58d0f9b5a259,3e0bd6652c03ae828a157e19,52c826c6253931d201854f79,2017-03-31,register_as_of,listed_working_unit,100,Jhawar Alumax Privete Limited.,KZ2017-AHMEDABAD-12,KASEZ EOU working list p.2
+bccb4fecf36c283a6f8efb95,3e0bd6652c03ae828a157e19,52c826c6253931d201854f79,2018-03-31,register_as_of,listed_working_unit,100,Jhawar Alumax Privete Limited.,KZ2018-AHMEDABAD-11,KASEZ EOU working list p.2
+e07dcec535c17fee7eddf468,3e0bd6652c03ae828a157e19,52c826c6253931d201854f79,2019-03-31,register_as_of,listed_working_unit,100,Jhawar Alumax Privete Limited.,KZ2019-AHMEDABAD-11,KASEZ EOU working list p.2
+c009b8e77c76ec5e944f74ef,3e0bd6652c03ae828a157e19,52c826c6253931d201854f79,2025-03-31,register_as_of,listed_working_unit,100,Jhawar Alumax Privete Limited.,KZ2025-AHMEDABAD-2,KASEZ EOU working list p.1
+a6c344a403303e6907669583,3e0bd6652c03ae828a157e19,52c826c6253931d201854f79,2026-03-31,register_as_of,listed_working_unit,100,Jhawar Alumax PriveteLimited.,KZ2026-AHMEDABAD-2,KASEZ EOU working list p.1
+d55b9cca7c8d31366ee2b86a,82f6ab6926d87be740d7eaa6,0ced3791e2af1e65805f4b3e,2017-03-31,register_as_of,listed_working_unit,106,"Shakti Polyweave Pvt, Ltd.",KZ2017-AHMEDABAD-29,KASEZ EOU working list p.4
+4b041c0ab27d3d10ecd87e42,82f6ab6926d87be740d7eaa6,0ced3791e2af1e65805f4b3e,2018-03-31,register_as_of,listed_working_unit,106,"Shakti Polyweave Pvt, Ltd.",KZ2018-AHMEDABAD-28,KASEZ EOU working list p.4
+f331a7f612ec96780d8673c0,82f6ab6926d87be740d7eaa6,0ced3791e2af1e65805f4b3e,2019-03-31,register_as_of,listed_working_unit,106,"Shakti Polyweave Pvt, Ltd.",KZ2019-AHMEDABAD-29,KASEZ EOU working list p.4
+7d5e76e7c3ef1e673856007e,82f6ab6926d87be740d7eaa6,0ced3791e2af1e65805f4b3e,2025-03-31,register_as_of,listed_working_unit,106,"Shakti Polyweave Pvt, Ltd.",KZ2025-AHMEDABAD-29,KASEZ EOU working list p.2
+79341189def9f92c5b7d22ef,a17c84885bf8a3c2e21df205,903c2ebb8116332b897a5e60,2017-03-31,register_as_of,listed_working_unit,100,ET Elastomer Technik India Pvt. Ltd.,KZ2017-AHMEDABAD-30,KASEZ EOU working list p.4
+ef84f8ece98940e7b6c2d11d,a17c84885bf8a3c2e21df205,903c2ebb8116332b897a5e60,2018-03-31,register_as_of,listed_working_unit,100,ET Elastomer Technik India Pvt. Ltd.,KZ2018-AHMEDABAD-29,KASEZ EOU working list p.4
+b500f63ba0307ec7e554ac81,a17c84885bf8a3c2e21df205,903c2ebb8116332b897a5e60,2019-03-31,register_as_of,listed_working_unit,100,ET Elastomer Technik India Pvt. Ltd.,KZ2019-AHMEDABAD-30,KASEZ EOU working list p.4
+3bfd5a7e0232ff3ee4af6b51,a17c84885bf8a3c2e21df205,903c2ebb8116332b897a5e60,2025-03-31,register_as_of,listed_working_unit,100,ET Elastomer Technik India Pvt. Ltd.,KZ2025-AHMEDABAD-31,KASEZ EOU working list p.2
+d0f45673cea846e6f1d03630,a17c84885bf8a3c2e21df205,903c2ebb8116332b897a5e60,2026-03-31,register_as_of,listed_working_unit,100,ET Elastomer Technik India Pvt.Ltd.,KZ2026-AHMEDABAD-29,KASEZ EOU working list p.3
+3e01359da404b25a3a3e5bb6,3b9aafccab6b871a5fe6cf47,8f86d70810c35f7891b8ba1b,2017-03-31,register_as_of,listed_working_unit,100,Exotic Granite LLP,KZ2017-KUTCH-3,KASEZ EOU working list p.14
+294e98309b0350ff1b1f1e88,3b9aafccab6b871a5fe6cf47,8f86d70810c35f7891b8ba1b,2018-03-31,register_as_of,listed_working_unit,100,Exotic Granite LLP,KZ2018-KUTCH-3,KASEZ EOU working list p.13
+da4e03b87ef3f9f7e45839ee,3b9aafccab6b871a5fe6cf47,8f86d70810c35f7891b8ba1b,2019-03-31,register_as_of,listed_working_unit,100,Exotic Granite LLP,KZ2019-KUTCH-3,KASEZ EOU working list p.14
+d70a245632202654d727337c,3b9aafccab6b871a5fe6cf47,8f86d70810c35f7891b8ba1b,2025-03-31,register_as_of,listed_working_unit,100,Exotic Granite LLP,KZ2025-KUTCH-3,KASEZ EOU working list p.7
+57c6b641e55257e62cb8ccdd,3b9aafccab6b871a5fe6cf47,8f86d70810c35f7891b8ba1b,2026-03-31,register_as_of,listed_working_unit,100,Exotic Granite LLP,KZ2026-KUTCH-3,KASEZ EOU working list p.10
+ab446b3a93b47542d2f9f0b1,313dc5a03fdf0ee08e2e73f6,20bafc70ddc884a7c4c4f55a,2017-03-31,register_as_of,listed_working_unit,109,Archean Chemical Industries Pvt. Ltd.,KZ2017-KUTCH-2,KASEZ EOU working list p.14
+cd6c2dd8a6ff342e46a461b5,313dc5a03fdf0ee08e2e73f6,20bafc70ddc884a7c4c4f55a,2018-03-31,register_as_of,listed_working_unit,109,Archean Chemical Industries Pvt. Ltd.,KZ2018-KUTCH-2,KASEZ EOU working list p.13
+6e4aa00ce7059a0d1f69d874,313dc5a03fdf0ee08e2e73f6,20bafc70ddc884a7c4c4f55a,2019-03-31,register_as_of,listed_working_unit,109,Archean Chemical Industries Pvt. Ltd.,KZ2019-KUTCH-2,KASEZ EOU working list p.13
+d1199d2ab288d15136e3eb06,313dc5a03fdf0ee08e2e73f6,20bafc70ddc884a7c4c4f55a,2025-03-31,register_as_of,listed_working_unit,109,Archean Chemical Industries Pvt. Ltd.,KZ2025-KUTCH-2,KASEZ EOU working list p.7
+b56ddb4eb8f4b6a2cf6b4bf8,313dc5a03fdf0ee08e2e73f6,20bafc70ddc884a7c4c4f55a,2026-03-31,register_as_of,listed_working_unit,109,Archean Chemical Industries Pvt. Ltd.,KZ2026-KUTCH-2,KASEZ EOU working list p.10
+a2a69fc7f43f606c1079d2e3,05dbef6f32eaa6170d87ea67,41ee3e57e2a4781cec97c7f9,2017-03-31,register_as_of,listed_working_unit,100,Radium Creation Ltd.,KZ2017-VALSAD-17,KASEZ EOU working list p.18
+12d2ae0865d63c35e2aa5fc7,05dbef6f32eaa6170d87ea67,41ee3e57e2a4781cec97c7f9,2018-03-31,register_as_of,listed_working_unit,100,Radium Creation Ltd.,KZ2018-VALSAD-16,KASEZ EOU working list p.18
+cb6b88483fb1d57a4ea01288,05dbef6f32eaa6170d87ea67,41ee3e57e2a4781cec97c7f9,2019-03-31,register_as_of,listed_working_unit,100,Radium Creation Ltd.,KZ2019-VALSAD-16,KASEZ EOU working list p.18
+ae129f44cee26d52085bdc2a,05dbef6f32eaa6170d87ea67,41ee3e57e2a4781cec97c7f9,2025-03-31,register_as_of,listed_working_unit,100,Radium Creation Ltd.,KZ2025-VALSAD-16,KASEZ EOU working list p.9
+6fede3516d6858d7e840efb0,05dbef6f32eaa6170d87ea67,41ee3e57e2a4781cec97c7f9,2026-03-31,register_as_of,listed_working_unit,100,Radium Creation Ltd.,KZ2026-VALSAD-16,KASEZ EOU working list p.14
+9743ae812c76a81f822d91be,bb6fa1ea9da541303b1d5af2,9f455c3ae025960db58ca9ea,2017-03-31,register_as_of,listed_working_unit,100,Ohri Globppack Pvt. Ltd.,KZ2017-VALSAD-16,KASEZ EOU working list p.18
+eb09b7e341a088d7cf8581d5,bb6fa1ea9da541303b1d5af2,9f455c3ae025960db58ca9ea,2018-03-31,register_as_of,listed_working_unit,100,Ohri Globppack Pvt. Ltd.,KZ2018-VALSAD-15,KASEZ EOU working list p.18
+19fe2cf50b248a2484429fdf,bb6fa1ea9da541303b1d5af2,9f455c3ae025960db58ca9ea,2019-03-31,register_as_of,listed_working_unit,100,Ohri Globppack Pvt. Ltd.,KZ2019-VALSAD-15,KASEZ EOU working list p.18
+ffed4557b74ceea968f0295f,bb6fa1ea9da541303b1d5af2,9f455c3ae025960db58ca9ea,2025-03-31,register_as_of,listed_working_unit,100,Ohri Globppack Pvt. Ltd.,KZ2025-VALSAD-14,KASEZ EOU working list p.9
+057619c13d181fc45e3c6892,bb6fa1ea9da541303b1d5af2,9f455c3ae025960db58ca9ea,2026-03-31,register_as_of,listed_working_unit,100,OhriGlobppackPvt.Ltd.,KZ2026-VALSAD-14,KASEZ EOU working list p.14
+ad319cc7834020e50a710e40,8f94ecba66d7be2d023299c0,5e537ec430acd45f4e81d3d3,2017-03-31,register_as_of,listed_working_unit,100,Ambark Worldwide,KZ2017-JAMNAGAR-32,KASEZ EOU working list p.13
+d8910654989dc0fae55f4c15,8f94ecba66d7be2d023299c0,5e537ec430acd45f4e81d3d3,2018-03-31,register_as_of,listed_working_unit,100,Ambark Worldwide,KZ2018-JAMNAGAR-33,KASEZ EOU working list p.12
+96cc7178a20a3a665fd080a5,8f94ecba66d7be2d023299c0,5e537ec430acd45f4e81d3d3,2019-03-31,register_as_of,listed_working_unit,100,Ambark Worldwide,KZ2019-JAMNAGAR-32,KASEZ EOU working list p.12
+efe0908ec426a333103fde35,8f94ecba66d7be2d023299c0,5e537ec430acd45f4e81d3d3,2025-03-31,register_as_of,listed_working_unit,100,Ambark Worldwide,KZ2025-JAMNAGAR-27,KASEZ EOU working list p.6
+1b5bcbf958d4d1dee3ac3560,8f94ecba66d7be2d023299c0,5e537ec430acd45f4e81d3d3,2026-03-31,register_as_of,listed_working_unit,100,Ambark Worldwide,KZ2026-JAMNAGAR-27,KASEZ EOU working list p.9
+d89e394ba5afc238f63747e2,fce5d714676adfb623671b35,4788a65804b7151e3b3e5d08,2017-03-31,register_as_of,listed_working_unit,103,ATC Tires Pvt. Ltd.,KZ2017-BHARUCH-1,KASEZ EOU working list p.6
+50e67def649278cc559aacf9,fce5d714676adfb623671b35,4788a65804b7151e3b3e5d08,2018-03-31,register_as_of,listed_working_unit,103,ATC Tires Pvt. Ltd.,KZ2018-BHARUCH-1,KASEZ EOU working list p.6
+92995fba9b17d0352d3ee725,fce5d714676adfb623671b35,4788a65804b7151e3b3e5d08,2019-03-31,register_as_of,listed_working_unit,103,ATC Tires Pvt. Ltd.,KZ2019-BHARUCH-1,KASEZ EOU working list p.6
+3a0465d14563806f77d02364,fce5d714676adfb623671b35,4788a65804b7151e3b3e5d08,2025-03-31,register_as_of,listed_working_unit,103,ATC Tires Pvt. Ltd.,KZ2025-BHARUCH-1,KASEZ EOU working list p.4
+37b5cf06fd474f75e024fc27,fce5d714676adfb623671b35,4788a65804b7151e3b3e5d08,2026-03-31,register_as_of,listed_working_unit,103,ATC Tires Pvt. Ltd.,KZ2026-BHARUCH-1,KASEZ EOU working list p.5
+b493534d4f37fea3061c4cdf,9b2478bee3bc5059f13b2e9d,36043bd9474f0608fc4ad5e1,2017-03-31,register_as_of,listed_working_unit,100,Krishna Brass Industries,KZ2017-JAMNAGAR-31,KASEZ EOU working list p.13
+5b1b83b9b672b79a58d719e6,9b2478bee3bc5059f13b2e9d,36043bd9474f0608fc4ad5e1,2018-03-31,register_as_of,listed_working_unit,100,Krishna Brass Industries,KZ2018-JAMNAGAR-32,KASEZ EOU working list p.12
+00e2621b95ac4935325e6c87,9b2478bee3bc5059f13b2e9d,36043bd9474f0608fc4ad5e1,2019-03-31,register_as_of,listed_working_unit,100,Krishna Brass Industries,KZ2019-JAMNAGAR-31,KASEZ EOU working list p.12
+dcaa24bb5e7b7f25ace97162,9b2478bee3bc5059f13b2e9d,36043bd9474f0608fc4ad5e1,2025-03-31,register_as_of,listed_working_unit,100,Krishna Brass Industries,KZ2025-JAMNAGAR-26,KASEZ EOU working list p.6
+113a6df713e07bc1627f93b2,9b2478bee3bc5059f13b2e9d,36043bd9474f0608fc4ad5e1,2026-03-31,register_as_of,listed_working_unit,100,Krishna Brass Industries,KZ2026-JAMNAGAR-26,KASEZ EOU working list p.9
+396701e0f831307e7949d4e3,c6accdbb75e643a5ce3f3da9,325cd739a3d4133c2f57e5e7,2017-03-31,register_as_of,listed_working_unit,100,Uniphos Envirotronic Pvt. Ltd.,KZ2017-VALSAD-5,KASEZ EOU working list p.17
+a5418c8bc0b1e86d2b3d103f,c6accdbb75e643a5ce3f3da9,325cd739a3d4133c2f57e5e7,2018-03-31,register_as_of,listed_working_unit,100,Uniphos Envirotronic Pvt. Ltd.,KZ2018-VALSAD-4,KASEZ EOU working list p.16
+30348f05cf2966122a49d2bc,c6accdbb75e643a5ce3f3da9,325cd739a3d4133c2f57e5e7,2019-03-31,register_as_of,listed_working_unit,100,Uniphos Envirotronic Pvt. Ltd.,KZ2019-VALSAD-4,KASEZ EOU working list p.17
+9ab8314e25b7065312c3575f,c6accdbb75e643a5ce3f3da9,325cd739a3d4133c2f57e5e7,2025-03-31,register_as_of,listed_working_unit,100,Uniphos Envirotronic Pvt. Ltd.,KZ2025-VALSAD-3,KASEZ EOU working list p.8
+1025a7d54a909f4f253a4ee5,c6accdbb75e643a5ce3f3da9,325cd739a3d4133c2f57e5e7,2026-03-31,register_as_of,listed_working_unit,100,Uniphos Envirotronic Pvt. Ltd.,KZ2026-VALSAD-3,KASEZ EOU working list p.12
+a3a1e85a54e6f0eec48b26c4,1c9810ebf7051310bd7d12f5,b73a54e547aff89c5b848c80,2017-03-31,register_as_of,listed_working_unit,106,Harmony Plastics Pvt. Ltd. Unit-IV,KZ2017-AHMEDABAD-31,KASEZ EOU working list p.4
+a56c28f4edfe393c02492b67,1c9810ebf7051310bd7d12f5,b73a54e547aff89c5b848c80,2018-03-31,register_as_of,listed_working_unit,106,Harmony Plastics Pvt. Ltd. Unit-IV,KZ2018-AHMEDABAD-30,KASEZ EOU working list p.4
+e5ca10642aad581b64e048ce,1c9810ebf7051310bd7d12f5,b73a54e547aff89c5b848c80,2019-03-31,register_as_of,listed_working_unit,106,Harmony Plastics Pvt. Ltd. Unit-IV,KZ2019-AHMEDABAD-31,KASEZ EOU working list p.4
+5902ca3563687781ec25bc18,1c9810ebf7051310bd7d12f5,b73a54e547aff89c5b848c80,2025-03-31,register_as_of,listed_working_unit,106,Harmony Plastics Pvt. Ltd. Unit- IV,KZ2025-AHMEDABAD-32,KASEZ EOU working list p.3
+99ed30ff9c278fb3c2fc9235,1c9810ebf7051310bd7d12f5,b73a54e547aff89c5b848c80,2026-03-31,register_as_of,listed_working_unit,106,Harmony Plastics Pvt. Ltd. Unit-IV,KZ2026-AHMEDABAD-30,KASEZ EOU working list p.4
+16b0c9c4543f542710a1f957,156749386532059a5bc02d93,88a827055b2e46654cb93a8f,2017-03-31,register_as_of,listed_working_unit,100,TTK Prestige Limited,KZ2017-VADODARA-14,KASEZ EOU working list p.20
+960e8b3039dbe62c8a9c31a3,156749386532059a5bc02d93,88a827055b2e46654cb93a8f,2018-03-31,register_as_of,listed_working_unit,100,TTK Prestige Limited,KZ2018-VADODARA-12,KASEZ EOU working list p.19
+b7a774f3d766790506d3a89c,81242b43c06e521ae083790c,80eca77f8a7438d9e00e98bb,2017-03-31,register_as_of,listed_working_unit,100,Royal Rajasthan Tobbaco Products Pvt. Ltd.,KZ2017-AHMEDABAD-39,KASEZ EOU working list p.5
+3da779836b8a224e1ca94b1f,81242b43c06e521ae083790c,80eca77f8a7438d9e00e98bb,2018-03-31,register_as_of,listed_working_unit,100,Royal Rajasthan Tobbaco Products Pvt. Ltd.,KZ2018-AHMEDABAD-38,KASEZ EOU working list p.5
+783baee4a5c8e41a194591d6,81242b43c06e521ae083790c,80eca77f8a7438d9e00e98bb,2019-03-31,register_as_of,listed_working_unit,100,Royal Rajasthan Tobbaco Products Pvt. Ltd.,KZ2019-AHMEDABAD-39,KASEZ EOU working list p.5
+91d0a9163e3ff451f62afa6b,81242b43c06e521ae083790c,80eca77f8a7438d9e00e98bb,2025-03-31,register_as_of,listed_working_unit,100,Royal Rajasthan Tobbaco Products Pvt. Ltd.,KZ2025-AHMEDABAD-36,KASEZ EOU working list p.3
+ee10a4fac16460d9f4e90c9d,81242b43c06e521ae083790c,80eca77f8a7438d9e00e98bb,2026-03-31,register_as_of,listed_working_unit,100,Royal Rajasthan TobbacoProducts Pvt. Ltd.,KZ2026-AHMEDABAD-34,KASEZ EOU working list p.4
+76946de6e7b9b15fe4ac69ec,d69ec7e679901074415bbaf4,af9882214b7814e8e15e54e3,2017-03-31,register_as_of,listed_working_unit,109,United Phosphorus (India) LLP,KZ2017-BHARUCH-16,KASEZ EOU working list p.8
+bd9a28dfb19e4d52407deed4,d69ec7e679901074415bbaf4,af9882214b7814e8e15e54e3,2018-03-31,register_as_of,listed_working_unit,109,United Phosphorus (India) LLP,KZ2018-BHARUCH-15,KASEZ EOU working list p.8
+ac632f6b8cef1474a3f26924,d69ec7e679901074415bbaf4,af9882214b7814e8e15e54e3,2019-03-31,register_as_of,listed_working_unit,109,United Phosphorus (India) LLP,KZ2019-BHARUCH-14,KASEZ EOU working list p.8
+38fb5f97e5ee22a6acb22040,d69ec7e679901074415bbaf4,af9882214b7814e8e15e54e3,2025-03-31,register_as_of,listed_working_unit,109,United Phosphorus (India) LLP,KZ2025-BHARUCH-13,KASEZ EOU working list p.4
+ebd27ddf657be814a77b1e8e,d69ec7e679901074415bbaf4,af9882214b7814e8e15e54e3,2026-03-31,register_as_of,listed_working_unit,109,United Phosphorus (India) LLP,KZ2026-BHARUCH-12,KASEZ EOU working list p.6
+c4069187906ac932c532de3f,252e600da88142c36c4f4ed7,adf39bdbf79ec741930e6da7,2017-03-31,register_as_of,listed_working_unit,109,Acorrphen Coating Pvt. Ltd.,KZ2017-VADODARA-28,KASEZ EOU working list p.21
+f082c10e2a57b46b1b2d9a83,252e600da88142c36c4f4ed7,adf39bdbf79ec741930e6da7,2018-03-31,register_as_of,listed_working_unit,109,Acorrphen Coating Pvt. Ltd.,KZ2018-VADODARA-27,KASEZ EOU working list p.21
+5731b4802a4b2b46dd4311c0,252e600da88142c36c4f4ed7,adf39bdbf79ec741930e6da7,2019-03-31,register_as_of,listed_working_unit,109,Acorrphen Coating Pvt. Ltd.,KZ2019-VADODARA-26,KASEZ EOU working list p.21
+03c7a8c1a2dc4c5d208dc88e,252e600da88142c36c4f4ed7,adf39bdbf79ec741930e6da7,2025-03-31,register_as_of,listed_working_unit,109,Acorrphen Coating Pvt. Ltd.,KZ2025-VADODARA-28,KASEZ EOU working list p.11
+79a4dcaf7c76a29395a53f29,a187c4f66b6dc2fbb9bd9980,3538943c35175773da09f263,2017-03-31,register_as_of,listed_working_unit,106,IMBB,KZ2017-AHMEDABAD-32,KASEZ EOU working list p.4
+4ded63a239d100a9c832d9eb,a187c4f66b6dc2fbb9bd9980,3538943c35175773da09f263,2018-03-31,register_as_of,listed_working_unit,106,IMBB,KZ2018-AHMEDABAD-31,KASEZ EOU working list p.4
+5a11b9592d22959b3e8fe571,a187c4f66b6dc2fbb9bd9980,3538943c35175773da09f263,2019-03-31,register_as_of,listed_working_unit,106,IMBB,KZ2019-AHMEDABAD-32,KASEZ EOU working list p.4
+99caa6bdd9980ae6f2428cfb,a187c4f66b6dc2fbb9bd9980,3538943c35175773da09f263,2025-03-31,register_as_of,listed_working_unit,106,IMBB,KZ2025-AHMEDABAD-33,KASEZ EOU working list p.3
+5babaa43a28ef4c0d14444ec,a187c4f66b6dc2fbb9bd9980,3538943c35175773da09f263,2026-03-31,register_as_of,listed_working_unit,106,IMBB,KZ2026-AHMEDABAD-31,KASEZ EOU working list p.4
+fc059ba469fe831a42d32a19,c92b5ba77e1f2f5a0defa611,ccca5cccb1285dc322479597,2019-03-31,register_as_of,listed_working_unit,109,Shreeji Pesticides Pvt. Ltd.,KZ2019-VADODARA-29,KASEZ EOU working list p.21
+f159b0a0eecdcb49103c40c0,c92b5ba77e1f2f5a0defa611,ccca5cccb1285dc322479597,2025-03-31,register_as_of,listed_working_unit,109,Shreeji Pesticides Pvt. Ltd.,KZ2025-VADODARA-31,KASEZ EOU working list p.11
+9c525582a1ab57917eb91e7e,c92b5ba77e1f2f5a0defa611,ccca5cccb1285dc322479597,2026-03-31,register_as_of,listed_working_unit,109,Shreeji Pesticides Pvt. Ltd.,KZ2026-VADODARA-28,KASEZ EOU working list p.17
+f30c2d1e8ed3e85053225158,59bbcb60b9137f80e7970042,de7c61a8f03cd1db6e4623bb,2018-03-31,register_as_of,listed_working_unit,100,Koshambh Multitred Pvt. Ltd.,KZ2018-VADODARA-17,KASEZ EOU working list p.20
+0a522af6cfd9f085ac12aa4e,59bbcb60b9137f80e7970042,de7c61a8f03cd1db6e4623bb,2019-03-31,register_as_of,listed_working_unit,100,Koshambh Multitred Pvt. Ltd.,KZ2019-VADODARA-15,KASEZ EOU working list p.20
+3c70199e75e66555c1aa38c8,59bbcb60b9137f80e7970042,de7c61a8f03cd1db6e4623bb,2025-03-31,register_as_of,listed_working_unit,100,Koshambh Multitred Pvt. Ltd.,KZ2025-VADODARA-17,KASEZ EOU working list p.10
+9b5d1123b8c96d260a955c3a,59bbcb60b9137f80e7970042,de7c61a8f03cd1db6e4623bb,2026-03-31,register_as_of,listed_working_unit,100,Koshambh Multitred Pvt. Ltd.,KZ2026-VADODARA-16,KASEZ EOU working list p.15
+5e79851e30ad6da3085d1a23,f1de0be538b445482ed44031,f2d135ec3e14180d5df95239,2018-03-31,register_as_of,listed_working_unit,100,Mili Export,KZ2018-GANDHINAGAR-6,KASEZ EOU working list p.9
+6be56774aee89b6d698bd89f,f1de0be538b445482ed44031,f2d135ec3e14180d5df95239,2019-03-31,register_as_of,listed_working_unit,100,Mili Export,KZ2019-GANDHINAGAR-5,KASEZ EOU working list p.9
+63ac1fc567d4c553515c1715,f1de0be538b445482ed44031,f2d135ec3e14180d5df95239,2025-03-31,register_as_of,listed_working_unit,100,Mili Export,KZ2025-GANDHINAGAR-3,KASEZ EOU working list p.5
+3941cb9933812be2e7af7e80,f526e212b92063331223854f,fa77497eabe091ec4fa98bd3,2018-03-31,register_as_of,listed_working_unit,113,Teco Electrical Industries Pvt. Ptd.,KZ2018-ANAND-3,KASEZ EOU working list p.6
+fc8246d1df0826c33b0354c9,f526e212b92063331223854f,fa77497eabe091ec4fa98bd3,2019-03-31,register_as_of,listed_working_unit,113,Teco Electrical Industries Pvt. Ptd.,KZ2019-ANAND-3,KASEZ EOU working list p.6
+68decf9fba063aa5f7ca292e,f526e212b92063331223854f,fa77497eabe091ec4fa98bd3,2025-03-31,register_as_of,listed_working_unit,113,Teco Electrical Industries Pvt. Ptd.,KZ2025-ANAND-3,KASEZ EOU working list p.3
+6fa6ff0d7d231eb4df58ef18,f526e212b92063331223854f,fa77497eabe091ec4fa98bd3,2026-03-31,register_as_of,listed_working_unit,113,Teco Electrical Industries Pvt. Ptd.,KZ2026-ANAND-3,KASEZ EOU working list p.5
+857d08e3c1b6fe8931fbc2ba,2bb271e10563a1df65a9e5fa,8410ec1303f3af5750056fb0,2018-03-31,register_as_of,listed_working_unit,109,Kalintis Healthcare Pvt. Ltd.,KZ2018-VADODARA-29,KASEZ EOU working list p.21
+94220f3622b7c622cb772fb0,2bb271e10563a1df65a9e5fa,8410ec1303f3af5750056fb0,2019-03-31,register_as_of,listed_working_unit,109,Kalintis Healthcare Pvt. Ltd.,KZ2019-VADODARA-28,KASEZ EOU working list p.21
+b4e77f177c2ad6511f72f3bb,2bb271e10563a1df65a9e5fa,8410ec1303f3af5750056fb0,2025-03-31,register_as_of,listed_working_unit,109,Kalintis Healthcare Pvt. Ltd.,KZ2025-VADODARA-30,KASEZ EOU working list p.11
+036f8bcd95d2f0bd1ddebf31,2bb271e10563a1df65a9e5fa,8410ec1303f3af5750056fb0,2026-03-31,register_as_of,listed_working_unit,109,Kalintis Healthcare Pvt. Ltd.,KZ2026-VADODARA-27,KASEZ EOU working list p.17
+7b6371ad39c2d0c087e01479,7cb2eecadb1ea9656ecdf829,cabba180169a8bfac1837a7c,2019-03-31,register_as_of,listed_working_unit,109,Arysta Lifescience India Ltd.,KZ2019-VADODARA-30,KASEZ EOU working list p.21
+a95896f5467608f320e815f2,8364fe58427db4e4de882f96,f22d27a549f24be8a958313c,2025-03-31,register_as_of,listed_working_unit,100,Shah Products Ltd.,KZ2025-KHEDA-2,KASEZ EOU working list p.7
+d7efb34246f3f9eb1aa44236,8364fe58427db4e4de882f96,f22d27a549f24be8a958313c,2026-03-31,register_as_of,listed_working_unit,100,Shah Products Ltd.,KZ2026-KHEDA-2,KASEZ EOU working list p.9
+f227e0334e7dcaabcdad7f56,d9872d109b54e4361ec5b7f3,efa9ea6a4074601fa0984213,2018-03-31,register_as_of,listed_working_unit,109,Deccan Fine Chemicals (India) Pvt. Ltd.,KZ2018-BHARUCH-17,KASEZ EOU working list p.8
+9d97c62667489aa32c23f15b,d9872d109b54e4361ec5b7f3,efa9ea6a4074601fa0984213,2019-03-31,register_as_of,listed_working_unit,109,Deccan Fine Chemicals (India) Pvt. Ltd.,KZ2019-BHARUCH-16,KASEZ EOU working list p.8
+f8b02da9266ca5f8fa8b06c9,d9872d109b54e4361ec5b7f3,efa9ea6a4074601fa0984213,2025-03-31,register_as_of,listed_working_unit,109,Deccan Fine Chemicals (India) Pvt. Ltd.,KZ2025-BHARUCH-14,KASEZ EOU working list p.4
+ab67d5d8ecf1e463c1925679,d9872d109b54e4361ec5b7f3,efa9ea6a4074601fa0984213,2026-03-31,register_as_of,listed_working_unit,109,Deccan Fine Chemicals (India)Pvt. Ltd.,KZ2026-BHARUCH-13,KASEZ EOU working list p.6
+1612724d40a6405f49b75e67,3e891d304b9619dfe8bb9aeb,a1a707113486cabd0832b28f,2025-03-31,register_as_of,listed_working_unit,115,Greenbrilliance Renewable Energy LLP,KZ2025-VADODARA-11,KASEZ EOU working list p.10
+41c3f2bbb042aca88a851e75,3e891d304b9619dfe8bb9aeb,a1a707113486cabd0832b28f,2026-03-31,register_as_of,listed_working_unit,115,Greenbrilliance Renewable Energy LLP,KZ2026-VADODARA-10,KASEZ EOU working list p.15
+f2e9d4b3f379403b6cfdb8d6,0ae5921aa9738c43fdab4def,2dc495c4e862a049e76639bd,2025-03-31,register_as_of,listed_working_unit,109,Global Nanotech Pvt. Ltd.,KZ2025-AHMEDABAD-25,KASEZ EOU working list p.2
+0c66b2e74906a9f00f691e7f,0ae5921aa9738c43fdab4def,2dc495c4e862a049e76639bd,2026-03-31,register_as_of,listed_working_unit,109,Global Nanotech Pvt. Ltd.,KZ2026-AHMEDABAD-24,KASEZ EOU working list p.3
+a1d3d3fe4988e4817e806ea2,31de188f3d6e8cb602a6d136,808f3e3c074f603bb97309e4,2025-03-31,register_as_of,listed_working_unit,100,Tee Ventures (India) Pvt. Ltd.,KZ2025-BHARUCH-2,KASEZ EOU working list p.4
+64367b0b793b74f6531caecb,31de188f3d6e8cb602a6d136,808f3e3c074f603bb97309e4,2026-03-31,register_as_of,listed_working_unit,100,Tee Ventures (India) Pvt. Ltd.,KZ2026-BHARUCH-2,KASEZ EOU working list p.5
+5123d36b7074a87dda9cce27,46130db110e7f022360cda56,6c5d5a34681777672cdf06e7,2019-03-31,register_as_of,listed_working_unit,112,Emcure Pharmaceuticals Ltd.,KZ2019-AHMEDABAD-28,KASEZ EOU working list p.4
+8f3ae550eb728f60d841ceaa,46130db110e7f022360cda56,6c5d5a34681777672cdf06e7,2025-03-31,register_as_of,listed_working_unit,112,Emcure Pharmaceuticals Ltd.,KZ2025-AHMEDABAD-24,KASEZ EOU working list p.2
+0383108d80ff6a57c89bf513,46130db110e7f022360cda56,6c5d5a34681777672cdf06e7,2026-03-31,register_as_of,listed_working_unit,112,Emcure Pharmaceuticals Ltd.,KZ2026-AHMEDABAD-23,KASEZ EOU working list p.3
+01dbabb2984bb44b508f3b6c,59d150e48fda1489211c987e,df6e7d72befd93a8b413fdfe,2019-03-31,register_as_of,listed_working_unit,100,Nimex Trading Corporation,KZ2019-ANAND-7,KASEZ EOU working list p.6
+61717b1066657acc2a936790,59d150e48fda1489211c987e,df6e7d72befd93a8b413fdfe,2025-03-31,register_as_of,listed_working_unit,100,Nimex Trading Corporation,KZ2025-ANAND-7,KASEZ EOU working list p.3
+765d6d65617d5e04e13f419d,59d150e48fda1489211c987e,df6e7d72befd93a8b413fdfe,2026-03-31,register_as_of,listed_working_unit,100,Nimex Trading Corporation,KZ2026-ANAND-7,KASEZ EOU working list p.5
+fadbb8704fbe6d0363b7dc96,549232f30ceee8f10bfca0fb,baaa85b5e051c9bb5d726b5e,2019-03-31,register_as_of,listed_working_unit,100,Koshambh Multitred Pvt. Ltd.,KZ2019-VADODARA-16,KASEZ EOU working list p.20
+df324bd9e3534f6b80f47e82,549232f30ceee8f10bfca0fb,baaa85b5e051c9bb5d726b5e,2025-03-31,register_as_of,listed_working_unit,100,Koshambh Multitred Pvt. Ltd.,KZ2025-VADODARA-18,KASEZ EOU working list p.10
+08db7e23400dcd3f50047a66,549232f30ceee8f10bfca0fb,baaa85b5e051c9bb5d726b5e,2026-03-31,register_as_of,listed_working_unit,100,Koshambh Multitred Pvt. Ltd.,KZ2026-VADODARA-17,KASEZ EOU working list p.16
+cbf27718f52c08a13ad94337,216eda63c21f1be017cb31a0,59261fa2a2b3120ad37ae2af,2019-03-31,register_as_of,listed_working_unit,112,Dishman Carbogen Amcis Ltd.,KZ2019-AHMEDABAD-20,KASEZ EOU working list p.3
+b082bf883cfad6361d8faa70,216eda63c21f1be017cb31a0,59261fa2a2b3120ad37ae2af,2025-03-31,register_as_of,listed_working_unit,112,Dishman Carbogen Amcis Ltd.,KZ2025-AHMEDABAD-18,KASEZ EOU working list p.2
+1424078fedc7c3e81c427ce5,216eda63c21f1be017cb31a0,59261fa2a2b3120ad37ae2af,2026-03-31,register_as_of,listed_working_unit,112,Dishman Carbogen Amcis Ltd.,KZ2026-AHMEDABAD-17,KASEZ EOU working list p.2
+aee841efb5eae57137bb804c,11e7ec4c779be63364c75de2,118edfe42a589475dc99327b,2025-03-31,register_as_of,listed_working_unit,106,"Shakti Polyweave Pvt, Ltd. (Unit IV)",KZ2025-AHMEDABAD-30,KASEZ EOU working list p.2
+98f0f157e6f3887aa1f00961,11e7ec4c779be63364c75de2,118edfe42a589475dc99327b,2026-03-31,register_as_of,listed_working_unit,106,"Shakti Polyweave Pvt, Ltd. (Unit IV)",KZ2026-AHMEDABAD-28,KASEZ EOU working list p.3
+ce7712eb176dc37d650d7a3d,5487b67f86a078e5b873a0f3,beb86603067c29443ce37b9a,2025-03-31,register_as_of,listed_working_unit,100,Filmtec Ventures LLP,KZ2025-VALSAD-15,KASEZ EOU working list p.9
+8b896d0486821299815eafc0,5487b67f86a078e5b873a0f3,beb86603067c29443ce37b9a,2026-03-31,register_as_of,listed_working_unit,100,Filmtec Ventures LLP,KZ2026-VALSAD-15,KASEZ EOU working list p.14
+ef3f3074b91e089b4efcc23e,c2cfe17d63cd19788fb424b2,c736b0f39ccb26cfa76a69a6,2025-03-31,register_as_of,listed_working_unit,100,Radium Creation Brass Unit. (A Division of Radium Creation Ltd.),KZ2025-VALSAD-17,KASEZ EOU working list p.9
+89ccd915fd0f81b845d8b288,c2cfe17d63cd19788fb424b2,c736b0f39ccb26cfa76a69a6,2026-03-31,register_as_of,listed_working_unit,100,Radium Creation Brass Unit. (ADivision of Radium CreationLtd.),KZ2026-VALSAD-17,KASEZ EOU working list p.14
+36181ac06dd1679f77ed1b48,e0da44d878165df1da7eb7ef,fd92692533f4031bce561c78,2025-03-31,register_as_of,listed_working_unit,100,Patel Technomation Pvt. Ltd.,KZ2025-RAJKOT-2,KASEZ EOU working list p.8
+7c64aba7b3d696ac2ea38cb3,e0da44d878165df1da7eb7ef,fd92692533f4031bce561c78,2026-03-31,register_as_of,listed_working_unit,100,Patel Technomation Pvt. Ltd.,KZ2026-RAJKOT-2,KASEZ EOU working list p.12
+31a0c92d1a264be505b4cce0,0c85a099018c80b61747ad72,78576e691dbaa55f73757261,2025-03-31,register_as_of,listed_working_unit,109,Suntara Cosmentics Pvt. Ltd.,KZ2025-AHMEDABAD-26,KASEZ EOU working list p.2
+89c7a3b772d596334148e246,0c85a099018c80b61747ad72,78576e691dbaa55f73757261,2026-03-31,register_as_of,listed_working_unit,109,Suntara Cosmentics Pvt. Ltd.,KZ2026-AHMEDABAD-25,KASEZ EOU working list p.3
+7214ed9447d18b875bfd2a6e,3abea1a00d10926c8c764f44,379ec3ba3f640ecf322c4d0d,2026-03-31,register_as_of,listed_working_unit,100,Shaily Enginering Plastics ltd (Unit-III),KZ2026-PANCHMAHAL-3,KASEZ EOU working list p.11
+6b1b9a4fe33d2fe32eed3f31,a5eb962b791530eed0bad90b,c0e52fa177c5f648dc9c9917,2025-03-31,register_as_of,listed_working_unit,100,Shaily Engineering Plastics Ltd.(Unit-II),KZ2025-VADODARA-13,KASEZ EOU working list p.10
+9e2866cdb19760d90c73107e,a5eb962b791530eed0bad90b,c0e52fa177c5f648dc9c9917,2026-03-31,register_as_of,listed_working_unit,100,Shaily Engineering PlasticsLtd.(Unit-II),KZ2026-VADODARA-12,KASEZ EOU working list p.15
+f34cab59b366f9a1f787e85e,9c2625525022ef7a1a34b828,379ec3ba3f640ecf322c4d0d,2026-03-31,register_as_of,listed_working_unit,100,Shaily Enginering Plastics ltd (Unit-IV),KZ2026-PANCHMAHAL-4,KASEZ EOU working list p.11
+55f76c8772626671f104f977,ed9b54842913ffe36ec83a94,07ba64aaf68880757e021805,2026-03-31,register_as_of,listed_working_unit,112,Emcure Pharmaceuticals Ltd,KZ2026-SURENDRANAGAR-2,KASEZ EOU working list p.12
+9449c96a4b1b17d3645014c0,996294205090aeb3c764d992,7d32aa0a604d31ffe4ec5398,2026-03-31,register_as_of,listed_working_unit,109,Gokul Agro Resources Ltd,KZ2026-MEHSANA-3,KASEZ EOU working list p.10

@@ -1,0 +1,7 @@
+public_query,observed_date,total_displayed,rows_returned,distinct_register_keys,matched_combined_view,missing_vs_displayed
+ppbkecombined,2026-12-27,26,26,26,26,0
+drugs,2026-12-27,18,18,18,18,0
+radiopharma,2026-12-27,3,3,3,3,0
+device,2026-12-27,1,1,1,1,0
+gases,2026-12-27,1,1,1,1,0
+preparing,2026-12-27,2,2,2,2,0

@@ -1,0 +1,16 @@
+operation_id,earlier_ref,later_ref,earlier_label,later_label,comparison_basis
+fef59aa341239d24bfc279c5,KZ2019-VALSAD-6,KZ2025-VALSAD-5,CS Specialty Chemicals Pvt.Ltd.,CS Fine Interchem Pvt. Ltd.,different_normalized_name_not_ownership_evidence
+d0527c5c3851823beba3d6dd,KZ2025-BHARUCH-5,KZ2026-BHARUCH-5,Sajjan India Pvt Ltd.,Cohizon Life Science Ltd.,different_normalized_name_not_ownership_evidence
+a60e7d6d9c63d5472b0cfd0c,KZ2019-VADODARA-12,KZ2025-VADODARA-14,Aishwarya Plast Exports Pvt Ltd.,Aaacorp Exim India Pvt. Ltd.,different_normalized_name_not_ownership_evidence
+761cb54ea997c431d7c3cc09,KZ2019-AHMEDABAD-19,KZ2025-AHMEDABAD-17,Dishman Pharmaceuticals & Chemicals Limited,Dishman Carbogen Amcis Ltd,different_normalized_name_not_ownership_evidence
+b7544ef52dc3ec74f9d600ff,KZ2019-VALSAD-5,KZ2025-VALSAD-4,Famy Care Ltd.,Mylan Laboratories Ltd.,different_normalized_name_not_ownership_evidence
+332d2e91465d18ae9b465877,KZ2019-BHAVNAGAR-2,KZ2025-BHAVNAGAR-2,Renaissance Jewellery Pvt. Ltd,Renaissance Global Ltd,different_normalized_name_not_ownership_evidence
+daecc9d182ca35f4e561ace4,KZ2019-AHMEDABAD-21,KZ2025-AHMEDABAD-19,Astra Lifecare (india) Ltd,Astra Lifecare (india) Pvt. Ltd,different_normalized_name_not_ownership_evidence
+5cfcffcf12138047867198e5,KZ2019-GANDHINAGAR-1,KZ2025-GANDHINAGAR-1,Fine Care Bio- Systems,Accumax Lab Devices Pvt. Ltd.,different_normalized_name_not_ownership_evidence
+cabca47a9d3cdf03a01211c9,KZ2019-VADODARA-11,KZ2025-VADODARA-12,Shaily Engineering Plastic Limited,Shaily Engineering Plastic Limited(Unit-I),different_normalized_name_not_ownership_evidence
+b9ceaf072ec227c43a0da83d,KZ2019-AHMEDABAD-25,KZ2025-AHMEDABAD-22,Claris Injectables Limited,Baxter Pharmaceuticals India Pvt. Ltd.,different_normalized_name_not_ownership_evidence
+7193b8e84e56503840823065,KZ2018-BHARUCH-8,KZ2019-BHARUCH-8,BASF India Ltd.(Unit- II),Solenis Chemicals India Pvt. Ltd.,different_normalized_name_not_ownership_evidence
+7193b8e84e56503840823065,KZ2025-BHARUCH-9,KZ2026-BHARUCH-9,Solenis Chemicals India Pvt. Ltd.,Solenis Chemicals Indi Pvt. Ltd.,different_normalized_name_not_ownership_evidence
+7cedbb7d665bbc7180746271,KZ2019-MEHSANA-1,KZ2025-MEHSANA-1,Gujarat Microwax P.Ltd.,JRS Pharma & Gujarat Microwax P.Ltd.,different_normalized_name_not_ownership_evidence
+05d23fe3965f299ee12366db,KZ2025-AMRELI-1,KZ2026-AMRELI-1,Reliance Defence and Engineering Ltd,Swan Defence and Heavy Industries Ltd,different_normalized_name_not_ownership_evidence
+15b42d5b11a28e75d1e37d95,KZ2019-VADODARA-9,KZ2025-VADODARA-9,GEA Pharma Systems (India) Pvt.Ltd.,GEA Process Engineering (India) Pvt. Ltd.,different_normalized_name_not_ownership_evidence
