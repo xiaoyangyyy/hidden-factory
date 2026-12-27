@@ -1,0 +1,154 @@
+product_id,operation_id,product,product_basis,source_id
+GH:P2cb8f1b7a5ba19d4eb3c1503,GH:Mbe4ee522d2cfd991509a491d,ORAL LIQUIDS,licensed_dosage_forms,GH:2024-09-30:valid_list:1
+GH:P2354850f84cf55bb88a6acc4,GH:M9e80d3089b56a1ab4f460ad1,"ORAL LIQUIDS, ORAL TABLETS, ORAL CAPSULES, DRY POWDERS",licensed_dosage_forms,GH:2024-09-30:valid_list:2
+GH:P28a9833756ee39622e19ae41,GH:M6cb421a9a079290c4690c072,"ORAL CAPSULES, ORAL TABLETS, DRY POWDER FOR SUSPENSION",licensed_dosage_forms,GH:2024-09-30:valid_list:3
+GH:P8e7adb6787d1708365b1b215,GH:M56f9a17a703107ac9a32d783,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:valid_list:4
+GH:Pf3da0f710b4a7bcf8c65d702,GH:M34f8efa44ea43fe0331caa03,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS (SYRUPS, SUSPENSIONS)",licensed_dosage_forms,GH:2024-09-30:valid_list:5
+GH:Pccb2a5e295b15b8349dbc0cf,GH:M7ac5c3a32d4093cd8955bfce,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS, TOPICAL PREPARATIONS, DRY POWDERS, VETERINARY MEDICINES",licensed_dosage_forms,GH:2024-09-30:valid_list:6
+GH:P0c62c561e006769396f45d98,GH:M53a6caeb8a3a8e95f345e2f3,"ORALTABLETS, ORAL CAPSULES, ORAL LIQUIDS, DRY POWDERS",licensed_dosage_forms,GH:2024-09-30:valid_list:7
+GH:Pb8bfbb6a4bc0d35fcfef158d,GH:M97e68bc124fa0da93c35c0e6,"LARGE VOLUME PARENTERALS, SMALL VOLUME PARENTERALS, INHALATIONAL ANAESTHETICS, IMMUNOGLOBIN AND VACCINE FILLING, OPTHALMIC PREPARATIONS, HAND SANITIZERS",licensed_dosage_forms,GH:2024-09-30:valid_list:8
+GH:P8f8a276d1007c38e49bdeac6,GH:Md424c43bebf8d9a7c1286ca2,"ORAL LIQUIDS, TOPICAL PREPARATIONS",licensed_dosage_forms,GH:2024-09-30:valid_list:9
+GH:P6d10652fcf77d461aa510b3f,GH:Mdc980b42e5224c37a77a1e0e,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS (SYRUPS, SUSPENSIONS), TOPICAL PREPARATIONS",licensed_dosage_forms,GH:2024-09-30:valid_list:10
+GH:P580d59c974edadf79124c2b1,GH:M55c3b7a458107aa269ba0741,"ORAL TABLETS, ORAL CAPSULES, ORAL POWDERS, TOPICAL POWDERS, ORAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:valid_list:11
+GH:P63635f44eed6771eaed740d4,GH:Meb721d0723064ce55819dccd,"ORAL TABLETS, ORAL POWDERS, ORAL LIQUIDS, TOPICAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:valid_list:12
+GH:P8e5afbacdc3005d8cfa89b86,GH:Md6471abae4d98d7f8f63efc1,"ORAL TABLETS, ORAL CAPSULES",licensed_dosage_forms,GH:2024-09-30:valid_list:13
+GH:P868d01e1b2903c30773bd0c8,GH:M0bdec90dd7db7c95a0a731e2,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:valid_list:14
+GH:P9e2004b4a18a66fc7f08d752,GH:M91d7a09d896b8075452b194f,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:valid_list:15
+GH:Pfe6c685cc80d5b18c62f805a,GH:M5dab125bd75c53d59fff4ab7,"ORAL TABLETS, ORAL CAPSULES, ORAL POWDERS, DRY POWDERS FOR SUSPENSION",licensed_dosage_forms,GH:2024-09-30:valid_list:16
+GH:P1c51e10a606d0dbdcb5694b3,GH:Md017cbffd544edd4c0be5e13,LARGE VOLUME PARENTERALS,licensed_dosage_forms,GH:2024-09-30:valid_list:17
+GH:P6c1ef04c1abaafb3250eac45,GH:M7a7905dcf4742250ae29c32d,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:valid_list:18
+GH:Pa40e1cfcc56a2b911d5d08f6,GH:M8dc74232abcfe9c9e58617a4,ORAL LIQUIDS,licensed_dosage_forms,GH:2024-09-30:valid_list:19
+GH:P40f48975bbaf5972ec1abd4e,GH:M4de16ac2c964734be0812298,ORAL LIQUIDS,licensed_dosage_forms,GH:2024-09-30:expired_list:1
+GH:Pfc261133419e41014ae1233f,GH:Ma83c5d01f594fe25b88051aa,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS (SYRUPS, SUSPENSIONS)",licensed_dosage_forms,GH:2024-09-30:expired_list:2
+GH:P0445e5b3d50a819dcdedf1cf,GH:Mf85d2cc4c542915df89f7c7a,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:expired_list:3
+GH:P5eb8713325c90e993d14a121,GH:Ma40e828c25cf6cc3893311e3,"ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS",licensed_dosage_forms,GH:2024-09-30:expired_list:4
+GH:P62041edfb6539bee38143b06,GH:M7e17efb4d1bc6d000ff232ad,"ORAL TABLETS, ORAL CAPSULES, DRY POWDERS",licensed_dosage_forms,GH:2024-09-30:expired_list:5
+GH:Pb47437bdf11b71e0c9e405be,GH:M774c745699b4ec3c909fd4f0,ORAL POWDERS (VETERINARY),licensed_dosage_forms,GH:2024-09-30:expired_list:6
+GH:Pc6633dab94ab04639737b1e8,GH:M8c7506e8ca467991fb7e7eda,"ORAL LIQUIDS, ORAL TABLETS, ORAL CAPSULES, TOPICAL PREPARATIONS, BETA LACTAMS (TABS, CAPS, LIQUIDS)",licensed_dosage_forms,GH:2024-09-30:expired_list:7
+GH:P432ba502c2a5ca3087cb8c5e,GH:M97e68bc124fa0da93c35c0e6,"LARGE VOLUME PARENTERALS, SMALL VOLUME PARENTERALS, INHALATIONAL ANAESTHETICS, IMMUNOGLOBIN AND VACCINE FILLING, OPTHALMIC PREPARATIONS",licensed_dosage_forms,GH:2025-01-13:valid_list:5
+GH:Ped80ce3a30be9be51445d419,GH:M1f60a2079459af36dc45a717,"ORAL LIQUIDS, ORAL TABLETS, ORAL CAPSULES, DRY POWDERS, VETERINARY MEDICINES AND TOPICAL PREPARATIONS",licensed_dosage_forms,GH:2025-06-30:valid_list:1
+GH:P09a8510e1ae61fea1ca15636,GH:M3f8d69b23a6fdea4c20483ef,ORAL LIQUIDS,licensed_dosage_forms,GH:2025-06-30:valid_list:2
+GH:P5052aa5b150a5c816f166f62,GH:M97e68bc124fa0da93c35c0e6,"LARGE VOLUME PARENTERALS, SMALL VOLUME PARENTERALS, OPHTHALMIC PREPARATIONS",licensed_dosage_forms,GH:2025-06-30:valid_list:4
+GH:Pf4fa85a8458f5652b660cb7c,GH:M9f049b58158c8a40616a4a7e,"ORAL TABLETS, ORAL CAPSULES",licensed_dosage_forms,GH:2025-06-30:valid_list:5
+GH:Pec3b4cfcfdc61d061e3c83c6,GH:M1586790821a0efc5337118e9,ORAL LIQUIDS,licensed_dosage_forms,GH:2025-06-30:valid_list:6
+GH:Pa9296c1025c6ed46885e23cf,GH:M34f8efa44ea43fe0331caa03,"ORAL LIQUIDS, ORAL TABLETS, ORAL CAPSULES, TOPICAL PREPARATIONS",licensed_dosage_forms,GH:2025-06-30:valid_list:7
+GH:P001e9130c0d33b9f2a0a6d23,GH:M9a089c580b6b8dced9a4e964,"ORAL TABLETS, ORAL LIQUIDS",licensed_dosage_forms,GH:2025-06-30:valid_list:8
+GH:Pd7984bf7368b3b9647bd6b7b,GH:M846d40a3f898579bb48cad8a,"ORAL LIQUIDS, ORAL TABLETS, ORAL CAPSULES AND POWDERS",licensed_dosage_forms,GH:2025-06-30:valid_list:9
+GH:P96f334fb81b05bb1b36e7a91,GH:Md36ad3f1d8d3fffe83b461a6,"TABLETS, CAPSULES, ORAL LIQIUDS AND SUSPENSIONS",licensed_dosage_forms,GH:2025-06-30:valid_list:10
+GH:P5d5ed3efb0f6275ddd839e30,GH:M74eb8be02656e5dfe56a4375,"NON-BETA LACTAM PRODUCTS (TABLETS, CAPSULES, ORAL LIQUIDS, DRY POWDERS AND OINTMENTS)",licensed_dosage_forms,GH:2025-06-30:valid_list:11
+GH:Pc5ccb036b6d69a4a7bcd2279,GH:M74eb8be02656e5dfe56a4375,"BETA LACTAM ORAL SOLIDS (TABLETS, CAPSULES, DRY POWDERS)",licensed_dosage_forms,GH:2025-06-30:valid_list:12
+GH:P26f4f427f76ef5eae1435da2,GH:M5a2b0e9c60086d8d2a68013b,"NON-BETA LACTAM PRODUCTS (TABLETS, CAPSULES, ORAL LIQUIDS, DRY POWDERS)",licensed_dosage_forms,GH:2025-10-10:valid_list:13
+GH:P4b656f26ff4081a2693d5231,GH:Mfca46f22be86dfb61c0fbf57,"NON-BETA LACTAM PRODUCTS (TABLETS, CAPSULES, ORAL LIQUIDS, TOPICAL LIQUIDS)",licensed_dosage_forms,GH:2025-10-10:valid_list:14
+GH:Peca7e532bebc6679af4d2e0c,GH:M503d6de20d3b0c9f0445d36e,SMALL VOLUME PARENTERALS (RADIOPHARMACEUTICALS),licensed_dosage_forms,GH:2025-10-10:valid_list:15
+GH:P571887150ba56b8f85f570ad,GH:M55c3b7a458107aa269ba0741,"NON-BETA LACTAM PRODUCTS (ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS, DRY POWDERS, TOPICAL POWDERS)",licensed_dosage_forms,GH:2025-10-10:valid_list:16
+GH:P65314dad9aada034d040689a,GH:M86d00fd2c3d27735f246f6a8,"ORAL SOLIDS (TABLETS AND CAPSULES), ORAL LIQUIDS, POWDERS FOR ORAL SUSPENSION",licensed_dosage_forms,GH:2025-10-10:valid_list:17
+GH:P4c82c9e28d24cb9c24805eab,GH:M3d84165dde29fbcfdcc446d5,"NON-BETA LACTAM PRODUCTS (ORAL TABLETS, ORAL CAPSULES, ORAL LIQUIDS, POWDERS)",licensed_dosage_forms,GH:2025-10-10:valid_list:18
+GH:P70f644381b5d4026617b0a18,GH:M8b16f5a090c3106e4071bda9,"ORAL LIQUIDS, NASAL DROPS AND TOPICAL PREPARATIONS",licensed_dosage_forms,GH:2025-11-28:valid_list:19
+GH:Pc93cd5d1c64c9a605032ffa1,GH:Me5bcbfa13feabdf20a98a05f,ORAL POWDERS (VETERINARY),licensed_dosage_forms,GH:2026-01-26:valid_list:16
+GH:P86306648e73097413af78ab8,GH:Mfeef49a046d2540c1a59b2e0,"ORAL LIQUIDS, ORAL TABLETS, ORAL CAPSULES",licensed_dosage_forms,GH:2026-01-26:valid_list:18
+GH:P1f5a5bf689c69313018b7e4e,GH:M6c257e6d1f50cd3fe2c8eed8,ORAL LIQUIDS,licensed_dosage_forms,GH:2026-01-26:valid_list:19
+GH:P0ad4984be4b6596b59584333,GH:Me2a60089c79c7766f17fd585,ORAL LIQUIDS,licensed_dosage_forms,GH:2026-01-26:valid_list:20
+GH:Pcb04b6c4c25bc5a68fab0501,GH:M1a38750454442c6cc714d4d4,"ORAL SOLIDS, ORAL LIQUIDS, POWDER FOR ORAL SUSPENSION",licensed_dosage_forms,GH:2026-01-26:valid_list:21
+GH:Pc5d12c8ad402904285a45981,GH:M7064a903b395bb611f2d094b,"ORAL LIQUIDS, ORAL TABLETS",licensed_dosage_forms,GH:2026-01-26:valid_list:22
+GH:Pd1e25fbc53be4da875560205,GH:M85ddd5a1834f06ef95a7f93b,LARGE VOLUME PARENTERALS (LVP),licensed_dosage_forms,GH:2026-01-26:expired_list:1
+GH:Pd4c629950f7c45b395ab4582,GH:M2f2e7cb6dfd439b0772d5bdd,ORAL LIQUIDS,licensed_dosage_forms,GH:2026-01-26:expired_list:4
+GH:P60b287c0a6e8de58f58dc1f7,GH:Me4dc0e0391be5440d5742dfd,ORAL LIQUIDS,licensed_dosage_forms,GH:2026-01-26:expired_list:6
+GH:P03040012318f8f0bba39c666,GH:M4c685bfd8e9cf239774a2ebc,ORAL LIQUIDS,licensed_dosage_forms,GH:2026-01-26:expired_list:8
+GH:Pda44655709978b3a9dfbad6f,GH:M6cb421a9a079290c4690c072,BETA LACTAM (DRY POWDER FOR SUSPENSION),licensed_dosage_forms,GH:2026-01-26:expired_list:10
+GH:P03c22eed9790e2ea3baebfdc,GH:M33f8d44556a86a5987357fbf,LARGE VOLUME PARENTERALS,licensed_dosage_forms,GH:2026-01-26:expired_list:16
+GH:Pb59e57c689f1e393e6712bcd,GH:M7cf4ad0a3f27cdbf227b7f9b,ORAL LIQUIDS,licensed_dosage_forms,GH:2026-01-26:expired_list:18
+ZA:P809a41e76d75b37f9dfb36a2,ZA:Md8e476c2c59abe4dce00a71f,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:1
+ZA:P985bbb653647074bb0c4f7c1,ZA:Md62d0284f11e5cf562d93b35,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:2
+ZA:P3c47573d4c56a785f9858560,ZA:M8aca6e8a2858cbc9ffb4f327,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:3
+ZA:Pe5fd8c5db2b59ea9aae35baa,ZA:M1afa6d05188ef6f03fa2b5be,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:4
+ZA:P43103c6065c6ad785780a021,ZA:M079b882841dfc8c906837235,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:5
+ZA:P4c0f2f5a7c9b6d3a56604ffb,ZA:M7a6ea45bd70397e6b633952c,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:6
+ZA:P4889fbf5308f4e3a23789678,ZA:M6fdd2a7ba793ec4e7b33a276,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:7
+ZA:P65882a0200c2dc5fdf7292f4,ZA:M8c66b9b1268ada3da76f8624,active_pharmaceutical_ingredients,authorised_licence_class,ZA:6964:8
+ZA:P62be4ca6549b3df2e23630e5,ZA:Mbdd3c82616270158231d1db4,medicinal_gases,authorised_licence_class,ZA:9444:1
+ZA:P1d66d3092ae69f6f2380dc0a,ZA:M6f76303bce56e546d8340740,medicinal_gases,authorised_licence_class,ZA:9444:2
+ZA:Pbd75c39beda6e25efc086953,ZA:Md5d3c56954c8dcd32eb7de19,medicinal_gases,authorised_licence_class,ZA:9444:3
+ZA:P6d63283654b9219137dab9ae,ZA:M4de970f90dc063ed0f7ff1f2,medicinal_gases,authorised_licence_class,ZA:9444:4
+ZA:Pbe58ba2c28478173167d9658,ZA:Mf61f32f877b1f6ccafc5768a,medicinal_gases,authorised_licence_class,ZA:9444:5
+ZA:P89d8f1c08a4c68984888d9cd,ZA:M6543e3c800f37bd69cf60f91,medicinal_gases,authorised_licence_class,ZA:9444:6
+ZA:P00dd8176d36b8ed1fce071ec,ZA:Mab0af7d961e703c933c9a895,medicinal_gases,authorised_licence_class,ZA:9444:7
+ZA:P69a394f5b9f0e22fd8ef629b,ZA:M8963bf7ecbe3ba02c2ec643d,medicinal_gases,authorised_licence_class,ZA:9444:8
+ZA:P8cb07244bb57309459224ddd,ZA:M0f4b3d3f885a7ee6823bf2ee,medicinal_gases,authorised_licence_class,ZA:9444:9
+ZA:Pabcc2748695627d3c5650261,ZA:M96e8b3cffb654e39e85856a0,medicinal_gases,authorised_licence_class,ZA:9444:10
+ZA:P3de592d7114faa45561f8e2d,ZA:M3a117b643fceaf7f06eed310,medicinal_gases,authorised_licence_class,ZA:9444:11
+ZA:Pf41d65b1923a50590d02e58a,ZA:M799ecd13d94199e1c13a569c,medicinal_gases,authorised_licence_class,ZA:9444:12
+ZA:Pbf09b6490b97e6fc4a3c33bc,ZA:M5e68bbc9526a67bf6e704b85,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:2
+ZA:P82879890ab1321272a8411e6,ZA:M60349851bec41ad323b6cf2c,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:3
+ZA:P46dc651e807979bc09b5d892,ZA:M6633ec4e5452823a0b37582c,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:4
+ZA:P36b8995dfd2b9e02fb0d9405,ZA:M9906cc717ccfea17e0483e5d,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:5
+ZA:Pf673a12f88d5dfd6ac8ca47d,ZA:Me153252be3e79942ecd0dd9f,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:6
+ZA:P4de1740fed004bc07e5488e7,ZA:Med5694028a05bd3d1c301c0b,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:7
+ZA:P746e8479bb6b0046ce8b8360,ZA:Md94d21e49b83b46ee5590794,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:8
+ZA:P6dc620d703ebb70f2cf5a968,ZA:Me62c177d322d3dfe9829cfc8,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:9
+ZA:P2edaadbb7f944a8e72ada647,ZA:M27f7bdb3be488ffa738ee0bc,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:10
+ZA:Pee1e9426ea6c0f6b7e3e0267,ZA:Md5e321afd6416213b57ceff6,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:11
+ZA:P1947c35d7437db0cfa7275e1,ZA:M3464e5d6c07bad7514cb10c5,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:12
+ZA:P9c13714e0985e4a2ef6567ff,ZA:M739ba3a5373c18dcc2c12de0,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:13
+ZA:Pa40c56632dff62142c7aa856,ZA:M4bb1d88a99d839a6f19d2982,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:14
+ZA:Pc95e2033c430339d43b1a6c8,ZA:M3f4b673d5e1c33d7d615bd58,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:15
+ZA:P12d28d3cc8cb5a63056949ce,ZA:Mdacd9c65d522699576702d1a,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:16
+ZA:P82841ace075710e818ed9482,ZA:M46e12fb0f4dbe8aeaaa6a897,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:17
+ZA:P70d155b15ce010e88971a8fe,ZA:M5e55f24cc5a1a85edf77027d,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:18
+ZA:Pc355f615a3cf93be58be6dd4,ZA:M50c2883a9a847a3bd6cabe4d,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:19
+ZA:P874ee3e3aa80a6ba46f76f10,ZA:M6fef30b07b705e5c8988652d,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:20
+ZA:P603973e718835c0d32a7b87d,ZA:Me24f4dc7f8b212872877dc8e,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:21
+ZA:P4e0fcefd2ab58496a0d78076,ZA:Me8473419ea8c9f12a8e03926,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:22
+ZA:Paf319e436310420cae710a57,ZA:Mc021884383b7c6b0ee4b1091,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:23
+ZA:P1c4dc7a7b2d31a33f164d91a,ZA:Ma142f900131d0d6b2627ea68,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:24
+ZA:Pf22adf69cc45f7389e13680b,ZA:M722f2f7a606219e92cb1cc41,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:25
+ZA:P45a357eb36cac0db610c84b8,ZA:M59c454c92f9d727e029b7d78,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:26
+ZA:P56354563276cf884e341af39,ZA:M37e04ea412a75fb0d1741653,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:27
+ZA:Pae82db277752b09ee1d44e3a,ZA:M03b2b21bac67e2f6b03f7808,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:28
+ZA:P417a4e2505a5fa17b7ecd9fd,ZA:Mbb8515191f4a63525dd9fd7c,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:29
+ZA:P2743634da3cc94efa06fa0b8,ZA:M06958dc374f4a2352e553454,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:30
+ZA:P8485fc17e96b11d53a29c66b,ZA:Mb2deac775ad8591e7eef6666,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:31
+ZA:Pfcb693554bba228492d90164,ZA:Ma0d7ff61b7df3028b2381dd2,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:32
+ZA:Pb1697962fb760ffe3ea5deba,ZA:Mca9b414c3c141a537c9f5f8f,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:33
+ZA:P6915e09a4f1cb904293728e1,ZA:Maa36f7342993149d937e32c2,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:34
+ZA:Pf00d8491d7416b4dcc08af35,ZA:Mbe80231d9af00eafeb36358d,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:35
+ZA:Pb194e8c4d439f7876c601237,ZA:Mbda91e663a37625e2b3553e9,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:36
+ZA:P6758cbf84a6999c34852b2b4,ZA:M1802e3c463da23d00a005bb0,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:37
+ZA:Pf80f804c53f0d8b620087549,ZA:M837909dfbcb656a2bef7d234,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:39
+ZA:P76ce5f62221a5e7039f93d7f,ZA:M6c799b4eaa2f0378dbcc25e4,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:40
+ZA:P3f6a8d559be925d00b3ffc79,ZA:M4db50c7d10e8ffdc4f38565b,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:41
+ZA:P2f042aaaef62d79a9e11a966,ZA:M961cebe8efab7d9040efb07a,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:42
+ZA:Pf7706e7cd5ddb608f2c4af4c,ZA:Mdafe89232b536ab1662a4629,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:43
+ZA:P566c963d461d4f7f020cbbaf,ZA:M7c1f4b381989cbb17e22b048,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:44
+ZA:Peaba1ea10aa21af302ae0a8d,ZA:Mcb05ef079c6238e26b5573b9,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:45
+ZA:Pb9ebdb74e0d605e0b3fa6217,ZA:M6ab8704a2c5ff0a3aa2c0684,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:46
+ZA:Paa0ab83fb9801c17ced284ce,ZA:M9b8efb0c377df0dec59ccbe6,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:47
+ZA:P465bb8d8951a7dcfbe95c5d0,ZA:M071589ed7325c3398e06e48c,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:48
+ZA:P7e03dfbf64ca3afedc700d6c,ZA:Ma83035cb6ece6344341f91b8,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:49
+ZA:P8bbde49eac60ad9c0b1a0315,ZA:M7f49cecf650f9d7e33c3ce1a,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:50
+ZA:P431b3ae663d5dd3e4013a0cc,ZA:M100f5b3d903f2e770fee8de2,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:51
+ZA:Pfcaa9db544722e529ddaf20c,ZA:Md3f810708fcfbb0bdbd87d88,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:52
+ZA:P53d0ea9490a89d1a43640272,ZA:M70a862f75c195e2ab9b6edce,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:53
+ZA:P57f4a11ef2e6096e3cc13aba,ZA:Ma9c03d96bb5777a0a7281a05,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:54
+ZA:Ped19383ef55dc84597b0b720,ZA:M6bfb9b2e61f3cafc69a6de48,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:55
+ZA:P0ad59ab0abf3678ded48c2d2,ZA:Md286fdf491ae0d00d6753b65,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:56
+ZA:P4904077222f2b63a6d2df635,ZA:M9e56fb3e9f84bde9604cd025,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:57
+ZA:Pcd6ca34d22af5fb291cae089,ZA:M059df0818077d4e1d28a9169,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:58
+ZA:P18ac6e7fb987670d6e3842f3,ZA:Md165394f59ba2faf0569dcb2,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:60
+ZA:P6ffa77552f58aa005e3235d8,ZA:M093be269abdf0a46e8b7768f,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:61
+ZA:P25bd09cdea23caa268cb13f5,ZA:Mcafb4139b7075e5620b7aa67,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:62
+ZA:P88b4f0aa5e8fe7f7ebcac5e0,ZA:Mb5bb5f54fb77b359c01ceafd,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:63
+ZA:Pf777017f3c8cdf6ca2f364ac,ZA:M1872b9ab585a26528cfa1f78,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:64
+ZA:P742d54fd1f617c7a02f5bbe5,ZA:Mabcffc933c248ca102ac67bf,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:65
+ZA:Pb6867ae4fad7747f9c1291ca,ZA:Mb5df2ccdecca37972e05021b,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:66
+ZA:P877053564589519374f6c766,ZA:Mf414ef492b328a0d14b91de6,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:67
+ZA:P14ebba2ca5dbe02e8bd660b3,ZA:Mcd7793132ccf4a48b70a4d4c,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:68
+ZA:Pbd1639a330d884d4b086a9e6,ZA:Mee4d1ddc8bd41929f8b3f7ab,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:69
+ZA:P9bef8cfa5998441b014b1b87,ZA:M56cab9260356fbb962e9d690,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:70
+ZA:Pf227470b6c98eff81db33a2e,ZA:M40431da8f43f112d2dedf2c7,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:71
+ZA:Pfc2966e2709ba66b758952ce,ZA:M668167e7280743efd5e85130,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:6968:72
+ZA:P5e46e99955f394146bcc2fa4,ZA:M81b3d109d530cfa1476f7b22,medicinal_gases,authorised_licence_class,ZA:12898:1
+ZA:P4a871486d725f07fcb18a4e2,ZA:Mdefccab899da16d65d77df9b,medicinal_gases,authorised_licence_class,ZA:12898:2
+ZA:Pbc3ca85043ed877c0d3ceaa1,ZA:Mf70c0d2b6e679151c521f0a3,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:12900:1
+ZA:P02bfe85390e82b0892d27e2e,ZA:M6046ea35d3b00c9658dbb6b2,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:12900:2
+ZA:Pde9ac26606de4b7eb560baad,ZA:Mb1e9c64952eee6f29b4bb9aa,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:12900:3
+ZA:P62e5c36bce2efdf8cf9626c3,ZA:Mee82f7ab3c9c27060ddc3486,pharmaceutical_manufacture_or_packing,authorised_licence_class,ZA:12900:4

@@ -1,0 +1,7 @@
+observation_id,published_section,reported_expiry,expiry_relative_to_list_date
+GHFDA:A919039a55f87ca3a7821dc7d,valid_list,2024-06-30,before_list
+GHFDA:A1f57980fa3620573a5ecf535,valid_list,2024-06-30,before_list
+GHFDA:A0bc5bcdd116d2b72a79adbda,expired_list,2025-02-28,on_or_after_list
+GHFDA:Aecb6f2fd9ed65b8b0ce1583e,valid_list,2025-01-31,before_list
+SAHPRA:A45f6f8ecc2bb15a118c2d934,active_licence,2026-11-19,before_list
+SAHPRA:Ad54726059fedcf47a9d779e3,active_licence,2025-08-24,before_list

@@ -497,6 +497,8 @@ gb_export_plants,XK,Kosovo,1
 gb_export_plants,YE,Yemen,10
 gb_export_plants,ZA,South Africa,55
 gb_food_manufacturers,GB,UK,8295
+gh_za_pharma_licences,GH,Ghana,51
+gh_za_pharma_licences,ZA,South Africa,95
 global_energy_monitor,AE,United Arab Emirates,25
 global_energy_monitor,AF,Afghanistan,11
 global_energy_monitor,AL,Albania,5
@@ -850,7 +852,7 @@ industrial_assets_2022,ZM,Zambia,6
 industrial_assets_2022,ZW,Zimbabwe,7
 korea_industrial_parks,KR,South Korea,2810
 melbourne_clue,AU,Australia,883
-mexico_denue,MX,Mexico,351549
+mexico_denue,MX,Mexico,414903
 nairobi_industries,KE,Kenya,609
 open_supply_hub_2022,AE,United Arab Emirates,55
 open_supply_hub_2022,AF,Afghanistan,3

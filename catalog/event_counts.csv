@@ -51,6 +51,7 @@ france_sirene,registered_reactivation,1062
 france_sirene,registered_sign_change,591
 gb_export_plants,export_listing_removed,2032
 gb_export_plants,export_listing_request,7877
+gh_za_pharma_licences,manufacturing_licence_issued,95
 global_energy_monitor,production_started,3973
 honda_production,closed,6
 honda_production,construction_completed,2
@@ -69,10 +70,10 @@ in_solar_manufacturing,almm_revised_list_entry,6
 korea_industrial_parks,factory_registration,2162
 korea_industrial_parks,park_listing_registration,587
 melbourne_clue,reported_industry_changed,1
-mexico_denue,directory_activity_code_changed,6655
-mexico_denue,directory_entry,279902
-mexico_denue,directory_name_changed,78581
-mexico_denue,directory_position_changed,5244
+mexico_denue,directory_activity_code_changed,7747
+mexico_denue,directory_entry,330321
+mexico_denue,directory_name_changed,90077
+mexico_denue,directory_position_changed,5878
 osm_history,end_date_tag,63
 osm_history,mapped_brand_change,37
 osm_history,mapped_category_change,2061
